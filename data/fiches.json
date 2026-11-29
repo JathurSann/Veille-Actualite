@@ -1,10 +1,550 @@
 [
  {
-  "titre": "Ukraine : Zelensky compare l'amitié Trump-Poutine à une amitié avec Hitler",
-  "rubrique": "international",
-  "date": "2026-11-28",
-  "ajoute": "2026-11-28",
+  "id": "2026-11-29-rugby-finale-championnat-des-nations-france-afrique-du-sud",
+  "titre": "Rugby : les Bleus face à l'Afrique du Sud en finale du Championnat des nations",
+  "rubrique": "sport",
+  "date": "2026-11-29",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Le XV de France affronte l'Afrique du Sud en finale du premier Championnat des nations, le 29 novembre à Twickenham. Les All Blacks ont battu l'Angleterre 26-8 pour la 3e place.",
+  "retenir": [
+   "Finale France-Afrique du Sud le dimanche 29 novembre 2026 à Twickenham",
+   "Les Bleus avaient battu les Springboks quinze jours plus tôt au Stade de France",
+   "Match pour la 3e place : Nouvelle-Zélande 26, Angleterre 8 (samedi 28/11)",
+   "L'Angleterre avait battu les All Blacks 37-12 la semaine précédente"
+  ],
+  "contexte": "Résultat de la finale non connu à la rédaction de la fiche : à compléter.",
+  "acteurs": [
+   "XV de France",
+   "Afrique du Sud",
+   "Nouvelle-Zélande",
+   "Angleterre"
+  ],
+  "echeances": [
+   {
+    "date": "2026-11-29",
+    "label": "Finale du Championnat des nations à Twickenham"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Libération : Finale France-Afrique du Sud : c’est reparti pour un round de Boks",
+    "type": "presse",
+    "url": "https://www.liberation.fr/sports/rugby/finale-france-afrique-du-sud-cest-reparti-pour-un-round-de-boks-20261128_ZGRHN7T465FK5FXVCMH55VH4TM/"
+   },
+   {
+    "nom": "Sud Radio : Championnat des nations: les All Blacks prennent leur revanche contre l'Angleterre",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/rugby/championnat-des-nations-les-all-blacks-prennent-leur-revanche-contre-langleterre"
+   },
+   {
+    "nom": "franceinfo : La Nouvelle-Zélande étrille l'Angleterre à Twickenham et termine troisième du Championnat des nations",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/rugby/coupe-d-automne-des-nations/la-nouvelle-zelande-etrille-l-angleterre-a-twickenham-et-termine-troisieme-du-championnat-des-nations_8304891.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle équipe affronte le XV de France en finale du Championnat des nations, le 29 novembre 2026 à Twickenham ?",
+    "choix": [
+     "Nouvelle-Zélande",
+     "Angleterre",
+     "Argentine",
+     "Afrique du Sud"
+    ],
+    "bonne": 3,
+    "explication": "Les Bleus retrouvent les Springboks, champions du monde en titre, en finale du premier Championnat des nations. Ils les avaient déjà battus quinze jours plus tôt au Stade de France.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel score les All Blacks ont-ils infligé à l'Angleterre à Twickenham, le 28 novembre 2026 ?",
+    "choix": [
+     "37-12",
+     "26-8",
+     "26-18",
+     "22-8"
+    ],
+    "bonne": 1,
+    "explication": "La Nouvelle-Zélande a battu l'Angleterre 26-8 et termine 3e du Championnat des nations. Une semaine plus tôt, les Anglais l'avaient emporté 37-12.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-papin-inflation-alimentaire-inevitable",
+  "titre": "Serge Papin juge « inévitable » une hausse des prix alimentaires",
+  "rubrique": "economie",
+  "date": "2026-11-29",
+  "ajoute": "2026-11-29",
   "croise": false,
+  "resume": "Le ministre du Commerce Serge Papin, dans La Tribune Dimanche, juge « inévitable » l'inflation alimentaire, avant les négociations commerciales annuelles.",
+  "retenir": [
+   "Serge Papin, ministre du Commerce : « L'inflation dans l'alimentaire est inévitable »",
+   "Prix alimentaires : +1,3 % sur un an en novembre (Insee)",
+   "Produits frais : +9,4 % par rapport à novembre 2025",
+   "Propos tenus avant les négociations commerciales annuelles"
+  ],
+  "contexte": "Les chiffres de l'Insee ont été publiés le vendredi 27 novembre. Seuls deux médias lus à ce jour.",
+  "acteurs": [
+   "Serge Papin",
+   "Insee"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Le ministre du commerce, Serge Papin, juge « inévitable » une hausse des prix des produits alimentaires",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/economie/article/2026/11/28/le-ministre-du-commerce-serge-papin-juge-inevitable-une-hausse-des-prix-des-produits-alimentaires_6816151_3234.html"
+   },
+   {
+    "nom": "TF1 Info : \"L'inflation est inévitable\" : les prix des produits alimentaires vont augmenter, prévient Serge Papin",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/l-inflation-est-inevitable-les-prix-des-produits-alimentaires-vont-augmenter-previent-serge-papin-2478766.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel ministre a jugé « inévitable » une hausse des prix alimentaires dans La Tribune Dimanche, fin novembre 2026 ?",
+    "choix": [
+     "Roland Lescure",
+     "Serge Papin",
+     "Amélie de Montchalin",
+     "Laurent Nuñez"
+    ],
+    "bonne": 1,
+    "explication": "Serge Papin, ministre du Commerce, a prévenu que l'inflation alimentaire est inévitable. Il parle avant les négociations commerciales annuelles avec la grande distribution.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "De combien les prix des produits frais ont-ils augmenté sur un an en novembre 2026, selon l'Insee ?",
+    "choix": [
+     "1,3 %",
+     "4,9 %",
+     "6,4 %",
+     "9,4 %"
+    ],
+    "bonne": 3,
+    "explication": "Les prix des produits frais ont bondi de 9,4 % par rapport à novembre 2025. L'ensemble de l'alimentaire n'a progressé que de 1,3 % sur un an.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-omar-sy-juge-30-novembre-agents-sncf",
+  "titre": "Omar Sy jugé le 30 novembre pour violences sur des agents de la SNCF",
+  "rubrique": "culture",
+  "date": "2026-11-29",
+  "ajoute": "2026-11-29",
+  "croise": false,
+  "resume": "L'acteur de la série « Lupin » est attendu le lundi 30 novembre au tribunal judiciaire de Paris. Il est suspecté d'avoir agressé des agents de la SNCF gare de Lyon en mai 2025.",
+  "retenir": [
+   "Procès le lundi 30 novembre 2026, tribunal judiciaire de Paris",
+   "Faits suspectés en mai 2025, gare de Lyon (Paris)",
+   "Victimes présumées : des agents de la SNCF",
+   "Omar Sy est connu pour la série « Lupin »"
+  ],
+  "contexte": "Un seul média lu (TF1 Info) : à recouper. La suite du procès reste à suivre.",
+  "acteurs": [
+   "Omar Sy",
+   "SNCF"
+  ],
+  "echeances": [
+   {
+    "date": "2026-11-30",
+    "label": "Procès d'Omar Sy à Paris"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "TF1 Info : Omar Sy jugé ce lundi pour violences sur des agents de la SNCF",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/omar-sy-juge-ce-lundi-30-novembre-2026-pour-violences-sur-des-agents-de-la-sncf-2474775.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle gare parisienne Omar Sy aurait-il frappé des agents de la SNCF en mai 2025 ?",
+    "choix": [
+     "Gare de Lyon",
+     "Gare Montparnasse",
+     "Gare du Nord",
+     "Gare Saint-Lazare"
+    ],
+    "bonne": 0,
+    "explication": "Les faits reprochés à Omar Sy se sont déroulés gare de Lyon en mai 2025. L'acteur est jugé le 30 novembre 2026 pour violences sur des agents de la SNCF.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel jour Omar Sy est-il attendu devant le tribunal judiciaire de Paris ?",
+    "choix": [
+     "Lundi 30 novembre 2026",
+     "Mardi 1er décembre 2026",
+     "Lundi 7 décembre 2026",
+     "Vendredi 4 décembre 2026"
+    ],
+    "bonne": 0,
+    "explication": "L'acteur de « Lupin » est attendu le lundi 30 novembre 2026 devant le tribunal judiciaire de Paris. Il est suspecté de violences sur des agents de la SNCF.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-ligue-1-12e-journee-lens-angers-psg-lorient",
+  "titre": "Ligue 1, 12e journée : Sima marque cinq buts, le PSG bat Lorient 2-0",
+  "rubrique": "sport",
+  "date": "2026-11-29",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Le 28 novembre, Abdallah Sima a inscrit les cinq buts de Lens à Angers (5-2), premier quintuplé de Ligue 1 depuis 2014. Le PSG a battu Lorient 2-0 au Parc des Princes.",
+  "retenir": [
+   "Angers-Lens : 5-2, victoire lensoise, Abdallah Sima marque les 5 buts (dont 4 en 2e période)",
+   "Premier quintuplé en Ligue 1 depuis 2014 (douze ans)",
+   "Lens était mené deux fois au score",
+   "PSG-Lorient : 2-0 au Parc des Princes, sans Kvaratskhelia ni Doué",
+   "Le PSG compte six points d'avance sur son dauphin"
+  ],
+  "contexte": "Match de la 12e journée de Ligue 1 joué le samedi 28 novembre 2026. Sima est un attaquant sénégalais de 25 ans.",
+  "acteurs": [
+   "Abdallah Sima",
+   "RC Lens",
+   "Angers",
+   "PSG",
+   "Lorient",
+   "Khvicha Kvaratskhelia",
+   "Désiré Doué"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Football : Sima gratifie le RC Lens du premier quintuplé de la Ligue 1 depuis 2014",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/football/4266544-20261129-football-sima-gratifie-rc-lens-premier-quintuple-ligue-1-depuis-2014?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Ligue 1 : Abdallah Sima inscrit un quintuplé à Angers et permet à Lens de se relancer",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/sport/article/2026/11/28/ligue-1-abdallah-sima-inscrit-un-quintuple-a-angers-et-permet-a-lens-de-se-relancer_6816140_3242.html"
+   },
+   {
+    "nom": "BFMTV : \"Je n'avais marqué que des doublés\": la joie immense de Sima après son quintuplé historique lors d'Angers-Lens",
+    "type": "tv",
+    "url": "https://rmcsport.bfmtv.com/football/clubs/rc-lens/je-n-avais-marque-que-des-doubles-la-joie-immense-de-sima-apres-son-quintuple-historique-lors-d-angers-lens_AV-202611280428.html"
+   },
+   {
+    "nom": "franceinfo : Le PSG s'envole en tête de la Ligue 1 grâce à sa victoire appliquée contre Lorient",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/foot/psg/le-psg-s-envole-en-tete-de-la-ligue-1-grace-a-sa-victoire-appliquee-contre-lorient_8305119.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Sud Radio : Ligue 1: le PSG l'emporte contre Lorient avec une nouvelle attaque prometteuse",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/ligue-1-le-psg-lemporte-contre-lorient-avec-une-nouvelle-attaque-prometteuse"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de buts Abdallah Sima a-t-il marqués lors d'Angers-Lens, 12e journée de Ligue 1, le 28 novembre 2026 ?",
+    "choix": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "bonne": 2,
+    "explication": "Abdallah Sima a inscrit les cinq buts lensois dans la victoire 5-2 à Angers. C'est le premier quintuplé de Ligue 1 depuis 2014.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel score le PSG a-t-il obtenu contre Lorient au Parc des Princes, le 28 novembre 2026 ?",
+    "choix": [
+     "3-0",
+     "2-0",
+     "2-1",
+     "1-0"
+    ],
+    "bonne": 1,
+    "explication": "Le PSG a battu Lorient 2-0 sans Kvaratskhelia ni Doué. Il compte désormais six points d'avance sur son dauphin en Ligue 1.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-espagne-legislatives-sanchez-scrutin-29-novembre",
+  "titre": "Espagne : législatives anticipées, Sánchez joue sa survie",
+  "rubrique": "international",
+  "date": "2026-11-29",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Les Espagnols votent le 29 novembre pour des législatives anticipées. Le socialiste Pedro Sánchez, fragilisé par des affaires et la crise du logement, affronte la droite d'Alberto Núñez Feijóo.",
+  "retenir": [
+   "Législatives anticipées en Espagne le dimanche 29 novembre 2026",
+   "Pedro Sánchez, Premier ministre socialiste, gouverne grâce à des alliances précaires avec la gauche radicale",
+   "La droite d'Alberto Núñez Feijóo pourrait gouverner avec l'appui de l'extrême droite selon les derniers sondages",
+   "Thèmes : affaires de corruption, crise du logement, coût de la vie"
+  ],
+  "contexte": "Résultats non connus à la rédaction de la fiche : à compléter. Les médias divergent sur le début du mandat de Sánchez (2018 ou 2019).",
+  "acteurs": [
+   "Pedro Sánchez",
+   "Alberto Núñez Feijóo"
+  ],
+  "echeances": [
+   {
+    "date": "2026-11-29",
+    "label": "Jour du scrutin législatif"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "BFMTV : Pedro Sánchez confronté aux urnes ce dimanche: le Premier ministre espagnol face au \"pari risqué\" de sa propre",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/europe/espagne/pedro-sanchez-confronte-aux-urnes-ce-dimanche-le-premier-ministre-espagnol-face-au-pari-risque-de-sa-propre-dissolution_AV-202611290069.html"
+   },
+   {
+    "nom": "Europe 1 : Espagne : Pedro Sánchez joue sa survie politique lors d'élections législatives à haut risque",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/espagne-pedro-sanchez-joue-sa-survie-politique-lors-delections-legislatives-a-haut-risque-1246801?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Le Monde : Elections législatives en Espagne : l’ultime pari de Pedro Sanchez",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/visuel/2026/11/28/elections-legislatives-en-espagne-l-ultime-pari-de-pedro-sanchez_6816122_3210.html"
+   },
+   {
+    "nom": "TF1 Info : Élections législatives en Espagne : que donnent les derniers sondages ?",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/elections-legislatives-en-espagne-que-donnent-les-derniers-sondages-a-la-veille-du-scrutin-2478718.html"
+   },
+   {
+    "nom": "RFI : Élections législatives en Espagne: «Nous pouvons les qualifier d'historiques»",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261128-%C3%A9lections-l%C3%A9gislatives-en-espagne-nous-pouvons-les-qualifier-d-historiques"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel dirigeant incarne la droite face à Pedro Sánchez aux législatives espagnoles du 29 novembre 2026 ?",
+    "choix": [
+     "Santiago Abascal",
+     "Yolanda Díaz",
+     "Alberto Núñez Feijóo",
+     "Carles Puigdemont"
+    ],
+    "bonne": 2,
+    "explication": "Alberto Núñez Feijóo incarne la droite et pourrait gouverner avec l'appui de l'extrême droite selon les sondages. Pedro Sánchez joue sa survie politique après des affaires et la crise du logement.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "À quelle date ont lieu les élections législatives anticipées en Espagne ?",
+    "choix": [
+     "22 novembre 2026",
+     "6 décembre 2026",
+     "29 novembre 2026",
+     "13 décembre 2026"
+    ],
+    "bonne": 2,
+    "explication": "Les Espagnols votent le dimanche 29 novembre 2026 pour des législatives anticipées. Le scrutin est vu comme un tournant après huit années de Pedro Sánchez au pouvoir.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-attal-philippe-primaire-droite-centre",
+  "titre": "Primaire de la droite et du centre : Attal accuse Philippe de la « torpiller »",
+  "rubrique": "politique",
+  "date": "2026-11-29",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Le 28 novembre, Gabriel Attal a demandé à Édouard Philippe de proposer « une alternative » s'il continue de « torpiller » l'idée d'une primaire. Il veut des modalités de départage fixées avant Noël.",
+  "retenir": [
+   "Gabriel Attal (Renaissance, candidat) accuse Édouard Philippe (Horizons) de « torpiller » la primaire, le 28/11",
+   "Il réclame que les « modalités de départage » soient fixées avant Noël",
+   "Une réunion décisive est prévue autour de Gérard Larcher, deux jours après le 28/11 selon Europe 1",
+   "Attal, Retailleau et Lisnard avancent sur une « primaire ouverte »; Philippe la refuse"
+  ],
+  "contexte": "Édouard Philippe refuse toute primaire et mise sur son programme. Les prétendants de la droite et du centre cherchent un mode de départage avant la présidentielle de 2027.",
+  "acteurs": [
+   "Gabriel Attal",
+   "Édouard Philippe",
+   "Gérard Larcher",
+   "Bruno Retailleau",
+   "David Lisnard",
+   "Gérard Longuet"
+  ],
+  "echeances": [
+   {
+    "date": "2026-11-30",
+    "label": "Réunion autour de Gérard Larcher (selon Europe 1, « à deux jours » le 28/11)"
+   },
+   {
+    "date": "2026-12-25",
+    "label": "Échéance voulue par Attal pour fixer les modalités de départage (avant Noël)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Présidentielle 2027 : Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4266540-20261129-presidentielle-2027-gabriel-attal-accuse-edouard-philippe-torpiller-primaire?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "BFMTV : Primaire de la droite et du centre: Gabriel Attal veut que les \"modalités de départage\" soient fixées avant No",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/politique/elections/presidentielle/primaire-de-la-droite-et-du-centre-gabriel-attal-veut-que-les-modalites-de-departage-soient-fixees-avant-noel_AD-202611280446.html"
+   },
+   {
+    "nom": "Europe 1 : Primaire : Gabriel Attal veut que les «modalités de départage» soient fixées avant Noël",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/primaire-gabriel-attal-veut-que-les-modalites-de-departage-soient-fixees-avant-noel-1246873?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "TF1 Info : EN DIRECT - Présidentielle 2027 : sur LCI, Gabriel Attal \"espère\" encore \"convaincre\" Édouard Philippe de part",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-sondage-candidats-le-pen-riner-melenchon-philippe-lisnard-macron-lecornu-les-actualites-du-vendredi-27-novembre-2026-2478445.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel candidat a accusé Édouard Philippe de « torpiller » la primaire de la droite et du centre, le 28 novembre 2026 ?",
+    "choix": [
+     "Gabriel Attal",
+     "Bruno Retailleau",
+     "David Lisnard",
+     "Gérard Larcher"
+    ],
+    "bonne": 0,
+    "explication": "Gabriel Attal, patron de Renaissance, a accusé Édouard Philippe de « torpiller » la primaire le 28 novembre. Il lui demande de proposer une alternative de départage avant Noël.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Autour de quelle personnalité se tient la réunion décisive sur la primaire de la droite et du centre, fin novembre 2026 ?",
+    "choix": [
+     "Bruno Retailleau",
+     "Laurent Wauquiez",
+     "Gérard Larcher",
+     "Xavier Bertrand"
+    ],
+    "bonne": 2,
+    "explication": "La réunion décisive se tient autour de Gérard Larcher, président du Sénat, deux jours après le 28 novembre selon Europe 1. Attal veut y fixer les modalités de départage avant Noël.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-29-aeroports-de-paris-greve-17-20-decembre",
+  "titre": "Aéroports de Paris : préavis de grève du 17 au 20 décembre",
+  "rubrique": "societe",
+  "date": "2026-11-29",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "La CGT et FO d'Aéroports de Paris ont déposé un préavis de grève du 17 au 20 décembre, premier week-end des vacances de Noël.",
+  "retenir": [
+   "Préavis déposé par la CGT et FO d'Aéroports de Paris (ADP)",
+   "Du jeudi 17 décembre 5h au dimanche 20 décembre minuit",
+   "Revendications : emploi et salaires",
+   "ADP exploite Roissy et Orly"
+  ],
+  "contexte": "Le préavis vise le début des vacances de Noël : des perturbations pour les voyageurs sont à craindre, aucune perturbation n'est encore confirmée.",
+  "acteurs": [
+   "CGT",
+   "FO",
+   "Aéroports de Paris"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-17",
+    "label": "Début du préavis de grève (5h)"
+   },
+   {
+    "date": "2026-12-20",
+    "label": "Fin du préavis (minuit)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "BFMTV : Aéroports de Paris: un mouvement de grève annoncé du 17 au 20 décembre",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/societe/greves/video-aeroports-de-paris-un-mouvement-de-greve-annonce-du-17-au-20-decembre_VN-202611290093.html"
+   },
+   {
+    "nom": "Europe 1 : Deux syndicats d’Aéroports de Paris déposent un préavis de grève le premier week-end des vacances de Noël",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/deux-syndicats-daeroports-de-paris-deposent-un-preavis-de-greve-le-premier-week-end-des-vacances-de-noel-1246675?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Libération : Aéroports de Paris : un préavis de grève déposé au début des vacances de Noël",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/social/aeroports-de-paris-un-preavis-de-greve-depose-au-debut-des-vacances-de-noel-20261128_Y7IDDYNOXZB25KYUPB2CPNZ6MM/"
+   },
+   {
+    "nom": "TF1 Info : Deux syndicats d'Aéroports de Paris appellent à la grève le premier week-end des vacances de Noël",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/societe/fetes-de-noel-deux-syndicats-d-aeroports-de-paris-appellent-a-la-greve-le-premier-week-end-des-vacances-2478684.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quels syndicats d'Aéroports de Paris ont déposé un préavis de grève pour décembre 2026 ?",
+    "choix": [
+     "CFDT et UNSA",
+     "CGT et FO",
+     "SUD et CFE-CGC",
+     "CGT et CFDT"
+    ],
+    "bonne": 1,
+    "explication": "La CGT et FO d'Aéroports de Paris ont déposé un préavis pour défendre l'emploi et les salaires. Il tombe au premier week-end des vacances de Noël.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelles dates couvre le préavis de grève déposé chez Aéroports de Paris fin novembre 2026 ?",
+    "choix": [
+     "Du 11 au 14 décembre",
+     "Du 17 au 20 décembre",
+     "Du 18 au 21 décembre",
+     "Du 24 au 27 décembre"
+    ],
+    "bonne": 1,
+    "explication": "Le préavis court du jeudi 17 décembre à 5h au dimanche 20 décembre à minuit. Il vise le début des vacances de Noël à Roissy et Orly.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Volodymyr Zelensky",
+   "Donald Trump",
+   "Vladimir Poutine"
+  ],
+  "ajoute": "2026-11-28",
+  "contexte": "Pas de source radio vue sur ce sujet : croisement incomplet.",
+  "croise": false,
+  "date": "2026-11-28",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "CNN",
+     "Fox News",
+     "La BBC",
+     "Al Jazeera"
+    ],
+    "difficulte": 2,
+    "enonce": "Sur quel média Volodymyr Zelensky a-t-il comparé l'amitié Trump-Poutine à celle d'Hitler, le 27 novembre 2026 ?",
+    "explication": "Dans un entretien à la BBC, Zelensky a jugé que Poutine, « agresseur et tueur », ne pouvait être un ami. Trump l'avait qualifié d'« ami »."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Tripoli",
+     "Syrte",
+     "Benghazi",
+     "Tobrouk"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quel port libyen l'Ukraine a-t-elle frappé des navires russes fin novembre 2026 ?",
+    "explication": "Kiev a frappé des navires russes dans le port de Benghazi, en Libye. L'Ukraine a reconnu ne pas avoir averti ses partenaires européens avant cette frappe."
+   }
+  ],
   "resume": "Sur la BBC, Zelensky critique Trump qui qualifie Poutine d'« ami ». Kiev étend ses frappes aux navires russes jusqu'à Benghazi, en Libye.",
   "retenir": [
    "27 novembre 2026 : Zelensky, sur la BBC, juge qu'être l'ami de Poutine revient à l'être d'Hitler",
@@ -12,13 +552,7 @@
    "Frappes ukrainiennes sur des navires russes en Baltique, en Méditerranée et à Benghazi (Libye)",
    "Kiev admet ne pas avoir prévenu ses partenaires européens avant la frappe en Libye"
   ],
-  "contexte": "Pas de source radio vue sur ce sujet : croisement incomplet.",
-  "acteurs": [
-   "Volodymyr Zelensky",
-   "Donald Trump",
-   "Vladimir Poutine"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Guerre en Ukraine : Poutine exhibe un nouveau sous-marin nucléaire, Zelensky le compare à Hitler",
@@ -46,48 +580,311 @@
     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-compare-la-relation-de-donald-trump-avec-vladimir-poutine-a-une-amitie-avec-hitler-pendant-la-seconde-guerre-mondiale_8303130.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Sur quel média Volodymyr Zelensky a-t-il comparé l'amitié Trump-Poutine à celle d'Hitler, le 27 novembre 2026 ?",
-    "choix": [
-     "CNN",
-     "Fox News",
-     "La BBC",
-     "Al Jazeera"
-    ],
-    "bonne": 2,
-    "explication": "Dans un entretien à la BBC, Zelensky a jugé que Poutine, « agresseur et tueur », ne pouvait être un ami. Trump l'avait qualifié d'« ami ».",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Dans quel port libyen l'Ukraine a-t-elle frappé des navires russes fin novembre 2026 ?",
-    "choix": [
-     "Tripoli",
-     "Syrte",
-     "Benghazi",
-     "Tobrouk"
-    ],
-    "bonne": 2,
-    "explication": "Kiev a frappé des navires russes dans le port de Benghazi, en Libye. L'Ukraine a reconnu ne pas avoir averti ses partenaires européens avant cette frappe.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Ukraine : Zelensky compare l'amitié Trump-Poutine à une amitié avec Hitler",
   "id": "2026-11-28-zelensky-trump-ami-poutine-hitler-bbc"
  },
  {
-  "titre": "Présidentielle : Lisnard 3e dans les sondages, Le Pen lance sa campagne jeunes",
+  "id": "2026-11-28-taiwan-locales-kuomintang-conserve-taipei",
+  "titre": "Taïwan : le Kuomintang conserve la mairie de Taipei",
+  "rubrique": "international",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Aux élections locales du 28 novembre, Chiang Wan-an (Kuomintang) a été réélu maire de Taipei face à Puma Shen (DPP).",
+  "retenir": [
+   "Élections locales à Taïwan le 28 novembre 2026",
+   "Le Kuomintang (KMT), favorable à des liens plus étroits avec la Chine, garde Taipei",
+   "Chiang Wan-an réélu maire, face à Puma Shen (DPP), inscrit sur la liste noire chinoise des indépendantistes",
+   "Le président Lai Ching-te a pris Puma Shen dans ses bras après sa défaite"
+  ],
+  "contexte": "Duel très serré annoncé avant le dépouillement.",
+  "acteurs": [
+   "Chiang Wan-an",
+   "Puma Shen",
+   "Lai Ching-te",
+   "Kuomintang"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Élection à la mairie de Taipei : Puma Shen déçu après sa défaite",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-%C3%A9lection-%C3%A0-la-mairie-de-taipei-puma-shen-d%C3%A9%C3%A7u-apr%C3%A8s-sa-d%C3%A9faite"
+   },
+   {
+    "nom": "Libération : A Taiwan, les pro-Pékin conservent la mairie de Taipei",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/asie-pacifique/a-taiwan-les-pro-pekin-conservent-la-mairie-de-taipei-20261128_7SGF3HAFINDA3NQNJRS64L64BM/"
+   },
+   {
+    "nom": "RFI : Élections locales à Taïwan: le Kuomintang conserve la mairie de Taipei",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/asie-pacifique/20261128-%C3%A9lections-locales-%C3%A0-ta%C3%AFwan-le-kuomintang-conserve-la-mairie-de-taipei"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel parti a conservé la mairie de Taipei aux élections locales taïwanaises du 28 novembre 2026 ?",
+    "choix": [
+     "Parti démocrate progressiste (DPP)",
+     "Union solidaire de Taïwan (TSU)",
+     "Parti populaire de Taïwan (TPP)",
+     "Kuomintang (KMT)"
+    ],
+    "bonne": 3,
+    "explication": "Le Kuomintang, favorable à des liens plus étroits avec la Chine, garde la capitale avec Chiang Wan-an. Le DPP du président Lai Ching-te perd Taipei.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel candidat du DPP a perdu la mairie de Taipei face à Chiang Wan-an le 28 novembre 2026 ?",
+    "choix": [
+     "Ko Wen-je",
+     "Puma Shen",
+     "Lin Chia-lung",
+     "Lai Ching-te"
+    ],
+    "bonne": 1,
+    "explication": "Puma Shen, jeune novice en politique inscrit sur la liste noire chinoise, a concédé sa défaite. Le président Lai Ching-te est monté sur scène pour le prendre dans ses bras.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-strasbourg-marche-de-noel-ouverture-2026",
+  "titre": "Strasbourg : ouverture du marché de Noël 2026",
+  "rubrique": "societe",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Le marché de Noël de Strasbourg a ouvert ses portes, sous haute sécurité, avec trois millions de visiteurs attendus.",
+  "retenir": [
+   "Trois millions de visiteurs attendus à Strasbourg (France 24)",
+   "Ouverture le 27 ou le 28 novembre selon les médias",
+   "Dispositif de sécurité renforcé",
+   "Décembre est le mois le plus fréquenté de l'année pour les hôteliers et restaurateurs"
+  ],
+  "contexte": "Les médias divergent sur le jour d'ouverture (vendredi 27 pour Europe 1, 28 novembre pour TF1 Info et France 24) : à recouper.",
+  "acteurs": [
+   "Strasbourg"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Chalets, vin chaud et étoiles plein les yeux... Le marché de Noël de Strasbourg accueille ses premiers visiteu",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/chalets-vin-chaud-et-etoiles-plein-les-yeux-le-marche-de-noel-de-strasbourg-accueille-ses-premiers-visiteurs-1246666?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "France 24 : Strasbourg : un marché de Noël sous haute sécurité",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-strasbourg-un-march%C3%A9-de-no%C3%ABl-sous-haute-s%C3%A9curit%C3%A9"
+   },
+   {
+    "nom": "TF1 Info : Le marché de Noël pour sauver la saison à Strasbourg",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/regions/videos/video-le-marche-de-noel-pour-sauver-la-saison-a-strasbourg-33699-2478744.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de visiteurs sont attendus au marché de Noël de Strasbourg en 2026 ?",
+    "choix": [
+     "Un million et demi",
+     "Deux millions",
+     "Trois millions",
+     "Cinq millions"
+    ],
+    "bonne": 2,
+    "explication": "Trois millions de visiteurs sont attendus à Strasbourg pour l'édition 2026. Le marché s'ouvre sous haute sécurité et décembre est le mois le plus fréquenté pour la ville.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-senat-detenus-cinq-euros-par-jour",
+  "titre": "Budget 2027 : le Sénat veut faire payer 5 euros par jour aux détenus",
   "rubrique": "politique",
   "date": "2026-11-28",
-  "ajoute": "2026-11-28",
-  "croise": true,
-  "resume": "Au lendemain du salon des maires, David Lisnard s'installe 3e dans les sondages ; Marine Le Pen lance le 28 novembre sa campagne auprès des moins de 35 ans.",
+  "ajoute": "2026-11-29",
+  "croise": false,
+  "resume": "Le 28 novembre, le Sénat a adopté à main levée une « contribution forfaitaire aux frais d'incarcération » de 5 euros par jour pour les détenus qui travaillent ou ont des ressources.",
   "retenir": [
-   "David Lisnard : 3e place des intentions de vote cette semaine (France 24)",
-   "Marine Le Pen lance samedi 28 novembre la campagne des jeunes du RN, ciblant les moins de 35 ans",
-   "François-Xavier Bellamy : « pas de divergence de ligne » entre Bruno Retailleau et David Lisnard",
-   "Teddy Riner à Béziers ; Ségolène Royal n'exclut pas un ralliement à Mélenchon"
+   "Mesure proposée par des sénateurs LR, adoptée à main levée le 28/11",
+   "5 euros par jour de prison",
+   "Concerne les détenus qui travaillent ou disposent de ressources suffisantes",
+   "Le gouvernement ne s'y est pas opposé",
+   "Intégrée au projet de budget pour 2027"
   ],
-  "contexte": "Les sondages varient selon les instituts : la 3e place de Lisnard est donnée par certains seulement.",
+  "contexte": "Texte encore en discussion au Parlement : la mesure peut évoluer.",
+  "acteurs": [
+   "Sénat",
+   "Sénateurs LR"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cinq euros par jour de prison… Le Sénat veut taxer les détenus",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4266479-20261128-cinq-euros-jour-prison-senat-veut-taxer-detenus?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Libération : 5 euros par jour de prison : le Sénat vote pour taxer les détenus",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/5-euros-par-jour-de-prison-le-senat-vote-pour-taxer-les-detenus-20261128_DVB27JZ6YRDAFOZ73FCH5SAM6U/"
+   },
+   {
+    "nom": "TF1 Info : Budget 2027 : le Sénat propose de taxer les détenus à hauteur de cinq euros par jour",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/budget-2027-le-senat-propose-de-taxer-les-detenus-a-hauteur-de-cinq-euros-par-jour-2478720.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle somme par jour le Sénat a-t-il voté de faire payer à certains détenus, le 28 novembre 2026 ?",
+    "choix": [
+     "2 euros",
+     "5 euros",
+     "10 euros",
+     "15 euros"
+    ],
+    "bonne": 1,
+    "explication": "Le Sénat a adopté à main levée une contribution de 5 euros par jour aux frais d'incarcération. Elle vise les détenus qui travaillent ou ont des ressources suffisantes.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-real-madrid-alaves-bellingham-expulse",
+  "titre": "Liga : le Real Madrid battu 2-1 par Alavés, Bellingham expulsé",
+  "rubrique": "sport",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": false,
+  "resume": "Le 28 novembre, le Real Madrid a perdu 2-1 contre Alavés au Bernabéu, mettant fin à 10 victoires de suite. Mbappé a marqué, Bellingham a été expulsé.",
+  "retenir": [
+   "Real Madrid 1 - Alavés 2 en Liga, samedi 28/11",
+   "Série de 10 victoires consécutives brisée",
+   "Kylian Mbappé buteur, Jude Bellingham expulsé",
+   "Public mécontent; l'entraîneur est José Mourinho"
+  ],
+  "contexte": "Deux médias lus (20 Minutes, Sud Radio).",
+  "acteurs": [
+   "Real Madrid",
+   "Alavés",
+   "Jude Bellingham",
+   "Kylian Mbappé"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Football : Alavés brise la série de 10 victoires du Real Madrid, Mbappé buteur en vain",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/football/4266536-20261129-football-alaves-brise-serie-10-victoires-real-madrid-mbappe-buteur-vain?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Sud Radio : Espagne: le Real Madrid stoppé par Alavés, Bellingham voit rouge",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/espagne-le-real-madrid-stoppe-par-alaves-bellingham-voit-rouge"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel joueur du Real Madrid a été expulsé lors de la défaite contre Alavés le 28 novembre 2026 ?",
+    "choix": [
+     "Kylian Mbappé",
+     "Vinícius Júnior",
+     "Jude Bellingham",
+     "Federico Valverde"
+    ],
+    "bonne": 2,
+    "explication": "Jude Bellingham a reçu un carton rouge lors de la défaite 2-1 à domicile contre Alavés. Kylian Mbappé avait marqué en vain, sous les sifflets du Bernabéu.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Combien de victoires consécutives du Real Madrid Alavés a-t-il interrompues le 28 novembre 2026 ?",
+    "choix": [
+     "8",
+     "9",
+     "10",
+     "12"
+    ],
+    "bonne": 2,
+    "explication": "Alavés a stoppé la série de dix victoires de suite du Real Madrid (2-1). Le match, houleux, s'est joué sous les sifflets du Bernabéu.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-protoxyde-azote-rosny-sous-bois-saisie",
+  "titre": "Plus de 500 000 cartouches de protoxyde d'azote saisies à Rosny-sous-Bois",
+  "rubrique": "societe",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Les forces de l'ordre ont saisi plus de 500 000 cartouches de protoxyde d'azote dans un entrepôt de Rosny-sous-Bois (Seine-Saint-Denis), l'une des plus grosses prises en France.",
+  "retenir": [
+   "Plus de 500 000 cartouches saisies (507 600 selon TF1 Info)",
+   "Valeur de la marchandise : environ 900 000 euros",
+   "Lieu : box d'entreposage à Rosny-sous-Bois (Seine-Saint-Denis)",
+   "Les policiers pensaient intervenir sur un trafic de drogue",
+   "Le ministre de l'Intérieur appelle à « lutter contre ce fléau »"
+  ],
+  "contexte": "Le produit est interdit à la vente pour un usage détourné.",
+  "acteurs": [
+   "Ministre de l'Intérieur",
+   "Police"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Plus de 500.000 cartouches de protoxyde d'azote saisies en Seine-Saint-Denis",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/plus-de-500000-cartouches-de-protoxyde-dazote-saisies-en-seine-saint-denis-1246747?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Libération : Plus de 500 000 cartouches de protoxyde d’azote saisies en Seine-Saint-Denis",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/plus-de-500-000-cartouches-de-protoxyde-dazote-saisies-en-seine-saint-denis-20261128_B7KDYGGQPFFZ7FLAFPPVZ2SKOQ/"
+   },
+   {
+    "nom": "TF1 Info : Plus de 500.000 cartouches de protoxyde d'azote saisies en Seine-Saint-Denis",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/seine-saint-denis-507-600-fioles-de-protoxyde-d-azote-estimees-a-900-000-euros-decouvertes-dans-un-box-2478692.html"
+   },
+   {
+    "nom": "franceinfo : Plus de 500 000 cartouches de protoxyde d'azote saisies dans un entrepôt en Seine-Saint-Denis",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/police/plus-de-500-000-cartouches-de-protoxyde-d-azote-saisies-dans-un-entrepot-en-seine-saint-denis_8304681.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Environ combien de cartouches de protoxyde d'azote ont été saisies à Rosny-sous-Bois fin novembre 2026 ?",
+    "choix": [
+     "Plus de 50 000",
+     "Plus de 150 000",
+     "Plus de 500 000",
+     "Plus d'un million"
+    ],
+    "bonne": 2,
+    "explication": "Plus de 500 000 cartouches ont été saisies dans un entrepôt de Rosny-sous-Bois, l'une des plus grosses saisies jamais faites en France. Les policiers croyaient intervenir sur un trafic de drogue.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle valeur a été estimée pour la marchandise de protoxyde d'azote saisie en Seine-Saint-Denis fin novembre 2026 ?",
+    "choix": [
+     "90 000 euros",
+     "400 000 euros",
+     "900 000 euros",
+     "2 millions d'euros"
+    ],
+    "bonne": 2,
+    "explication": "La marchandise saisie à Rosny-sous-Bois est évaluée à environ 900 000 euros. Le ministre de l'Intérieur a appelé à lutter contre ce fléau sur X.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
   "acteurs": [
    "David Lisnard",
    "Marine Le Pen",
@@ -95,7 +892,45 @@
    "François-Xavier Bellamy",
    "Jean-Luc Mélenchon"
   ],
+  "ajoute": "2026-11-28",
+  "contexte": "Les sondages varient selon les instituts : la 3e place de Lisnard est donnée par certains seulement.",
+  "croise": true,
+  "date": "2026-11-28",
   "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Les moins de 25 ans",
+     "Les moins de 30 ans",
+     "Les moins de 35 ans",
+     "Les moins de 40 ans"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle tranche d'âge Marine Le Pen cible-t-elle avec la campagne des jeunes qu'elle lance le 28 novembre 2026 ?",
+    "explication": "Marine Le Pen veut convaincre les moins de 35 ans, dont une partie vote aussi Mélenchon. Elle lance cette campagne samedi 28 novembre 2026 pour le RN."
+   },
+   {
+    "bonne": 3,
+    "choix": [
+     "Édouard Philippe",
+     "Bruno Retailleau",
+     "Éric Zemmour",
+     "David Lisnard"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel candidat s'est hissé à la 3e place des intentions de vote dans la semaine du 23 novembre 2026 ?",
+    "explication": "David Lisnard, candidat de Nouvelle Énergie, s'est hissé directement à la 3e place des intentions de vote. Un politologue y voit surtout un « effet de nouveauté » (France 24)."
+   }
+  ],
+  "resume": "Au lendemain du salon des maires, David Lisnard s'installe 3e dans les sondages ; Marine Le Pen lance le 28 novembre sa campagne auprès des moins de 35 ans.",
+  "retenir": [
+   "David Lisnard : 3e place des intentions de vote cette semaine (France 24)",
+   "Marine Le Pen lance samedi 28 novembre la campagne des jeunes du RN, ciblant les moins de 35 ans",
+   "François-Xavier Bellamy : « pas de divergence de ligne » entre Bruno Retailleau et David Lisnard",
+   "Teddy Riner à Béziers ; Ségolène Royal n'exclut pas un ralliement à Mélenchon"
+  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "BFMTV : Présidentielle: François-Xavier Bellamy assure qu'\"il n'y a pas de divergence de ligne\" entre Bruno Retaill…",
@@ -123,40 +958,103 @@
     "url": "https://www.lefigaro.fr/vox/politique/mathieu-bock-cote-le-troisieme-homme-de-jean-pierre-chevenement-a-david-lisnard-20261127"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle tranche d'âge Marine Le Pen cible-t-elle avec la campagne des jeunes qu'elle lance le 28 novembre 2026 ?",
-    "choix": [
-     "Les moins de 25 ans",
-     "Les moins de 30 ans",
-     "Les moins de 35 ans",
-     "Les moins de 40 ans"
-    ],
-    "bonne": 2,
-    "explication": "Marine Le Pen veut convaincre les moins de 35 ans, dont une partie vote aussi Mélenchon. Elle lance cette campagne samedi 28 novembre 2026 pour le RN.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel candidat s'est hissé à la 3e place des intentions de vote dans la semaine du 23 novembre 2026 ?",
-    "choix": [
-     "Édouard Philippe",
-     "Bruno Retailleau",
-     "Éric Zemmour",
-     "David Lisnard"
-    ],
-    "bonne": 3,
-    "explication": "David Lisnard, candidat de Nouvelle Énergie, s'est hissé directement à la 3e place des intentions de vote. Un politologue y voit surtout un « effet de nouveauté » (France 24).",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Présidentielle : Lisnard 3e dans les sondages, Le Pen lance sa campagne jeunes",
   "id": "2026-11-28-presidentielle-lisnard-retailleau-le-pen-jeunes"
  },
  {
-  "titre": "OpenAI et Apple s'accusent mutuellement de vol de secrets industriels",
-  "rubrique": "economie",
+  "id": "2026-11-28-palestine-huit-pays-elections-premier-trimestre-2027",
+  "titre": "Huit pays dont la France appellent à des élections en Palestine début 2027",
+  "rubrique": "international",
   "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Le 28 novembre, huit pays dont la France et le Royaume-Uni ont demandé à l'Autorité palestinienne d'organiser des élections au premier trimestre 2027.",
+  "retenir": [
+   "Appel de huit pays, dont la France et le Royaume-Uni, le 28/11",
+   "Élections présidentielle et législatives demandées au « premier trimestre 2027 »",
+   "Elles devaient avoir lieu le 28/11 mais Mahmoud Abbas les a reportées en octobre"
+  ],
+  "contexte": "Mahmoud Abbas invoque des « obstacles » dressés par Israël.",
+  "acteurs": [
+   "Mahmoud Abbas",
+   "Autorité palestinienne",
+   "France",
+   "Royaume-Uni"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : La France appelle à des élections en Palestine début 2027",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/pologne/4266507-20261128-france-appelle-elections-palestine-debut-2027?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "France 24 : La France et sept autres pays appellent à des élections en Palestine début 2027",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/moyen-orient/20261128-france-huit-pays-appellent-%C3%A9lections-l%C3%A9gislatives-pr%C3%A9sidentielle-palestine-d%C3%A9but-2027-mahmoud-abbas"
+   },
+   {
+    "nom": "TF1 Info : \"Premier trimestre 2027\" : huit pays, dont la France, appellent à organiser des élections législatives en Pale",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/premier-trimestre-2027-huit-pays-dont-la-france-appellent-a-organiser-des-elections-legislatives-en-palestine-2478727.html"
+   },
+   {
+    "nom": "franceinfo : Huit pays, dont la France, appellent à des élections en Palestine \"au premier trimestre 2027\"",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/palestine/huit-pays-dont-la-france-appellent-a-des-elections-en-palestine-au-premier-trimestre-2027_8305002.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Pour quelle période huit pays dont la France ont-ils appelé à organiser des élections en Palestine ?",
+    "choix": [
+     "Décembre 2026",
+     "Premier trimestre 2027",
+     "Second semestre 2027",
+     "Début 2028"
+    ],
+    "bonne": 1,
+    "explication": "Huit pays dont la France et le Royaume-Uni demandent des élections présidentielle et législatives au premier trimestre 2027. Elles devaient se tenir le 28 novembre 2026 avant d'être reportées.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel dirigeant a reporté en octobre 2026 les élections palestiniennes prévues le 28 novembre ?",
+    "choix": [
+     "Hussein al-Cheikh",
+     "Mohammad Mustafa",
+     "Marwan Barghouti",
+     "Mahmoud Abbas"
+    ],
+    "bonne": 3,
+    "explication": "Le président palestinien Mahmoud Abbas a reporté le scrutin en octobre. Il invoque des obstacles dressés par Israël et la nécessité de conditions politiques et sécuritaires.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "OpenAI",
+   "Apple"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Deux médias de presse seulement ; pas de source tv ni radio vue.",
   "croise": false,
+  "date": "2026-11-28",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Apple",
+     "Google",
+     "Microsoft",
+     "Meta"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle entreprise accuse OpenAI de vol de secrets industriels devant la justice américaine, fin novembre 2026 ?",
+    "explication": "Apple accuse OpenAI de vol de secrets industriels, et OpenAI contre-attaque en justice. Les deux anciens partenaires deviennent rivaux, notamment sur les objets connectés."
+   }
+  ],
   "resume": "Apple accuse OpenAI de vol de secrets industriels ; OpenAI contre-attaque en justice et reproche à Apple des pressions sur ses fournisseurs.",
   "retenir": [
    "Procédure devant la justice américaine, fin novembre 2026",
@@ -164,12 +1062,7 @@
    "Riposte d'OpenAI : pressions d'Apple sur ses fournisseurs",
    "Rivalité sur le marché des objets connectés"
   ],
-  "contexte": "Deux médias de presse seulement ; pas de source tv ni radio vue.",
-  "acteurs": [
-   "OpenAI",
-   "Apple"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "20 Minutes : Accusée par Apple de vol de secrets industriels, OpenAI contre-attaque en justice",
@@ -182,28 +1075,276 @@
     "url": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle entreprise accuse OpenAI de vol de secrets industriels devant la justice américaine, fin novembre 2026 ?",
-    "choix": [
-     "Apple",
-     "Google",
-     "Microsoft",
-     "Meta"
-    ],
-    "bonne": 0,
-    "explication": "Apple accuse OpenAI de vol de secrets industriels, et OpenAI contre-attaque en justice. Les deux anciens partenaires deviennent rivaux, notamment sur les objets connectés.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "OpenAI et Apple s'accusent mutuellement de vol de secrets industriels",
   "id": "2026-11-28-openai-apple-secrets-industriels"
  },
  {
-  "titre": "Mobilisation du 28 novembre : les grenades assourdissantes suspendues partout",
+  "id": "2026-11-28-motogp-valence-sprint-bezzecchi-moto-marquez-feu",
+  "titre": "MotoGP à Valence : Bezzecchi gagne le sprint, la moto de Marquez prend feu",
+  "rubrique": "sport",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": false,
+  "resume": "Le 28 novembre, Marco Bezzecchi (Aprilia) a remporté le sprint du GP de Valence, dernière manche (22e) de la saison. La Ducati de Marc Marquez a pris feu.",
+  "retenir": [
+   "Sprint du GP de Valence (Cheste) : Marco Bezzecchi (Aprilia)",
+   "22e et dernière manche du championnat du monde",
+   "La moto du champion du monde Marc Marquez a pris feu"
+  ],
+  "contexte": "Deux médias lus (20 Minutes, Sud Radio).",
+  "acteurs": [
+   "Marco Bezzecchi",
+   "Marc Marquez",
+   "Aprilia",
+   "Ducati"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : MotoGP : La moto du champion du monde Marc Marquez prend feu",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/moto-gp/4266496-20261128-motogp-moto-champion-monde-marc-marquez-prend-feu?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Sud Radio : MotoGP : Bezzecchi remporte la course sprint à Valence, la moto de Marquez en feu",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/motogp-bezzecchi-remporte-la-course-sprint-a-valence-la-moto-de-marquez-en-feu"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel pilote a remporté la course sprint du Grand Prix de Valence de MotoGP, le 28 novembre 2026 ?",
+    "choix": [
+     "Marc Marquez",
+     "Marco Bezzecchi",
+     "Francesco Bagnaia",
+     "Jorge Martín"
+    ],
+    "bonne": 1,
+    "explication": "Marco Bezzecchi (Aprilia) a gagné le sprint de Valence, 22e et dernière manche de la saison. La moto du champion du monde Marc Marquez a pris feu.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-marche-violences-faites-aux-femmes-paris-12500",
+  "titre": "Violences faites aux femmes : 12 500 manifestants à Paris le 28 novembre",
   "rubrique": "societe",
   "date": "2026-11-28",
-  "ajoute": "2026-11-28",
+  "ajoute": "2026-11-29",
   "croise": true,
+  "resume": "Le 28 novembre, 12 500 personnes ont défilé à Paris contre les violences faites aux femmes selon la préfecture de police, 44 500 en France selon le ministère.",
+  "retenir": [
+   "12 500 manifestants à Paris (préfecture de police), en baisse par rapport aux précédentes journées",
+   "44 500 manifestants en France contre les violences faites aux femmes et la vie chère (ministère)",
+   "Deux manifestations à Paris, associations féministes rejointes par syndicats, jeunesse et gilets jaunes"
+  ],
+  "contexte": "Comptages officiels : les organisateurs peuvent donner d'autres chiffres.",
+  "acteurs": [
+   "Préfecture de police",
+   "Associations féministes"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Présidentielle 2027 : 12.500 personnes ont défilé à Paris contre les violences faites aux femmes",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4266444-20261128-direct-presidentielle-2027-plan-pen-outre-mer-melenchon-veut-nouvelle-relation-franco-allemande?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Mobilisations du 28 novembre : 44.500 personnes ont défilé en France contre les violences faites aux femmes et",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/mobilisations-du-28-novembre-44500-personnes-ont-defile-en-france-contre-les-violences-faites-aux-femmes-et-la-vie-chere-1246783?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "France 24 : Droits des femmes : les manifestants réagissent au nombre élevé de féminicides",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261128-droits-des-femmes-les-manifestants-r%C3%A9agissent-aux-nombre-%C3%A9lev%C3%A9-de-f%C3%A9minicides"
+   },
+   {
+    "nom": "franceinfo : Manifestations : quelque 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, s",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Sud Radio : Mobilisation partout en France contre les violences faites aux femmes",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/nouvelle-journee-de-mobilisation-samedi-contre-les-violences-faites-aux-femmes"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de personnes ont défilé à Paris contre les violences faites aux femmes le 28 novembre 2026, selon la préfecture de police ?",
+    "choix": [
+     "8 000",
+     "12 500",
+     "25 000",
+     "44 500"
+    ],
+    "bonne": 1,
+    "explication": "La préfecture de police a compté 12 500 manifestants à Paris. Au niveau national, le ministère en dénombre 44 500 contre les violences faites aux femmes et la vie chère.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-le-pen-secret-instruction-journalistes",
+  "titre": "Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction",
+  "rubrique": "medias",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": false,
+  "resume": "Lors d'une conférence de presse le 27 novembre, Marine Le Pen a annoncé que, si elle est élue, les médias ne pourront plus violer « en toute impunité » le secret de l'enquête et de l'instruction.",
+  "retenir": [
+   "Annonce de Marine Le Pen en conférence de presse, vendredi 27/11",
+   "Cible : le « recel de violation du secret de l'enquête et de l'instruction »",
+   "Aujourd'hui, les journalistes ne sont pas soumis à cette obligation et protègent leurs sources"
+  ],
+  "contexte": "Deux médias lus (LCP, franceinfo).",
+  "acteurs": [
+   "Marine Le Pen",
+   "Rassemblement national"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "LCP : Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l"
+   },
+   {
+    "nom": "franceinfo : Est-il possible d'obliger les journalistes à \"respecter le secret de l'instruction\", comme le souhaite Marine ",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/politique/marine-le-pen/est-il-possible-d-obliger-les-journalistes-a-respecter-le-secret-de-l-instruction-comme-le-souhaite-marine-le-pen_8303805.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle obligation Marine Le Pen veut-elle imposer aux journalistes si elle est élue présidente ?",
+    "choix": [
+     "Révéler leurs sources à la justice",
+     "Respecter le secret de l'instruction",
+     "Obtenir un agrément de l'Arcom",
+     "Publier leurs revenus"
+    ],
+    "bonne": 1,
+    "explication": "Marine Le Pen veut que les médias ne puissent plus publier en toute impunité des éléments couverts par le secret de l'enquête et de l'instruction. Les journalistes n'y sont pas soumis aujourd'hui.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-israel-netanyahou-eisenkot-rotation",
+  "titre": "Israël : Netanyahou propose à Eisenkot d'être le premier Premier ministre d'une rotation",
+  "rubrique": "international",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Le 28 novembre, Benyamin Netanyahou a proposé à Gadi Eisenkot, chargé de former un gouvernement, d'être le premier à occuper le poste en cas de rotation.",
+  "retenir": [
+   "Netanyahou propose à Gadi Eisenkot d'être le premier Premier ministre en cas de rotation",
+   "Rencontre prévue dimanche matin (29/11) entre le parti de Netanyahou et Eisenkot (Le Monde)",
+   "Législatives du 27 octobre sans majorité absolue pour aucun camp",
+   "Eisenkot est chargé de former un gouvernement"
+  ],
+  "contexte": "Les médias nuancent : « propose » pour Le Monde et 20 Minutes, « a accepté de céder son poste » pour TF1 Info. À recouper.",
+  "acteurs": [
+   "Benyamin Netanyahou",
+   "Gadi Eisenkot"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Israël : Netanyahou propose à Eisenkot d’être le premier en cas de rotation au poste de Premier ministre",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4266505-20261128-israel-netanyahou-propose-eisenkot-etre-premier-cas-rotation-poste-premier-ministre?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Israël : Le parti de Benyamin Nétanyahou annonce qu’il rencontrera Gadi Eisenkot dimanche matin pour des négoc",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/11/28/israel-benyamin-netanyahou-propose-a-son-rival-gadi-eisenkot-d-etre-le-premier-a-exercer-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-a-direction-alternee_6816132_3210.html"
+   },
+   {
+    "nom": "TF1 Info : Législatives en Israël : Benyamin Netanyahou propose à Gadi Eisenkot d'être le prochain Premier ministre",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/legislatives-en-israel-benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-prochain-premier-ministre-en-cas-de-rotation-au-poste-2478724.html"
+   },
+   {
+    "nom": "franceinfo : Benyamin Nétanyahou propose à Gadi Eisenkot d’être le premier à occuper le poste de Premier ministre en cas d’",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/benyamin-netanyahou-propose-a-gadi-eisenkot-d-etre-le-premier-a-occuper-le-poste-de-premier-ministre-en-cas-d-accord-sur-un-cabinet-dirige-par-alternance_8304942.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "RFI : Israël: Eisenkot invite Netanyahu à entamer de nouvelles négociations, une rencontre attendue dimanche",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261128-isra%C3%ABl-eisenkot-invite-netanyahu-%C3%A0-entamer-de-nouvelles-n%C3%A9gociations-une-rencontre-attendue-dimanche"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À qui Benyamin Netanyahou a-t-il proposé d'être le premier Premier ministre d'une rotation, le 28 novembre 2026 ?",
+    "choix": [
+     "Gadi Eisenkot",
+     "Naftali Bennett",
+     "Yaïr Lapid",
+     "Benny Gantz"
+    ],
+    "bonne": 0,
+    "explication": "Netanyahou a proposé à Gadi Eisenkot, chargé de former le gouvernement, d'occuper le poste en premier. Les législatives du 27 octobre n'avaient donné de majorité absolue à aucun camp.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "À quelle date ont eu lieu les législatives israéliennes qui n'ont dégagé aucune majorité ?",
+    "choix": [
+     "13 octobre 2026",
+     "20 octobre 2026",
+     "27 octobre 2026",
+     "3 novembre 2026"
+    ],
+    "bonne": 2,
+    "explication": "Les législatives israéliennes du 27 octobre 2026 n'ont donné de majorité absolue ni à Netanyahou ni à son rival. Gadi Eisenkot a été chargé de former un gouvernement.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Laurent Nuñez",
+   "Stanislas Gaudon",
+   "Alliance",
+   "Un1té"
+  ],
+  "ajoute": "2026-11-28",
+  "contexte": "Un syndicat évoque des « problèmes techniques », un autre un danger : motifs à recouper.",
+  "croise": true,
+  "date": "2026-11-28",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "L'interdiction des LBD",
+     "La suspension des grenades assourdissantes",
+     "Le retrait des gaz lacrymogènes",
+     "L'interdiction des drones de surveillance"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle mesure le ministère de l'Intérieur a-t-il étendue à toutes les interventions avant la mobilisation du 28 novembre 2026 ?",
+    "explication": "Le ministère a étendu à toutes les interventions la suspension des grenades assourdissantes, d'abord décidée après un lycéen blessé à la main. Les syndicats de police sont divisés."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Unsa-Police",
+     "Alliance",
+     "Un1té SGP Police",
+     "Synergie-Officiers"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel syndicat policier a dénoncé « un mauvais message » après la suspension des grenades, le 27 novembre 2026 ?",
+    "explication": "Stanislas Gaudon, responsable d'Alliance, juge la suspension « un mauvais message pour les policiers ». Un1té évoque de son côté des problèmes techniques."
+   }
+  ],
   "resume": "À la veille de la mobilisation du 28 novembre, le ministère de l'Intérieur étend à toutes les interventions la suspension des grenades assourdissantes.",
   "retenir": [
    "Suspension étendue à toutes les interventions dès le 27 novembre 2026",
@@ -212,14 +1353,7 @@
    "Laurent Nuñez : les marchés de Noël sont « une vulnérabilité supplémentaire »",
    "Nouvelle mobilisation samedi 28 novembre 2026"
   ],
-  "contexte": "Un syndicat évoque des « problèmes techniques », un autre un danger : motifs à recouper.",
-  "acteurs": [
-   "Laurent Nuñez",
-   "Stanislas Gaudon",
-   "Alliance",
-   "Un1té"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : « L’administration marche sur la tête »… Comment les policiers encaissent la suspension des grenades assour…",
@@ -247,40 +1381,34 @@
     "url": "https://www.sudradio.fr/societe/strasbourg-ouverture-du-marche-de-noel-les-commercants-optimistes"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle mesure le ministère de l'Intérieur a-t-il étendue à toutes les interventions avant la mobilisation du 28 novembre 2026 ?",
-    "choix": [
-     "L'interdiction des LBD",
-     "La suspension des grenades assourdissantes",
-     "Le retrait des gaz lacrymogènes",
-     "L'interdiction des drones de surveillance"
-    ],
-    "bonne": 1,
-    "explication": "Le ministère a étendu à toutes les interventions la suspension des grenades assourdissantes, d'abord décidée après un lycéen blessé à la main. Les syndicats de police sont divisés.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel syndicat policier a dénoncé « un mauvais message » après la suspension des grenades, le 27 novembre 2026 ?",
-    "choix": [
-     "Unsa-Police",
-     "Alliance",
-     "Un1té SGP Police",
-     "Synergie-Officiers"
-    ],
-    "bonne": 1,
-    "explication": "Stanislas Gaudon, responsable d'Alliance, juge la suspension « un mauvais message pour les policiers ». Un1té évoque de son côté des problèmes techniques.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Mobilisation du 28 novembre : les grenades assourdissantes suspendues partout",
   "id": "2026-11-28-grenades-assourdissantes-suspension-mobilisation"
  },
  {
-  "titre": "Gaza : deux employés de MSF tués par une frappe israélienne",
-  "rubrique": "international",
-  "date": "2026-11-28",
+  "acteurs": [
+   "Médecins sans frontières",
+   "Armée israélienne",
+   "Hamas"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "L'accusation d'appartenance au Hamas vient de l'armée israélienne seule.",
   "croise": false,
+  "date": "2026-11-28",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Médecins du Monde",
+     "Médecins sans frontières",
+     "Action contre la Faim",
+     "Handicap International"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle ONG a perdu deux employés dans une frappe israélienne à Gaza le 27 novembre 2026 ?",
+    "explication": "Deux gardiens de Médecins sans frontières ont été tués dans une clinique de l'ONG à Gaza. L'armée israélienne affirme qu'ils appartenaient au Hamas, ce que MSF conteste."
+   }
+  ],
   "resume": "Une frappe israélienne tue le 27 novembre deux gardiens de Médecins sans frontières à Gaza ; l'armée les accuse d'être des membres du Hamas.",
   "retenir": [
    "Frappe israélienne le vendredi 27 novembre 2026 sur une clinique de MSF",
@@ -288,13 +1416,7 @@
    "L'armée israélienne les qualifie de « terroristes » du Hamas",
    "MSF se dit « bouleversée et révoltée »"
   ],
-  "contexte": "L'accusation d'appartenance au Hamas vient de l'armée israélienne seule.",
-  "acteurs": [
-   "Médecins sans frontières",
-   "Armée israélienne",
-   "Hamas"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Le Monde : Gaza : l’armée israélienne tue deux employés de Médecins sans frontières, qu’elle qualifie de « terroristes »",
@@ -307,36 +1429,184 @@
     "url": "https://www.rfi.fr/fr/moyen-orient/20261128-deux-employ%C3%A9s-de-m%C3%A9decins-sans-fronti%C3%A8res-tu%C3%A9s-par-une-frappe-isra%C3%A9lienne-%C3%A0-gaza"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle ONG a perdu deux employés dans une frappe israélienne à Gaza le 27 novembre 2026 ?",
-    "choix": [
-     "Médecins du Monde",
-     "Médecins sans frontières",
-     "Action contre la Faim",
-     "Handicap International"
-    ],
-    "bonne": 1,
-    "explication": "Deux gardiens de Médecins sans frontières ont été tués dans une clinique de l'ONG à Gaza. L'armée israélienne affirme qu'ils appartenaient au Hamas, ce que MSF conteste.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Gaza : deux employés de MSF tués par une frappe israélienne",
   "id": "2026-11-28-gaza-msf-deux-employes-tues"
  },
  {
-  "titre": "XV de France : victoire 45-17 contre l'Argentine, finale contre l'Afrique du Sud dimanche",
+  "id": "2026-11-28-f1-qatar-pole-russell-antonelli",
+  "titre": "F1 : Russell en pole position au Grand Prix du Qatar",
   "rubrique": "sport",
   "date": "2026-11-28",
-  "ajoute": "2026-11-22",
-  "croise": true,
-  "resume": "Après le 45-17 face à l'Argentine le 21 novembre, le XV de France affronte l'Afrique du Sud en finale du Championnat des nations, dimanche 29 novembre à Twickenham.",
+  "ajoute": "2026-11-29",
+  "croise": false,
+  "resume": "Le 28 novembre, George Russell (Mercedes) a décroché la pole du Grand Prix du Qatar à Losail devant son coéquipier Kimi Antonelli.",
   "retenir": [
-   "France - Argentine : 45-17, le 21 novembre au Stade de France, avec bonus offensif",
-   "Finale : France - Afrique du Sud, dimanche 29 novembre 2026 à Twickenham, sur TF1",
-   "Compo : Thomas Ramos à l'arrière, première ligne 100 % bordelaise, charnière Dupont-Jalibert",
-   "Le sélectionneur sud-africain Rassie Erasmus sera absent de la finale (Europe 1)"
+   "Pole position : George Russell (Mercedes)",
+   "2e : Kimi Antonelli, coéquipier italien",
+   "Circuit de Losail, Qatar",
+   "Une semaine après un Grand Prix de Las Vegas « calamiteux » pour Russell"
   ],
-  "contexte": "Le Championnat des nations est une compétition de rugby lancée à l'été 2026.",
+  "contexte": "Course le dimanche 29/11 : résultat à compléter.",
+  "acteurs": [
+   "George Russell",
+   "Kimi Antonelli",
+   "Mercedes"
+  ],
+  "echeances": [
+   {
+    "date": "2026-11-29",
+    "label": "Grand Prix du Qatar"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Sud Radio : F1: Russell se relance en décrochant la pole au Qatar",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/f1-russell-se-relance-en-decrochant-la-pole-au-qatar"
+   },
+   {
+    "nom": "franceinfo : George Russell s'élancera en pole position du Grand Prix du Qatar devant Kimi Antonelli",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/george-russell-s-elancera-en-pole-position-du-grand-prix-du-qatar-devant-kimi-antonelli_8305050.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel pilote a décroché la pole position du Grand Prix de F1 du Qatar, le 28 novembre 2026 ?",
+    "choix": [
+     "Lando Norris",
+     "Max Verstappen",
+     "Kimi Antonelli",
+     "George Russell"
+    ],
+    "bonne": 3,
+    "explication": "George Russell (Mercedes) a signé la pole à Losail devant son coéquipier Kimi Antonelli. Il se relance après un Grand Prix de Las Vegas raté.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-biarritz-canon-francais-banquet-heurts",
+  "titre": "Biarritz : heurts autour du banquet du « Canon français »",
+  "rubrique": "societe",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": true,
+  "resume": "Le 28 novembre, des opposants au banquet du « Canon français », cofinancé par le milliardaire Pierre-Édouard Stérin, ont affronté les forces de l'ordre à Biarritz. Plusieurs blessés, dont un policier.",
+  "retenir": [
+   "Banquet du Canon français à Biarritz, samedi 28/11",
+   "Cofinancé par le milliardaire Pierre-Édouard Stérin",
+   "Gaz lacrymogènes utilisés pour disperser les opposants",
+   "Plusieurs blessés dont un policier hospitalisé; une enquête a été ouverte"
+  ],
+  "contexte": "L'événement est accusé d'être d'extrême droite par ses opposants (syndicats, collectifs, partis, associations).",
+  "acteurs": [
+   "Pierre-Édouard Stérin",
+   "Canon français",
+   "Biarritz"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Biarritz : « Le blocage est parti un peu en vrille »… De violents heurts en marge d’un banquet du Canon frança",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4266471-20261128-biarritz-blocage-parti-peu-vrille-violents-heurts-marge-banquet-canon-francais?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Libération : Heurts entre opposants et participants à un banquet du «Canon français» à Biarritz, plusieurs blessés dont un ",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/heurts-entre-opposants-et-participants-a-un-banquet-du-canon-francais-a-biarritz-20261128_ESH6BA55X5HO7KCP3AEJNJWEAU/"
+   },
+   {
+    "nom": "BFMTV : Manifestation contre le banquet du Canon français: les réactions de Jordan Bardella, Marine Le Pen, Bruno Reta",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/politique/video-manifestation-contre-le-banquet-du-canon-francais-les-reactions-de-jordan-bardella-marine-le-pen-bruno-retailleau-et-eric-zemmour_VN-202611280459.html"
+   },
+   {
+    "nom": "Europe 1 : Biarritz : un banquet du Canon français sous tension, un policier blessé et hospitalisé",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/biarritz-un-banquet-du-canon-francais-sous-tension-un-policier-blesse-et-hospitalise-1246750?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Sud Radio : Affrontements aux abords d'un banquet du Canon français à Biarritz, des policiers blessés",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/affrontements-en-marge-dun-banquet-du-canon-francais-a-biarritz-un-policier-blesse"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel milliardaire cofinance le banquet du « Canon français », théâtre d'affrontements à Biarritz le 28 novembre 2026 ?",
+    "choix": [
+     "Vincent Bolloré",
+     "Bernard Arnault",
+     "Pierre-Édouard Stérin",
+     "Xavier Niel"
+    ],
+    "bonne": 2,
+    "explication": "Pierre-Édouard Stérin cofinance le banquet du Canon français. Des centaines d'opposants ont tenté de l'empêcher et un policier a été blessé.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel moyen les forces de l'ordre ont-elles utilisé pour disperser les opposants au banquet du Canon français à Biarritz ?",
+    "choix": [
+     "Des canons à eau",
+     "Des gaz lacrymogènes",
+     "Des balles en caoutchouc",
+     "Des grenades assourdissantes"
+    ],
+    "bonne": 1,
+    "explication": "Les forces de l'ordre ont fait usage de gaz lacrymogènes pour disperser les opposants. Plusieurs personnes ont été blessées, dont un policier hospitalisé.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-11-28-allemagne-bsw-afd-collaboration-saxe-anhalt",
+  "titre": "Allemagne : le BSW accepte une collaboration ponctuelle avec l'AfD",
+  "rubrique": "international",
+  "date": "2026-11-28",
+  "ajoute": "2026-11-29",
+  "croise": false,
+  "resume": "Le 28 novembre, le BSW (gauche radicale) a accepté lors d'un congrès une collaboration ponctuelle avec l'AfD, notamment en Saxe-Anhalt.",
+  "retenir": [
+   "Congrès national du BSW le 28/11",
+   "Collaboration « ponctuelle » avec l'AfD adoptée",
+   "L'AfD est arrivée en tête des régionales en Saxe-Anhalt début septembre sans majorité"
+  ],
+  "contexte": "Deux médias lus (France 24, Libération).",
+  "acteurs": [
+   "BSW",
+   "AfD"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : En Allemagne, la gauche radicale du BSW se propose de collaborer avec l'AfD",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/europe/20261128-allemagne-gauche-radicale-bsw-accepte-collaboration-alternative-fur-deutchland-afd-saxe-anhalt-extreme-droite"
+   },
+   {
+    "nom": "Libération : Allemagne : le parti de gauche radicale BSW assume une collaboration ponctuelle avec l’extrême droite",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/allemagne-le-parti-de-gauche-radicale-bsw-assume-une-collaboration-ponctuelle-avec-lextreme-droite-20261128_I7CPNJHDLBENLP2OAHDQNDFUBM/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel Land allemand l'AfD est-elle arrivée en tête des élections régionales début septembre 2026 ?",
+    "choix": [
+     "Saxe",
+     "Thuringe",
+     "Saxe-Anhalt",
+     "Brandebourg"
+    ],
+    "bonne": 2,
+    "explication": "L'AfD est arrivée en tête en Saxe-Anhalt sans disposer de majorité. Le BSW a validé le 28 novembre une collaboration ponctuelle avec elle.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
   "acteurs": [
    "XV de France",
    "Fabien Galthié",
@@ -345,12 +1615,50 @@
    "Rassie Erasmus",
    "Afrique du Sud"
   ],
+  "ajoute": "2026-11-22",
+  "contexte": "Le Championnat des nations est une compétition de rugby lancée à l'été 2026.",
+  "croise": true,
+  "date": "2026-11-28",
   "echeances": [
    {
     "date": "2026-11-29",
     "label": "Finale du Championnat des nations à Twickenham"
    }
   ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "45-17",
+     "30-20",
+     "24-21",
+     "52-10"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel est le score de France - Argentine le 21 novembre ?",
+    "explication": "Le XV de France s'impose 45-17 au Stade de France, avec le bonus offensif. Il se qualifie pour la finale contre l'Afrique du Sud, à Twickenham."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Murrayfield",
+     "Twickenham",
+     "Aviva Stadium",
+     "Millennium Stadium"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quel stade se jouera la finale du Championnat des nations France - Afrique du Sud, le 29 novembre 2026 ?",
+    "explication": "La finale se joue à Twickenham, près de Londres, dimanche 29 novembre 2026. Elle est diffusée sur TF1, avec Thomas Ramos de retour à l'arrière."
+   }
+  ],
+  "resume": "Après le 45-17 face à l'Argentine le 21 novembre, le XV de France affronte l'Afrique du Sud en finale du Championnat des nations, dimanche 29 novembre à Twickenham.",
+  "retenir": [
+   "France - Argentine : 45-17, le 21 novembre au Stade de France, avec bonus offensif",
+   "Finale : France - Afrique du Sud, dimanche 29 novembre 2026 à Twickenham, sur TF1",
+   "Compo : Thomas Ramos à l'arrière, première ligne 100 % bordelaise, charnière Dupont-Jalibert",
+   "Le sélectionneur sud-africain Rassie Erasmus sera absent de la finale (Europe 1)"
+  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : France - Argentine : Les Bleus qualifiés pour la finale où ils retrouveront l'Afrique du Sud, miam miam... Revivez le match avec nous",
@@ -368,40 +1676,48 @@
     "url": "https://www.tf1info.fr/sport/france-afrique-du-sud-dimanche-sur-tf1-decouvrez-la-composition-des-bleus-pour-la-finale-du-championnat-des-nations-2478547.html"
    }
   ],
+  "titre": "XV de France : victoire 45-17 contre l'Argentine, finale contre l'Afrique du Sud dimanche",
+  "id": "2026-11-21-xv-de-france-argentine-finale"
+ },
+ {
+  "acteurs": [
+   "Ambroise de Rancourt",
+   "Hugues Moutouh",
+   "Pierre Ory",
+   "Marine Le Pen",
+   "Gérald Darmanin"
+  ],
+  "ajoute": "2026-11-20",
+  "contexte": "BFMTV date la perquisition du 9 novembre, d'autres médias parlent d'une annonce le 19 : à recouper.",
+  "croise": true,
+  "date": "2026-11-28",
+  "echeances": [],
   "questions": [
    {
     "bonne": 0,
     "choix": [
-     "45-17",
-     "30-20",
-     "24-21",
-     "52-10"
+     "Hugues Moutouh",
+     "Didier Lallement",
+     "Pierre Dartout",
+     "Michel Delpuech"
     ],
-    "difficulte": 2,
-    "enonce": "Quel est le score de France - Argentine le 21 novembre ?",
-    "explication": "Le XV de France s'impose 45-17 au Stade de France, avec le bonus offensif. Il se qualifie pour la finale contre l'Afrique du Sud, à Twickenham."
+    "difficulte": 3,
+    "enonce": "Quel haut fonctionnaire a été remplacé par Pierre Ory en Conseil des ministres le 25 novembre 2026 ?",
+    "explication": "Hugues Moutouh, préfet du Loiret, a été démis en Conseil des ministres et remplacé par Pierre Ory, préfet de Seine-et-Marne. Il est au cœur de soupçons de fuites du ministère de l'Intérieur vers le RN."
    },
    {
-    "enonce": "Dans quel stade se jouera la finale du Championnat des nations France - Afrique du Sud, le 29 novembre 2026 ?",
-    "choix": [
-     "Murrayfield",
-     "Twickenham",
-     "Aviva Stadium",
-     "Millennium Stadium"
-    ],
     "bonne": 1,
-    "explication": "La finale se joue à Twickenham, près de Londres, dimanche 29 novembre 2026. Elle est diffusée sur TF1, avec Thomas Ramos de retour à l'arrière.",
-    "difficulte": 2
+    "choix": [
+     "Sébastien Chenu",
+     "Ambroise de Rancourt",
+     "Jean-Philippe Tanguy",
+     "Philippe Olivier"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel cadre du RN, responsable du programme de Marine Le Pen, est soupçonné d'être le principal destinataire des fuites, selon Le Monde du 27 novembre 2026 ?",
+    "explication": "Selon Le Monde, Ambroise de Rancourt, 39 ans, serait le principal destinataire de la fuite de documents de Beauvau. L'IGPN a perquisitionné son bureau au siège du RN."
    }
   ],
-  "id": "2026-11-21-xv-de-france-argentine-finale"
- },
- {
-  "titre": "Fuites vers le RN : Ambroise de Rancourt perquisitionné, le préfet Moutouh démis",
-  "rubrique": "politique",
-  "date": "2026-11-28",
-  "ajoute": "2026-11-20",
-  "croise": true,
   "resume": "Dans l'enquête sur des fuites du ministère de l'Intérieur vers le RN, le préfet Hugues Moutouh est démis le 25 novembre ; Ambroise de Rancourt, cadre du RN, aurait été perquisitionné.",
   "retenir": [
    "Hugues Moutouh, préfet du Loiret, démis en Conseil des ministres le mercredi 25 novembre 2026",
@@ -410,15 +1726,7 @@
    "Perquisition de l'IGPN au siège du RN le 9 novembre",
    "Darmanin saisit l'inspection générale de la justice sur la présence d'un procureur"
   ],
-  "contexte": "BFMTV date la perquisition du 9 novembre, d'autres médias parlent d'une annonce le 19 : à recouper.",
-  "acteurs": [
-   "Ambroise de Rancourt",
-   "Hugues Moutouh",
-   "Pierre Ory",
-   "Marine Le Pen",
-   "Gérald Darmanin"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "Le Monde : Fuite d’informations confidentielles vers le RN : Ambroise de Rancourt, le responsable du programme préside…",
@@ -446,40 +1754,52 @@
     "url": "https://www.rfi.fr/fr/france/20261125-soup%C3%A7ons-de-fuites-au-profit-du-rn-en-france-un-pr%C3%A9fet-d%C3%A9mis-de-ses-fonctions"
    }
   ],
-  "questions": [
-   {
-    "bonne": 0,
-    "choix": [
-     "Hugues Moutouh",
-     "Didier Lallement",
-     "Pierre Dartout",
-     "Michel Delpuech"
-    ],
-    "difficulte": 3,
-    "enonce": "Quel haut fonctionnaire a été remplacé par Pierre Ory en Conseil des ministres le 25 novembre 2026 ?",
-    "explication": "Hugues Moutouh, préfet du Loiret, a été démis en Conseil des ministres et remplacé par Pierre Ory, préfet de Seine-et-Marne. Il est au cœur de soupçons de fuites du ministère de l'Intérieur vers le RN."
-   },
-   {
-    "enonce": "Quel cadre du RN, responsable du programme de Marine Le Pen, est soupçonné d'être le principal destinataire des fuites, selon Le Monde du 27 novembre 2026 ?",
-    "choix": [
-     "Sébastien Chenu",
-     "Ambroise de Rancourt",
-     "Jean-Philippe Tanguy",
-     "Philippe Olivier"
-    ],
-    "bonne": 1,
-    "explication": "Selon Le Monde, Ambroise de Rancourt, 39 ans, serait le principal destinataire de la fuite de documents de Beauvau. L'IGPN a perquisitionné son bureau au siège du RN.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Fuites vers le RN : Ambroise de Rancourt perquisitionné, le préfet Moutouh démis",
   "id": "2026-11-19-rn-perquisition-fuites-prefet"
  },
  {
-  "titre": "Attentat de Trappes : l'hommage national aura lieu le 4 décembre aux Invalides",
-  "rubrique": "societe",
-  "date": "2026-11-27",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Pengo Bossio Wangi",
+   "Kévin Tessier",
+   "Mathilde Panot"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "L'hommage a lieu plus d'un mois après l'attentat.",
   "croise": true,
+  "date": "2026-11-27",
+  "echeances": [
+   {
+    "date": "2026-12-04",
+    "label": "Hommage national aux Invalides"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Au Panthéon",
+     "À l'Hôtel de Ville de Paris",
+     "Aux Invalides",
+     "Au Palais de l'Élysée"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quel lieu parisien se tiendra l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
+    "explication": "L'hommage national aura lieu aux Invalides le 4 décembre 2026, plus d'un mois après l'attentat raciste du 23 octobre. Il concerne les victimes de Trappes et de La Verrière."
+   },
+   {
+    "bonne": 3,
+    "choix": [
+     "Emmanuel Macron",
+     "Laurent Nuñez",
+     "Gérard Larcher",
+     "Sébastien Lecornu"
+    ],
+    "difficulte": 2,
+    "enonce": "Qui présidera l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
+    "explication": "Le Premier ministre Sébastien Lecornu présidera la cérémonie du 4 décembre aux Invalides, a indiqué son entourage. L'attentat du 23 octobre a coûté la vie à Pengo Bossio Wangi."
+   }
+  ],
   "resume": "L'hommage national aux victimes de l'attentat raciste de Trappes et La Verrière aura lieu le 4 décembre aux Invalides, présidé par Sébastien Lecornu.",
   "retenir": [
    "Hommage national le vendredi 4 décembre 2026, aux Invalides à Paris",
@@ -488,19 +1808,7 @@
    "Victime : Pengo Bossio Wangi ; auteur : Kévin Tessier",
    "27/11 : Mathilde Panot (LFI) saisit la justice après des menaces de mort reçues par quatre élus"
   ],
-  "contexte": "L'hommage a lieu plus d'un mois après l'attentat.",
-  "acteurs": [
-   "Sébastien Lecornu",
-   "Pengo Bossio Wangi",
-   "Kévin Tessier",
-   "Mathilde Panot"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-04",
-    "label": "Hommage national aux Invalides"
-   }
-  ],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Attentat raciste de Trappes : L’hommage national aux victimes aura lieu le 4 décembre",
@@ -528,32 +1836,7 @@
     "url": "https://lcp.fr/actualites/attentat-de-trappes-son-nom-decouvert-sur-une-liste-sandrine-rousseau-accuse-le"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quel lieu parisien se tiendra l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
-    "choix": [
-     "Au Panthéon",
-     "À l'Hôtel de Ville de Paris",
-     "Aux Invalides",
-     "Au Palais de l'Élysée"
-    ],
-    "bonne": 2,
-    "explication": "L'hommage national aura lieu aux Invalides le 4 décembre 2026, plus d'un mois après l'attentat raciste du 23 octobre. Il concerne les victimes de Trappes et de La Verrière.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Qui présidera l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
-    "choix": [
-     "Emmanuel Macron",
-     "Laurent Nuñez",
-     "Gérard Larcher",
-     "Sébastien Lecornu"
-    ],
-    "bonne": 3,
-    "explication": "Le Premier ministre Sébastien Lecornu présidera la cérémonie du 4 décembre aux Invalides, a indiqué son entourage. L'attentat du 23 octobre a coûté la vie à Pengo Bossio Wangi.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Attentat de Trappes : l'hommage national aura lieu le 4 décembre aux Invalides",
   "id": "2026-11-27-trappes-hommage-national-4-decembre"
  },
  {
@@ -604,11 +1887,29 @@
   "id": "2026-11-27-thanksgiving-tempete-parade-macys-reportee"
  },
  {
-  "titre": "Kenya : le gourou Paul Mackenzie reconnu coupable de 123 homicides",
-  "rubrique": "international",
-  "date": "2026-11-27",
+  "acteurs": [
+   "Paul Mackenzie",
+   "Shakahola"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Chiffres : 123 homicides jugés, au moins 430 dépouilles découvertes.",
   "croise": false,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "98",
+     "123",
+     "150",
+     "430"
+    ],
+    "difficulte": 3,
+    "enonce": "De combien d'homicides volontaires Paul Mackenzie a-t-il été reconnu coupable au Kenya le 27 novembre 2026 ?",
+    "explication": "Le gourou kényan a été reconnu coupable de 123 homicides volontaires, dernier jugement de l'affaire de Shakahola. Au moins 430 corps avaient été découverts en 2023."
+   }
+  ],
   "resume": "Au Kenya, le pasteur Paul Mackenzie, dont la secte affamait ses fidèles, est reconnu coupable de 123 homicides volontaires le 27 novembre.",
   "retenir": [
    "Verdict le vendredi 27 novembre 2026 : 123 homicides volontaires",
@@ -616,12 +1917,7 @@
    "Au moins 430 morts de faim, victimes de la secte",
    "Dernier jugement attendu dans l'affaire"
   ],
-  "contexte": "Chiffres : 123 homicides jugés, au moins 430 dépouilles découvertes.",
-  "acteurs": [
-   "Paul Mackenzie",
-   "Shakahola"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "BFMTV : \"Les enfants devaient mourir en premier\": le gourou d'une secte qui affamait ses fidèles condamné au Kenya …",
@@ -634,28 +1930,47 @@
     "url": "https://www.rfi.fr/fr/afrique/20261127-massacre-de-shakahola-au-kenya-le-gourou-mackenzie-qui-affamait-ses-fid%C3%A8les-coupable-de-123-homicides"
    }
   ],
-  "questions": [
-   {
-    "enonce": "De combien d'homicides volontaires Paul Mackenzie a-t-il été reconnu coupable au Kenya le 27 novembre 2026 ?",
-    "choix": [
-     "98",
-     "123",
-     "150",
-     "430"
-    ],
-    "bonne": 1,
-    "explication": "Le gourou kényan a été reconnu coupable de 123 homicides volontaires, dernier jugement de l'affaire de Shakahola. Au moins 430 corps avaient été découverts en 2023.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Kenya : le gourou Paul Mackenzie reconnu coupable de 123 homicides",
   "id": "2026-11-27-shakahola-mackenzie-123-homicides"
  },
  {
-  "titre": "Rennes met à pied son entraîneur Franck Haise",
-  "rubrique": "sport",
-  "date": "2026-11-27",
+  "acteurs": [
+   "Franck Haise",
+   "Habib Beye",
+   "Sébastien Tambouret",
+   "Stade Rennais"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "L'intérim de Sébastien Tambouret reste à confirmer.",
   "croise": true,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Bruno Genesio",
+     "Franck Haise",
+     "Habib Beye",
+     "Julien Stéphan"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel entraîneur le Stade Rennais a-t-il mis à pied le 27 novembre 2026 ?",
+    "explication": "Franck Haise a été mis à pied au lendemain de la défaite 1-3 à Nimègue en Ligue Europa. Le club n'avait plus gagné depuis plus d'un mois."
+   },
+   {
+    "bonne": 3,
+    "choix": [
+     "Julien Stéphan",
+     "Bruno Genesio",
+     "Christophe Pélissier",
+     "Habib Beye"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel entraîneur Franck Haise avait-il remplacé à Rennes en février 2026 ?",
+    "explication": "Franck Haise avait pris la suite d'Habib Beye en février. Il avait mené le club breton à une qualification européenne avant la série de cinq matchs sans victoire."
+   }
+  ],
   "resume": "Le Stade Rennais met à pied Franck Haise le 27 novembre, au lendemain de la défaite 1-3 à Nimègue en Ligue Europa.",
   "retenir": [
    "Franck Haise mis à pied le vendredi 27 novembre 2026",
@@ -664,14 +1979,7 @@
    "Aucune victoire depuis plus d'un mois (cinq matchs)",
    "Intérim annoncé : Sébastien Tambouret (20 Minutes, « devrait »)"
   ],
-  "contexte": "L'intérim de Sébastien Tambouret reste à confirmer.",
-  "acteurs": [
-   "Franck Haise",
-   "Habib Beye",
-   "Sébastien Tambouret",
-   "Stade Rennais"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Ligue 1 : L’entraîneur de Rennes, Franck Haise, mis à pied",
@@ -694,32 +2002,7 @@
     "url": "https://www.franceinfo.fr/sports/foot/l-entraineur-de-l-equipe-de-football-du-stade-rennais-franck-haise-est-mis-a-pied_8303727.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel entraîneur le Stade Rennais a-t-il mis à pied le 27 novembre 2026 ?",
-    "choix": [
-     "Bruno Genesio",
-     "Franck Haise",
-     "Habib Beye",
-     "Julien Stéphan"
-    ],
-    "bonne": 1,
-    "explication": "Franck Haise a été mis à pied au lendemain de la défaite 1-3 à Nimègue en Ligue Europa. Le club n'avait plus gagné depuis plus d'un mois.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel entraîneur Franck Haise avait-il remplacé à Rennes en février 2026 ?",
-    "choix": [
-     "Julien Stéphan",
-     "Bruno Genesio",
-     "Christophe Pélissier",
-     "Habib Beye"
-    ],
-    "bonne": 3,
-    "explication": "Franck Haise avait pris la suite d'Habib Beye en février. Il avait mené le club breton à une qualification européenne avant la série de cinq matchs sans victoire.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Rennes met à pied son entraîneur Franck Haise",
   "id": "2026-11-27-rennes-franck-haise-mis-a-pied"
  },
  {
@@ -773,11 +2056,42 @@
   "id": "2026-11-27-quasimodo-l-ame-de-paris-netflix-richet-cassel"
  },
  {
-  "titre": "Le PIB français recule de 0,2 % au 3e trimestre : la France en récession technique",
-  "rubrique": "economie",
-  "date": "2026-11-27",
+  "acteurs": [
+   "Insee",
+   "Sébastien Lecornu",
+   "S&P Global Ratings"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Les médias parlent de « légère récession » ; le chiffre d'inflation de novembre est provisoire.",
   "croise": true,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "0,1 %",
+     "0,2 %",
+     "0,4 %",
+     "0,6 %"
+    ],
+    "difficulte": 2,
+    "enonce": "De combien le PIB français a-t-il reculé au troisième trimestre 2026, selon l'Insee le 27 novembre ?",
+    "explication": "Le PIB a reculé de 0,2 % au 3e trimestre 2026, après une révision à la baisse du 2e trimestre. Les économistes parlent de « récession technique » pour la France."
+   },
+   {
+    "bonne": 3,
+    "choix": [
+     "2,2 %",
+     "2,6 %",
+     "3,4 %",
+     "2,9 %"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel taux d'inflation sur un an l'Insee a-t-il annoncé pour novembre 2026, le 27 novembre ?",
+    "explication": "L'inflation a ralenti à 2,9 % sur un an en novembre, après 3,4 % en octobre (chiffres provisoires). La baisse est annoncée le même jour que l'entrée en récession."
+   }
+  ],
   "resume": "L'Insee annonce le 27 novembre un PIB en recul de 0,2 % au 3e trimestre, après révision à la baisse du 2e. La France entre en récession technique.",
   "retenir": [
    "PIB : -0,2 % au 3e trimestre 2026 (Insee, France Inter)",
@@ -785,13 +2099,7 @@
    "Inflation : 2,9 % sur un an en novembre, contre 3,4 % en octobre (Insee, chiffres provisoires, Europe 1)",
    "Le même jour, S&P maintient la note A+ mais passe la perspective en négative"
   ],
-  "contexte": "Les médias parlent de « légère récession » ; le chiffre d'inflation de novembre est provisoire.",
-  "acteurs": [
-   "Insee",
-   "Sébastien Lecornu",
-   "S&P Global Ratings"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Le Monde : L’agence S&P menace de dégrader encore la note de la France, entrée en récession",
@@ -819,40 +2127,37 @@
     "url": "https://www.europe1.fr/economie/linflation-ralentit-a-29-sur-un-an-en-novembre-selon-linsee-1245904?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
    }
   ],
-  "questions": [
-   {
-    "enonce": "De combien le PIB français a-t-il reculé au troisième trimestre 2026, selon l'Insee le 27 novembre ?",
-    "choix": [
-     "0,1 %",
-     "0,2 %",
-     "0,4 %",
-     "0,6 %"
-    ],
-    "bonne": 1,
-    "explication": "Le PIB a reculé de 0,2 % au 3e trimestre 2026, après une révision à la baisse du 2e trimestre. Les économistes parlent de « récession technique » pour la France.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel taux d'inflation sur un an l'Insee a-t-il annoncé pour novembre 2026, le 27 novembre ?",
-    "choix": [
-     "2,2 %",
-     "2,6 %",
-     "3,4 %",
-     "2,9 %"
-    ],
-    "bonne": 3,
-    "explication": "L'inflation a ralenti à 2,9 % sur un an en novembre, après 3,4 % en octobre (chiffres provisoires). La baisse est annoncée le même jour que l'entrée en récession.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Le PIB français recule de 0,2 % au 3e trimestre : la France en récession technique",
   "id": "2026-11-27-pib-recession-france-t3"
  },
  {
-  "titre": "Papillomavirus : la vaccination progresse mais reste loin de l'objectif de 80 %",
-  "rubrique": "sciences",
-  "date": "2026-11-27",
+  "acteurs": [
+   "Santé publique France"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Seules deux sources tv vues.",
   "croise": false,
+  "date": "2026-11-27",
+  "echeances": [
+   {
+    "date": "2030-12-31",
+    "label": "Objectif de 80 % de couverture vaccinale"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "33 %",
+     "43 %",
+     "53 %",
+     "63 %"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle part des filles nées en 2013 a reçu au moins une dose de vaccin contre le papillomavirus, selon le bilan du 27 novembre 2026 ?",
+    "explication": "Selon Santé publique France, 53 % des filles et 45 % des garçons de la génération 2013 ont reçu au moins une dose. L'objectif national est de 80 % en 2030."
+   }
+  ],
   "resume": "Santé publique France publie le 27 novembre le bilan de la campagne 2025-2026 : 53 % des filles et 45 % des garçons nés en 2013 ont reçu au moins une dose.",
   "retenir": [
    "Bilan publié le vendredi 27 novembre 2026 par Santé publique France",
@@ -860,16 +2165,7 @@
    "Objectif : 80 % de couverture à l'horizon 2030",
    "Troisième campagne dans les collèges en 2025-2026"
   ],
-  "contexte": "Seules deux sources tv vues.",
-  "acteurs": [
-   "Santé publique France"
-  ],
-  "echeances": [
-   {
-    "date": "2030-12-31",
-    "label": "Objectif de 80 % de couverture vaccinale"
-   }
-  ],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "TF1 Info : Papillomavirus : la vaccination des adolescents progresse, mais les objectifs restent lointains",
@@ -882,28 +2178,35 @@
     "url": "https://www.franceinfo.fr/sante/vaccins/la-couverture-vaccinale-des-adolescents-contre-le-papillomavirus-reste-loin-de-l-objectif-apres-une-campagne-2025-2026-au-bilan-stable-selon-sante-publique-france_8303136.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle part des filles nées en 2013 a reçu au moins une dose de vaccin contre le papillomavirus, selon le bilan du 27 novembre 2026 ?",
-    "choix": [
-     "33 %",
-     "43 %",
-     "53 %",
-     "63 %"
-    ],
-    "bonne": 2,
-    "explication": "Selon Santé publique France, 53 % des filles et 45 % des garçons de la génération 2013 ont reçu au moins une dose. L'objectif national est de 80 % en 2030.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Papillomavirus : la vaccination progresse mais reste loin de l'objectif de 80 %",
   "id": "2026-11-27-papillomavirus-couverture-vaccinale-sante-publique-france"
  },
  {
-  "titre": "OM-Levski : le parquet de Marseille ouvre deux enquêtes après les violences",
-  "rubrique": "sport",
-  "date": "2026-11-27",
+  "acteurs": [
+   "OM",
+   "Levski Sofia",
+   "UEFA",
+   "Parquet de Marseille"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Le nombre de blessés varie selon les médias : à recouper.",
   "croise": true,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Une",
+     "Deux",
+     "Trois",
+     "Quatre"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien d'enquêtes le parquet de Marseille a-t-il ouvertes le 27 novembre 2026 après les incidents d'OM-Levski Sofia ?",
+    "explication": "Le parquet a ouvert deux enquêtes : l'une sur des supporters marseillais, l'autre sur des saluts nazis de supporters bulgares. L'UEFA enquête aussi et l'OM s'expose à de lourdes sanctions."
+   }
+  ],
   "resume": "Le parquet de Marseille ouvre deux enquêtes après les violences d'OM-Levski Sofia : l'une vise des supporters marseillais, l'autre des saluts nazis de supporters bulgares.",
   "retenir": [
    "Deux enquêtes ouvertes le vendredi 27 novembre 2026 par le parquet de Marseille",
@@ -911,14 +2214,7 @@
    "L'autre vise des saluts nazis de supporters bulgares (incitation à la haine)",
    "L'UEFA mène ses propres investigations ; l'OM risque de lourdes sanctions"
   ],
-  "contexte": "Le nombre de blessés varie selon les médias : à recouper.",
-  "acteurs": [
-   "OM",
-   "Levski Sofia",
-   "UEFA",
-   "Parquet de Marseille"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Violences lors d’OM-Sofia : Le parquet de Marseille ouvre deux enquêtes, dont une visant les Bulgares",
@@ -946,20 +2242,7 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/reportage-scenes-de-violences-a-marseille-les-images-des-affrontements-entre-supporters-lors-du-match-om-levski-sofia-2478543.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien d'enquêtes le parquet de Marseille a-t-il ouvertes le 27 novembre 2026 après les incidents d'OM-Levski Sofia ?",
-    "choix": [
-     "Une",
-     "Deux",
-     "Trois",
-     "Quatre"
-    ],
-    "bonne": 1,
-    "explication": "Le parquet a ouvert deux enquêtes : l'une sur des supporters marseillais, l'autre sur des saluts nazis de supporters bulgares. L'UEFA enquête aussi et l'OM s'expose à de lourdes sanctions.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "OM-Levski : le parquet de Marseille ouvre deux enquêtes après les violences",
   "id": "2026-11-27-om-levski-deux-enquetes-parquet-marseille"
  },
  {
@@ -1011,19 +2294,6 @@
   "id": "2026-11-27-macron-viande-bresilienne-dopee-mercosur"
  },
  {
-  "titre": "Ligue Europa, 5e journée : OM 1-0 Levski, Rennes battu à Nimègue, Lyon tenu en échec",
-  "rubrique": "sport",
-  "date": "2026-11-27",
-  "ajoute": "2026-11-28",
-  "croise": true,
-  "resume": "Le 26 novembre, l'OM bat le Levski Sofia 1-0 au Vélodrome, Rennes perd 3-1 à Nimègue et Lyon fait 0-0 contre Lillestrøm.",
-  "retenir": [
-   "Marseille 1-0 Levski Sofia (Libération), Vélodrome, 26 novembre 2026",
-   "NEC Nimègue 3-1 Rennes (20 Minutes : défaite 1-3)",
-   "Lyon 0-0 Lillestrøm (Maxifoot, une seule source)",
-   "Match OM-Levski marqué par des violences de supporters"
-  ],
-  "contexte": "Le score de Lyon vient d'une seule source (Maxifoot) : à recouper.",
   "acteurs": [
    "OM",
    "Levski Sofia",
@@ -1032,7 +2302,45 @@
    "Olympique lyonnais",
    "Lillestrøm"
   ],
+  "ajoute": "2026-11-28",
+  "contexte": "Le score de Lyon vient d'une seule source (Maxifoot) : à recouper.",
+  "croise": true,
+  "date": "2026-11-27",
   "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "AZ Alkmaar",
+     "NEC Nimègue",
+     "FC Utrecht",
+     "Feyenoord"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel club néerlandais a battu Rennes 3-1 en Ligue Europa le 26 novembre 2026 ?",
+    "explication": "NEC Nimègue a battu Rennes 3-1 à domicile lors de la 5e journée de Ligue Europa. Cette défaite a précédé la mise à pied de l'entraîneur Franck Haise le lendemain."
+   },
+   {
+    "bonne": 3,
+    "choix": [
+     "2-0",
+     "1-1",
+     "2-1",
+     "1-0"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel est le score d'OM-Levski Sofia en Ligue Europa, le 26 novembre 2026 ?",
+    "explication": "L'OM s'est imposé 1-0 face au Levski Sofia au Vélodrome. La victoire a été éclipsée par de violents incidents entre supporters avant le match."
+   }
+  ],
+  "resume": "Le 26 novembre, l'OM bat le Levski Sofia 1-0 au Vélodrome, Rennes perd 3-1 à Nimègue et Lyon fait 0-0 contre Lillestrøm.",
+  "retenir": [
+   "Marseille 1-0 Levski Sofia (Libération), Vélodrome, 26 novembre 2026",
+   "NEC Nimègue 3-1 Rennes (20 Minutes : défaite 1-3)",
+   "Lyon 0-0 Lillestrøm (Maxifoot, une seule source)",
+   "Match OM-Levski marqué par des violences de supporters"
+  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Libération : OM-Levski Sofia : ce qu’il faut savoir sur les incidents entre supporteurs",
@@ -1060,40 +2368,45 @@
     "url": "https://m.maxifoot.fr/resultat-ligue-europa-phase-groupe-journee-5-2027.htm"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel club néerlandais a battu Rennes 3-1 en Ligue Europa le 26 novembre 2026 ?",
-    "choix": [
-     "AZ Alkmaar",
-     "NEC Nimègue",
-     "FC Utrecht",
-     "Feyenoord"
-    ],
-    "bonne": 1,
-    "explication": "NEC Nimègue a battu Rennes 3-1 à domicile lors de la 5e journée de Ligue Europa. Cette défaite a précédé la mise à pied de l'entraîneur Franck Haise le lendemain.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quel est le score d'OM-Levski Sofia en Ligue Europa, le 26 novembre 2026 ?",
-    "choix": [
-     "2-0",
-     "1-1",
-     "2-1",
-     "1-0"
-    ],
-    "bonne": 3,
-    "explication": "L'OM s'est imposé 1-0 face au Levski Sofia au Vélodrome. La victoire a été éclipsée par de violents incidents entre supporters avant le match.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Ligue Europa, 5e journée : OM 1-0 Levski, Rennes battu à Nimègue, Lyon tenu en échec",
   "id": "2026-11-27-ligue-europa-5e-journee-om-rennes-lyon"
  },
  {
-  "titre": "Mort de Jean-Claude Vannier, arrangeur de Serge Gainsbourg",
-  "rubrique": "culture",
-  "date": "2026-11-27",
+  "acteurs": [
+   "Jean-Claude Vannier",
+   "Serge Gainsbourg"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Libération souligne que sa carrière ne se résume pas à Gainsbourg.",
   "croise": false,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "79 ans",
+     "83 ans",
+     "86 ans",
+     "90 ans"
+    ],
+    "difficulte": 2,
+    "enonce": "À quel âge le compositeur Jean-Claude Vannier est-il mort le 26 novembre 2026 ?",
+    "explication": "Jean-Claude Vannier est mort jeudi 26 novembre 2026 à Paris, à 83 ans. Il était l'arrangeur de Serge Gainsbourg, notamment sur Histoire de Melody Nelson."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Serge Gainsbourg",
+     "Jacques Dutronc",
+     "Michel Polnareff",
+     "Claude François"
+    ],
+    "difficulte": 1,
+    "enonce": "Avec quel chanteur Jean-Claude Vannier a-t-il signé l'album « L'Histoire de Melody Nelson » ?",
+    "explication": "Vannier a arrangé l'album culte L'Histoire de Melody Nelson avec Serge Gainsbourg. Son travail couvre aussi de nombreux autres artistes de la chanson française."
+   }
+  ],
   "resume": "Le compositeur et arrangeur Jean-Claude Vannier est mort jeudi 26 novembre à Paris, à 83 ans. Il avait façonné « Histoire de Melody Nelson » avec Gainsbourg.",
   "retenir": [
    "Décès le jeudi 26 novembre 2026 à Paris, à 83 ans",
@@ -1101,12 +2414,7 @@
    "Album culte : L'Histoire de Melody Nelson",
    "Annoncé par l'une de ses filles à l'AFP"
   ],
-  "contexte": "Libération souligne que sa carrière ne se résume pas à Gainsbourg.",
-  "acteurs": [
-   "Jean-Claude Vannier",
-   "Serge Gainsbourg"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "Europe 1 : Le compositeur Jean-Claude Vannier est mort à l'âge de 83 ans",
@@ -1119,40 +2427,35 @@
     "url": "https://www.liberation.fr/culture/musique/mort-de-jean-claude-vannier-arrangeur-historique-de-serge-gainsbourg-20261127_XCWLPFFNIRHQZINVDIFL23IP6I/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quel âge le compositeur Jean-Claude Vannier est-il mort le 26 novembre 2026 ?",
-    "choix": [
-     "79 ans",
-     "83 ans",
-     "86 ans",
-     "90 ans"
-    ],
-    "bonne": 1,
-    "explication": "Jean-Claude Vannier est mort jeudi 26 novembre 2026 à Paris, à 83 ans. Il était l'arrangeur de Serge Gainsbourg, notamment sur Histoire de Melody Nelson.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Avec quel chanteur Jean-Claude Vannier a-t-il signé l'album « L'Histoire de Melody Nelson » ?",
-    "choix": [
-     "Serge Gainsbourg",
-     "Jacques Dutronc",
-     "Michel Polnareff",
-     "Claude François"
-    ],
-    "bonne": 0,
-    "explication": "Vannier a arrangé l'album culte L'Histoire de Melody Nelson avec Serge Gainsbourg. Son travail couvre aussi de nombreux autres artistes de la chanson française.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Mort de Jean-Claude Vannier, arrangeur de Serge Gainsbourg",
   "id": "2026-11-27-jean-claude-vannier-mort-gainsbourg"
  },
  {
-  "titre": "Ligue 1, 12e journée : Brest bat le Paris FC 1-0 et grimpe sur le podium",
-  "rubrique": "sport",
-  "date": "2026-11-27",
+  "acteurs": [
+   "Brest",
+   "Paris FC",
+   "Luck Zogbé",
+   "Ludovic Ajorque"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Journée de Ligue 1 en cours : seul le match d'ouverture est joué.",
   "croise": false,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Ludovic Ajorque",
+     "Luck Zogbé",
+     "Pierre Lees-Melou",
+     "Romain Del Castillo"
+    ],
+    "difficulte": 3,
+    "enonce": "Qui a marqué l'unique but de Brest-Paris FC le 27 novembre 2026, en Ligue 1 ?",
+    "explication": "Luck Zogbé a marqué en première période pour Brest (1-0), quatrième victoire d'affilée du club. Brest devance Lille à la différence de buts sur le podium."
+   }
+  ],
   "resume": "En ouverture de la 12e journée, Brest bat le Paris FC 1-0 grâce à Luck Zogbé et prend provisoirement la 3e place devant Lille.",
   "retenir": [
    "Brest 1-0 Paris FC, vendredi 27 novembre 2026",
@@ -1161,14 +2464,7 @@
    "Brest 3e provisoire devant Lille à la différence de buts",
    "Le Paris FC a raté l'occasion de prendre la tête de la Ligue 1"
   ],
-  "contexte": "Journée de Ligue 1 en cours : seul le match d'ouverture est joué.",
-  "acteurs": [
-   "Brest",
-   "Paris FC",
-   "Luck Zogbé",
-   "Ludovic Ajorque"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "BFMTV : Brest 1-0 Paris FC : \"Troisième ça veut rien dire\", Ajorque veut sécuriser le maintien avant tout !",
@@ -1186,28 +2482,33 @@
     "url": "https://www.franceinfo.fr/sports/foot/brest-bat-le-paris-fc-1-0-et-grimpe-provisoirement-sur-le-podium-de-la-ligue-1_8303847.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Qui a marqué l'unique but de Brest-Paris FC le 27 novembre 2026, en Ligue 1 ?",
-    "choix": [
-     "Ludovic Ajorque",
-     "Luck Zogbé",
-     "Pierre Lees-Melou",
-     "Romain Del Castillo"
-    ],
-    "bonne": 1,
-    "explication": "Luck Zogbé a marqué en première période pour Brest (1-0), quatrième victoire d'affilée du club. Brest devance Lille à la différence de buts sur le podium.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Ligue 1, 12e journée : Brest bat le Paris FC 1-0 et grimpe sur le podium",
   "id": "2026-11-27-brest-paris-fc-12e-journee-ligue-1"
  },
  {
-  "titre": "Black Friday 2026 : le 27 novembre, entre promos et critique de la surconsommation",
-  "rubrique": "societe",
-  "date": "2026-11-27",
+  "acteurs": [
+   "Amazon",
+   "Samsung"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Les chiffres d'Amazon viennent d'un seul reportage.",
   "croise": true,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Le 20 novembre",
+     "Le 27 novembre",
+     "Le 4 décembre",
+     "Le 11 décembre"
+    ],
+    "difficulte": 1,
+    "enonce": "À quelle date tombe le Black Friday en 2026 ?",
+    "explication": "Le Black Friday 2026 a lieu le vendredi 27 novembre, à trois semaines de Noël. Les promotions sur les jouets, jeux vidéo et électroménager se prolongent souvent bien après."
+   }
+  ],
   "resume": "Le Black Friday tombe le vendredi 27 novembre 2026, à trois semaines de Noël. Jouets, jeux vidéo et électroménager sont en promotion.",
   "retenir": [
    "Black Friday : vendredi 27 novembre 2026",
@@ -1215,12 +2516,7 @@
    "Promos étalées sur une longue période (RMC)",
    "Débat : bonne affaire ou injonction à consommer (France Inter)"
   ],
-  "contexte": "Les chiffres d'Amazon viennent d'un seul reportage.",
-  "acteurs": [
-   "Amazon",
-   "Samsung"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : « Une prise de conscience »… À l’heure du Black Friday, le tri permet-il de reprendre le contrôle sur sa co…",
@@ -1248,28 +2544,50 @@
     "url": "https://www.tf1info.fr/conso/videos/video-coulisses-les-objets-stars-du-black-friday-67464-2478648.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quelle date tombe le Black Friday en 2026 ?",
-    "choix": [
-     "Le 20 novembre",
-     "Le 27 novembre",
-     "Le 4 décembre",
-     "Le 11 décembre"
-    ],
-    "bonne": 1,
-    "explication": "Le Black Friday 2026 a lieu le vendredi 27 novembre, à trois semaines de Noël. Les promotions sur les jouets, jeux vidéo et électroménager se prolongent souvent bien après.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Black Friday 2026 : le 27 novembre, entre promos et critique de la surconsommation",
   "id": "2026-11-27-black-friday-2026"
  },
  {
-  "titre": "BHV Marais : trois offres de reprise, tribunal le 18 décembre",
-  "rubrique": "economie",
-  "date": "2026-11-27",
+  "acteurs": [
+   "BHV Marais",
+   "Tribunal des activités économiques de Paris"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Sud Radio parle de « plusieurs » offres, franceinfo de trois.",
   "croise": false,
+  "date": "2026-11-27",
+  "echeances": [
+   {
+    "date": "2026-12-18",
+    "label": "Examen des offres de reprise"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Le 4 décembre 2026",
+     "Le 11 décembre 2026",
+     "Le 18 décembre 2026",
+     "Le 5 janvier 2027"
+    ],
+    "difficulte": 2,
+    "enonce": "Quand le tribunal des activités économiques de Paris examinera-t-il les offres de reprise du BHV Marais ?",
+    "explication": "Le tribunal examinera les offres de reprise du BHV Marais le 18 décembre 2026. Le magasin est en redressement judiciaire et la direction travaille à un plan de continuation."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Le 2 novembre",
+     "Le 9 novembre",
+     "Le 16 novembre",
+     "Le 23 novembre"
+    ],
+    "difficulte": 3,
+    "enonce": "Depuis quelle date le BHV Marais était-il fermé avant la validation de sa réouverture ?",
+    "explication": "Le grand magasin était fermé depuis le 9 novembre 2026 pour défaut d'assurance et non-conformité. La commission de sécurité valide sa réouverture après trois semaines."
+   }
+  ],
   "resume": "Fermé depuis le 9 novembre, le BHV Marais peut rouvrir. Plusieurs offres de reprise seront examinées le 18 décembre par le tribunal des activités économiques de Paris.",
   "retenir": [
    "BHV Marais en redressement judiciaire",
@@ -1278,17 +2596,7 @@
    "Trois offres de reprise déposées le 27 novembre (franceinfo)",
    "Examen par le tribunal le 18 décembre 2026"
   ],
-  "contexte": "Sud Radio parle de « plusieurs » offres, franceinfo de trois.",
-  "acteurs": [
-   "BHV Marais",
-   "Tribunal des activités économiques de Paris"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-18",
-    "label": "Examen des offres de reprise"
-   }
-  ],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Sud Radio : BHV: plusieurs offres de reprise déposées pour la grand magasin en redressement judiciaire",
@@ -1301,57 +2609,45 @@
     "url": "https://www.franceinfo.fr/economie/la-commission-de-securite-valide-la-reouverture-du-bhv-marais-a-paris-apres-trois-semaines-de-fermeture_8303787.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quand le tribunal des activités économiques de Paris examinera-t-il les offres de reprise du BHV Marais ?",
-    "choix": [
-     "Le 4 décembre 2026",
-     "Le 11 décembre 2026",
-     "Le 18 décembre 2026",
-     "Le 5 janvier 2027"
-    ],
-    "bonne": 2,
-    "explication": "Le tribunal examinera les offres de reprise du BHV Marais le 18 décembre 2026. Le magasin est en redressement judiciaire et la direction travaille à un plan de continuation.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Depuis quelle date le BHV Marais était-il fermé avant la validation de sa réouverture ?",
-    "choix": [
-     "Le 2 novembre",
-     "Le 9 novembre",
-     "Le 16 novembre",
-     "Le 23 novembre"
-    ],
-    "bonne": 1,
-    "explication": "Le grand magasin était fermé depuis le 9 novembre 2026 pour défaut d'assurance et non-conformité. La commission de sécurité valide sa réouverture après trois semaines.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "BHV Marais : trois offres de reprise, tribunal le 18 décembre",
   "id": "2026-11-27-bhv-marais-offres-reprise-reouverture"
  },
  {
-  "titre": "APA : le calcul change au 1er janvier 2027, 250 millions d'économies pour les départements",
-  "rubrique": "societe",
-  "date": "2026-11-27",
-  "ajoute": "2026-11-28",
-  "croise": false,
-  "resume": "Un décret modifie le calcul de l'allocation personnalisée d'autonomie : reste à charge en hausse de 12 euros en moyenne pour certains bénéficiaires.",
-  "retenir": [
-   "Nouveau mode de calcul de l'APA applicable à partir du 1er janvier 2027",
-   "Reste à charge à domicile : +12 euros en moyenne pour certains bénéficiaires",
-   "Économie attendue pour les départements : 250 millions d'euros"
-  ],
-  "contexte": "Public Sénat parle du 1er janvier, franceinfo de 2027 : même échéance.",
   "acteurs": [
    "Gouvernement",
    "Départements"
   ],
+  "ajoute": "2026-11-28",
+  "contexte": "Public Sénat parle du 1er janvier, franceinfo de 2027 : même échéance.",
+  "croise": false,
+  "date": "2026-11-27",
   "echeances": [
    {
     "date": "2027-01-01",
     "label": "Entrée en vigueur du nouveau calcul de l'APA"
    }
   ],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "50 millions d'euros",
+     "150 millions d'euros",
+     "250 millions d'euros",
+     "500 millions d'euros"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle économie le gouvernement attend-il pour les départements avec le nouveau calcul de l'APA, annoncé le 27 novembre 2026 ?",
+    "explication": "Le nouveau calcul de l'APA doit faire économiser 250 millions d'euros aux départements. En contrepartie, le reste à charge augmente de 12 euros en moyenne pour certains bénéficiaires."
+   }
+  ],
+  "resume": "Un décret modifie le calcul de l'allocation personnalisée d'autonomie : reste à charge en hausse de 12 euros en moyenne pour certains bénéficiaires.",
+  "retenir": [
+   "Nouveau mode de calcul de l'APA applicable à partir du 1er janvier 2027",
+   "Reste à charge à domicile : +12 euros en moyenne pour certains bénéficiaires",
+   "Économie attendue pour les départements : 250 millions d'euros"
+  ],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "Public Sénat : Seniors : le gouvernement modifie le mode de calcul de l’Allocation personnalisée d’autonomie",
@@ -1364,28 +2660,34 @@
     "url": "https://www.franceinfo.fr/sante/le-mode-de-calcul-d-une-aide-a-l-autonomie-des-seniors-modifie-a-partir-de-2027-augmentant-le-reste-a-charge-de-certains-beneficiaires_8303703.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle économie le gouvernement attend-il pour les départements avec le nouveau calcul de l'APA, annoncé le 27 novembre 2026 ?",
-    "choix": [
-     "50 millions d'euros",
-     "150 millions d'euros",
-     "250 millions d'euros",
-     "500 millions d'euros"
-    ],
-    "bonne": 2,
-    "explication": "Le nouveau calcul de l'APA doit faire économiser 250 millions d'euros aux départements. En contrepartie, le reste à charge augmente de 12 euros en moyenne pour certains bénéficiaires.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "APA : le calcul change au 1er janvier 2027, 250 millions d'économies pour les départements",
   "id": "2026-11-27-apa-nouveau-calcul-economie-250-millions"
  },
  {
-  "titre": "Haute-Saône : l'activité de l'abattoir de Luxeuil suspendue après une plainte de L214",
-  "rubrique": "societe",
-  "date": "2026-11-27",
+  "acteurs": [
+   "L214",
+   "SAVS",
+   "Préfet de Haute-Saône"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Faits à recouper avec l'issue de l'enquête.",
   "croise": true,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 3,
+    "choix": [
+     "One Voice",
+     "30 Millions d'amis",
+     "La Fondation Brigitte Bardot",
+     "L214"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle association a porté plainte le 26 novembre 2026 contre l'exploitant de l'abattoir de Luxeuil-les-Bains ?",
+    "explication": "L214 a porté plainte contre la Société d'abattage des Vosges saônoises. Le préfet de Haute-Saône a suspendu l'abattage le 27 novembre, une enquête étant ouverte."
+   }
+  ],
   "resume": "Le préfet de Haute-Saône suspend le 27 novembre l'abattage à Luxeuil-les-Bains, après une plainte de L214 et une enquête pour sévices graves.",
   "retenir": [
    "Suspension décidée par le préfet le vendredi 27 novembre 2026",
@@ -1393,13 +2695,7 @@
    "Exploitant : Société d'abattage des Vosges saônoises (SAVS)",
    "Enquête pour « sévices graves » ou actes de cruauté"
   ],
-  "contexte": "Faits à recouper avec l'issue de l'enquête.",
-  "acteurs": [
-   "L214",
-   "SAVS",
-   "Préfet de Haute-Saône"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Haute-Saône : Suspecté de « sévices graves », l’activité d’un abattoir suspendue",
@@ -1417,20 +2713,7 @@
     "url": "https://www.franceinfo.fr/environnement/biodiversite/animaux/l-activite-de-l-abattoir-de-haute-saone-suspendue-par-le-prefet-apres-avoir-ete-vise-par-une-enquete_8303862.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle association a porté plainte le 26 novembre 2026 contre l'exploitant de l'abattoir de Luxeuil-les-Bains ?",
-    "choix": [
-     "One Voice",
-     "30 Millions d'amis",
-     "La Fondation Brigitte Bardot",
-     "L214"
-    ],
-    "bonne": 3,
-    "explication": "L214 a porté plainte contre la Société d'abattage des Vosges saônoises. Le préfet de Haute-Saône a suspendu l'abattage le 27 novembre, une enquête étant ouverte.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Haute-Saône : l'activité de l'abattoir de Luxeuil suspendue après une plainte de L214",
   "id": "2026-11-27-abattoir-luxeuil-l214-activite-suspendue"
  },
  {
@@ -1724,11 +3007,42 @@
   "id": "2026-11-26-depardieu-renvoi-cour-appel"
  },
  {
-  "titre": "S&P maintient la note A+ de la France mais passe la perspective en négative",
-  "rubrique": "economie",
-  "date": "2026-11-27",
+  "acteurs": [
+   "S&P Global Ratings",
+   "France",
+   "Sébastien Lecornu"
+  ],
   "ajoute": "2026-11-26",
+  "contexte": "Une perspective négative ouvre la voie à une dégradation à moyen terme sans en être une.",
   "croise": true,
+  "date": "2026-11-27",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Moody's",
+     "Fitch Ratings",
+     "S&P Global Ratings",
+     "DBRS Morningstar"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle agence de notation a abaissé la perspective de la dette française à « négative » le 27 novembre 2026 ?",
+    "explication": "S&P Global Ratings a maintenu la note de la France à A+ mais abaissé la perspective à négative le 27 novembre 2026. Une dégradation reste possible dans les prochains mois."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "AA-",
+     "A+",
+     "A",
+     "AA"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle note S&P a-t-elle maintenue pour la dette de la France le 27 novembre 2026 ?",
+    "explication": "S&P a maintenu la note de la France à A+, en abaissant la perspective de stable à négative. L'agence cite les difficultés à réduire le déficit et l'instabilité politique."
+   }
+  ],
   "resume": "Le 27 novembre, l'agence S&P garde la note de la France à A+ mais abaisse la perspective de stable à négative. Une dégradation reste possible.",
   "retenir": [
    "Agence : S&P Global Ratings, décision du vendredi 27 novembre 2026",
@@ -1736,13 +3050,7 @@
    "Motifs : difficulté à réduire le déficit, incertitudes budgétaires et politiques",
    "Décision tombée le jour de l'annonce de la récession technique (PIB -0,2 % au T3)"
   ],
-  "contexte": "Une perspective négative ouvre la voie à une dégradation à moyen terme sans en être une.",
-  "acteurs": [
-   "S&P Global Ratings",
-   "France",
-   "Sébastien Lecornu"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Le Monde : L’agence S&P menace de dégrader encore la note de la France, entrée en récession",
@@ -1770,32 +3078,7 @@
     "url": "https://www.sudradio.fr/societe/dette-sp-maintient-la-note-de-la-france-mais-menace-de-la-degrader"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle agence de notation a abaissé la perspective de la dette française à « négative » le 27 novembre 2026 ?",
-    "choix": [
-     "Moody's",
-     "Fitch Ratings",
-     "S&P Global Ratings",
-     "DBRS Morningstar"
-    ],
-    "bonne": 2,
-    "explication": "S&P Global Ratings a maintenu la note de la France à A+ mais abaissé la perspective à négative le 27 novembre 2026. Une dégradation reste possible dans les prochains mois.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle note S&P a-t-elle maintenue pour la dette de la France le 27 novembre 2026 ?",
-    "choix": [
-     "AA-",
-     "A+",
-     "A",
-     "AA"
-    ],
-    "bonne": 1,
-    "explication": "S&P a maintenu la note de la France à A+, en abaissant la perspective de stable à négative. L'agence cite les difficultés à réduire le déficit et l'instabilité politique.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "S&P maintient la note A+ de la France mais passe la perspective en négative",
   "id": "2026-11-25-s-p-notation-france-vendredi"
  },
  {
