@@ -1,22 +1,603 @@
 [
  {
-  "titre": "Tanzanie : le réseau social X de nouveau accessible après un an et demi",
-  "rubrique": "medias",
-  "date": "2026-12-01",
-  "ajoute": "2026-12-01",
+  "id": "2026-12-02-warren-buffett-mort-96-ans",
+  "titre": "Mort de Warren Buffett, légende de la finance, à 96 ans",
+  "rubrique": "economie",
+  "date": "2026-12-02",
+  "ajoute": "2026-12-02",
+  "croise": true,
+  "resume": "L'investisseur américain Warren Buffett est mort mardi 1er décembre 2026 à 96 ans, a annoncé Berkshire Hathaway. Il était la 7e fortune mondiale selon Forbes.",
+  "retenir": [
+   "Mort le mardi 1er décembre 2026 à 96 ans, annoncée par Berkshire Hathaway ('s'est éteint paisiblement')",
+   "7e fortune mondiale selon Forbes ; avait quitté la présidence de Berkshire en septembre pour devenir président émérite",
+   "Premières actions achetées à 11 ans ; valeur de son entreprise multipliée par 61 000",
+   "En 2006, il s'engage à léguer 99 % de sa fortune à des œuvres caritatives, notamment la fondation de Bill Gates",
+   "Il vivait toujours dans la maison achetée 31 500 dollars"
+  ],
+  "contexte": "Il avait transformé en six décennies une entreprise textile en déclin en un empire de plus de 1 000 milliards de dollars.",
+  "acteurs": [
+   "Warren Buffett",
+   "Berkshire Hathaway",
+   "Bill Gates",
+   "Forbes"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Il avait acheté ses premières actions à 11 ans, multiplié par 61.000 la valeur de son entreprise et vivait toujours dans sa maison achetée 3",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/entreprises/c-etait-le-plus-celebre-des-investisseurs-warren-buffett-ex-homme-le-plus-riche-du-monde-est-mort-a-l-age-de-96-ans_AN-202612020106.html"
+   },
+   {
+    "nom": "Europe 1 : Warren Buffett meurt à 96 ans, le monde de la finance en deuil",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/warren-buffett-meurt-a-96-ans-le-monde-de-la-finance-en-deuil-1249091"
+   },
+   {
+    "nom": "Le Monde : Warren Buffett, le grand oracle de la finance, est mort",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/02/warren-buffett-le-grand-oracle-de-la-finance-est-mort_6817310_3382.html"
+   },
+   {
+    "nom": "France 24 : Le milliardaire américain Warren Buffett, grand oracle de la finance, est mort",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261201-fortune-etats-unis-milliardaire-americain-warren-buffett-mort-berkshire-hathaway"
+   },
+   {
+    "nom": "Ouest-France : Warren Buffett, milliardaire américain qui voulait payer plus d’impôts, est mort à 96 ans",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/necrologie/etats-unis-warren-buffett-milliardaire-americain-qui-voulait-payer-plus-dimpots-meurt-a-96-ans-b7981f72-edec-11f1-a017-cdc15e202018"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel investisseur américain est mort le 1er décembre 2026, à 96 ans ?",
+    "choix": [
+     "Warren Buffett",
+     "Bill Gates",
+     "Jeff Bezos",
+     "Ray Dalio"
+    ],
+    "bonne": 0,
+    "explication": "Warren Buffett est mort le 1er décembre 2026 à 96 ans, selon un communiqué de Berkshire Hathaway. Il était la 7e fortune mondiale selon Forbes.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "En 2006, quelle part de sa fortune Warren Buffett s'était-il engagé à léguer à des œuvres caritatives ?",
+    "choix": [
+     "99 %",
+     "90 %",
+     "75 %",
+     "50 %"
+    ],
+    "bonne": 0,
+    "explication": "Il s'était engagé en 2006 à léguer 99 % de sa fortune, notamment à la fondation de son ami Bill Gates. Il avait quitté la présidence de Berkshire Hathaway en septembre 2026.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-pauvrete-record-observatoire-des-inegalites",
+  "titre": "Pauvreté : record depuis 1996, selon l'Observatoire des inégalités",
+  "rubrique": "societe",
+  "date": "2026-12-02",
+  "ajoute": "2026-12-02",
   "croise": false,
+  "resume": "L'Observatoire des inégalités publie son 5e rapport sur la pauvreté : un niveau record depuis 1996, avec 500 000 enfants pauvres de plus en 20 ans.",
+  "retenir": [
+   "5e rapport de l'Observatoire des inégalités, publié début décembre 2026",
+   "Pauvreté à un niveau record depuis 1996 (Anne Brunner, directrice des études)",
+   "500 000 enfants supplémentaires sous le seuil de pauvreté en 20 ans (Ouest-France)",
+   "Causes citées : démographie, faible revalorisation voire baisse des aides sociales",
+   "Rapport Leseul (PS) : porter le Smic à 1 700 euros"
+  ],
+  "contexte": "Les dates de publication varient selon les médias (1er ou 2 décembre).",
+  "acteurs": [
+   "Anne Brunner",
+   "Observatoire des inégalités",
+   "Gérard Leseul"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "LCP : Commission d'enquête sur la pauvreté: dans son rapport, le député Gérard Leseul préconise de porter le Smic à 1.700 euros",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/commission-d-enquete-sur-la-pauvrete-dans-son-rapport-le-depute-gerard-leseul-preconise"
+   },
+   {
+    "nom": "Le Monde : L’Observatoire des inégalités met en cause la responsabilité des politiques publiques dans la hausse de la pauvreté en France",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/01/l-observatoire-des-inegalites-met-en-cause-la-responsabilite-des-politiques-publiques-dans-la-hausse-de-la-pauvrete-en-france_6817259_3224.html"
+   },
+   {
+    "nom": "Public Sénat : « La pauvreté atteint un niveau record depuis 1996 », alerte Anne Brunner, directrice des études de l’Observatoire des inégalités",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/societe/la-pauvrete-atteint-un-niveau-record-depuis-1996-alerte-anne-brunner-directrice-des-etudes-de-lobservatoire-des-inegalites"
+   },
+   {
+    "nom": "Ouest-France : Inégalités : un pauvre sur deux à moins de 30 ans en France, dont une majorité d’enfants",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/economie/social/inegalites-un-pauvre-sur-deux-a-moins-de-30-ans-en-france-dont-une-majorite-denfants-540e0892-ed90-11f1-a017-cdc15e202018"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Depuis quelle année la pauvreté en France atteint-elle un niveau record, selon l'Observatoire des inégalités en décembre 2026 ?",
+    "choix": [
+     "1996",
+     "1986",
+     "2006",
+     "2012"
+    ],
+    "bonne": 0,
+    "explication": "Selon son 5e rapport, la pauvreté atteint un niveau record depuis 1996. Le rapport met en cause la faible revalorisation, voire la baisse, des aides sociales.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-los-angeles-tempete-alerte-maximale-inondations",
+  "titre": "Los Angeles en alerte maximale face à une tempête et des inondations",
+  "rubrique": "environnement",
+  "date": "2026-12-02",
+  "ajoute": "2026-12-02",
+  "croise": true,
+  "resume": "Une violente tempête frappe le sud de la Californie le 1er décembre 2026. Los Angeles est en alerte maximale face à des inondations « potentiellement mortelles ».",
+  "retenir": [
+   "Alerte maximale à Los Angeles le mardi 1er décembre 2026 : inondations « potentiellement mortelles »",
+   "Jusqu'à 15 cm de pluie attendus ; 20 cm en quelques heures dans le comté de Ventura",
+   "Évacuations dans certaines zones des comtés de Los Angeles et de Ventura",
+   "Sites touristiques et écoles fermés",
+   "Phénomène « tous les 10 à 25 ans » (BFMTV)"
+  ],
+  "contexte": "Craintes de crues subites et de coulées de boue.",
+  "acteurs": [
+   "Los Angeles",
+   "comté de Ventura"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Un phénomène qui se produit \"tous les 10 à 25 ans\": face à une tempête d'ampleur \"rare\", Los Angeles craint des inondations \"potentiellement",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/un-phenomene-qui-se-produit-tous-les-10-a-25-ans-face-a-une-tempete-d-ampleur-rare-los-angeles-craint-des-inondations-potentiellement-mortelles_AD-202612010980.html"
+   },
+   {
+    "nom": "Europe 1 : États-Unis : Los Angeles en alerte maximale face aux risques d'inondations «potentiellement mortelles»",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-dinondations-potentiellement-mortelles-1248689"
+   },
+   {
+    "nom": "Le Monde : Aux Etats-Unis, Los Angeles en alerte maximale face aux risques d’inondations « potentiellement mortelles »",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/01/aux-etats-unis-los-angeles-en-alerte-maximale-face-aux-risques-d-inondations-potentiellement-mortelles_6817254_3210.html"
+   },
+   {
+    "nom": "France 24 : Avis de tempête sur le sud de la Californie",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-avis-de-temp%C3%AAte-sur-le-sud-de-la-californie"
+   },
+   {
+    "nom": "Libération : Tempête en Californie : des inondations «potentiellement mortelles» redoutées à Los Angeles",
+    "type": "presse",
+    "url": "https://www.liberation.fr/environnement/climat/tempete-en-californie-des-inondations-potentiellement-mortelles-redoutees-a-los-angeles-20261201_Q5DON3HSCJETTHZ64GV6CI3BNU/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle grande ville américaine est placée en alerte maximale face aux inondations le 1er décembre 2026 ?",
+    "choix": [
+     "Los Angeles",
+     "Miami",
+     "Houston",
+     "Seattle"
+    ],
+    "bonne": 0,
+    "explication": "Los Angeles est en alerte maximale face à des inondations « potentiellement mortelles ». Écoles et sites touristiques ont fermé.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Dans quel comté californien 20 cm de pluie sont-ils tombés en quelques heures lors de la tempête du 1er décembre 2026 ?",
+    "choix": [
+     "Ventura",
+     "San Diego",
+     "Orange",
+     "Santa Barbara"
+    ],
+    "bonne": 0,
+    "explication": "C'est dans le comté de Ventura que la zone est la plus touchée, selon le correspondant de France 24. Des évacuations ont eu lieu dans les comtés de Ventura et de Los Angeles.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-lecornu-49-3-budget-2027-conseil-des-ministres",
+  "titre": "Budget 2027 : Lecornu prêt à utiliser le 49.3, avant Noël",
+  "rubrique": "politique",
+  "date": "2026-12-02",
+  "ajoute": "2026-12-02",
+  "croise": true,
+  "resume": "Le Premier ministre Sébastien Lecornu veut faire adopter le budget 2027 avant Noël et se dit prêt à engager la responsabilité du gouvernement (49.3), sans exclure les ordonnances.",
+  "retenir": [
+   "Sébastien Lecornu évoque le 49.3 au Conseil des ministres du mercredi 2 décembre 2026",
+   "Objectif : budget de l'État et de la Sécurité sociale adopté avant Noël",
+   "Les ordonnances restent un « outil d'ultime recours »",
+   "Objectif de déficit public : 5 % en 2027",
+   "Consultations des partis : PS lundi, communistes et RN mardi, écologistes mercredi"
+  ],
+  "contexte": "Sans accord, le spectre de la loi spéciale reviendrait, comme l'an dernier.",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Le Figaro"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-02",
+    "label": "Conseil des ministres : perspective d'engager la responsabilité du gouvernement"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Monde : Sébastien Lecornu prêt à recourir au 49.3 pour faire passer les budgets de l’Etat et de la Sécurité sociale",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/02/sebastien-lecornu-pret-a-recourir-au-49-3-pour-faire-passer-les-budgets-de-l-etat-et-de-la-securite-sociale_6817375_823448.html"
+   },
+   {
+    "nom": "RMC : Budget : le recours au 49.3 discuté en Conseil des ministres",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-budget-le-recours-au-49-3-discute-en-conseil-des-ministres_VN-202612020116.html"
+   },
+   {
+    "nom": "TF1 Info : \"Nous ne pourrons pas faire comme l'année dernière\" : Sébastien Lecornu veut une adoption du budget 2027 \"avant Noël\"",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/nous-ne-pourrons-pas-faire-comme-l-annee-derniere-sebastien-lecornu-veut-une-adoption-du-budget-2027-avant-noel-2479348.html"
+   },
+   {
+    "nom": "Sud Radio : Lecornu prêt à engager sa responsabilité pour faire passer le budget",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/lecornu-pret-a-engager-sa-responsabilite-pour-faire-passer-le-budget"
+   },
+   {
+    "nom": "franceinfo : Sébastien Lecornu souhaite une adoption du budget 2027 \"avant Noël\" et affirme ne pas exclure le recours au 49.3",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/sebastien-lecornu-souhaite-une-adoption-du-budget-2027-avant-noel-et-affirme-ne-pas-exclure-le-recours-au-49-3_8310135.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel déficit public le gouvernement vise-t-il en 2027, selon l'objectif rappelé par Sébastien Lecornu en décembre 2026 ?",
+    "choix": [
+     "5 %",
+     "3 %",
+     "4 %",
+     "6 %"
+    ],
+    "bonne": 0,
+    "explication": "Le gouvernement veut ramener le déficit public à 5 % en 2027. Sébastien Lecornu souhaite un budget adopté avant Noël, quitte à recourir au 49.3.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel outil constitutionnel Sébastien Lecornu se dit-il prêt à utiliser en décembre 2026 pour faire adopter le budget 2027 ?",
+    "choix": [
+     "Le 49.3",
+     "L'article 16",
+     "Le référendum",
+     "La dissolution"
+    ],
+    "bonne": 0,
+    "explication": "Il se dit prêt à engager la responsabilité du gouvernement via le 49.3, au risque d'être renversé. Les ordonnances sont jugées de dernier recours.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-dpi-a-test-genetique-embryons-proposition-de-loi",
+  "titre": "DPI-A : une loi veut autoriser le test génétique des embryons",
+  "rubrique": "sciences",
+  "date": "2026-12-02",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Une proposition de loi transpartisane, débattue à l'Assemblée début décembre 2026, veut autoriser en France le DPI-A, test des embryons issus d'une PMA.",
+  "retenir": [
+   "DPI-A = diagnostic préimplantatoire des aneuploïdies",
+   "Il vérifie, lors d'une PMA/FIV, que l'embryon n'a pas un nombre anormal de chromosomes avant implantation",
+   "But : éviter des fausses couches",
+   "Texte transpartisan examiné début décembre à l'Assemblée"
+  ],
+  "contexte": "Un seul média consulté (franceinfo) ; à recouper.",
+  "acteurs": [
+   "Assemblée nationale"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "franceinfo : Cinq questions sur le DPI-A, ce test génétique des embryons qu'une proposition de loi veut autoriser en France",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/pma/cinq-questions-sur-le-dpi-a-ce-test-genetique-des-embryons-qu-une-proposition-de-loi-veut-autoriser-en-france_8269052.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Que vérifie le DPI-A, que veut autoriser une proposition de loi débattue en décembre 2026 ?",
+    "choix": [
+     "Le nombre de chromosomes des embryons avant leur implantation",
+     "Le sexe du fœtus en cours de grossesse",
+     "Les maladies du nouveau-né à la naissance",
+     "L'âge biologique des gamètes"
+    ],
+    "bonne": 0,
+    "explication": "Le DPI-A est un test génétique des embryons issus d'une PMA, qui vérifie qu'ils n'ont pas un nombre anormal de chromosomes. Il vise à éviter des fausses couches.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-coordination-rurale-bloque-a20-lot",
+  "titre": "Lot : la Coordination rurale bloque l'A20 pendant les négociations commerciales",
+  "rubrique": "economie",
+  "date": "2026-12-02",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Des agriculteurs de la Coordination rurale bloquent l'autoroute A20 à Montfaucon (Lot) pour une durée indéterminée, alors que les négociations commerciales ont débuté.",
+  "retenir": [
+   "Blocage de l'A20 à hauteur de Montfaucon (Lot) par la Coordination rurale",
+   "Action prévue pour une durée indéterminée",
+   "Elle vise à peser sur les négociations entre distributeurs et producteurs, ouvertes le 1er décembre 2026"
+  ],
+  "contexte": "Un seul média consulté ; à recouper.",
+  "acteurs": [
+   "Coordination rurale"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Dans le Lot, des agriculteurs de la Coordination rurale bloquent l'autoroute A20",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-dans-le-lot-des-agriculteurs-de-la-coordination-rurale-bloquent-l-autoroute-a20_VN-202612020110.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel syndicat agricole bloque l'autoroute A20 dans le Lot début décembre 2026 ?",
+    "choix": [
+     "La Coordination rurale",
+     "La FNSEA",
+     "La Confédération paysanne",
+     "Les Jeunes Agriculteurs"
+    ],
+    "bonne": 0,
+    "explication": "La Coordination rurale a passé la nuit à bloquer l'A20 à Montfaucon, dans le Lot. L'action vise à peser sur les négociations commerciales entre distributeurs et producteurs.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-02-centres-antipoison-appels-ia-doublent",
+  "titre": "Centres antipoison : les appels liés à l'IA font doubler l'activité",
+  "rubrique": "sciences",
+  "date": "2026-12-02",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Des usagers suivent les conseils d'intelligences artificielles et appellent les centres antipoison au moindre doute : à Paris, les appels ont doublé.",
+  "retenir": [
+   "À Paris, les appels aux centres antipoison ont doublé",
+   "Cause : des usagers inquiets après les recommandations d'IA",
+   "Équipes déjà sous pression"
+  ],
+  "contexte": "Un seul média consulté (franceinfo) ; à recouper.",
+  "acteurs": [
+   "Centres antipoison"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "franceinfo : \"On a plus que doublé notre activité\" : les centres antipoison débordés par les appels liés à l'IA",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/reportage-on-a-plus-que-double-notre-activite-les-centres-antipoison-debordes-par-les-appels-lies-a-l-ia_8309817.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quels centres voient leurs appels doubler à Paris à cause des conseils d'IA, selon franceinfo en décembre 2026 ?",
+    "choix": [
+     "Les centres antipoison",
+     "Les centres de vaccination",
+     "Les centres du Samu",
+     "Les centres de PMI"
+    ],
+    "bonne": 0,
+    "explication": "Les centres antipoison ont plus que doublé leur activité. À Paris, les appels ont doublé, mettant sous pression des équipes déjà en difficulté.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-xv-annee-world-rugby-cinq-francais",
+  "titre": "Rugby : cinq Français dans le XV de l'année de World Rugby",
+  "rubrique": "sport",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "World Rugby dévoile le 1er décembre 2026 son équipe de l'année : cinq cadres du XV de France y figurent, dont Antoine Dupont et Louis Bielle-Biarrey.",
+  "retenir": [
+   "Cinq Français dans le XV de l'année 2026 de World Rugby, dévoilé le 1er décembre",
+   "Dont le capitaine Antoine Dupont et l'ailier Louis Bielle-Biarrey",
+   "Après le sacre des Bleus au Championnat des nations (40-34 face à l'Afrique du Sud)"
+  ],
+  "contexte": "Un seul média consulté (TF1 Info).",
+  "acteurs": [
+   "Antoine Dupont",
+   "Louis Bielle-Biarrey",
+   "World Rugby"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "TF1 Info : À peine sacrés en Championnat des nations, cinq Français figurent dans le XV de l'année de World Rugby",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/a-peine-sacres-en-championnat-des-nations-cinq-francais-figurent-dans-le-xv-de-l-annee-de-world-rugby-2479276.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de Français figurent dans le XV de l'année 2026 de World Rugby, dévoilé le 1er décembre ?",
+    "choix": [
+     "Cinq",
+     "Trois",
+     "Sept",
+     "Deux"
+    ],
+    "bonne": 0,
+    "explication": "Cinq cadres du XV de France y figurent, dont le capitaine Antoine Dupont et l'ailier Louis Bielle-Biarrey. Les Bleus venaient de gagner le Championnat des nations.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-voitures-electriques-en-tete-ventes-novembre",
+  "titre": "Voitures électriques : pour la première fois en tête des ventes en France",
+  "rubrique": "economie",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": true,
+  "resume": "En novembre 2026, les voitures électriques ont représenté 47 % des immatriculations de voitures neuves en France, un record, selon la Plateforme automobile (PFA).",
+  "retenir": [
+   "47 % des immatriculations neuves en novembre 2026 (contre 26 % un an plus tôt)",
+   "Première fois en tête des ventes, devant les hybrides (selon la PFA)",
+   "Marché des voitures neuves en hausse de 13 % sur un an",
+   "Causes citées : modèles plus accessibles, aides à l'achat, percée des marques chinoises",
+   "Tesla Model Y citée comme reine des ventes électriques en 2026 (Sud Radio)"
+  ],
+  "contexte": "TF1 Info parle d'un dépassement des thermiques, les autres médias des hybrides ; chiffres PFA à recouper.",
+  "acteurs": [
+   "Plateforme automobile (PFA)",
+   "Tesla"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Voitures électriques : La France a-t-elle suffisamment de garagistes formés pour réparer votre voiture ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4267169-20261202-voitures-electriques-france-suffisamment-garagistes-formes-reparer-voiture"
+   },
+   {
+    "nom": "Europe 1 : Les voitures électriques dominent les ventes de véhicules neufs pour la première fois en France",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/les-voitures-electriques-dominent-les-ventes-de-vehicules-neufs-pour-la-premiere-fois-en-france-1248466"
+   },
+   {
+    "nom": "TF1 Info : \"Ce n'était absolument pas le cas l'an dernier\" : pourquoi les ventes de voitures électriques viennent de détrôner celles des thermiques",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/conso/reportage-ce-n-etait-absolument-pas-le-cas-l-an-dernier-pourquoi-les-ventes-de-voitures-electriques-viennent-de-detroner-celles-des-thermiques-2479232.html"
+   },
+   {
+    "nom": "RMC : \"C'est une bonne nouvelle\": les voitures électriques en tête des ventes pour la première fois en France",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/transports/c-est-une-bonne-nouvelle-les-voitures-electriques-en-tete-des-ventes-pour-la-premiere-fois-en-france_AV-202612010622.html"
+   },
+   {
+    "nom": "Sud Radio : Tesla Model Y : Reine des ventes de voitures électriques en 2026",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sud-radio/tesla-model-y-reine-des-ventes-de-voitures-electriques-en-2026"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle part des immatriculations de voitures neuves les électriques ont-elles représentée en France en novembre 2026 ?",
+    "choix": [
+     "47 %",
+     "37 %",
+     "57 %",
+     "27 %"
+    ],
+    "bonne": 0,
+    "explication": "Les électriques ont représenté 47 % des immatriculations neuves en novembre 2026, contre 26 % un an plus tôt. C'est la première fois qu'elles arrivent en tête, selon la Plateforme automobile.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-taybeh-eglises-colons-cisjordanie",
+  "titre": "Cisjordanie : des colons s'en prennent à des églises à Taybeh",
+  "rubrique": "international",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Dans la nuit du 30 novembre au 1er décembre 2026, des colons israéliens visent trois sites chrétiens à Taybeh et incendient l'église Saint-Georges.",
+  "retenir": [
+   "Trois sites chrétiens visés à Taybeh (Cisjordanie occupée) dans la nuit du 30 novembre au 1er décembre 2026",
+   "Incendie de l'église Saint-Georges",
+   "L'ambassadeur américain en Israël exprime sa colère"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "colons israéliens",
+   "ambassadeur américain en Israël"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Figaro : «C’est le prix que nous payons pour être avant toute chose palestiniens, puis chrétiens» : en Cisjordanie, des attaques en série contre les ",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/international/c-est-le-prix-que-nous-payons-pour-etre-avant-toute-chose-palestiniens-puis-chretiens-en-cisjordanie-des-attaques-en-serie-contre-les-eglises-20261201"
+   },
+   {
+    "nom": "RFI : Cisjordanie occupée: des colons israéliens s'attaquent à des églises, colère de l'ambassadeur américain",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261201-cisjordanie-occup%C3%A9e-des-colons-isra%C3%A9liens-s-attaquent-%C3%A0-des-%C3%A9glises-col%C3%A8re-de-l-ambassadeur-am%C3%A9ricain"
+   },
+   {
+    "nom": "Libération : A Taybeh, en Cisjordanie occupée, l’amertume des chrétiens après l’incendie d’une église par des colons : «Personne ne les juge, c’est l’ana",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/moyen-orient/a-taybeh-en-cisjordanie-occupee-lamertume-des-chretiens-apres-lincendie-dune-eglise-par-des-colons-personne-ne-les-juge-cest-lanarchie-20261201_R5Z6N3QJKRCX3GM3XU3XBDHLZM/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle église a été incendiée à Taybeh, en Cisjordanie, dans la nuit du 30 novembre au 1er décembre 2026 ?",
+    "choix": [
+     "L'église Saint-Georges",
+     "L'église Sainte-Marie",
+     "L'église Saint-Pierre",
+     "L'église Saint-Jean"
+    ],
+    "bonne": 0,
+    "explication": "L'église Saint-Georges a été incendiée par des colons israéliens à Taybeh. L'ambassadeur américain en Israël a exprimé sa colère.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Haute Cour de justice de Tanzanie",
+   "X"
+  ],
+  "ajoute": "2026-12-01",
+  "contexte": "Date exacte de la décision non précisée dans l'extrait lu.",
+  "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "X",
+     "TikTok",
+     "Facebook",
+     "Telegram"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel réseau social est de nouveau accessible en Tanzanie après décision de la Haute Cour, annonce du 1er décembre 2026 ?",
+    "explication": "La Haute Cour a jugé l'interdiction de X anticonstitutionnelle après un an et demi. Les Tanzaniens n'ont plus besoin de VPN."
+   }
+  ],
   "resume": "La Haute Cour de justice de Tanzanie juge inconstitutionnelle l'interdiction de X. Le réseau est de nouveau accessible, sans VPN, après un an et demi de blocage.",
   "retenir": [
    "Réseau social X (ex-Twitter) bloqué un an et demi en Tanzanie",
    "Décision de la Haute Cour de justice : interdiction jugée anticonstitutionnelle",
    "Les utilisateurs retrouvent X sans VPN"
   ],
-  "contexte": "Date exacte de la décision non précisée dans l'extrait lu.",
-  "acteurs": [
-   "Haute Cour de justice de Tanzanie",
-   "X"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "RFI : Tanzanie: après un an et demi de suspension, le réseau social X est de nouveau accessible",
@@ -24,41 +605,41 @@
     "url": "https://www.rfi.fr/fr/afrique/20261201-tanzanie-apr%C3%A8s-un-an-et-demi-de-suspension-le-r%C3%A9seau-social-x-est-de-nouveau-accessible"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel réseau social est de nouveau accessible en Tanzanie après décision de la Haute Cour, annonce du 1er décembre 2026 ?",
-    "choix": [
-     "X",
-     "TikTok",
-     "Facebook",
-     "Telegram"
-    ],
-    "bonne": 0,
-    "explication": "La Haute Cour a jugé l'interdiction de X anticonstitutionnelle après un an et demi. Les Tanzaniens n'ont plus besoin de VPN.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Tanzanie : le réseau social X de nouveau accessible après un an et demi",
   "id": "2026-12-01-tanzanie-x-accessible-haute-cour"
  },
  {
-  "titre": "Stade Rennais : en crise, le club cherche un nouvel entraîneur",
-  "rubrique": "sport",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Stade Rennais",
+   "Walid Regragui",
+   "Thiago Motta"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Information d'un seul média (Ouest-France), non confirmée ; pas de décision officielle.",
   "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "3-2",
+     "2-0",
+     "1-0",
+     "4-1"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel score le Stade Rennais a-t-il encaissé à Toulouse lors de la défaite évoquée par Ouest-France le 1er décembre 2026 ?",
+    "explication": "Rennes a perdu 3-2 à Toulouse lors de la 12e journée de Ligue 1. Cette défaite aggrave la crise du club, qui discute avec Walid Regragui et Thiago Motta pour le banc."
+   }
+  ],
   "resume": "Après la défaite 3-2 à Toulouse, le Stade Rennais est en crise. Selon Ouest-France, Walid Regragui et Thiago Motta sont très bien placés pour succéder à l'entraîneur.",
   "retenir": [
    "Défaite 3-2 à Toulouse, 12e journée de Ligue 1",
    "Crise structurelle et sportive, réorganisation interne",
    "Pistes selon Ouest-France : Walid Regragui et Thiago Motta"
   ],
-  "contexte": "Information d'un seul média (Ouest-France), non confirmée ; pas de décision officielle.",
-  "acteurs": [
-   "Stade Rennais",
-   "Walid Regragui",
-   "Thiago Motta"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Ouest-France : Stade Rennais. Discussions pour un nouveau coach, réorganisation interne… Club rouge et noir cherche à sortir du brouillard",
@@ -66,28 +647,85 @@
     "url": "https://www.ouest-france.fr/sport/football/stade-rennais/stade-rennais-discussions-pour-un-nouveau-coach-reorganisation-interne-club-rouge-et-noir-cherche-a-sortir-du-brouillard-7f755eb8-ece6-11f1-8e4e-f44a9b15a834"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel score le Stade Rennais a-t-il encaissé à Toulouse lors de la défaite évoquée par Ouest-France le 1er décembre 2026 ?",
-    "choix": [
-     "3-2",
-     "2-0",
-     "1-0",
-     "4-1"
-    ],
-    "bonne": 0,
-    "explication": "Rennes a perdu 3-2 à Toulouse lors de la 12e journée de Ligue 1. Cette défaite aggrave la crise du club, qui discute avec Walid Regragui et Thiago Motta pour le banc.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Stade Rennais : en crise, le club cherche un nouvel entraîneur",
   "id": "2026-12-01-stade-rennais-recherche-entraineur"
  },
  {
-  "titre": "Jeu vidéo : « Queen's Domain », le jeu indépendant à deux développeurs qui cartonne",
-  "rubrique": "culture",
+  "id": "2026-12-01-schumer-reelu-chef-democrates-senat",
+  "titre": "Chuck Schumer réélu chef des démocrates au Sénat américain",
+  "rubrique": "international",
   "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": true,
+  "resume": "Chuck Schumer, 76 ans, est réélu le 1er décembre 2026 chef des démocrates au Sénat face à Chris Van Hollen, malgré des appels au renouvellement.",
+  "retenir": [
+   "Scrutin à huis clos le 1er décembre 2026",
+   "Chuck Schumer, 76 ans, sénateur de New York, réélu",
+   "Adversaire : Chris Van Hollen, sénateur du Maryland",
+   "Il se dit investi d'une « lourde responsabilité » face à Donald Trump"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Chuck Schumer",
+   "Chris Van Hollen",
+   "Donald Trump"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Etats-Unis : le vieux routier Chuck Schumer réélu à la tête du camp démocrate au Sénat",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/amerique/etats-unis-le-vieux-routier-chuck-schumer-reelu-a-la-tete-du-camp-democrate-au-senat-20261201_MNOBIXGPF5FZTDHJSS4RGQAQTQ/"
+   },
+   {
+    "nom": "RFI : États-Unis: Chuck Schumer réélu chef des sénateurs démocrates malgré les divisions internes",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-%C3%A9tats-unis-chuck-schumer-r%C3%A9%C3%A9lu-chef-des-s%C3%A9nateurs-d%C3%A9mocrates-malgr%C3%A9-les-divisions-internes"
+   },
+   {
+    "nom": "franceinfo : Réélu chef des démocrates au Sénat américain, Chuck Schumer se dit investi d'une \"lourde responsabilité\" face à Donald Trump",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/usa/midterms-2018/midterms-2026-l-essentiel-des-elections-de-mi-mandat/chuck-schumer-reelu-chef-des-democrates-au-senat-americain-se-dit-investi-d-une-lourde-responsabilite-face-a-donald-trump_8309997.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel sénateur du Maryland a affronté Chuck Schumer pour la tête des démocrates au Sénat le 1er décembre 2026 ?",
+    "choix": [
+     "Chris Van Hollen",
+     "Chris Murphy",
+     "Cory Booker",
+     "Mark Kelly"
+    ],
+    "bonne": 0,
+    "explication": "Chuck Schumer a battu Chris Van Hollen, sénateur du Maryland, lors d'un scrutin à huis clos. Il a 76 ans et représente l'État de New York.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Queen's Domain"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Date de sortie et éditeur non lus ; à recouper.",
   "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Deux",
+     "Cinq",
+     "Douze",
+     "Trente"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de personnes ont développé le jeu indépendant « Queen's Domain », salué par France Inter le 1er décembre 2026 ?",
+    "explication": "« Queen's Domain » a été développé par deux personnes seulement. Sorti en catimini, le jeu indépendant a gagné son public grâce au bouche-à-oreille, avant d'être cité parmi les candidats au jeu de l'année."
+   }
+  ],
   "resume": "Sorti en catimini, « Queen's Domain », jeu indépendant développé par seulement deux personnes, bénéficie d'un bouche-à-oreille sensationnel, selon France Inter le 1er décembre.",
   "retenir": [
    "Jeu : « Queen's Domain », jeu indépendant",
@@ -95,11 +733,7 @@
    "Sortie discrète, succès par le bouche-à-oreille (France Inter, 1er décembre 2026)",
    "Présenté comme potentiel jeu de l'année"
   ],
-  "contexte": "Date de sortie et éditeur non lus ; à recouper.",
-  "acteurs": [
-   "Queen's Domain"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "France Inter : \"Queen's Domain\", le potentiel jeu de l'année que personne n'avait vu venir",
@@ -107,42 +741,135 @@
     "url": "https://www.radiofrance.fr/franceinter/podcasts/la-faute-aux-jeux-video/la-faute-aux-jeux-video-du-mardi-01-decembre-2026-7303119"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de personnes ont développé le jeu indépendant « Queen's Domain », salué par France Inter le 1er décembre 2026 ?",
-    "choix": [
-     "Deux",
-     "Cinq",
-     "Douze",
-     "Trente"
-    ],
-    "bonne": 0,
-    "explication": "« Queen's Domain » a été développé par deux personnes seulement. Sorti en catimini, le jeu indépendant a gagné son public grâce au bouche-à-oreille, avant d'être cité parmi les candidats au jeu de l'année.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Jeu vidéo : « Queen's Domain », le jeu indépendant à deux développeurs qui cartonne",
   "id": "2026-12-01-queens-domain-jeu-independant"
  },
  {
-  "titre": "OM : huis clos total contre le Celta Vigo après les violences contre Levski Sofia",
-  "rubrique": "sport",
+  "id": "2026-12-01-prisons-record-91511-detenus-cour-des-comptes",
+  "titre": "Prisons : 91 511 détenus, record, et alerte de la Cour des comptes",
+  "rubrique": "societe",
   "date": "2026-12-01",
-  "ajoute": "2026-12-01",
-  "croise": true,
-  "resume": "L'UEFA sanctionne l'OM le 30 novembre : le prochain match de Ligue Europa, contre le Celta Vigo, se jouera à huis clos total au Vélodrome. C'est une mesure conservatoire après les violences du jeudi 26 novembre.",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Les prisons françaises comptent 91 511 détenus, un record (+7,2 % en un an). La Cour des comptes juge le système carcéral « en surchauffe ».",
   "retenir": [
-   "Décision de l'UEFA, lundi 30 novembre 2026",
-   "OM-Celta Vigo en Ligue Europa à huis clos total",
-   "Mesure « conservatoire » après les violences avec les supporters du Levski Sofia, le jeudi 26 novembre"
+   "91 511 détenus, soit +7,2 % en un an, statistiques du ministère de la Justice publiées le 1er décembre 2026",
+   "Rapport de la Cour des comptes : système carcéral « en surchauffe », qui a « atteint ses limites d'adaptation »",
+   "Recommandation : développer massivement les alternatives à l'incarcération"
   ],
-  "contexte": "Le parquet de Sofia a aussi ouvert une enquête (voir fiche dédiée) ; d'autres sanctions de l'UEFA restent possibles.",
+  "contexte": "Europe 1 donne le 1er octobre ou le 1er novembre selon le passage : date du comptage à recouper.",
+  "acteurs": [
+   "Cour des comptes",
+   "ministère de la Justice"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "franceinfo : La Cour des comptes déplore un système carcéral \"en surchauffe\" face à la surpopulation des prisons",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/prisons/la-cour-des-comptes-deplore-un-systeme-carceral-en-surchauffe-face-a-la-surpopulation-des-prisons_8310105.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : Prisons : 91.511 détenus en France au 1er novembre, nouveau record",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/prisons-91511-detenus-en-france-au-1er-novembre-nouveau-record-1248550"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de détenus comptaient les prisons françaises selon les statistiques du ministère de la Justice publiées le 1er décembre 2026 ?",
+    "choix": [
+     "91 511",
+     "88 214",
+     "85 902",
+     "93 807"
+    ],
+    "bonne": 0,
+    "explication": "Les prisons comptaient 91 511 détenus, un record en hausse de 7,2 % en un an. La Cour des comptes parle d'un système « en surchauffe ».",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-onu-liban-crimes-de-guerre-israel-hezbollah",
+  "titre": "ONU : « probables crimes de guerre » d'Israël au Liban",
+  "rubrique": "international",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Un rapport de l'ONU publié le 1er décembre 2026 à Genève accuse Israël d'avoir « probablement commis des crimes de guerre et des crimes contre l'humanité » au Liban.",
+  "retenir": [
+   "Rapport publié mardi 1er décembre 2026 à Genève",
+   "Mission d'évaluation du Haut-Commissariat de l'ONU aux droits de l'homme",
+   "Crimes de guerre aussi pointés contre le Hezbollah (RFI)"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "ONU",
+   "Israël",
+   "Hezbollah"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Liban : l'ONU dénonce de probables \"crimes contre l'humanité\" commis par Israël",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261201-liban-l-onu-d%C3%A9nonce-de-probables-crimes-contre-l-humanit%C3%A9-commis-par-isra%C3%ABl"
+   },
+   {
+    "nom": "RFI : Crimes de guerre dans le sud du Liban: un rapport de l'ONU met en cause Israël et le Hezbollah",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261201-crimes-de-guerre-dans-le-sud-du-liban-un-rapport-de-l-onu-met-en-cause-isra%C3%ABl-et-le-hezbollah"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel organisme de l'ONU a publié le 1er décembre 2026 un rapport sur de probables crimes de guerre au Liban ?",
+    "choix": [
+     "Le Haut-Commissariat aux droits de l'homme",
+     "Le Conseil de sécurité de l'ONU",
+     "Le Programme alimentaire mondial",
+     "L'Organisation mondiale de la santé"
+    ],
+    "bonne": 0,
+    "explication": "La mission d'évaluation du Haut-Commissariat aux droits de l'homme accuse Israël de probables crimes de guerre et contre l'humanité. Elle pointe aussi des crimes de guerre du Hezbollah.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
   "acteurs": [
    "OM",
    "UEFA",
    "Celta Vigo",
    "Levski Sofia"
   ],
+  "ajoute": "2026-12-01",
+  "contexte": "Le parquet de Sofia a aussi ouvert une enquête (voir fiche dédiée) ; d'autres sanctions de l'UEFA restent possibles.",
+  "croise": true,
+  "date": "2026-12-01",
   "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Celta Vigo",
+     "Betis Séville",
+     "Lazio Rome",
+     "Braga"
+    ],
+    "difficulte": 1,
+    "enonce": "Contre quel club l'OM jouera-t-il à huis clos total en Ligue Europa, décision de l'UEFA du 30 novembre 2026 ?",
+    "explication": "L'UEFA a imposé le huis clos pour OM-Celta Vigo. Elle sanctionne les violences contre le Levski Sofia, jeudi 26 novembre."
+   }
+  ],
+  "resume": "L'UEFA sanctionne l'OM le 30 novembre : le prochain match de Ligue Europa, contre le Celta Vigo, se jouera à huis clos total au Vélodrome. C'est une mesure conservatoire après les violences du jeudi 26 novembre.",
+  "retenir": [
+   "Décision de l'UEFA, lundi 30 novembre 2026",
+   "OM-Celta Vigo en Ligue Europa à huis clos total",
+   "Mesure « conservatoire » après les violences avec les supporters du Levski Sofia, le jeudi 26 novembre"
+  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Violences lors de OM-Sofia : Marseille jouera au moins son prochain match à huis clos, annonce l’UEFA",
@@ -160,39 +887,128 @@
     "url": "https://www.sudradio.fr/sport-rugby/sport/ligue-europa-om-celta-vigo-a-huis-clos-apres-les-incidents-contre-le-levski-sofia-uefa"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Contre quel club l'OM jouera-t-il à huis clos total en Ligue Europa, décision de l'UEFA du 30 novembre 2026 ?",
-    "choix": [
-     "Celta Vigo",
-     "Betis Séville",
-     "Lazio Rome",
-     "Braga"
-    ],
-    "bonne": 0,
-    "explication": "L'UEFA a imposé le huis clos pour OM-Celta Vigo. Elle sanctionne les violences contre le Levski Sofia, jeudi 26 novembre.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "OM : huis clos total contre le Celta Vigo après les violences contre Levski Sofia",
   "id": "2026-12-01-om-huis-clos-celta-vigo-uefa"
  },
  {
-  "titre": "Le musée d'Orsay fête ses 40 ans",
-  "rubrique": "culture",
+  "id": "2026-12-01-netflix-amende-italie-michel-ange",
+  "titre": "Netflix condamné en Italie à 400 000 euros pour une blague sur une sculpture de Michel-Ange",
+  "rubrique": "medias",
   "date": "2026-12-01",
-  "ajoute": "2026-12-01",
+  "ajoute": "2026-12-02",
   "croise": false,
+  "resume": "Netflix est condamné à 400 000 euros d'amende en Italie pour avoir utilisé sans autorisation l'image d'une sculpture de Michel-Ange dans « 6 Underground ».",
+  "retenir": [
+   "Amende de 400 000 euros pour Netflix, Panorama Films et Eagle Pictures",
+   "Motif : défaut d'autorisation et atteinte à la valeur culturelle de l'œuvre",
+   "Le film « 6 Underground » est retiré de Netflix Italie"
+  ],
+  "contexte": "Un seul média consulté (Libération).",
+  "acteurs": [
+   "Netflix",
+   "Panorama Films",
+   "Eagle Pictures"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : «C’est vraiment si minuscule ?» : Netflix condamné à 400 000 euros d’amende en Italie pour une blague sur la taille du pénis d’une sculpture",
+    "type": "presse",
+    "url": "https://www.liberation.fr/culture/cinema/cest-vraiment-si-minuscule-netflix-condamne-a-400-000-euros-damende-en-italie-pour-une-blague-sur-la-taille-du-penis-dune-sculpture-de-michel-ange-20261201_DETUHZ4CU5A6XHM2AEYCLO4WR4/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel film Netflix a-t-il dû retirer de son catalogue italien après sa condamnation à 400 000 euros, en décembre 2026 ?",
+    "choix": [
+     "6 Underground",
+     "Red Notice",
+     "The Gray Man",
+     "Extraction"
+    ],
+    "bonne": 0,
+    "explication": "« 6 Underground » est retiré de Netflix Italie. La plateforme est condamnée pour avoir utilisé sans autorisation l'image d'une sculpture de Michel-Ange dans une blague.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-negociations-commerciales-hausse-prix-mars",
+  "titre": "Négociations commerciales : ouverture, hausses de prix attendues en mars",
+  "rubrique": "economie",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Les négociations annuelles entre industriels et grande distribution s'ouvrent le 1er décembre 2026. Des hausses de prix en rayon sont attendues en mars.",
+  "retenir": [
+   "Ouverture des négociations le 1er décembre 2026",
+   "Les prix de l'alimentaire vont augmenter en mars, jugé « inévitable » (Libération)",
+   "Causes citées : effets de la sécheresse",
+   "Les agriculteurs de la Coordination rurale bloquent l'A20 (2 décembre)"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "industriels",
+   "grande distribution"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Quels sont les produits alimentaires qui vont le plus augmenter ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/economie/4266902-20261201-produits-alimentaires-vont-plus-augmenter"
+   },
+   {
+    "nom": "Libération : Négociations commerciales : pourquoi les prix de l’alimentaire vont augmenter en mars ?",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/conso/negociations-commerciales-pourquoi-les-prix-de-lalimentaire-vont-augmenter-en-mars-20261201_MWMJKGIW75CSTGVMBP4CKIOUWY/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À quel mois les prix des produits alimentaires doivent-ils augmenter après les négociations ouvertes le 1er décembre 2026 ?",
+    "choix": [
+     "Mars",
+     "Janvier",
+     "Juin",
+     "Septembre"
+    ],
+    "bonne": 0,
+    "explication": "Les nouveaux tarifs négociés entre industriels et distributeurs se répercuteront en rayon en mars. Libération juge cette hausse « inévitable » après la sécheresse.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Musée d'Orsay"
+  ],
+  "ajoute": "2026-12-01",
+  "contexte": "Détails des six dates non lus.",
+  "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Une ancienne gare",
+     "Une ancienne usine",
+     "Un ancien palais royal",
+     "Une ancienne halle"
+    ],
+    "difficulte": 1,
+    "enonce": "Dans quel type de bâtiment le musée d'Orsay, qui fête ses 40 ans le 1er décembre 2026, a-t-il été installé ?",
+    "explication": "Le musée d'Orsay occupe l'ancienne gare d'Orsay, au bord de la Seine à Paris. Il fête ses 40 ans le 1er décembre 2026, et franceinfo retrace six dates clés de son histoire."
+   }
+  ],
   "resume": "Le musée d'Orsay, installé dans une ancienne gare parisienne, fête ses 40 ans le mardi 1er décembre 2026, selon franceinfo.",
   "retenir": [
    "Anniversaire : 40 ans le mardi 1er décembre 2026",
    "Installé dans une ancienne gare métamorphosée en musée",
    "Franceinfo retrace six dates marquantes de son histoire"
   ],
-  "contexte": "Détails des six dates non lus.",
-  "acteurs": [
-   "Musée d'Orsay"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "franceinfo : Il était une fois le musée d'Orsay : six dates pour retracer l'histoire étonnante du monument qui fête ses 40 ans mardi",
@@ -200,39 +1016,236 @@
     "url": "https://www.franceinfo.fr/culture/arts-expos/musee-orsay/il-etait-une-fois-le-musee-d-orsay-six-dates-pour-retracer-l-histoire-etonnante-du-monument-qui-fete-ses-40-ans-mardi_8286722.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quel type de bâtiment le musée d'Orsay, qui fête ses 40 ans le 1er décembre 2026, a-t-il été installé ?",
-    "choix": [
-     "Une ancienne gare",
-     "Une ancienne usine",
-     "Un ancien palais royal",
-     "Une ancienne halle"
-    ],
-    "bonne": 0,
-    "explication": "Le musée d'Orsay occupe l'ancienne gare d'Orsay, au bord de la Seine à Paris. Il fête ses 40 ans le 1er décembre 2026, et franceinfo retrace six dates clés de son histoire.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Le musée d'Orsay fête ses 40 ans",
   "id": "2026-12-01-musee-orsay-40-ans"
  },
  {
-  "titre": "Consommation : les marques de distributeurs atteignent des niveaux records",
-  "rubrique": "economie",
+  "id": "2026-12-01-michael-caine-mort-93-ans",
+  "titre": "Mort de l'acteur britannique Michael Caine à 93 ans",
+  "rubrique": "culture",
   "date": "2026-12-01",
-  "ajoute": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": true,
+  "resume": "L'acteur britannique Michael Caine, double oscarisé, est mort mardi 1er décembre 2026 à Londres, à 93 ans, a annoncé sa famille à Deadline.",
+  "retenir": [
+   "Mort le 1er décembre 2026 à Londres, à 93 ans (annonce de sa famille au média américain Deadline)",
+   "Deux Oscars du meilleur second rôle : Hannah et ses sœurs (1987) et L'Œuvre de Dieu, la Part du diable (2000)",
+   "Six nominations aux Oscars",
+   "Alfred Pennyworth, le majordome de Batman, dans la trilogie The Dark Knight de Christopher Nolan (2005-2012)",
+   "Autres films cités : Le Limier, Inception"
+  ],
+  "contexte": "Figure des « swinging sixties », il avait tourné avec les plus grands réalisateurs.",
+  "acteurs": [
+   "Michael Caine",
+   "Christopher Nolan",
+   "Woody Allen"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Michael Caine, acteur britannique oscarisé, est mort à 93 ans",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/culture/4267208-20261201-michael-caine-acteur-britannique-oscarise-mort-93-ans"
+   },
+   {
+    "nom": "BFMTV : Elliot dans \"Hannah et ses soeurs\", Alfred Pennyworth dans \"Batman\"... Les rôles qui ont marqué la carrière au cinéma de Michael Caine",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/culture/cinema-series/elliot-dans-hannah-et-ses-soeurs-alfred-pennyworth-dans-batman-les-roles-qui-ont-marque-la-carriere-au-cinema-de-michael-caine_AN-202612010968.html"
+   },
+   {
+    "nom": "Europe 1 : L'acteur britannique oscarisé Michael Caine est mort à 93 ans",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/lacteur-britannique-oscarise-michael-caine-est-mort-a-93-ans-1248890"
+   },
+   {
+    "nom": "France 24 : Michael Caine, icône oscarisée du cinéma britannique, est mort à l'âge de 93 ans",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/culture/20261201-michael-caine-ic%C3%B4ne-oscaris%C3%A9e-cin%C3%A9ma-britannique-est-mort-93-ans"
+   },
+   {
+    "nom": "France Inter : L'acteur britannique oscarisé Michael Caine est mort à 93 ans",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-acteur-britannique-oscarise-michael-caine-est-mort-a-93-ans-7991493"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel âge avait Michael Caine à sa mort, annoncée le 1er décembre 2026 ?",
+    "choix": [
+     "93 ans",
+     "89 ans",
+     "91 ans",
+     "95 ans"
+    ],
+    "bonne": 0,
+    "explication": "Michael Caine est mort à Londres à 93 ans, a annoncé sa famille à Deadline. Il avait remporté deux Oscars du meilleur second rôle, en 1987 et en 2000.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel personnage de la trilogie The Dark Knight de Christopher Nolan Michael Caine incarnait-il ?",
+    "choix": [
+     "Alfred Pennyworth",
+     "Lucius Fox",
+     "Jim Gordon",
+     "Harvey Dent"
+    ],
+    "bonne": 0,
+    "explication": "Michael Caine jouait Alfred Pennyworth, le majordome de Bruce Wayne, dans la trilogie sortie entre 2005 et 2012. Ce rôle l'avait fait connaître des plus jeunes générations.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-menard-condamne-refus-mariage-beziers",
+  "titre": "Robert Ménard condamné pour avoir refusé un mariage à Béziers",
+  "rubrique": "societe",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": true,
+  "resume": "Le maire de Béziers Robert Ménard est condamné le 1er décembre 2026 à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de marier un homme sous OQTF. Il fait appel.",
+  "retenir": [
+   "Condamné le 1er décembre 2026 : 10 000 euros d'amende et 1 an d'inéligibilité",
+   "Faits de 2023 : refus de célébrer le mariage d'une Française avec un Algérien visé par une OQTF",
+   "Robert Ménard, maire de Béziers, fait appel et met en cause le Syndicat de la magistrature",
+   "Avocate des parties civiles : Vanessa Edberg"
+  ],
+  "contexte": "Jugement rendu trois ans après les faits.",
+  "acteurs": [
+   "Robert Ménard",
+   "Vanessa Edberg",
+   "Syndicat de la magistrature"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Refus de mariage à Béziers : Robert Ménard reconnu coupable et condamné à 10.000 euros d’amende",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/justice/4267134-20261201-refus-mariage-beziers-robert-menard-reconnu-coupable-condamne-10-000-euros-amende"
+   },
+   {
+    "nom": "BFMTV : Refus de marier un homme sous OQTF : Ménard condamné - 01/12",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-refus-de-marier-un-homme-sous-oqtf-menard-condamne-01-12_VN-202612010983.html"
+   },
+   {
+    "nom": "Europe 1 : «Je ne suis pas sûr d'être jugé avec équité» : après sa condamnation, Robert Ménard s'en prend au Syndicat de la magistrature",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/je-ne-suis-pas-sur-detre-juge-avec-equite-apres-sa-condamnation-robert-menard-sen-prend-au-syndicat-de-la-magistrature-1248932"
+   },
+   {
+    "nom": "Libération : Robert Ménard condamné à 10 000 euros d’amende et un an d’inéligibilité pour avoir refusé de marier un Algérien sous OQTF",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/robert-menard-condamne-a-10-000-euros-damende-et-un-an-dineligibilite-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf-20261201_EGWXFTN4I5AJ5CCOQYXEYXXYJU/"
+   },
+   {
+    "nom": "Public Sénat : Condamnation de Robert Ménard : « Je suis très en colère contre le gouvernement », affirme Stéphane Demilly, auteur du texte visant à interd",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/politique/condamnation-de-robert-menard-je-suis-tres-en-colere-contre-le-gouvernement-affirme-stephane-demilly-auteur-du-texte-visant-a-interdire-les-mariages-entre-francais-et-etrangers-illeg"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle peine d'inéligibilité a été prononcée le 1er décembre 2026 contre le maire de Béziers Robert Ménard ?",
+    "choix": [
+     "Un an",
+     "Deux ans",
+     "Cinq ans",
+     "Six mois"
+    ],
+    "bonne": 0,
+    "explication": "Le maire de Béziers a été condamné à un an d'inéligibilité, assorti de 10 000 euros d'amende. Il a annoncé faire appel et dénonce une justice politisée.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Pourquoi Robert Ménard a-t-il été condamné le 1er décembre 2026 ?",
+    "choix": [
+     "Il a refusé de célébrer un mariage impliquant un homme sous OQTF",
+     "Il a détourné des fonds municipaux",
+     "Il a diffamé un magistrat",
+     "Il a refusé de verser des subventions à une association"
+    ],
+    "bonne": 0,
+    "explication": "Il avait refusé en 2023 de marier une Française avec un Algérien visé par une OQTF. Le tribunal l'a jugé coupable trois ans après les faits.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-mauritanie-naufrage-migrants-senegal",
+  "titre": "Mauritanie : naufrage meurtrier d'un bateau de migrants parti du Sénégal",
+  "rubrique": "international",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
   "croise": false,
+  "resume": "Plus de 100 personnes (plus de 200 selon RFI) sont mortes dans le naufrage d'une embarcation de migrants au large de la Mauritanie, partie du Sénégal vers l'Europe.",
+  "retenir": [
+   "Bateau parti du Sénégal en direction de l'Europe",
+   "Au moins 100 morts selon Reuters et France 24 ; plus de 200 selon RFI",
+   "Les familles tentent de reconnaître leurs proches à partir de photos"
+  ],
+  "contexte": "Bilans divergents (plus de 100 ou plus de 200 morts) ; ne pas retenir de chiffre précis.",
+  "acteurs": [
+   "Mauritanie",
+   "Sénégal"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Plus de 100 morts dans le naufrage de bateaux de migrants au large de la Mauritanie",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261201-plus-de-100-morts-dans-le-naufrage-de-bateaux-de-migrants-au-large-de-la-mauritanie"
+   },
+   {
+    "nom": "RFI : Plus de 200 morts après le naufrage d'une embarcation de migrants au large de la Mauritanie",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/afrique/20261201-plus-de-200-morts-apr%C3%A8s-le-naufrage-d-une-embarcation-de-migrants-au-large-de-la-mauritanie"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Depuis quel pays le bateau de migrants naufragé au large de la Mauritanie était-il parti, début décembre 2026 ?",
+    "choix": [
+     "Le Sénégal",
+     "Le Mali",
+     "La Guinée",
+     "La Gambie"
+    ],
+    "bonne": 0,
+    "explication": "Le navire venait du Sénégal et faisait route vers l'Europe. Les bilans divergent, de plus de 100 à plus de 200 morts selon les médias.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Marques de distributeurs"
+  ],
+  "ajoute": "2026-12-01",
+  "contexte": "Chiffres de parts de marché non lus ; à recouper.",
+  "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Les marques de distributeurs",
+     "Les produits bio",
+     "Les marques premium",
+     "Les produits importés"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel type de produits atteint des niveaux records dans les supermarchés français, selon BFMTV le 1er décembre 2026 ?",
+    "explication": "Les MDD, ou marques de distributeurs, battent des records après trois années d'inflation. Elles sont devenues un réflexe des ménages."
+   }
+  ],
   "resume": "Portées par trois années d'inflation, les marques de distributeurs (MDD) atteignent des niveaux records dans les supermarchés français, selon l'édito éco de BFMTV du 1er décembre.",
   "retenir": [
    "Les MDD signent un « succès historique » (BFMTV, 1er décembre 2026)",
    "Elles sont devenues un réflexe durable des ménages",
    "Moteur : trois années d'inflation et la recherche d'économies"
   ],
-  "contexte": "Chiffres de parts de marché non lus ; à recouper.",
-  "acteurs": [
-   "Marques de distributeurs"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "BFMTV : L'ÉDITO ÉCO - Consommation: les marques de distributeurs signent un succès historique",
@@ -240,28 +1253,45 @@
     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-eco-consommation-les-marques-de-distributeurs-signent-un-succes-historique_VN-202612010117.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel type de produits atteint des niveaux records dans les supermarchés français, selon BFMTV le 1er décembre 2026 ?",
-    "choix": [
-     "Les marques de distributeurs",
-     "Les produits bio",
-     "Les marques premium",
-     "Les produits importés"
-    ],
-    "bonne": 0,
-    "explication": "Les MDD, ou marques de distributeurs, battent des records après trois années d'inflation. Elles sont devenues un réflexe des ménages.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Consommation : les marques de distributeurs atteignent des niveaux records",
   "id": "2026-12-01-marques-distributeurs-record-consommation"
  },
  {
-  "titre": "Affaire Marion Wagon : fouilles près d'Agen trente ans après la disparition",
-  "rubrique": "societe",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Marion Wagon",
+   "Pôle cold cases de Nanterre"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Aucun résultat des fouilles n'est annoncé dans les extraits lus.",
   "croise": true,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le pôle cold cases de Nanterre",
+     "Le pôle criminel de Bordeaux",
+     "La brigade criminelle de Paris",
+     "Le pôle antiterroriste"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel pôle judiciaire a repris en 2022 l'enquête sur la disparition de Marion Wagon, objet de fouilles fin novembre 2026 ?",
+    "explication": "Le pôle des cold cases de Nanterre a repris l'enquête en 2022. Les fouilles ciblées, menées sur commission rogatoire en Lot-et-Garonne, interviennent près de trente ans après la disparition de la fillette à Agen."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Le 14 novembre 1996",
+     "Le 4 novembre 1994",
+     "Le 21 décembre 1998",
+     "Le 2 octobre 1996"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel jour Marion Wagon, 10 ans, a-t-elle disparu à Agen, affaire relancée par des fouilles en novembre 2026 ?",
+    "explication": "Marion Wagon, 10 ans, a disparu le 14 novembre 1996 à Agen, alors qu'elle rentrait à pied de l'école. Trente ans plus tard, elle reste introuvable et l'espoir d'une avancée revient avec les fouilles."
+   }
+  ],
   "resume": "Des fouilles ciblées ont lieu en Lot-et-Garonne dans l'affaire Marion Wagon, disparue à 10 ans le 14 novembre 1996 à Agen. Le pôle cold cases de Nanterre a repris l'enquête en 2022.",
   "retenir": [
    "Disparition le 14 novembre 1996 à Agen, à la sortie de l'école, à 10 ans",
@@ -269,12 +1299,7 @@
    "Fouilles ciblées sur commission rogatoire, en Lot-et-Garonne (secteur de Sérignac)",
    "Nouvelle perquisition évoquée par TF1 Info"
   ],
-  "contexte": "Aucun résultat des fouilles n'est annoncé dans les extraits lus.",
-  "acteurs": [
-   "Marion Wagon",
-   "Pôle cold cases de Nanterre"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Affaire Marion Wagon : « Des fouilles ciblées » dans le Lot-et-Garonne, trente ans après la disparition de la fillette",
@@ -297,40 +1322,32 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-nouveau-rebondissement-dans-l-affaire-marion-wagon-63855-2479116.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel pôle judiciaire a repris en 2022 l'enquête sur la disparition de Marion Wagon, objet de fouilles fin novembre 2026 ?",
-    "choix": [
-     "Le pôle cold cases de Nanterre",
-     "Le pôle criminel de Bordeaux",
-     "La brigade criminelle de Paris",
-     "Le pôle antiterroriste"
-    ],
-    "bonne": 0,
-    "explication": "Le pôle des cold cases de Nanterre a repris l'enquête en 2022. Les fouilles ciblées, menées sur commission rogatoire en Lot-et-Garonne, interviennent près de trente ans après la disparition de la fillette à Agen.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel jour Marion Wagon, 10 ans, a-t-elle disparu à Agen, affaire relancée par des fouilles en novembre 2026 ?",
-    "choix": [
-     "Le 14 novembre 1996",
-     "Le 4 novembre 1994",
-     "Le 21 décembre 1998",
-     "Le 2 octobre 1996"
-    ],
-    "bonne": 0,
-    "explication": "Marion Wagon, 10 ans, a disparu le 14 novembre 1996 à Agen, alors qu'elle rentrait à pied de l'école. Trente ans plus tard, elle reste introuvable et l'espoir d'une avancée revient avec les fouilles.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Affaire Marion Wagon : fouilles près d'Agen trente ans après la disparition",
   "id": "2026-12-01-marion-wagon-fouilles-agen"
  },
  {
-  "titre": "Natation : Léon Marchand aux Mondiaux en petit bassin à Pékin",
-  "rubrique": "sport",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Léon Marchand"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Les résultats ne sont pas connus à la rédaction de cette fiche.",
   "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Pékin",
+     "Singapour",
+     "Budapest",
+     "Doha"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quelle ville se disputent les Mondiaux de natation en petit bassin où Léon Marchand débute le 1er décembre 2026 ?",
+    "explication": "Les Mondiaux en petit bassin se tiennent à Pékin, avec le 200 m quatre nages pour premier engagement de Léon Marchand le 1er décembre. Il disputera quatre épreuves individuelles et deux relais."
+   }
+  ],
   "resume": "Léon Marchand débute le 1er décembre à Pékin ses premiers Mondiaux en petit bassin, avec le 200 m quatre nages. Il nagera quatre épreuves individuelles et deux relais.",
   "retenir": [
    "Mondiaux en petit bassin à Pékin, à partir du mardi 1er décembre 2026",
@@ -338,11 +1355,7 @@
    "Quatre épreuves individuelles et deux relais prévus",
    "Marchand est septuple médaillé d'or en grand bassin"
   ],
-  "contexte": "Les résultats ne sont pas connus à la rédaction de cette fiche.",
-  "acteurs": [
-   "Léon Marchand"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Piscine mythique et nouveaux rivaux à mater… Pourquoi il faut suivre Léon Marchand aux mondiaux de petit bassin",
@@ -360,28 +1373,46 @@
     "url": "https://www.ouest-france.fr/sport/natation/leon-marchand-attendu-pour-ses-premiers-championnats-du-monde-en-petit-bassin-le-programme-du-direct-sport-douest-france-du-1er-decembre-bd8efa92-ed04-11f1-8e4e-f44a9b15a834"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle ville se disputent les Mondiaux de natation en petit bassin où Léon Marchand débute le 1er décembre 2026 ?",
-    "choix": [
-     "Pékin",
-     "Singapour",
-     "Budapest",
-     "Doha"
-    ],
-    "bonne": 0,
-    "explication": "Les Mondiaux en petit bassin se tiennent à Pékin, avec le 200 m quatre nages pour premier engagement de Léon Marchand le 1er décembre. Il disputera quatre épreuves individuelles et deux relais.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Natation : Léon Marchand aux Mondiaux en petit bassin à Pékin",
   "id": "2026-12-01-marchand-mondiaux-petit-bassin-pekin"
  },
  {
-  "titre": "Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française",
-  "rubrique": "politique",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Emmanuel Macron",
+   "Donald Trump",
+   "Marine Le Pen"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Les propos de Trump sur Le Pen sont rapportés par Sud Radio ; la date exacte de ses déclarations n'est pas précisée.",
   "croise": true,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Politico",
+     "Financial Times",
+     "Der Spiegel",
+     "The Economist"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel média a interrogé Emmanuel Macron le 30 novembre 2026 sur une possible ingérence de Donald Trump dans la présidentielle ?",
+    "explication": "C'est dans un entretien à Politico que Macron a demandé à Trump de ne pas « s'ingérer » dans la campagne française. Trump avait qualifié Marine Le Pen de « voix conservatrice »."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Marine Le Pen",
+     "Valérie Pécresse",
+     "Marion Maréchal",
+     "Marine Tondelier"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle candidate Donald Trump a-t-il présentée comme la « voix conservatrice » en France, avant la réaction de Macron du 30 novembre 2026 ?",
+    "explication": "Trump a désigné Marine Le Pen, favorite des sondages pour le premier tour. Macron lui répond que s'ingérer dans la politique des autres n'est pas du respect mutuel."
+   }
+  ],
   "resume": "Interrogé par Politico le 30 novembre, Emmanuel Macron demande à Donald Trump de rester à l'écart de la présidentielle française. Trump avait présenté Marine Le Pen comme la « voix conservatrice » en France.",
   "retenir": [
    "Entretien d'Emmanuel Macron à Politico, lundi 30 novembre 2026",
@@ -389,13 +1420,7 @@
    "Trump avait commenté les élections en Espagne et en Israël",
    "Marine Le Pen, présentée par Trump comme la « voix conservatrice », reste favorite"
   ],
-  "contexte": "Les propos de Trump sur Le Pen sont rapportés par Sud Radio ; la date exacte de ses déclarations n'est pas précisée.",
-  "acteurs": [
-   "Emmanuel Macron",
-   "Donald Trump",
-   "Marine Le Pen"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Présidentielle 2027 : Macron demande à Trump de rester à l’écart de la campagne",
@@ -418,40 +1443,191 @@
     "url": "https://www.france24.com/fr/france/20261130-france-emmanuel-macron-appelle-donald-trump-pas-s-ingerer-presidentielle-francaise"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel média a interrogé Emmanuel Macron le 30 novembre 2026 sur une possible ingérence de Donald Trump dans la présidentielle ?",
-    "choix": [
-     "Politico",
-     "Financial Times",
-     "Der Spiegel",
-     "The Economist"
-    ],
-    "bonne": 0,
-    "explication": "C'est dans un entretien à Politico que Macron a demandé à Trump de ne pas « s'ingérer » dans la campagne française. Trump avait qualifié Marine Le Pen de « voix conservatrice ».",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle candidate Donald Trump a-t-il présentée comme la « voix conservatrice » en France, avant la réaction de Macron du 30 novembre 2026 ?",
-    "choix": [
-     "Marine Le Pen",
-     "Valérie Pécresse",
-     "Marion Maréchal",
-     "Marine Tondelier"
-    ],
-    "bonne": 0,
-    "explication": "Trump a désigné Marine Le Pen, favorite des sondages pour le premier tour. Macron lui répond que s'ingérer dans la politique des autres n'est pas du respect mutuel.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Macron demande à Trump de ne pas « s'ingérer » dans la présidentielle française",
   "id": "2026-12-01-macron-trump-ingerence-presidentielle"
  },
  {
-  "titre": "Israël : la Knesset vote en première lecture l'abrogation d'une mesure de la réforme judiciaire",
+  "id": "2026-12-01-macron-huit-nouveaux-reacteurs-epr",
+  "titre": "Nucléaire : Macron annoncera huit nouveaux grands réacteurs",
+  "rubrique": "economie",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Emmanuel Macron dit qu'il annoncera « dans quelques jours » huit nouveaux grands réacteurs nucléaires, après les six EPR2 annoncés en 2022.",
+  "retenir": [
+   "Huit nouveaux grands réacteurs à annoncer « dans quelques jours »",
+   "2022 : six EPR2 annoncés, coût estimé à plus de 70 milliards d'euros",
+   "Premiers EPR2 attendus en service en 2038",
+   "Argument : le nucléaire comme atout dans la course à l'IA"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Emmanuel Macron",
+   "EPR2"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Sud Radio : EPR : Macron va annoncer \"dans quelques jours\" huit nouveaux réacteurs",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/epr-macron-va-annoncer-dans-quelques-jours-huit-nouveaux-reacteurs"
+   },
+   {
+    "nom": "franceinfo : Emmanuel Macron va annoncer \"dans quelques jours\" la construction de huit nouveaux réacteurs nucléaires en France",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/emmanuel-macron-va-annoncer-dans-quelques-jours-la-construction-de-huit-nouveaux-reacteurs-nucleaires-en-france_8310525.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de nouveaux grands réacteurs nucléaires Emmanuel Macron dit-il vouloir annoncer en décembre 2026 ?",
+    "choix": [
+     "Huit",
+     "Six",
+     "Quatre",
+     "Dix"
+    ],
+    "bonne": 0,
+    "explication": "Emmanuel Macron annoncera « dans quelques jours » huit nouveaux grands réacteurs. Six EPR2 avaient déjà été annoncés en 2022, pour plus de 70 milliards d'euros.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-liban-hezbollah-explosifs-conseil-de-justice",
+  "titre": "Liban : tensions avec le Hezbollah après l'envoi de cinq membres devant le Conseil de justice",
   "rubrique": "international",
   "date": "2026-12-01",
-  "ajoute": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": true,
+  "resume": "Le gouvernement libanais renvoie devant le Conseil de justice l'affaire des explosifs du Hezbollah saisis début octobre. Des partisans bloquent des routes à Beyrouth.",
+  "retenir": [
+   "Affaire des explosifs de Dahr el-Baïdar : une demi-tonne saisie début octobre 2026",
+   "Cinq membres du Hezbollah renvoyés devant le Conseil de justice, juridiction d'exception",
+   "Partisans du Hezbollah dans la rue à Beyrouth le 1er décembre 2026",
+   "Décision prise par le Conseil des ministres"
+  ],
+  "contexte": "Le Hezbollah condamne la décision.",
+  "acteurs": [
+   "Hezbollah",
+   "gouvernement libanais",
+   "Conseil de justice"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Le Liban durcit sa position sur le Hezbollah dont les partisans bloquent des routes à Beyrouth",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/moyen-orient/20261201-le-liban-durcit-sa-position-sur-le-hezbollah-ses-partisans-bloquent-les-routes-%C3%A0-beyrouth"
+   },
+   {
+    "nom": "Le Monde : Au Liban, les tensions s’accentuent après la décision du gouvernement de porter l’affaire des explosifs du Hezbollah devant une justice d’ex",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/02/au-liban-les-tensions-s-accentuent-apres-la-decision-du-gouvernement-de-porter-l-affaire-des-explosifs-du-hezbollah-devant-une-justice-d-exception_6817475_3210.html"
+   },
+   {
+    "nom": "RFI : Liban: heurts entre le Hezbollah et le pouvoir après l'envoi de cinq membres devant la Cour de justice",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261201-liban-frictions-entre-le-hezbollah-et-le-pouvoir-apr%C3%A8s-l-envoi-de-cinq-membres-devant-la-cour-de-justice"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Devant quelle juridiction le Liban a-t-il renvoyé le 1er décembre 2026 l'affaire des explosifs du Hezbollah ?",
+    "choix": [
+     "Le Conseil de justice",
+     "La Cour constitutionnelle",
+     "Le Conseil d'État",
+     "Le Tribunal militaire"
+    ],
+    "bonne": 0,
+    "explication": "Le gouvernement a renvoyé cinq membres du Hezbollah devant le Conseil de justice, une juridiction d'exception. Une demi-tonne d'explosifs avait été saisie début octobre.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-kiev-frappes-russes-en-plein-jour",
+  "titre": "Kiev frappée en plein jour par la Russie",
+  "rubrique": "international",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
   "croise": false,
+  "resume": "Le 1er décembre 2026, la Russie mène de rares frappes en plein jour sur Kiev avec des dizaines de missiles et de drones ; la résidence de l'ambassadeur britannique est touchée.",
+  "retenir": [
+   "Frappes russes en plein jour le mardi 1er décembre 2026",
+   "Missiles et drones par dizaines ; au moins cinq morts à Kiev selon un premier bilan (France 24)",
+   "La résidence de l'ambassadeur britannique à Kiev touchée (TF1 Info)",
+   "Le patron de l'Otan se dit « plus puissant » que la Russie (20 Minutes)"
+  ],
+  "contexte": "Bilan provisoire.",
+  "acteurs": [
+   "Russie",
+   "Ukraine",
+   "Otan"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Guerre en Ukraine : La capitale Kiev attaquée en plein jour, l’Otan se considère « plus puissant » que la Russie",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/ukraine/4267186-20261201-guerre-ukraine-capitale-kiev-attaquee-plein-jour-otan-considere-plus-puissant-russie"
+   },
+   {
+    "nom": "France 24 : La Russie frappe l'Ukraine en plein jour et fait au moins cinq morts à Kiev",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/europe/20261201-la-russie-frappe-l-ukraine-en-plein-jour-et-fait-au-moins-cinq-morts-%C3%A0-kiev"
+   },
+   {
+    "nom": "Libération : Grève de la fonction publique, mort de Michael Caine, Kyiv massivement attaqué… L’actu de ce mardi 1er décembre",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/greve-de-la-fonction-publique-mort-de-michael-caine-kyiv-massivement-attaque-lactu-de-ce-mardi-1er-decembre-20261201_KMISJJR62BHGNNONKC5KTPVGTE/"
+   },
+   {
+    "nom": "TF1 Info : 24h Pujadas du mardi 1er décembre 2026",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/replay-lci/videos/video-24h-pujadas-du-mardi-1er-decembre-2026-2479353.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle résidence diplomatique a été touchée à Kiev par une frappe russe le 1er décembre 2026 ?",
+    "choix": [
+     "Celle de l'ambassadeur britannique",
+     "Celle de l'ambassadeur américain",
+     "Celle de l'ambassadeur français",
+     "Celle de l'ambassadeur allemand"
+    ],
+    "bonne": 0,
+    "explication": "Une frappe russe a touché la résidence de l'ambassadeur britannique à Kiev, lors d'attaques en plein jour. Elles ont fait au moins cinq morts selon un premier bilan.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Knesset",
+   "Benyamin Netanyahou"
+  ],
+  "ajoute": "2026-12-01",
+  "contexte": "Le résultat chiffré du vote n'est pas donné dans les extraits lus.",
+  "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "La nomination politisée des juges",
+     "La création d'une Cour constitutionnelle",
+     "La suppression du poste de procureur général",
+     "La limitation du droit de grève"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle mesure de la réforme judiciaire de Netanyahou la Knesset a-t-elle voté d'abroger en première lecture le 30 novembre 2026 ?",
+    "explication": "Le texte annule l'amendement qui politise la nomination des juges, dont ceux de la Cour suprême. Il doit encore passer deux lectures."
+   }
+  ],
   "resume": "Le 30 novembre, la Knesset adopte en première lecture un texte qui abroge la mesure de la réforme judiciaire de Netanyahou politisant la nomination des juges. Deux autres lectures sont nécessaires.",
   "retenir": [
    "Vote en première lecture, lundi 30 novembre 2026",
@@ -459,12 +1635,7 @@
    "Mesure votée sous le gouvernement sortant de Benyamin Netanyahou",
    "Deuxième et troisième lectures encore à venir"
   ],
-  "contexte": "Le résultat chiffré du vote n'est pas donné dans les extraits lus.",
-  "acteurs": [
-   "Knesset",
-   "Benyamin Netanyahou"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Le Monde : En Israël, le Parlement vote l’abrogation d’une mesure-clé de la réforme judiciaire controversée de Benyamin Nétanyahou",
@@ -477,28 +1648,33 @@
     "url": "https://www.rfi.fr/fr/moyen-orient/20261130-isra%C3%ABl-le-parlement-franchit-une-%C3%A9tape-cl%C3%A9-pour-d%C3%A9tricoter-une-r%C3%A9forme-judiciaire-de-benyamin-netanyahu"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle mesure de la réforme judiciaire de Netanyahou la Knesset a-t-elle voté d'abroger en première lecture le 30 novembre 2026 ?",
-    "choix": [
-     "La nomination politisée des juges",
-     "La création d'une Cour constitutionnelle",
-     "La suppression du poste de procureur général",
-     "La limitation du droit de grève"
-    ],
-    "bonne": 0,
-    "explication": "Le texte annule l'amendement qui politise la nomination des juges, dont ceux de la Cour suprême. Il doit encore passer deux lectures.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Israël : la Knesset vote en première lecture l'abrogation d'une mesure de la réforme judiciaire",
   "id": "2026-12-01-israel-knesset-abrogation-reforme-judiciaire"
  },
  {
-  "titre": "Iran : la blogueuse Sevda Ebrahimi condamnée à mort pour une photo",
-  "rubrique": "international",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Sevda Ebrahimi",
+   "Cour suprême iranienne"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Le détail du dossier vient des ONG ; aucune confirmation officielle iranienne lue.",
   "croise": true,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Avoir partagé une photo d'un impact de missile",
+     "Avoir critiqué le Guide suprême en direct",
+     "Avoir participé à une manifestation à Téhéran",
+     "Avoir diffusé un film interdit"
+    ],
+    "difficulte": 2,
+    "enonce": "Pour quel acte une blogueuse iranienne a-t-elle vu sa condamnation à mort confirmée, annonce du 30 novembre 2026 ?",
+    "explication": "Sevda Ebrahimi, 32 ans, avait transmis à des médias étrangers une photo du site d'impact d'un missile. La Cour suprême a confirmé sa peine."
+   }
+  ],
   "resume": "Deux ONG annoncent le 30 novembre que la Cour suprême iranienne a confirmé la peine de mort de Sevda Ebrahimi, vidéoblogueuse de 32 ans. Elle avait transmis à des médias étrangers une photo d'un impact de missile.",
   "retenir": [
    "Annonce de deux ONG, lundi 30 novembre 2026",
@@ -507,12 +1683,7 @@
    "Motif : avoir envoyé à des médias iraniens basés à l'étranger une photo du site d'impact d'un missile",
    "Risque d'exécution jugé imminent (Libération)"
   ],
-  "contexte": "Le détail du dossier vient des ONG ; aucune confirmation officielle iranienne lue.",
-  "acteurs": [
-   "Sevda Ebrahimi",
-   "Cour suprême iranienne"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Iran : Une blogueuse condamnée à mort pour avoir partagé une photo à des médias",
@@ -535,28 +1706,51 @@
     "url": "https://www.rfi.fr/fr/moyen-orient/20261130-une-blogueuse-iranienne-condamn%C3%A9e-%C3%A0-mort-pour-avoir-partag%C3%A9-une-photo-du-site-d-impact-d-un-missile"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Pour quel acte une blogueuse iranienne a-t-elle vu sa condamnation à mort confirmée, annonce du 30 novembre 2026 ?",
-    "choix": [
-     "Avoir partagé une photo d'un impact de missile",
-     "Avoir critiqué le Guide suprême en direct",
-     "Avoir participé à une manifestation à Téhéran",
-     "Avoir diffusé un film interdit"
-    ],
-    "bonne": 0,
-    "explication": "Sevda Ebrahimi, 32 ans, avait transmis à des médias étrangers une photo du site d'impact d'un missile. La Cour suprême a confirmé sa peine.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Iran : la blogueuse Sevda Ebrahimi condamnée à mort pour une photo",
   "id": "2026-12-01-iran-sevda-ebrahimi-condamnee-mort"
  },
  {
-  "titre": "Pub de Noël Intermarché : la peluche du loup retardée, précommande le 5 décembre",
-  "rubrique": "medias",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Intermarché",
+   "Thierry Cotillard",
+   "Illogic Studios"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Faits de Paris Match Belgique (19/11) et TF1 Info ; chiffres à recouper avec l'enseigne.",
   "croise": false,
+  "date": "2026-12-01",
+  "echeances": [
+   {
+    "date": "2026-12-05",
+    "label": "Début de la précommande de la peluche"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "14,90 euros",
+     "19,90 euros",
+     "24,90 euros",
+     "29,90 euros"
+    ],
+    "difficulte": 3,
+    "enonce": "À quel prix Intermarché annonce-t-il la peluche de son loup issu de sa pub de Noël ?",
+    "explication": "La peluche est annoncée à 19,90 euros, dont 1 euro reversé à Tout le monde contre le cancer. La précommande commence le 5 décembre."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Un loup",
+     "Un renard",
+     "Un ours",
+     "Un lapin"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel animal est le héros de la publicité de Noël d'Intermarché dont la peluche sera précommandée le 5 décembre 2026 ?",
+    "explication": "Le loup « mal-aimé » est le héros de la pub de Noël d'Intermarché, devenu mascotte de l'enseigne. Des produits dérivés se revendent déjà à prix d'or en seconde main, selon LCI."
+   }
+  ],
   "resume": "Intermarché repousse la peluche de son loup « mal-aimé », héros de sa pub de Noël de 2025. Prix annoncé : 19,90 euros, précommande le 5 décembre, après des contrôles qualité.",
   "retenir": [
    "Marque : Intermarché, personnage du loup « mal-aimé » (spot de Noël 2025)",
@@ -565,18 +1759,7 @@
    "Cause du retard : des peluches ne respectaient pas les critères de qualité (Thierry Cotillard)",
    "LCI : des produits dérivés se revendent déjà à prix d'or en seconde main"
   ],
-  "contexte": "Faits de Paris Match Belgique (19/11) et TF1 Info ; chiffres à recouper avec l'enseigne.",
-  "acteurs": [
-   "Intermarché",
-   "Thierry Cotillard",
-   "Illogic Studios"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-05",
-    "label": "Début de la précommande de la peluche"
-   }
-  ],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "TF1 Info : Loup d'Intermarché : jusqu'où ira la folie des produits dérivés ? L'analyse de Nicolas Doze sur LCI",
@@ -589,51 +1772,39 @@
     "url": "https://www.parismatch.be/lifestyle/tendances-et-loisirs/2026/11/19/la-celebre-peluche-du-loup-dintermarche-ne-sera-finalement-pas-commercialisee-pour-noel-voici-pourquoi-GVA3OLWNXVHHJN4PCTQ3J3UERI/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quel prix Intermarché annonce-t-il la peluche de son loup issu de sa pub de Noël ?",
-    "choix": [
-     "14,90 euros",
-     "19,90 euros",
-     "24,90 euros",
-     "29,90 euros"
-    ],
-    "bonne": 1,
-    "explication": "La peluche est annoncée à 19,90 euros, dont 1 euro reversé à Tout le monde contre le cancer. La précommande commence le 5 décembre.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quel animal est le héros de la publicité de Noël d'Intermarché dont la peluche sera précommandée le 5 décembre 2026 ?",
-    "choix": [
-     "Un loup",
-     "Un renard",
-     "Un ours",
-     "Un lapin"
-    ],
-    "bonne": 0,
-    "explication": "Le loup « mal-aimé » est le héros de la pub de Noël d'Intermarché, devenu mascotte de l'enseigne. Des produits dérivés se revendent déjà à prix d'or en seconde main, selon LCI.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Pub de Noël Intermarché : la peluche du loup retardée, précommande le 5 décembre",
   "id": "2026-12-01-intermarche-loup-peluche-precommande"
  },
  {
-  "titre": "Inde : une collision entre un camion et un autocar fait au moins 26 morts",
-  "rubrique": "international",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Inde"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Bilan provisoire, susceptible d'évoluer.",
   "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Un camion chargé de gravier",
+     "Un train",
+     "Un camion-citerne",
+     "Un poids lourd de bois"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel véhicule a percuté l'autocar lors de la collision meurtrière du 30 novembre 2026 en Inde ?",
+    "explication": "Un camion chargé de gravier a percuté un autocar avant de se renverser sur lui, dans le centre de l'Inde, le lundi 30 novembre 2026. Le bilan provisoire est d'au moins 26 morts."
+   }
+  ],
   "resume": "Au moins 26 personnes sont mortes lundi 30 novembre dans le centre de l'Inde : un camion chargé de gravier a percuté un autocar avant de se renverser sur lui.",
   "retenir": [
    "Accident du lundi 30 novembre 2026, centre de l'Inde",
    "Au moins 26 morts",
    "Un camion chargé de gravier a percuté un autocar puis s'est renversé dessus"
   ],
-  "contexte": "Bilan provisoire, susceptible d'évoluer.",
-  "acteurs": [
-   "Inde"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Des passagers pris au piège… Une violente collision fait 26 morts en Inde",
@@ -646,28 +1817,85 @@
     "url": "https://www.europe1.fr/international/inde-au-moins-26-morts-dans-une-collision-entre-un-camion-et-un-autocar-1247737?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel véhicule a percuté l'autocar lors de la collision meurtrière du 30 novembre 2026 en Inde ?",
-    "choix": [
-     "Un camion chargé de gravier",
-     "Un train",
-     "Un camion-citerne",
-     "Un poids lourd de bois"
-    ],
-    "bonne": 0,
-    "explication": "Un camion chargé de gravier a percuté un autocar avant de se renverser sur lui, dans le centre de l'Inde, le lundi 30 novembre 2026. Le bilan provisoire est d'au moins 26 morts.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Inde : une collision entre un camion et un autocar fait au moins 26 morts",
   "id": "2026-12-01-inde-collision-camion-autocar-26-morts"
  },
  {
-  "titre": "Gaza : Trump réunit son Conseil de la paix, une force multinationale prévue au sud",
-  "rubrique": "international",
+  "id": "2026-12-01-grenoble-statue-orphee-zadkine-volee",
+  "titre": "Grenoble : la statue « Orphée » de Zadkine volée",
+  "rubrique": "culture",
   "date": "2026-12-01",
-  "ajoute": "2026-12-01",
+  "ajoute": "2026-12-02",
   "croise": true,
+  "resume": "Une statue en bronze de 400 kg, « Orphée » d'Ossip Zadkine, estimée à 400 000 euros, a été volée dans un parc municipal de Grenoble.",
+  "retenir": [
+   "Statue « Orphée » d'Ossip Zadkine : 2 m, 400 kg, estimée à 400 000 euros",
+   "Exposée dans un parc du centre-ville de Grenoble depuis 1994",
+   "Vol signalé le lundi 30 novembre 2026 par la DIPN de l'Isère ; enquête ouverte"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Ossip Zadkine",
+   "Grenoble"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Une statue en bronze de 400kg, estimée à 400.000 euros, volée dans un parc municipal de Grenoble",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/une-statue-en-bronze-de-400kg-estimee-a-400000-euros-volee-dans-un-parc-municipal-de-grenoble-1248827"
+   },
+   {
+    "nom": "Libération : Grenoble : une imposante statue en bronze d’une valeur de 400 000 euros «déboulonnée et dérobée» dans un parc",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/grenoble-une-imposante-statue-en-bronze-dune-valeur-de-400-000-euros-deboulonnee-et-derobee-dans-un-parc-20261201_TYCHBXLWURBLNGFNE2ITRNQB7U/"
+   },
+   {
+    "nom": "TF1 Info : Grenoble : une statue de 400kg dérobée dans un jardin public !",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-grenoble-une-statue-de-400kg-derobee-dans-un-jardin-public-61646-2479325.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel artiste a réalisé la statue en bronze « Orphée » volée à Grenoble fin novembre 2026 ?",
+    "choix": [
+     "Ossip Zadkine",
+     "Auguste Rodin",
+     "Aristide Maillol",
+     "Alberto Giacometti"
+    ],
+    "bonne": 0,
+    "explication": "« Orphée » est une œuvre d'Ossip Zadkine, haute de 2 mètres et pesant 400 kg. Elle était exposée dans un parc grenoblois depuis 1994.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Donald Trump",
+   "Israël",
+   "Conseil de la paix"
+  ],
+  "ajoute": "2026-12-01",
+  "contexte": "Israël avait approuvé la veille la force de stabilisation ; le calendrier de déploiement n'est pas précisé.",
+  "croise": true,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "L'Égypte",
+     "Israël",
+     "L'ONU",
+     "L'Autorité palestinienne"
+    ],
+    "difficulte": 3,
+    "enonce": "Qui conservera le contrôle de la frontière égyptienne de Gaza dans le plan du Conseil de la paix présenté le 30 novembre 2026 ?",
+    "explication": "Israël garde le contrôle de la frontière égyptienne et des marchandises. Le plan prévoit aussi une force multinationale au sud et un gouvernement provisoire palestinien."
+   }
+  ],
   "resume": "Donald Trump réunit lundi 30 novembre les responsables de son Conseil de la paix sur Gaza. Le plan prévoit une force multinationale au sud de l'enclave et un gouvernement provisoire palestinien.",
   "retenir": [
    "Réunion du Conseil de la paix de Donald Trump, lundi 30 novembre 2026",
@@ -676,13 +1904,7 @@
    "Le plan prévoit un gouvernement provisoire palestinien",
    "Trois morts au sud de Gaza lundi, dont une femme et sa nièce de trois ans à Khan Younès"
   ],
-  "contexte": "Israël avait approuvé la veille la force de stabilisation ; le calendrier de déploiement n'est pas précisé.",
-  "acteurs": [
-   "Donald Trump",
-   "Israël",
-   "Conseil de la paix"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Europe 1 : Donald Trump réunit son «Conseil de paix» pour faire avancer son plan sur Gaza",
@@ -705,28 +1927,38 @@
     "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/info-radio-france-le-plan-du-conseil-de-la-paix-pour-gaza-prend-forme-avec-une-force-multinationale-qui-va-s-installer-au-sud-de-l-enclave_8307429.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Qui conservera le contrôle de la frontière égyptienne de Gaza dans le plan du Conseil de la paix présenté le 30 novembre 2026 ?",
-    "choix": [
-     "L'Égypte",
-     "Israël",
-     "L'ONU",
-     "L'Autorité palestinienne"
-    ],
-    "bonne": 1,
-    "explication": "Israël garde le contrôle de la frontière égyptienne et des marchandises. Le plan prévoit aussi une force multinationale au sud et un gouvernement provisoire palestinien.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Gaza : Trump réunit son Conseil de la paix, une force multinationale prévue au sud",
   "id": "2026-12-01-gaza-conseil-de-la-paix-force-multinationale"
  },
  {
-  "titre": "États-Unis : l'exécution de Nidal Hasan (Fort Hood) suspendue",
-  "rubrique": "international",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Nidal Hasan",
+   "Fort Hood"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Le jour exact de l'exécution (jeudi) est déduit des articles ; la date du 3 décembre correspond au jeudi de la semaine.",
   "croise": false,
+  "date": "2026-12-01",
+  "echeances": [
+   {
+    "date": "2027-06-01",
+    "label": "Date limite pour contester la peine"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "10",
+     "13",
+     "18",
+     "23"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de personnes Nidal Hasan avait-il tuées à Fort Hood en 2009, tuerie dont l'exécution du condamné a été suspendue le 30 novembre 2026 ?",
+    "explication": "Hasan, ancien psychiatre de l'armée, avait tué 13 personnes sur la base texane. Un juge fédéral a suspendu son exécution jusqu'à nouvel ordre."
+   }
+  ],
   "resume": "Un juge fédéral suspend le 30 novembre l'exécution de Nidal Hasan, prévue jeudi 3 décembre. Il a jusqu'au 1er juin pour contester sa peine ; l'accusation fait appel.",
   "retenir": [
    "Décision d'un juge fédéral, lundi 30 novembre 2026",
@@ -735,17 +1967,7 @@
    "Délai accordé pour contester sa peine : jusqu'au 1er juin",
    "L'accusation a fait appel"
   ],
-  "contexte": "Le jour exact de l'exécution (jeudi) est déduit des articles ; la date du 3 décembre correspond au jeudi de la semaine.",
-  "acteurs": [
-   "Nidal Hasan",
-   "Fort Hood"
-  ],
-  "echeances": [
-   {
-    "date": "2027-06-01",
-    "label": "Date limite pour contester la peine"
-   }
-  ],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Etats-Unis : La justice suspend l’exécution de l’auteur de la tuerie sur une base militaire au Texas",
@@ -763,28 +1985,159 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/01/etats-unis-l-execution-par-peloton-militaire-de-nidal-hasan-suspendue-par-un-juge-federal_6816781_3210.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de personnes Nidal Hasan avait-il tuées à Fort Hood en 2009, tuerie dont l'exécution du condamné a été suspendue le 30 novembre 2026 ?",
-    "choix": [
-     "10",
-     "13",
-     "18",
-     "23"
-    ],
-    "bonne": 1,
-    "explication": "Hasan, ancien psychiatre de l'armée, avait tué 13 personnes sur la base texane. Un juge fédéral a suspendu son exécution jusqu'à nouvel ordre.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "États-Unis : l'exécution de Nidal Hasan (Fort Hood) suspendue",
   "id": "2026-12-01-fort-hood-nidal-hasan-execution-suspendue"
  },
  {
-  "titre": "Présidentielle 2027 : les Écologistes concluent un accord de coalition avec LFI",
+  "id": "2026-12-01-ford-cologne-fin-production-voitures-2028",
+  "titre": "Ford arrêtera la production de voitures en Allemagne en 2028",
+  "rubrique": "economie",
+  "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Ford annonce le 1er décembre 2026 l'arrêt de sa production de voitures en Allemagne en juin 2028, avec environ 2 300 emplois supprimés à Cologne.",
+  "retenir": [
+   "Fin de la production de voitures en juin 2028 en Allemagne",
+   "Environ 2 300 emplois supprimés sur le site de Cologne",
+   "Site quasi centenaire",
+   "Contexte : crise de l'industrie automobile allemande, concurrence chinoise, droits de douane américains"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Ford",
+   "Cologne"
+  ],
+  "echeances": [
+   {
+    "date": "2028-06-01",
+    "label": "Arrêt de la production de voitures de Ford en Allemagne (juin 2028)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Sous pression en Europe, l'américain Ford va arrêter la production de voitures en Allemagne en 2028",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/sous-pression-en-europe-lamericain-ford-va-arreter-la-production-de-voitures-en-allemagne-en-2028-1248683"
+   },
+   {
+    "nom": "Libération : Automobile : Ford va arrêter la production de voitures en Allemagne en 2028",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/conso/automobile-ford-va-arreter-la-production-de-voitures-en-allemagne-en-2028-20261201_D4FP4ZDJWFHBRBQWVPXAQ3OJ5I/"
+   },
+   {
+    "nom": "RFI : L'américain Ford arrêtera la production de voitures en Allemagne en 2028",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261201-l-am%C3%A9ricain-ford-arr%C3%AAtera-la-production-de-voitures-en-allemagne-en-2028"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien d'emplois seront supprimés sur le site Ford de Cologne, selon l'annonce du 1er décembre 2026 ?",
+    "choix": [
+     "Environ 2 300",
+     "Environ 1 200",
+     "Environ 3 500",
+     "Environ 5 000"
+    ],
+    "bonne": 0,
+    "explication": "Environ 2 300 emplois seront supprimés à Cologne, principalement dans le montage et les services associés. La production de voitures cessera en juin 2028.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-01-essais-nucleaires-polynesie-loi-adoptee",
+  "titre": "Essais nucléaires : l'Assemblée adopte définitivement l'élargissement de l'indemnisation",
   "rubrique": "politique",
   "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Le 1er décembre 2026, l'Assemblée adopte définitivement, à l'unanimité et malgré le gouvernement, la loi élargissant l'indemnisation des victimes des essais nucléaires.",
+  "retenir": [
+   "Vote définitif à l'unanimité le 1er décembre 2026",
+   "Le gouvernement n'a pas réussi à modifier le texte en profondeur",
+   "Coût estimé : 2,3 milliards d'euros (ministre des Armées Catherine Vautrin)",
+   "Rapporteurs : Didier Le Gac et Mereana Reid Arbelot",
+   "Concerne notamment la Polynésie française"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Catherine Vautrin",
+   "Didier Le Gac",
+   "Mereana Reid Arbelot"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "LCP : Indemnisation des victimes d'essais nucléaires: au terme d'un bras de fer avec le gouvernement, les députés adoptent définitivement le texte",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le"
+   },
+   {
+    "nom": "Le Monde : Polynésie française : malgré l’opposition du gouvernement, l’Assemblée nationale adopte définitivement l’élargissement de l’indemnisation de",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/outre-mer/article/2026/12/01/polynesie-francaise-malgre-l-opposition-du-gouvernement-l-assemblee-nationale-adopte-definitivement-l-elargissement-de-l-indemnisation-des-victimes-des-essais-nucleaires_6817290_1840826.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel coût la ministre des Armées Catherine Vautrin a-t-elle avancé pour la loi sur les victimes des essais nucléaires, adoptée le 1er décembre 2026 ?",
+    "choix": [
+     "2,3 milliards d'euros",
+     "800 millions d'euros",
+     "1,2 milliard d'euros",
+     "3,5 milliards d'euros"
+    ],
+    "bonne": 0,
+    "explication": "Le coût d'application du texte est estimé à 2,3 milliards d'euros. Les députés l'ont voté à l'unanimité malgré l'opposition du gouvernement.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Marine Tondelier",
+   "Jean-Luc Mélenchon",
+   "Yannick Jadot",
+   "Raphaël Glucksmann",
+   "Benjamin Lucas-Lundy"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Les contreparties accordées par LFI (législatives, Ukraine) sont détaillées par 20 Minutes ; le texte n'est pas encore validé par les militants.",
   "croise": true,
+  "date": "2026-12-01",
+  "echeances": [
+   {
+    "date": "2026-12-10",
+    "label": "Début du vote des adhérents écologistes (jusqu'au 13)"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Sandrine Rousseau",
+     "Marine Tondelier",
+     "Clémentine Autain",
+     "Delphine Batho"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle dirigeante écologiste a annoncé le 30 novembre 2026 un accord de coalition avec LFI autour de Jean-Luc Mélenchon ?",
+    "explication": "Marine Tondelier, secrétaire nationale des Écologistes, l'a annoncé sur France 2 le 30 novembre. Les adhérents doivent encore valider l'accord."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Du 3 au 6 décembre",
+     "Du 10 au 13 décembre",
+     "Du 14 au 17 décembre",
+     "Du 20 au 23 décembre"
+    ],
+    "difficulte": 3,
+    "enonce": "Entre quelles dates les adhérents écologistes voteront-ils sur l'accord avec LFI annoncé le 30 novembre 2026 ?",
+    "explication": "Le vote des adhérents a lieu du 10 au 13 décembre 2026. Il doit décider si les Écologistes soutiennent Mélenchon à la présidentielle de 2027."
+   }
+  ],
   "resume": "Marine Tondelier annonce le 30 novembre un accord de coalition entre les Écologistes et LFI autour de la candidature de Jean-Luc Mélenchon. Les adhérents écologistes voteront du 10 au 13 décembre.",
   "retenir": [
    "Annonce de Marine Tondelier sur France 2, lundi 30 novembre 2026",
@@ -793,20 +2146,7 @@
    "Yannick Jadot dénonce une « trahison » ; Raphaël Glucksmann regrette un « manque de colonne vertébrale »",
    "Génération.s avait déjà soutenu Mélenchon le 23 novembre (85 % des adhérents)"
   ],
-  "contexte": "Les contreparties accordées par LFI (législatives, Ukraine) sont détaillées par 20 Minutes ; le texte n'est pas encore validé par les militants.",
-  "acteurs": [
-   "Marine Tondelier",
-   "Jean-Luc Mélenchon",
-   "Yannick Jadot",
-   "Raphaël Glucksmann",
-   "Benjamin Lucas-Lundy"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-10",
-    "label": "Début du vote des adhérents écologistes (jusqu'au 13)"
-   }
-  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Présidentielle 2027 : Législatives, Ukraine… Qu’a concédé LFI pour obtenir le soutien des Écologistes à Mélenchon ?",
@@ -834,40 +2174,52 @@
     "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle dirigeante écologiste a annoncé le 30 novembre 2026 un accord de coalition avec LFI autour de Jean-Luc Mélenchon ?",
-    "choix": [
-     "Sandrine Rousseau",
-     "Marine Tondelier",
-     "Clémentine Autain",
-     "Delphine Batho"
-    ],
-    "bonne": 1,
-    "explication": "Marine Tondelier, secrétaire nationale des Écologistes, l'a annoncé sur France 2 le 30 novembre. Les adhérents doivent encore valider l'accord.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Entre quelles dates les adhérents écologistes voteront-ils sur l'accord avec LFI annoncé le 30 novembre 2026 ?",
-    "choix": [
-     "Du 3 au 6 décembre",
-     "Du 10 au 13 décembre",
-     "Du 14 au 17 décembre",
-     "Du 20 au 23 décembre"
-    ],
-    "bonne": 1,
-    "explication": "Le vote des adhérents a lieu du 10 au 13 décembre 2026. Il doit décider si les Écologistes soutiennent Mélenchon à la présidentielle de 2027.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Présidentielle 2027 : les Écologistes concluent un accord de coalition avec LFI",
   "id": "2026-12-01-ecologistes-lfi-accord-coalition-melenchon"
  },
  {
-  "titre": "Coupe de France : le tirage des 32es de finale, PSG chez un club de N2",
-  "rubrique": "sport",
-  "date": "2026-12-01",
+  "acteurs": [
+   "PSG",
+   "RC Lens",
+   "OGC Nice",
+   "Toulouse FC"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Les autres affiches ne sont pas listées ici.",
   "croise": false,
+  "date": "2026-12-01",
+  "echeances": [
+   {
+    "date": "2026-12-19",
+    "label": "32es de finale (19 et 20 décembre)"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Saint-Pierre-de-Milizac",
+     "Reipertswiller",
+     "Saint-Pierre-des-Corps",
+     "Saint-Jean-de-Braye"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel club amateur de Nationale 2 recevra le PSG en 32es de finale de la Coupe de France, d'après le tirage du 30 novembre 2026 ?",
+    "explication": "Le club breton de Saint-Pierre-de-Milizac reçoit le champion de France. Lens, tenant du titre, se déplace à Reipertswiller."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Toulouse",
+     "Lyon",
+     "Lille",
+     "Brest"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel club de Ligue 1 affrontera Nice en 32es de finale de la Coupe de France, tirage du 30 novembre 2026 ?",
+    "explication": "Nice-Toulouse est présenté comme le choc de Ligue 1 du tirage du 30 novembre. Les 32es de finale se jouent les 19 et 20 décembre, la plupart des clubs de Ligue 1 recevant des équipes de rang inférieur."
+   }
+  ],
   "resume": "Le tirage du 30 novembre est favorable aux clubs de Ligue 1. Le PSG ira à Saint-Pierre-de-Milizac (N2), Lens à Reipertswiller (R1) ; Nice affronte Toulouse. Matchs les 19 et 20 décembre.",
   "retenir": [
    "Tirage des 32es de finale le lundi 30 novembre 2026",
@@ -876,19 +2228,7 @@
    "Reipertswiller (Régional 1, Alsace) reçoit Lens, tenant du titre",
    "Choc de Ligue 1 : Nice-Toulouse"
   ],
-  "contexte": "Les autres affiches ne sont pas listées ici.",
-  "acteurs": [
-   "PSG",
-   "RC Lens",
-   "OGC Nice",
-   "Toulouse FC"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-19",
-    "label": "32es de finale (19 et 20 décembre)"
-   }
-  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Europe 1 : Coupe de France : tirage au sort favorable pour les clubs de l'élite en 32es de finale",
@@ -901,40 +2241,32 @@
     "url": "https://www.franceinfo.fr/sports/foot/le-psg-contre-une-equipe-de-n2-choc-de-ligue-1-entre-nice-et-toulouse-decouvrez-le-tirage-au-sort-des-32es-de-finale-de-la-coupe-de-france_8307486.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel club amateur de Nationale 2 recevra le PSG en 32es de finale de la Coupe de France, d'après le tirage du 30 novembre 2026 ?",
-    "choix": [
-     "Saint-Pierre-de-Milizac",
-     "Reipertswiller",
-     "Saint-Pierre-des-Corps",
-     "Saint-Jean-de-Braye"
-    ],
-    "bonne": 0,
-    "explication": "Le club breton de Saint-Pierre-de-Milizac reçoit le champion de France. Lens, tenant du titre, se déplace à Reipertswiller.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel club de Ligue 1 affrontera Nice en 32es de finale de la Coupe de France, tirage du 30 novembre 2026 ?",
-    "choix": [
-     "Toulouse",
-     "Lyon",
-     "Lille",
-     "Brest"
-    ],
-    "bonne": 0,
-    "explication": "Nice-Toulouse est présenté comme le choc de Ligue 1 du tirage du 30 novembre. Les 32es de finale se jouent les 19 et 20 décembre, la plupart des clubs de Ligue 1 recevant des équipes de rang inférieur.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Coupe de France : le tirage des 32es de finale, PSG chez un club de N2",
   "id": "2026-12-01-coupe-de-france-tirage-32es-finale"
  },
  {
-  "titre": "Le Canada victime d'une cyberattaque menée avec l'aide de l'IA",
-  "rubrique": "sciences",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Gouvernement canadien"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Les auteurs ne sont pas identifiés dans les extraits lus.",
   "croise": false,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le portail des licences d'exportation d'armes",
+     "Le portail des déclarations fiscales",
+     "Le portail de l'immigration",
+     "Le portail de l'assurance maladie"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel portail du gouvernement canadien a été touché par la cyberattaque assistée par IA annoncée le 30 novembre 2026 ?",
+    "explication": "Le site fédéral de gestion des licences d'exportations militaires a été affecté. Ottawa dit avoir détecté des entités malveillantes utilisant l'IA."
+   }
+  ],
   "resume": "Le gouvernement canadien annonce le 30 novembre une cyberattaque menée avec l'intelligence artificielle. Elle a touché le portail de contrôle des licences d'exportation d'armes.",
   "retenir": [
    "Annonce du gouvernement canadien, lundi 30 novembre 2026",
@@ -942,11 +2274,7 @@
    "Cible : le portail de contrôle des licences d'exportation d'armes",
    "La ministre des Affaires étrangères parle d'une « faille de cybersécurité »"
   ],
-  "contexte": "Les auteurs ne sont pas identifiés dans les extraits lus.",
-  "acteurs": [
-   "Gouvernement canadien"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "BFMTV : Le gouvernement canadien affirme avoir été victime d'une cyberattaque menée avec l'aide de l'IA",
@@ -964,28 +2292,51 @@
     "url": "https://www.ouest-france.fr/monde/canada/le-canada-cible-par-une-cyberattaque-menee-avec-laide-de-lintelligence-artificielle-163ba7ce-ed43-11f1-a017-cdc15e202018"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel portail du gouvernement canadien a été touché par la cyberattaque assistée par IA annoncée le 30 novembre 2026 ?",
-    "choix": [
-     "Le portail des licences d'exportation d'armes",
-     "Le portail des déclarations fiscales",
-     "Le portail de l'immigration",
-     "Le portail de l'assurance maladie"
-    ],
-    "bonne": 0,
-    "explication": "Le site fédéral de gestion des licences d'exportations militaires a été affecté. Ottawa dit avoir détecté des entités malveillantes utilisant l'IA.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Le Canada victime d'une cyberattaque menée avec l'aide de l'IA",
   "id": "2026-12-01-canada-cyberattaque-ia-licences-armes"
  },
  {
-  "titre": "Budget 2027 : l'impasse entre le PS et Lecornu, semaine de consultations à Matignon",
-  "rubrique": "politique",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Parti socialiste",
+   "Gérard Larcher"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "La menace du 49-3 est évoquée par RMC ; rien n'est tranché à ce stade.",
   "croise": true,
+  "date": "2026-12-01",
+  "echeances": [
+   {
+    "date": "2026-12-03",
+    "label": "Fin des consultations à Matignon"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Les Républicains",
+     "Le Parti socialiste",
+     "Horizons",
+     "Les Écologistes"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel parti, reçu à Matignon le 30 novembre 2026, reste décidé à censurer le budget 2027 de Sébastien Lecornu ?",
+    "explication": "Les dirigeants socialistes, reçus lundi soir à Matignon, jugent le budget « épouvantable ». Faute d'accord, Lecornu pourrait passer par une ordonnance."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "La partie « dépenses »",
+     "La partie « recettes »",
+     "Le budget de la Sécurité sociale",
+     "Les crédits de la Défense"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle partie du budget 2027 le Sénat a-t-il adoptée le dimanche 29 novembre 2026 ?",
+    "explication": "Le Sénat a voté les recettes de l'État pour 2027 après modification, alors que l'Assemblée les avait rejetées. Cela permet de poursuivre l'examen du texte."
+   }
+  ],
   "resume": "Le Premier ministre Sébastien Lecornu reçoit les partis à Matignon du 30 novembre au 3 décembre. Le PS reste décidé à censurer un budget « épouvantable » et Lecornu pourrait promulguer son texte par ordonnance.",
   "retenir": [
    "Consultations à Matignon du lundi 30 novembre au jeudi 3 décembre 2026",
@@ -994,18 +2345,7 @@
    "Le Sénat a adopté dimanche 29 novembre la partie « recettes » du budget 2027",
    "Cinq priorités de Lecornu dans son courrier du 23 novembre : pouvoir d'achat, lycées, agriculture…"
   ],
-  "contexte": "La menace du 49-3 est évoquée par RMC ; rien n'est tranché à ce stade.",
-  "acteurs": [
-   "Sébastien Lecornu",
-   "Parti socialiste",
-   "Gérard Larcher"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-03",
-    "label": "Fin des consultations à Matignon"
-   }
-  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "Le Monde : Budget 2027 : les discussions entre le PS et Sébastien Lecornu dans l’impasse",
@@ -1028,40 +2368,35 @@
     "url": "https://www.publicsenat.fr/actualites/politique/budget-que-contient-la-partie-recettes-adoptee-par-le-senat"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel parti, reçu à Matignon le 30 novembre 2026, reste décidé à censurer le budget 2027 de Sébastien Lecornu ?",
-    "choix": [
-     "Les Républicains",
-     "Le Parti socialiste",
-     "Horizons",
-     "Les Écologistes"
-    ],
-    "bonne": 1,
-    "explication": "Les dirigeants socialistes, reçus lundi soir à Matignon, jugent le budget « épouvantable ». Faute d'accord, Lecornu pourrait passer par une ordonnance.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle partie du budget 2027 le Sénat a-t-il adoptée le dimanche 29 novembre 2026 ?",
-    "choix": [
-     "La partie « dépenses »",
-     "La partie « recettes »",
-     "Le budget de la Sécurité sociale",
-     "Les crédits de la Défense"
-    ],
-    "bonne": 1,
-    "explication": "Le Sénat a voté les recettes de l'État pour 2027 après modification, alors que l'Assemblée les avait rejetées. Cela permet de poursuivre l'examen du texte.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Budget 2027 : l'impasse entre le PS et Lecornu, semaine de consultations à Matignon",
   "id": "2026-12-01-budget-2027-ps-lecornu-impasse"
  },
  {
-  "titre": "XV de France : Louis Bielle-Biarrey souffre d'une fracture du péroné",
-  "rubrique": "sport",
-  "date": "2026-12-01",
+  "acteurs": [
+   "Louis Bielle-Biarrey",
+   "XV de France",
+   "UBB",
+   "Afrique du Sud"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "La durée d'indisponibilité n'est pas encore connue.",
   "croise": true,
+  "date": "2026-12-01",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Une rupture des ligaments croisés",
+     "Une fracture du péroné",
+     "Une luxation de l'épaule",
+     "Une fracture de la clavicule"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle blessure Louis Bielle-Biarrey a-t-il confirmée le 30 novembre 2026 après la finale du Championnat des nations ?",
+    "explication": "L'ailier souffre d'une fracture du péroné à la jambe droite, après un plaquage interdit des Sud-Africains. Il joue à l'UBB."
+   }
+  ],
   "resume": "L'ailier Louis Bielle-Biarrey confirme le 30 novembre une fracture du péroné à la jambe droite, après un plaquage interdit en finale du Championnat des nations contre l'Afrique du Sud.",
   "retenir": [
    "Blessure subie dimanche 29 novembre 2026, finale du Championnat des nations",
@@ -1070,14 +2405,7 @@
    "Joueur de l'UBB ; il promet de revenir « plus fort »",
    "Longue absence redoutée avant la Coupe du monde (Libération)"
   ],
-  "contexte": "La durée d'indisponibilité n'est pas encore connue.",
-  "acteurs": [
-   "Louis Bielle-Biarrey",
-   "XV de France",
-   "UBB",
-   "Afrique du Sud"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Europe 1 : XV de France : fracture du péroné confirmée pour Louis Bielle-Biarrey",
@@ -1095,28 +2423,80 @@
     "url": "https://www.tf1info.fr/sport/xv-de-france-fracture-du-perone-confirmee-pour-louis-bielle-biarrey-qui-promet-de-revenir-plus-fort-2478988.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle blessure Louis Bielle-Biarrey a-t-il confirmée le 30 novembre 2026 après la finale du Championnat des nations ?",
-    "choix": [
-     "Une rupture des ligaments croisés",
-     "Une fracture du péroné",
-     "Une luxation de l'épaule",
-     "Une fracture de la clavicule"
-    ],
-    "bonne": 1,
-    "explication": "L'ailier souffre d'une fracture du péroné à la jambe droite, après un plaquage interdit des Sud-Africains. Il joue à l'UBB.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "XV de France : Louis Bielle-Biarrey souffre d'une fracture du péroné",
   "id": "2026-12-01-bielle-biarrey-fracture-perone"
  },
  {
-  "titre": "Anthropic ralentit de six semaines le développement de son nouveau modèle d'IA",
-  "rubrique": "sciences",
+  "id": "2026-12-01-arcom-cnews-decisions-depuis-2022",
+  "titre": "CNews et l'Arcom : que disent les décisions depuis 2022 ?",
+  "rubrique": "medias",
   "date": "2026-12-01",
+  "ajoute": "2026-12-02",
+  "croise": false,
+  "resume": "Libération vérifie le défi lancé par Éric Naulleau de citer un propos d'extrême droite sur CNews : les décisions de l'Arcom racontent une autre histoire.",
+  "retenir": [
+   "Depuis 2022, l'Arcom relève sur CNews des propos discriminatoires, incitations à la haine et manquements au pluralisme",
+   "Éric Naulleau lance le défi de citer un seul propos d'extrême droite tenu sur CNews",
+   "Analyse publiée par Libération le 1er décembre 2026"
+  ],
+  "contexte": "Un seul média consulté ; décisions de l'Arcom à recouper.",
+  "acteurs": [
+   "Arcom",
+   "CNews",
+   "Éric Naulleau"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Est-il possible de «citer un seul propos d’extrême droite tenu sur CNews», comme le demande Eric Naulleau ?",
+    "type": "presse",
+    "url": "https://www.liberation.fr/checknews/est-il-possible-de-citer-un-seul-propos-dextreme-droite-tenu-sur-cnews-comme-le-demande-eric-naulleau-20261201_OIFK52CI7VE2VOANBY66GMTVWI/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle autorité a rendu depuis 2022 des décisions pointant des manquements de CNews, rappelées par Libération le 1er décembre 2026 ?",
+    "choix": [
+     "L'Arcom",
+     "La CNIL",
+     "Le Conseil d'État",
+     "L'Autorité de la concurrence"
+    ],
+    "bonne": 0,
+    "explication": "L'Arcom a relevé depuis 2022 des propos discriminatoires, des incitations à la haine et des manquements au pluralisme sur CNews. Libération répond ainsi au défi d'Éric Naulleau.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Dario Amodei",
+   "Anthropic"
+  ],
   "ajoute": "2026-12-01",
+  "contexte": "Annonce relayée le 30 novembre et le 1er décembre 2026 ; le nom du modèle n'est pas donné dans les extraits lus.",
   "croise": true,
+  "date": "2026-12-01",
+  "echeances": [
+   {
+    "date": "2027-01-15",
+    "label": "Fin prévue du ralentissement (janvier 2027)"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Deux semaines",
+     "Quatre semaines",
+     "Six semaines",
+     "Douze semaines"
+    ],
+    "difficulte": 2,
+    "enonce": "De combien de temps Anthropic ralentit-il le développement de son nouveau modèle, annonce de fin novembre 2026 ?",
+    "explication": "Dario Amodei annonce six semaines supplémentaires, jusqu'en janvier 2027. Une évaluation décidera d'une éventuelle prolongation."
+   }
+  ],
   "resume": "Le PDG d'Anthropic, Dario Amodei, annonce un ralentissement de six semaines, jusqu'en janvier 2027, pour calibrer son nouveau modèle. Il assure que ce n'est pas lié à des incidents.",
   "retenir": [
    "Annonce de Dario Amodei, PDG d'Anthropic",
@@ -1125,17 +2505,7 @@
    "Décision « non liée à des incidents »",
    "Une évaluation décidera ensuite d'une éventuelle prolongation"
   ],
-  "contexte": "Annonce relayée le 30 novembre et le 1er décembre 2026 ; le nom du modèle n'est pas donné dans les extraits lus.",
-  "acteurs": [
-   "Dario Amodei",
-   "Anthropic"
-  ],
-  "echeances": [
-   {
-    "date": "2027-01-15",
-    "label": "Fin prévue du ralentissement (janvier 2027)"
-   }
-  ],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "Europe 1 : Anthropic a ralenti le rythme de développement de ses nouveaux modèles d'IA, selon son patron",
@@ -1153,20 +2523,7 @@
     "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/pour-eviter-des-derapages-anthropic-a-ralenti-le-rythme-de-developpement-de-ses-nouveaux-modeles-d-ia-selon-son-patron_8307471.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "De combien de temps Anthropic ralentit-il le développement de son nouveau modèle, annonce de fin novembre 2026 ?",
-    "choix": [
-     "Deux semaines",
-     "Quatre semaines",
-     "Six semaines",
-     "Douze semaines"
-    ],
-    "bonne": 2,
-    "explication": "Dario Amodei annonce six semaines supplémentaires, jusqu'en janvier 2027. Une évaluation décidera d'une éventuelle prolongation.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Anthropic ralentit de six semaines le développement de son nouveau modèle d'IA",
   "id": "2026-12-01-anthropic-ralentit-nouveau-modele"
  },
  {
@@ -1189,28 +2546,28 @@
   ],
   "questions": [
    {
-    "enonce": "Qui a réuni le 30 novembre 2026 Lisnard, Philippe, Retailleau et Attal pour tenter de les départager ?",
+    "bonne": 0,
     "choix": [
      "Gérard Larcher",
      "Nicolas Sarkozy",
      "François Fillon",
      "Xavier Bertrand"
     ],
-    "bonne": 0,
-    "explication": "Le président du Sénat, Gérard Larcher, a reçu à dîner David Lisnard, Édouard Philippe, Bruno Retailleau et Gabriel Attal le 30 novembre. Il a conclu que « les divergences demeurent ».",
-    "difficulte": 2
+    "difficulte": 2,
+    "enonce": "Qui a réuni le 30 novembre 2026 Lisnard, Philippe, Retailleau et Attal pour tenter de les départager ?",
+    "explication": "Le président du Sénat, Gérard Larcher, a reçu à dîner David Lisnard, Édouard Philippe, Bruno Retailleau et Gabriel Attal le 30 novembre. Il a conclu que « les divergences demeurent »."
    },
    {
-    "enonce": "Quel constat Gérard Larcher a-t-il dressé à l'issue du dîner du 30 novembre 2026 avec les candidats de la droite et du centre ?",
+    "bonne": 1,
     "choix": [
      "Un accord a été trouvé",
      "Les divergences demeurent",
      "Un vote aura lieu le 7 décembre",
      "Un candidat s'est retiré"
     ],
-    "bonne": 1,
-    "explication": "Larcher a dit qu'« à ce stade, les divergences demeurent » sur le départage des candidats de la droite et du centre. Le Figaro y voit clairement un échec, sans méthode de désignation trouvée.",
-    "difficulte": 1
+    "difficulte": 1,
+    "enonce": "Quel constat Gérard Larcher a-t-il dressé à l'issue du dîner du 30 novembre 2026 avec les candidats de la droite et du centre ?",
+    "explication": "Larcher a dit qu'« à ce stade, les divergences demeurent » sur le départage des candidats de la droite et du centre. Le Figaro y voit clairement un échec, sans méthode de désignation trouvée."
    }
   ],
   "resume": "Gérard Larcher reçoit le 30 novembre Lisnard, Philippe, Retailleau et Attal. Il constate que « les divergences demeurent » sur le départage du candidat de la droite et du centre.",
@@ -1269,28 +2626,28 @@
   ],
   "questions": [
    {
-    "enonce": "Quelle peine la cour d'assises spéciale de Paris a-t-elle prononcée contre Émilie König le 30 novembre 2026 ?",
+    "bonne": 1,
     "choix": [
      "12 ans de réclusion",
      "16 ans de réclusion",
      "20 ans de réclusion",
      "30 ans de réclusion"
     ],
-    "bonne": 1,
-    "explication": "Émilie König a été condamnée à 16 ans de réclusion criminelle, avec une période de sûreté des deux tiers. L'avocate générale avait requis 17 ans.",
-    "difficulte": 2
+    "difficulte": 2,
+    "enonce": "Quelle peine la cour d'assises spéciale de Paris a-t-elle prononcée contre Émilie König le 30 novembre 2026 ?",
+    "explication": "Émilie König a été condamnée à 16 ans de réclusion criminelle, avec une période de sûreté des deux tiers. L'avocate générale avait requis 17 ans."
    },
    {
-    "enonce": "Combien d'années de réclusion l'avocate générale avait-elle requises contre Émilie König, le 30 novembre 2026 ?",
+    "bonne": 1,
     "choix": [
      "15 ans",
      "17 ans",
      "22 ans",
      "30 ans"
     ],
-    "bonne": 1,
-    "explication": "L'avocate générale a requis 17 ans de réclusion contre Émilie König, et la cour en a prononcé 16, avec une période de sûreté des deux tiers. Elle encourait jusqu'à 30 ans pour association de malfaiteurs terroriste.",
-    "difficulte": 3
+    "difficulte": 3,
+    "enonce": "Combien d'années de réclusion l'avocate générale avait-elle requises contre Émilie König, le 30 novembre 2026 ?",
+    "explication": "L'avocate générale a requis 17 ans de réclusion contre Émilie König, et la cour en a prononcé 16, avec une période de sûreté des deux tiers. Elle encourait jusqu'à 30 ans pour association de malfaiteurs terroriste."
    }
   ],
   "resume": "Émilie König, ancienne recruteuse de Daesh, est condamnée le 30 novembre à 16 ans de réclusion par la cour d'assises spéciale de Paris, avec une période de sûreté des deux tiers.",
@@ -1345,28 +2702,28 @@
   "echeances": [],
   "questions": [
    {
-    "enonce": "Combien de commissions de la Chambre des représentants interrogent Jensen Huang à partir du 1er décembre 2026 ?",
+    "bonne": 2,
     "choix": [
      "Une",
      "Deux",
      "Trois",
      "Cinq"
     ],
-    "bonne": 2,
-    "explication": "Trois commissions de la Chambre des représentants et une du Sénat l'interrogent à partir du 1er décembre. Elles l'interrogent sur sa liaison avec une Chinoise soupçonnée d'espionnage et sur les exportations de puces vers la Chine.",
-    "difficulte": 3
+    "difficulte": 3,
+    "enonce": "Combien de commissions de la Chambre des représentants interrogent Jensen Huang à partir du 1er décembre 2026 ?",
+    "explication": "Trois commissions de la Chambre des représentants et une du Sénat l'interrogent à partir du 1er décembre. Elles l'interrogent sur sa liaison avec une Chinoise soupçonnée d'espionnage et sur les exportations de puces vers la Chine."
    },
    {
-    "enonce": "Quand le conseil d'administration de Nvidia a-t-il réintégré Jensen Huang ?",
+    "bonne": 0,
     "choix": [
      "Lundi 23 novembre 2026",
      "Vendredi 13 novembre 2026",
      "Mardi 17 novembre 2026",
      "Mercredi 25 novembre 2026"
     ],
-    "bonne": 0,
-    "explication": "Le conseil d'administration l'a réintégré à l'unanimité, 11 jours après sa démission du 12 novembre. Donald Trump a reconnu avoir fait pression.",
-    "difficulte": 2
+    "difficulte": 2,
+    "enonce": "Quand le conseil d'administration de Nvidia a-t-il réintégré Jensen Huang ?",
+    "explication": "Le conseil d'administration l'a réintégré à l'unanimité, 11 jours après sa démission du 12 novembre. Donald Trump a reconnu avoir fait pression."
    }
   ],
   "resume": "Jensen Huang, revenu à la tête de Nvidia le 23 novembre, est auditionné à partir du 1er décembre par trois commissions de la Chambre et une du Sénat sur ses liens avec une Chinoise soupçonnée d'espionnage.",
