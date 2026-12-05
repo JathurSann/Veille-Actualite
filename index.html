@@ -554,6 +554,27 @@ body[data-view="fiches"] .hero, body[data-view="fiches"] .rail { display: none; 
 body[data-view="fiches"] .layout { grid-template-columns: minmax(0, 1fr); }
 body[data-view="fiches"] .sticky { margin-top: 0; }
 
+
+/* Refonte Immersif · étape 2 : connexion et compte */
+#auth .authwrap { padding-block: max(40px, 9vh) 80px; }
+.authcard { background: linear-gradient(160deg, rgba(255,255,255,.14), rgba(255,255,255,.04)); border: 1px solid rgba(255,255,255,.2); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.28), 0 24px 60px rgba(0,0,0,.45); border-radius: 32px; gap: 18px; }
+.authcard .alogo { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 15px; color: var(--ink); }
+.authcard .alogo .mark { width: 44px; height: 44px; }
+.authcard .alogo .mark svg { width: 44px; height: 44px; }
+.authcard h2 { font-size: 28px; }
+.authcard .fld input { height: 52px; border-radius: 16px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); color: var(--ink); }
+.authcard .fld input:focus { border-color: #FF9A3D; outline: 0; box-shadow: 0 0 0 3px rgba(255,154,61,.28); }
+.authcard .btn { min-height: 52px; font-size: 15px; width: 100%; box-shadow: 0 8px 24px rgba(238,114,3,.35); }
+.authcard .msg:not(:empty) { padding: 11px 14px; border-radius: 14px; line-height: 1.4; }
+.authcard .msg.err:not(:empty) { background: rgba(239,68,68,.14); border: 1px solid rgba(239,68,68,.4); color: #ffb4b4; }
+.authcard .msg.ok:not(:empty) { background: rgba(16,185,129,.14); border: 1px solid rgba(16,185,129,.4); color: #8be8c2; }
+.authcard .authlinks { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; }
+.authcard .linkbtn { color: #FF9A3D; min-height: 44px; }
+.authcard .done { display: grid; gap: 14px; justify-items: center; text-align: center; padding: 8px 0; }
+.authcard .done .ico { width: 64px; height: 64px; border-radius: 50%; display: grid; place-items: center; background: rgba(16,185,129,.16); border: 1px solid rgba(16,185,129,.45); }
+.authcard .done .ico svg { width: 30px; height: 30px; stroke: #8be8c2; fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.authcard .done h2 { font-size: 24px; }
+body:has(#auth:not([hidden])) .topbar .brand { visibility: hidden; }
 </style>
 </head>
 <body>
@@ -1333,10 +1354,20 @@ body[data-view="fiches"] .sticky { margin-top: 0; }
     return "Une erreur est survenue (" + String((e && (e.message || e.code)) || "inconnue").slice(0, 160) + "). Réessaie.";
   }
 
+  function doneScreen(title, text, btnText, fn) {
+    var box = $("auth-box"); box.textContent = "";
+    var d = el("div", "done");
+    var ic = el("div", "ico"); ic.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'; d.appendChild(ic);
+    d.appendChild(el("h2", null, title)); d.appendChild(el("p", "hint", text));
+    var b = el("button", "btn", btnText); b.type = "button"; b.addEventListener("click", fn); d.appendChild(b);
+    box.appendChild(d);
+  }
+
   function renderAuth(mode) {
     $("app").hidden = true; $("auth").hidden = false; $("who").hidden = true;
     var box = $("auth-box"); box.textContent = "";
     var T = { login: "Connexion", signup: "Créer un compte", forgot: "Mot de passe oublié", recovery: "Nouveau mot de passe" };
+    var lg = el("div", "alogo"); var mk = document.querySelector(".topbar .mark, header .mark"); if (mk) lg.appendChild(mk.cloneNode(true)); lg.appendChild(el("span", null, "Veille d'actualité")); box.appendChild(lg);
     box.appendChild(el("h2", null, T[mode]));
     if (mode === "login") box.appendChild(el("p", "hint", "Connecte-toi pour retrouver tes fiches, ta progression et le classement."));
     if (mode === "signup") box.appendChild(el("p", "hint", "Il te faut le code d'accès donné par Jathursan."));
@@ -1373,15 +1404,16 @@ body[data-view="fiches"] .sticky { margin-top: 0; }
         }).catch(fail);
       } else if (mode === "forgot") {
         sb.auth.resetPasswordForEmail(val("a-email"), { redirectTo: location.origin + location.pathname }).then(function (r) {
-          if (r.error) msg(frErr(r.error)); else msg("Si un compte existe avec cet email, un lien vient d'être envoyé.", true);
-          fin();
+          if (r.error) { msg(frErr(r.error)); fin(); }
+          else doneScreen("Lien envoyé", "Si un compte existe avec cet email, tu vas recevoir un lien pour choisir un nouveau mot de passe.", "Retour à la connexion", function () { renderAuth("login"); });
         }, fail);
       } else {
         var np = $("a-pass").value;
         if (np.length < 10) { msg("Mot de passe : 10 caractères minimum."); fin(); return; }
         sb.auth.updateUser({ password: np }).then(function (r) {
           if (r.error) { msg(frErr(r.error)); fin(); return; }
-          recovering = false; fin(); enter();
+          recovering = false; fin();
+          doneScreen("Mot de passe mis à jour", "Tu peux maintenant utiliser ton nouveau mot de passe.", "Continuer", function () { enter(); });
         }, fail);
       }
     });
