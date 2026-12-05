@@ -1,6 +1,6 @@
 /* Service worker minimal : garde la coquille de la page pour un lancement rapide.
    Les données (fiches, comptes, tests) viennent toujours de Supabase, jamais du cache. */
-var CACHE = "veille-v1";
+var CACHE = "veille-v2";
 var SHELL = ["./", "index.html", "vendor/supabase.js", "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png"];
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
