@@ -399,6 +399,23 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .done7 h1 { font-size: 26px; font-weight: 900; letter-spacing: -.02em; }
 .done7 .sub { font-size: 14px; color: #d9cfc6; margin: 10px 0 0; line-height: 1.4; }
 .done7 .btn { width: auto; position: fixed; left: 28px; right: 28px; bottom: calc(var(--safe-b) + 40px); max-width: 464px; margin: 0 auto; }
+
+/* ============ Compléments Fiches ============ */
+.cd .mt { cursor: pointer; }
+.mt { position: relative; }
+.mt .tip { right: 0; top: calc(100% + 10px); }
+.tip { position: absolute; right: 14px; top: 132px; z-index: 6; width: 210px; padding: 10px 12px; border-radius: 16px; background: #fff; color: #1a1410; font-size: 11.5px; font-weight: 700; line-height: 1.55; box-shadow: 0 10px 24px rgba(0,0,0,.4); }
+.tip:before { content: ''; position: absolute; top: -6px; right: 20px; width: 12px; height: 12px; background: #fff; transform: rotate(45deg); }
+.dts .d { display: flex; gap: 12px; margin-bottom: 16px; }
+.dts .d b { flex: none; min-width: 62px; font-size: 13px; font-weight: 800; background: rgba(255,255,255,.2); border-radius: 12px; padding: 6px 8px; text-align: center; height: 30px; white-space: nowrap; }
+.dts .d p { font-size: 13.5px; line-height: 1.4; font-weight: 600; padding-top: 5px; }
+.ts { position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 9; display: flex; align-items: center; gap: 10px; padding: 10px 12px 10px 16px; border-radius: 28px; background: linear-gradient(160deg, rgba(70,58,52,.97), rgba(34,28,25,.97)); border: 1px solid rgba(255,255,255,.28); box-shadow: 0 10px 24px rgba(0,0,0,.5), inset 0 1.5px 0 rgba(255,255,255,.4); font-size: 13px; font-weight: 700; animation: tsin .25s ease-out; }
+.ts em { font-style: normal; color: #7be3b6; }
+.ts button { margin-left: auto; padding: 8px 14px; border-radius: 20px; font-weight: 800; font-size: 13px; color: #fff; background: linear-gradient(160deg, rgba(255,176,90,.95), rgba(238,114,3,.78)); }
+@keyframes tsin { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.of { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 10px 14px; border-radius: 24px; font-size: 12px; font-weight: 700; line-height: 1.35; }
+.of svg { flex: none; }
+.scr.offl .deck { height: clamp(300px, calc(100dvh - 428px), 520px); }
 </style>
 </head>
 <body>
@@ -790,14 +807,22 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     d.innerHTML = '<div class="tg"><span class="g rb"><i></i>' + esc(r.label) + "</span>" + (f.croise === true ? '<span class="ok2">✓ Recoupé</span>' : "") + '<span class="dt" style="' + (f.croise === true ? "" : "margin-left:auto") + '">' + esc(f.date ? dShort.format(parse(f.date)) : "") + "</span></div>"
       + "<h2>" + esc(f.titre) + '</h2><div class="stat"><b>' + n + "</b><span>média" + (n > 1 ? "s" : "") + ' en parlent</span><div class="mt">' + meter + "</div></div>";
     var seg = el("div", "g seg");
-    [["retenir", "À retenir"], ["sources", "Sources"]].forEach(function (t) {
+    var ech = arr(f.echeances).filter(function (x) { return x && x.date && x.label; }).sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+    if (S.cardTab === "dates" && !ech.length) S.cardTab = "retenir";
+    var mtEl = d.querySelector(".mt");
+    if (mtEl) { mtEl.setAttribute("role", "button"); mtEl.setAttribute("aria-label", "Légende : P presse écrite, T télévision, R radio"); mtEl.addEventListener("click", function (e) { e.stopPropagation(); S.leg = !S.leg; var o = mtEl.querySelector(".tip"); if (o) o.remove(); else mtEl.appendChild(html("div", "tip", "P : presse écrite<br>T : télévision<br>R : radio")); }); }
+    if (S.leg && mtEl) mtEl.appendChild(html("div", "tip", "P : presse écrite<br>T : télévision<br>R : radio"));
+    [["retenir", "À retenir"]].concat(ech.length ? [["dates", "Dates"]] : []).concat([["sources", "Sources"]]).forEach(function (t) {
       var b = el("button", S.cardTab === t[0] ? "a" : "", t[1]); b.type = "button";
       b.addEventListener("click", function () { S.cardTab = t[0]; S.moreSrc = false; draw(); });
       seg.appendChild(b);
     });
     d.appendChild(seg);
     var z = el("div", "zn");
-    if (S.cardTab === "retenir") {
+    if (S.cardTab === "dates") {
+      z.className = "zn dts";
+      z.innerHTML = ech.map(function (x) { return '<div class="d"><b>' + esc(dShort.format(parse(x.date))) + "</b><p>" + esc(x.label) + "</p></div>"; }).join("");
+    } else if (S.cardTab === "retenir") {
       var h = ""; if (f.resume) h += '<p class="rs">' + esc(f.resume) + "</p>";
       var rt = arr(f.retenir); if (rt.length) h += "<ul>" + rt.map(function (x) { return '<li class="pt">' + esc(x) + "</li>"; }).join("") + "</ul>";
       var ac = arr(f.acteurs).slice(0, 6); if (ac.length) h += '<div class="pp">' + ac.map(function (x) { return "<span>" + esc(x) + "</span>"; }).join("") + "</div>";
@@ -829,13 +854,23 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   /* actions : Révisée / À relire / Passer */
   function advance(kind) {
     var id = S.queue[S.idx], f = byId(id); if (!f) { S.idx++; draw(); return; }
+    var was = !!S.done[f.id], q0 = S.f.q;
     if (kind === "y") { setRevise(f, true); if (S.f.q) S.f.q = ""; }
     else if (kind === "k") { if (S.done[f.id]) setRevise(f, false); S.queue.push(id); }
-    S.idx++; S.cardTab = "retenir"; S.moreSrc = false; draw();
+    S.last = { id: id, kind: kind, was: was, q: q0, idx: S.idx, at: Date.now() };
+    S.idx++; S.cardTab = "retenir"; S.moreSrc = false; S.leg = false; draw();
+    clearTimeout(undoT); undoT = setTimeout(function () { S.last = null; var t = document.querySelector(".ts"); if (t) t.remove(); }, 5000);
+  }
+  var undoT = null;
+  function undo() {
+    var l = S.last; if (!l) return; S.last = null; clearTimeout(undoT);
+    var f = byId(l.id);
+    if (f) { if (l.kind === "k") { var i = S.queue.lastIndexOf(l.id); if (i > l.idx) S.queue.splice(i, 1); } if (!!S.done[f.id] !== l.was) setRevise(f, l.was); }
+    S.f.q = l.q; S.idx = l.idx; S.cardTab = "retenir"; draw();
   }
 
   function deckView() {
-    var s = el("section", "scr fi");
+    var s = el("section", "scr fi" + (S.offline ? " offl" : ""));
     var todo = S.docs.filter(function (f) { return !S.done[f.id]; }).length;
     var hd = el("div", "hd");
     hd.innerHTML = "<div><h1>Fiches</h1><small>" + todo + " à réviser</small></div>";
@@ -845,6 +880,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
       hd.appendChild(b);
     });
     s.appendChild(hd);
+    if (S.offline) s.appendChild(html("div", "of g", '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFB36B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18M5 12.5a10 10 0 015-2.7M19 12.5a10 10 0 00-2.6-1.9M8.5 16a5 5 0 016-.7M12 20h.01"/></svg><div>Hors connexion. Tes fiches enregistrées restent lisibles, les liens des sources demandent du réseau.</div>'));
     var n = S.queue.length, pct = n ? Math.round(Math.min(S.idx, n) / n * 100) : 0;
     s.appendChild(html("div", "pbar", '<i style="width:' + Math.max(pct, 3) + '%"></i>'));
     var deck = el("div", "deck"); s.appendChild(deck);
@@ -862,6 +898,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     var card = cardEl(f); deck.appendChild(card);
     deck.appendChild(html("div", "stp y", "RÉVISÉE")); deck.appendChild(html("div", "stp n", "À RELIRE"));
     enableSwipe(card, deck);
+    if (S.last && Date.now() - S.last.at < 5000) {
+      var ts = el("div", "ts"); ts.setAttribute("role", "status");
+      ts.innerHTML = "<span><em>✓</em> " + (S.last.kind === "y" ? "Fiche révisée" : S.last.kind === "k" ? "Fiche à relire" : "Fiche passée") + "</span>";
+      var ub = el("button", null, "Annuler"); ub.type = "button"; ub.addEventListener("click", undo); ts.appendChild(ub); deck.appendChild(ts);
+    }
 
     var act = el("div", "act");
     [["À relire", "kc", ICON_K, "k"], ["Révisée", "mc m", ICON_Y, "y"], ["Passer", "", ICON_N, "n"]].forEach(function (a) {
@@ -914,6 +955,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     if (S.tab !== "fiches" || S.mode !== "deck" || !S.queue || /INPUT|TEXTAREA/.test((e.target || {}).tagName || "")) return;
     var c = document.querySelector(".deck .cd:not(.cdend)"); if (!c) return;
     if (e.key === "ArrowRight") fly(c, "y"); else if (e.key === "ArrowLeft") fly(c, "k"); else if (e.key === "ArrowDown" || e.key === " ") { e.preventDefault(); fly(c, "n"); }
+    else if (e.key === "z" || e.key === "Z") undo();
   });
 
   /* --- filtres et recherche --- */
@@ -1368,11 +1410,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
         if (q === "test-correction") { S.tmode = "question"; Q.fb[Q.qs[6].id] = { reponse: 2, bonne: 1, juste: false, explication: "Le Parlement vote la loi de finances chaque année. Le Conseil constitutionnel contrôle seulement sa conformité." }; Q.wrong = { d0: 1 }; }
         if (q === "test-resultat") { S.tmode = "resultat"; Q.official = true; Q.res = { score: 14, total: 20, detail: [] }; Q.wrong = { d0: 1, d1: 1, d2: 1, d3: 1 }; }
       }
-      if (q.indexOf("fiches") === 0) { S.tab = "fiches"; S.f.hide = true; S.queue = filtered().map(function (f) { return f.id; }); S.idx = 0; if (q === "fiches-sources") S.cardTab = "sources"; if (q === "fiches-liste") { S.mode = "liste"; S.f.q = "budget"; S.f.hide = false; } }
+      if (q.indexOf("fiches") === 0) { S.tab = "fiches"; S.f.hide = true; S.queue = filtered().map(function (f) { return f.id; }); S.idx = 0; S.docs.slice(0, 6).forEach(function (f) { f.echeances = [{ date: "2026-12-12", label: "Vote final à l'Assemblée" }, { date: "2026-12-15", label: "Examen au Sénat" }, { date: "2026-12-31", label: "Date limite d'adoption du budget" }]; }); if (q === "fiches-sources") S.cardTab = "sources"; if (q === "fiches-dates" || q === "fiches-legende") { S.queue = S.docs.filter(function (f) { return f.echeances; }).map(function (f) { return f.id; }); S.cardTab = q === "fiches-dates" ? "dates" : "retenir"; if (q === "fiches-legende") S.leg = true; } if (q === "fiches-hors") { S.offline = true; S.cacheAt = "2026-12-04T10:00:00"; } if (q === "fiches-liste") { S.mode = "liste"; S.f.q = "budget"; S.f.hide = false; } }
       if (q === "accueil-fini") { S.rank = []; for (var k = 0; k < 20; k++) S.rank.push({ rang: k + 1, pseudo: "u" + k, points: 19 - Math.floor(k / 2), total: 20, moi: k === 6 }); S.rank[6].score = 14; }
       if (q === "accueil-chargement") S.ready = false;
       if (q === "accueil-hors") { S.offline = true; S.cacheAt = "2026-12-02T10:00:00"; }
       draw();
+      if (q === "fiches-annuler") advance("y");
       if (q === "fiches-swipe") { var c = document.querySelector(".deck .cd"); c.style.transform = "translateX(86px) rotate(9deg)"; document.querySelector(".stp.y").style.opacity = 1; c.classList.add("glow"); }
     } else {
       S.preview = true;
