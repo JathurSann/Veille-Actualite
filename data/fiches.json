@@ -1,10 +1,613 @@
 [
  {
-  "titre": "Téléthon 2026 : la 40e édition, parrainée par Patrick Fiori",
+  "titre": "Voitures électriques : seuls 14 % des réparateurs formés à l'entretien",
+  "rubrique": "economie",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Seuls 14 % des réparateurs sont formés à l'entretien des voitures électriques, alors qu'elles sont devenues majoritaires dans les immatriculations de novembre.",
+  "retenir": [
+   "14 % des réparateurs formés à l'entretien des voitures électriques (BFMTV, 5 décembre 2026)",
+   "Les électriques neuves sont plus vendues que les thermiques en novembre 2026, une première en France",
+   "Question posée : la France peut-elle entretenir des millions de voitures électriques ?"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "acteurs": [
+   "Garagistes"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Voitures électriques: seuls 14% des réparateurs formés pour l'entretien",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/auto/video-voitures-electriques-seuls-14-des-reparateurs-formes-pour-l-entretien_VN-202612050110.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle part des réparateurs automobiles est formée à l'entretien des voitures électriques en France, selon BFMTV le 5 décembre 2026 ?",
+    "choix": [
+     "4 %",
+     "14 %",
+     "24 %",
+     "44 %"
+    ],
+    "bonne": 1,
+    "explication": "Seuls 14 % des réparateurs sont formés à l'entretien des électriques, devenues majoritaires dans les immatriculations de novembre. La filière doit donc former beaucoup plus de garagistes.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-voitures-electriques-14-pourcent-reparateurs-formes"
+ },
+ {
+  "titre": "Mort de Quentin Deranque : Raphaël Arnault sous pression après la révélation de ses messages",
+  "rubrique": "politique",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Le Figaro a révélé le 4 décembre 2026 les messages échangés par le député LFI Raphaël Arnault avec des militants de la Jeune Garde après la mort de Quentin Deranque à Lyon.",
+  "retenir": [
+   "Révélation du Figaro le vendredi 4 décembre 2026",
+   "Messages du député LFI Raphaël Arnault avec des militants de la Jeune Garde, après l'agression mortelle de Quentin Deranque à Lyon",
+   "Près de dix mois après la mort de Quentin Deranque",
+   "Les appels à son départ de l'Assemblée s'intensifient (Europe 1)"
+  ],
+  "contexte": "Contenu exact des messages à recouper auprès du Figaro.",
+  "acteurs": [
+   "Raphaël Arnault",
+   "Quentin Deranque",
+   "Jeune Garde",
+   "La France insoumise"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Mort de Quentin Deranque : Raphaël Arnault sous pression après la divulgation de ses échanges avec des militants de la ",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/mort-de-quentin-deranque-raphael-arnault-sous-pression-apres-la-divulgation-de-ses-echanges-avec-des-militants-de-la-jeune-garde-1251377"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel député LFI est sous pression après la révélation par Le Figaro, le 4 décembre 2026, de ses échanges avec des militants de la Jeune Garde ?",
+    "choix": [
+     "Raphaël Arnault",
+     "Sébastien Delogu",
+     "Louis Boyard",
+     "Thomas Portes"
+    ],
+    "bonne": 0,
+    "explication": "Raphaël Arnault est visé par la révélation de ses messages avec la Jeune Garde après la mort de Quentin Deranque à Lyon. Des appels à son départ de l'Assemblée sont lancés.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-raphael-arnault-messages-jeune-garde"
+ },
+ {
+  "titre": "Détroit d'Ormuz : un F-16 américain s'écrase, son pilote est secouru",
+  "rubrique": "international",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Donald Trump a confirmé le 4 décembre 2026 le sauvetage du pilote d'un F-16 américain écrasé près du détroit d'Ormuz ; la cause du crash reste inconnue.",
+  "retenir": [
+   "Crash d'un F-16 américain près du détroit d'Ormuz, vendredi 4 décembre 2026",
+   "Pilote secouru, selon Donald Trump (interview Fox News)",
+   "Cause inconnue : tir de missile sol-air iranien évoqué par une source du Washington Post",
+   "Le Monde : de plus en plus de navires attaqués dans le détroit, par des drones et missiles iraniens plutôt que par des mines"
+  ],
+  "contexte": "Cause du crash non confirmée.",
+  "acteurs": [
+   "Donald Trump",
+   "Iran",
+   "Armée américaine"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Guerre en Iran : Trump affirme qu’un pilote de F-16 a été secouru dans le détroit d’Ormuz",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4268018-20261205-guerre-iran-trump-affirme-pilote-f-16-secouru-detroit-ormuz"
+   },
+   {
+    "nom": "BFMTV : \"Il est possible qu'il ait été atteint\": un pilote américain d'un F-16 secouru après un crash près de l'Iran",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/il-est-possible-qu-il-ait-ete-atteint-le-pilote-americain-d-un-f-16-secouru-apres-un-crash-pres-de-l-iran_AD-202612050106.html"
+   },
+   {
+    "nom": "Le Monde : Dans le détroit d’Ormuz, de plus en plus de navires attaqués, mais des mines introuvables",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel type d'avion de combat américain s'est écrasé près du détroit d'Ormuz le 4 décembre 2026, son pilote ayant été secouru ?",
+    "choix": [
+     "F-16",
+     "F-35",
+     "F-15",
+     "F/A-18"
+    ],
+    "bonne": 0,
+    "explication": "Un F-16 américain s'est écrasé près d'Ormuz et son pilote a été secouru, a confirmé Donald Trump. La cause reste inconnue, un tir de missile iranien n'étant pas exclu.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-05-ormuz-pilote-f16-secouru"
+ },
+ {
+  "titre": "Malik Oussekine : Paris rend hommage quarante ans après sa mort",
+  "rubrique": "societe",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Quarante ans après sa mort dans la nuit du 5 au 6 décembre 1986, Paris rend hommage à Malik Oussekine, tué par des policiers pendant les manifestations contre la loi Devaquet.",
+  "retenir": [
+   "Malik Oussekine, étudiant de 22 ans, mort dans la nuit du 5 au 6 décembre 1986 à Paris sous les coups de policiers",
+   "Il se tenait à l'écart des cortèges contre la loi Devaquet",
+   "Hommage de la mairie de Paris, par Emmanuel Grégoire, dimanche 6 décembre 2026",
+   "Il reste un symbole des violences policières"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "acteurs": [
+   "Malik Oussekine",
+   "Emmanuel Grégoire"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-06",
+    "label": "Hommage à Paris, 40 ans après"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Violences policières : Qui était Malik Oussekine, auquel Paris rend hommage quarante ans après sa mort ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4267901-20261204-faut-savoir-mort-malik-oussekine-auquel-paris-rend-hommage-quarante-ans-apres"
+   },
+   {
+    "nom": "Ouest-France : RÉCIT. « Il hurlait “Laissez-moi” » : il y a 40 ans, Malik Oussekine était tué par des policiers en marge d’une mob",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/societe/police/recit-il-hurlait-laissez-moi-il-y-a-40-ans-malik-oussekine-etait-tue-par-des-policiers-en-marge-dune-mobilisation-etudiante-f7a506be-ea65-11f1-bb2d-c71dc7920c2a"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Contre quelle loi manifestaient les étudiants lors de la nuit du 5 au 6 décembre 1986, où Malik Oussekine a été tué par des policiers ?",
+    "choix": [
+     "La loi Devaquet",
+     "La loi Pasqua",
+     "La loi Savary",
+     "La loi Falloux"
+    ],
+    "bonne": 0,
+    "explication": "Malik Oussekine, 22 ans, est mort dans la nuit du 5 au 6 décembre 1986, frappé par des policiers pendant les manifestations contre la loi Devaquet. Paris lui rend hommage quarante ans après.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-malik-oussekine-40-ans-hommage-paris"
+ },
+ {
+  "titre": "États-Unis : un agent de l'ICE blesse grièvement un homme par balle à San Antonio",
+  "rubrique": "international",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Un agent de l'ICE, la police de l'immigration américaine, a grièvement blessé par balle un homme à San Antonio (Texas) le 4 décembre 2026.",
+  "retenir": [
+   "Tir d'un agent de l'ICE à San Antonio (Texas), vendredi 4 décembre 2026",
+   "L'homme est dans un état critique, opéré à l'hôpital (chef de la police de San Antonio)",
+   "La police locale enquête sur les circonstances"
+  ],
+  "contexte": "Circonstances à recouper.",
+  "acteurs": [
+   "ICE",
+   "Police de San Antonio"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Etats-Unis : Un homme grièvement blessé par un agent de l’ICE à San Antonio",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4268015-20261205-etats-unis-homme-grievement-blesse-agent-ice-san-antonio"
+   },
+   {
+    "nom": "Le Monde : L’ICE, la police de l’immigration américaine, blesse grièvement par balle un homme au Texas",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/05/l-ice-la-police-de-l-immigration-americaine-blesse-grievement-par-balle-un-homme-au-texas_6818431_3210.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville du Texas un agent de l'ICE a-t-il grièvement blessé par balle un homme le 4 décembre 2026 ?",
+    "choix": [
+     "San Antonio",
+     "Houston",
+     "Dallas",
+     "Austin"
+    ],
+    "bonne": 0,
+    "explication": "Un agent de l'ICE a blessé par balle un homme à San Antonio, qui est dans un état critique. La police locale enquête sur les circonstances.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-05-ice-san-antonio-homme-blesse-par-balle"
+ },
+ {
+  "titre": "Fête des lumières de Lyon : 27e édition du 5 au 8 décembre",
+  "rubrique": "culture",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "La 27e Fête des Lumières de Lyon se tient du 5 au 8 décembre 2026, avec 27 œuvres et des thèmes comme le climat, l'IA et Pac-Man.",
+  "retenir": [
+   "27e édition, du samedi 5 au mardi 8 décembre 2026 à Lyon",
+   "27 œuvres lumineuses, essais en répétition générale le vendredi 4 décembre",
+   "Thèmes : périls climatiques, intelligence artificielle, jeu Pac-Man",
+   "Dispositifs d'accessibilité pour malentendants, malvoyants et neuro-atypiques (Libération)"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "acteurs": [
+   "Ville de Lyon"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-08",
+    "label": "Fin de la Fête des lumières"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : EN IMAGES. Les illuminations de la 27e édition de la Fête des lumières de Lyon en exclusivité",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/diaporama/diaporama-4267997-images-illuminations-27e-edition-fete-lumieres-lyon-exclusivite"
+   },
+   {
+    "nom": "Sud Radio : Périls climatiques, IA et Pac-Man à la Fête des Lumières à Lyon",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/perils-climatiques-ia-et-pac-man-a-la-fete-des-lumieres-a-lyon"
+   },
+   {
+    "nom": "Libération : Fête des lumières à Lyon : Romain Tamayo et Emma Clerc Gagnoux, pour le festif inclusif",
+    "type": "presse",
+    "url": "https://www.liberation.fr/forums/fete-des-lumieres-a-lyon-romain-tamayo-et-emma-clerc-gagnoux-pour-le-festif-inclusif-20261204_FPWUKTGGCVFU5B5BSUUPUPHMNQ/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel jeu vidéo emblématique inspire une œuvre de la 27e Fête des Lumières de Lyon (5-8 décembre 2026) ?",
+    "choix": [
+     "Pac-Man",
+     "Tetris",
+     "Space Invaders",
+     "Super Mario"
+    ],
+    "bonne": 0,
+    "explication": "La 27e Fête des Lumières de Lyon, du 5 au 8 décembre 2026, mêle climat, IA et Pac-Man. Les 27 œuvres ont été testées en répétition générale le 4 décembre.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-fete-des-lumieres-lyon-27e-edition"
+ },
+ {
+  "titre": "Canon français : banquet sous haute sécurité à Vannes le 5 décembre",
+  "rubrique": "societe",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Le banquet du Canon français se tient à Vannes le 5 décembre 2026 sous la protection de 650 policiers et gendarmes, après les heurts de Biarritz le 28 novembre.",
+  "retenir": [
+   "Banquet à Vannes (Morbihan) le samedi 5 décembre 2026",
+   "Environ 650 policiers et gendarmes mobilisés, dont une unité spécialisée",
+   "Précédent banquet à Biarritz le 28 novembre : tensions et heurts",
+   "Des responsables de gauche ont demandé en vain l'interdiction ; une cinquantaine de syndicats et d'organisations appellent à manifester"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "acteurs": [
+   "Canon français",
+   "Préfecture du Morbihan"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-05",
+    "label": "Banquet du Canon français à Vannes"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "BFMTV : Canon français: un dispositif de sécurité important à Vannes",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/police-justice/video-canon-francais-un-dispositif-de-securite-important-a-vannes_VN-202612050102.html"
+   },
+   {
+    "nom": "Europe 1 : Banquet du Canon Français à Vannes : un dispositif de sécurité «extrêmement important», annonce le préfet",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/banquet-du-canon-francais-a-vannes-un-dispositif-de-securite-extremement-important-annonce-le-prefet-1251002"
+   },
+   {
+    "nom": "LCP : Banquet à Vannes samedi: le Canon français au cœur d'une bataille politique",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/banquet-a-vannes-samedi-le-canon-francais-au-coeur-d-une-bataille-politique-446251"
+   },
+   {
+    "nom": "RMC : \"Je n’y vais pas pour un parti politique\": qui sont les personnes qui participent aux banquets du Canon français?",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/je-n-y-vais-pas-pour-un-parti-politique-qui-sont-les-personnes-qui-participent-aux-banquets-du-canon-francais_AV-202612040392.html"
+   },
+   {
+    "nom": "TF1 Info : \"On sait que ça va être agité\" : à Vannes, les autorités et les habitants inquiets avant le banquet du Canon français",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/reportage-on-sait-que-ca-va-etre-agite-a-vannes-les-autorites-et-les-habitants-inquiets-avant-le-banquet-du-canon-francais-2479985.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville se tient le banquet du Canon français le 5 décembre 2026, après les tensions de Biarritz le 28 novembre ?",
+    "choix": [
+     "Vannes",
+     "Lorient",
+     "Rennes",
+     "Saint-Malo"
+    ],
+    "bonne": 0,
+    "explication": "Le banquet du Canon français se tient à Vannes (Morbihan) le 5 décembre. Une cinquantaine d'organisations appellent à manifester.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Combien de policiers et gendarmes sont mobilisés pour sécuriser le banquet du Canon français à Vannes, le 5 décembre 2026 ?",
+    "choix": [
+     "250",
+     "450",
+     "650",
+     "1 000"
+    ],
+    "bonne": 2,
+    "explication": "Environ 650 policiers et gendarmes, dont une unité spécialisée, sont déployés à Vannes. Le banquet de Biarritz, le 28 novembre, avait été émaillé de heurts.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-05-canon-francais-banquet-vannes"
+ },
+ {
+  "titre": "L'aéroport de Vatry fermera progressivement, victime de la taxe sur les petits colis",
+  "rubrique": "economie",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Le conseil départemental de la Marne a voté à l'unanimité l'arrêt progressif de l'aéroport de Vatry, dont les revenus se sont effondrés en 2026 après la taxe sur les petits colis.",
+  "retenir": [
+   "Vote à l'unanimité du conseil départemental de la Marne, début décembre 2026",
+   "Activité poursuivie pendant quinze mois avant la fermeture",
+   "Revenus effondrés en 2026 après l'instauration de la taxe sur les petits colis",
+   "RMC : la taxe n'a pas profité aux enseignes de la mode (étude Joko)"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "acteurs": [
+   "Département de la Marne",
+   "Aéroport de Vatry"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : L'aéroport de Vatry fermera progressivement, victime de la taxe sur les petits colis",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/laeroport-de-vatry-fermera-progressivement-victime-de-la-taxe-sur-les-petits-colis-1251323"
+   },
+   {
+    "nom": "RMC : INFO RMC. La taxe sur les petits colis n’a pas profité aux enseignes de la mode",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-info-rmc-la-taxe-sur-les-petits-colis-n-a-pas-profite-aux-enseignes-de-la-mode_VN-202612040201.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle taxe a provoqué l'effondrement des revenus de l'aéroport de Vatry en 2026, conduisant à sa fermeture progressive votée début décembre ?",
+    "choix": [
+     "La taxe sur les petits colis",
+     "La taxe sur les billets d'avion",
+     "La taxe sur le kérosène",
+     "La taxe sur les vols low cost"
+    ],
+    "bonne": 0,
+    "explication": "Le conseil départemental de la Marne a voté l'arrêt progressif de Vatry, avec quinze mois d'activité restants. Ses revenus ont chuté après la taxe sur les petits colis.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-vatry-aeroport-fermeture-taxe-petits-colis"
+ },
+ {
+  "titre": "Ligue 1, 13e journée : le PSG s'impose 2-0 à Toulouse malgré le rouge de Mayulu",
+  "rubrique": "sport",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Le PSG a battu Toulouse 2-0 le 4 décembre 2026 en ouverture de la 13e journée, malgré l'exclusion de Senny Mayulu à la 64e minute.",
+  "retenir": [
+   "Toulouse 0-2 PSG, vendredi 4 décembre 2026, 13e journée de Ligue 1",
+   "10e victoire de suite du PSG en championnat",
+   "Senny Mayulu expulsé (2e carton jaune) à la 64e minute ; arrêt de Matveï Safonov à la 69e",
+   "PSG leader avec 32 points, devant le Paris FC (23 pts) ; Toulouse 10e (17 pts)",
+   "Prochain match du PSG : à Aston Villa, en Ligue des champions, cinq jours plus tard"
+  ],
+  "contexte": "Le PSG joue sans Khvicha Kvaratskhelia et Désiré Doué, absents probablement toute la saison (Sud Radio).",
+  "acteurs": [
+   "PSG",
+   "Toulouse FC",
+   "Senny Mayulu",
+   "Matveï Safonov",
+   "Jens Berthel Askou"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-09",
+    "label": "Aston Villa - PSG (Ligue des champions)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Toulouse FC - PSG : Paris s'impose avec maîtrise malgré le rouge de Mayulu... Revivez ce match avec nous",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/football/ligue-1/4267934-20261204-direct-toulouse-fc-psg-parisiens-voyage-stadium-maintenir-ecart-tete-suivez-match-20h30"
+   },
+   {
+    "nom": "Sud Radio : Réduit à dix, le Paris SG s'impose à Toulouse et conforte sa première place",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/ligue-1-le-psg-simpose-sans-forcer-ni-briller-a-toulouse"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel est le score de Toulouse-PSG, match d'ouverture de la 13e journée de Ligue 1, le 4 décembre 2026 ?",
+    "choix": [
+     "PSG vainqueur 2-0",
+     "PSG vainqueur 1-0",
+     "Match nul 1-1",
+     "PSG vainqueur 3-1"
+    ],
+    "bonne": 0,
+    "explication": "Le PSG s'est imposé 2-0 à Toulouse, sa dixième victoire de suite en championnat. Il compte 32 points, devant le Paris FC (23 points).",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel joueur du PSG a été expulsé à la 64e minute à Toulouse, le 4 décembre 2026, après un second carton jaune ?",
+    "choix": [
+     "Senny Mayulu",
+     "Warren Zaïre-Emery",
+     "Vitinha",
+     "Désiré Doué"
+    ],
+    "bonne": 0,
+    "explication": "Senny Mayulu a reçu un deuxième carton jaune à la 64e minute et le PSG a fini à dix. Il a tenu grâce notamment à Matveï Safonov, décisif à la 69e minute.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-04-toulouse-psg-13e-journee-ligue-1"
+ },
+ {
+  "titre": "Tesla : la France favorable à sa conduite assistée en Europe, vote le 15 décembre",
+  "rubrique": "economie",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "La France donnera son feu vert au système de conduite assistée de Tesla lors du vote du 15 décembre 2026 à Bruxelles, rejoignant 12 États membres favorables.",
+  "retenir": [
+   "Vote prévu le 15 décembre 2026 à Bruxelles sur le déploiement du système de conduite assistée de Tesla en Europe",
+   "La France rejoint les 12 États membres déjà favorables",
+   "Le système a été largement modifié par Tesla pour lever les réticences (20 Minutes)"
+  ],
+  "contexte": "Le vote n'a pas encore eu lieu.",
+  "acteurs": [
+   "Tesla",
+   "Commission européenne"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Vote à Bruxelles sur la conduite assistée de Tesla"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Europe : Les propriétaires de Tesla pourront bientôt laisser leur voiture conduire (presque) toute seule",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/auto/4267893-20261204-europe-proprietaires-tesla-pourront-bientot-laisser-voiture-conduire-presque-toute-seule"
+   },
+   {
+    "nom": "TF1 Info : Tesla : la France favorable au système de conduite assistée en Europe",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/transports/tesla-la-france-favorable-au-systeme-de-conduite-assistee-en-europe-2479959.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel jour est prévu à Bruxelles le vote sur le déploiement en Europe du système de conduite assistée de Tesla ?",
+    "choix": [
+     "8 décembre 2026",
+     "11 décembre 2026",
+     "15 décembre 2026",
+     "18 décembre 2026"
+    ],
+    "bonne": 2,
+    "explication": "Le vote sur le déploiement en Europe de la conduite assistée de Tesla est prévu le 15 décembre 2026 à Bruxelles. La France y sera favorable, rejoignant 12 États membres.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-04-tesla-conduite-assistee-vote-15-decembre"
+ },
+ {
+  "titre": "Téléthon : les Dévalideuses dénoncent le misérabilisme et veulent « renverser le validisme »",
   "rubrique": "medias",
   "date": "2026-12-04",
-  "ajoute": "2026-12-04",
+  "ajoute": "2026-12-05",
   "croise": false,
+  "resume": "À l'ouverture du Téléthon, le collectif handiféministe Les Dévalideuses dénonce le misérabilisme de la grand-messe télévisée et réclame des droits plutôt que de la charité.",
+  "retenir": [
+   "Téléthon lancé le vendredi 4 décembre 2026 (40e édition, slogan « renverser la maladie »)",
+   "Collectif handiféministe : Les Dévalideuses",
+   "Critique : « Nous étions des mascottes, filmées comme de pauvres enfants malades »",
+   "Demande : des droits et des investissements de l'État pour les personnes handicapées"
+  ],
+  "contexte": "Voir la fiche sur la 40e édition parrainée par Patrick Fiori.",
+  "acteurs": [
+   "Les Dévalideuses",
+   "Téléthon",
+   "AFM-Téléthon"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : «Renverser la maladie» : le téléthon revient pour une 40e édition",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/renverser-la-maladie-le-telethon-revient-pour-une-40e-edition-1251155"
+   },
+   {
+    "nom": "Libération : «Nous étions des mascottes, filmées comme de pauvres enfants malades» : à l’orée du Téléthon, les Dévalideuses entend",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/nous-etions-des-mascottes-filmees-comme-de-pauvres-enfants-malades-a-loree-du-telethon-les-devalideuses-entendent-renverser-le-validisme-20261204_3LGRTDU5ENH7XAGB35G6S2TTVM/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel collectif handiféministe a dénoncé le misérabilisme du Téléthon à l'ouverture de sa 40e édition, le 4 décembre 2026 ?",
+    "choix": [
+     "Les Dévalideuses",
+     "Les Colleuses",
+     "Nous Toutes",
+     "Les Glorieuses"
+    ],
+    "bonne": 0,
+    "explication": "Le collectif Les Dévalideuses reproche au Téléthon de montrer des personnes handicapées comme de pauvres enfants malades. Il demande des droits et des investissements de l'État.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-04-telethon-devalideuses-validisme"
+ },
+ {
+  "acteurs": [
+   "Patrick Fiori",
+   "AFM-Téléthon",
+   "France Télévisions"
+  ],
+  "ajoute": "2026-12-04",
+  "contexte": "Faits tirés de titres et extraits de recherche ; dates exactes du direct à recouper.",
+  "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Patrick Fiori",
+     "Christophe Willem",
+     "Jean-Louis Aubert",
+     "Pascal Obispo"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle personnalité est le parrain du Téléthon 2026, pour sa 40e édition ?",
+    "explication": "Le chanteur Patrick Fiori est le parrain de la 40e édition du Téléthon en 2026. En 2025, le parrain était Santa, coach de The Voice."
+   }
+  ],
   "resume": "Le Téléthon fête ses 40 ans à la télévision : l'édition 2026 est parrainée par Patrick Fiori et diffusée sur France 2 et France 3.",
   "retenir": [
    "40e édition du Téléthon, en 2026",
@@ -12,13 +615,7 @@
    "Plus de 30 heures de direct sur France 2 et France 3",
    "Slogan de la campagne : « renverser la maladie »"
   ],
-  "contexte": "Faits tirés de titres et extraits de recherche ; dates exactes du direct à recouper.",
-  "acteurs": [
-   "Patrick Fiori",
-   "AFM-Téléthon",
-   "France Télévisions"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "RFI : 40 ans du Téléthon: les visages de la campagne 2026",
@@ -36,41 +633,92 @@
     "url": "https://www.serie-news.com/non-classe/76914-telethon-2026-sur-france-2-et-france-3-30-heures-de-direct-pour-ledition-des-40-ans-29-11-2026/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle personnalité est le parrain du Téléthon 2026, pour sa 40e édition ?",
-    "choix": [
-     "Patrick Fiori",
-     "Christophe Willem",
-     "Jean-Louis Aubert",
-     "Pascal Obispo"
-    ],
-    "bonne": 0,
-    "explication": "Le chanteur Patrick Fiori est le parrain de la 40e édition du Téléthon en 2026. En 2025, le parrain était Santa, coach de The Voice.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Téléthon 2026 : la 40e édition, parrainée par Patrick Fiori",
   "id": "2026-12-04-telethon-40e-edition-patrick-fiori"
  },
  {
-  "id": "2026-12-04-saint-denis-bagayoko-enquete-pnf",
-  "titre": "Saint-Denis : enquête sur l'entourage de Bally Bagayoko et des narcotrafiquants",
-  "rubrique": "politique",
+  "titre": "Russie : cinq morts dans un incendie sur le site nucléaire de Sarov",
+  "rubrique": "international",
   "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "Une explosion suivie d'un incendie a fait cinq morts jeudi 3 décembre 2026 sur le site nucléaire de Sarov, à 400 km à l'est de Moscou, selon Rosatom.",
+  "retenir": [
+   "Incident jeudi soir 3 décembre 2026 à Sarov, annoncé par Rosatom le lendemain",
+   "Cinq morts parmi le personnel",
+   "Sarov, ex-Arzamas-16 : plus grand centre de recherche nucléaire russe, créé en 1946",
+   "Aucune menace pour la population selon le centre (Libération)"
+  ],
+  "contexte": "Cause exacte de l'explosion non précisée dans les premiers articles.",
+  "acteurs": [
+   "Rosatom",
+   "Sarov"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Russie : cinq morts dans un incendie sur un site nucléaire",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/russie-cinq-morts-dans-un-incendie-sur-un-site-nucleaire-1251005"
+   },
+   {
+    "nom": "Libération : Un incident sur un site nucléaire russe fait au moins 5 morts, selon les autorités",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/un-incident-sur-un-site-nucleaire-fait-cinq-morts-20261204_3JVJYJOIXNDNDPDH36ZVXFVAJI/"
+   },
+   {
+    "nom": "TF1 Info : Explosion sur un site nucléaire en Russie : ce que l'on sait sur Sarov, cette ville ultrasecrète rayée des cartes sous ",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/explosion-sur-un-site-nucleaire-en-russie-ce-que-l-on-sait-sur-sarov-cette-ville-ultrasecrete-rayee-des-cartes-sous-l-urss-2479975.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville russe un incendie sur un site nucléaire a-t-il fait cinq morts le 3 décembre 2026 ?",
+    "choix": [
+     "Sarov",
+     "Obninsk",
+     "Dimitrovgrad",
+     "Seversk"
+    ],
+    "bonne": 0,
+    "explication": "Une explosion suivie d'un incendie a fait cinq morts à Sarov, à 400 km de Moscou, selon Rosatom. Le site, ex-Arzamas-16, est le plus grand centre de recherche nucléaire du pays.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-sarov-incendie-site-nucleaire-russe"
+ },
+ {
+  "acteurs": [
+   "Bally Bagayoko",
+   "Parquet national financier"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Information rapportée par Paris Match d'après Europe 1 : à recouper.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Parquet de Bobigny",
+     "Parquet national financier",
+     "Parquet de Paris",
+     "Parquet antiterroriste"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel parquet s'intéresse à des soupçons de corruption électorale lors des municipales à Saint-Denis, selon Paris Match en décembre 2026 ?",
+    "explication": "Selon Paris Match, le Parquet national financier enquête sur des soupçons de corruption électorale à Saint-Denis. Bally Bagayoko est aussi visé pour des faits à la RATP."
+   }
+  ],
   "resume": "Selon Paris Match, le Parquet national financier s'intéresse à des soupçons de corruption électorale lors des municipales à Saint-Denis.",
   "retenir": [
    "Enquête sur les liens entre l'entourage de Bally Bagayoko et des narcotrafiquants",
    "Le Parquet national financier (PNF) s'intéresse à des soupçons de corruption électorale",
    "Bally Bagayoko est déjà visé par une enquête pour détournement de fonds publics, à l'époque où il travaillait à la RATP"
   ],
-  "contexte": "Information rapportée par Paris Match d'après Europe 1 : à recouper.",
-  "acteurs": [
-   "Bally Bagayoko",
-   "Parquet national financier"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "Europe 1 : Municipales à Saint-Denis : enquête ouverte sur les liens entre l'entourage de Bally Bagayoko et des narcotraf",
@@ -78,39 +726,39 @@
     "url": "https://www.europe1.fr/police-justice/municipales-a-saint-denis-enquete-ouverte-sur-les-liens-entre-lentourage-de-bally-bagayoko-et-des-narcotrafiquants-1250552"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel parquet s'intéresse à des soupçons de corruption électorale lors des municipales à Saint-Denis, selon Paris Match en décembre 2026 ?",
-    "choix": [
-     "Parquet de Bobigny",
-     "Parquet national financier",
-     "Parquet de Paris",
-     "Parquet antiterroriste"
-    ],
-    "bonne": 1,
-    "explication": "Selon Paris Match, le Parquet national financier enquête sur des soupçons de corruption électorale à Saint-Denis. Bally Bagayoko est aussi visé pour des faits à la RATP.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Saint-Denis : enquête sur l'entourage de Bally Bagayoko et des narcotrafiquants",
+  "id": "2026-12-04-saint-denis-bagayoko-enquete-pnf"
  },
  {
-  "id": "2026-12-04-pompiers-sainte-barbe-casques-prefectures",
-  "titre": "Pompiers : casques déposés devant les préfectures le jour de la Sainte-Barbe",
-  "rubrique": "societe",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Sapeurs-pompiers"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Information issue d'un seul média : à recouper.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Devant les préfectures",
+     "Devant l'Assemblée nationale",
+     "Devant les mairies",
+     "Devant l'Élysée"
+    ],
+    "difficulte": 1,
+    "enonce": "Où les pompiers déposent-ils symboliquement leurs casques lors de leur mobilisation du 4 décembre 2026 ?",
+    "explication": "Les casques sont déposés devant les préfectures le 4 décembre, jour de la Sainte-Barbe. Les pompiers veulent porter leurs revendications auprès des représentants de l'État."
+   }
+  ],
   "resume": "Les sapeurs-pompiers se mobilisent le vendredi 4 décembre, jour de la Sainte-Barbe, pour réclamer davantage de moyens.",
   "retenir": [
    "Mobilisation le vendredi 4 décembre 2026, jour de la Sainte-Barbe",
    "Casques déposés devant les préfectures",
    "Revendication : davantage de moyens pour protéger la population"
   ],
-  "contexte": "Information issue d'un seul média : à recouper.",
-  "acteurs": [
-   "Sapeurs-pompiers"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "Ouest-France : Les casques seront déposés devant les préfectures : les pompiers mobilisés ce vendredi pour demander davantage",
@@ -118,45 +766,320 @@
     "url": "https://www.ouest-france.fr/societe/pompiers/les-casques-seront-deposes-devant-les-prefectures-les-pompiers-mobilises-ce-vendredi-pour-demander-davantage-de-moyens-6c7b0f8a-ef2d-11f1-a017-cdc15e202018"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Où les pompiers déposent-ils symboliquement leurs casques lors de leur mobilisation du 4 décembre 2026 ?",
-    "choix": [
-     "Devant les préfectures",
-     "Devant l'Assemblée nationale",
-     "Devant les mairies",
-     "Devant l'Élysée"
-    ],
-    "bonne": 0,
-    "explication": "Les casques sont déposés devant les préfectures le 4 décembre, jour de la Sainte-Barbe. Les pompiers veulent porter leurs revendications auprès des représentants de l'État.",
-    "difficulte": 1
-   }
-  ]
+  "titre": "Pompiers : casques déposés devant les préfectures le jour de la Sainte-Barbe",
+  "id": "2026-12-04-pompiers-sainte-barbe-casques-prefectures"
  },
  {
-  "id": "2026-12-04-ligue-1-droits-tv-appel-d-offres-2027-2032",
-  "titre": "Ligue 1 : décision attendue sur l'appel d'offres des droits TV 2027-2032",
+  "titre": "Michel Platini assigne la FIFA en justice et réclame plus de 50 millions d'euros",
   "rubrique": "sport",
   "date": "2026-12-04",
-  "ajoute": "2026-12-04",
-  "croise": false,
-  "resume": "La décision sur l'appel d'offres des droits TV de la Ligue 1 pour 2027-2032 est attendue vendredi 4 décembre à 19 heures.",
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "Michel Platini a assigné la FIFA et Gianni Infantino devant le tribunal de Marseille pour réclamer plus de 50 millions d'euros d'indemnités.",
   "retenir": [
-   "Appel d'offres de la LFP portant sur la période 2027-2032",
-   "Décision attendue vendredi 4 décembre 2026 à 19 heures",
-   "franceinfo parle d'un moment charnière pour le football français"
+   "Assignation devant le tribunal de Marseille, annoncée le 4 décembre 2026",
+   "Somme réclamée : 54 millions d'euros selon 20 Minutes (« plus de 50 millions » pour Europe 1 et TF1 Info)",
+   "Platini estime avoir été écarté de la présidence de la FIFA par la FIFA et Gianni Infantino",
+   "Audience annoncée pour mardi (Europe 1)"
   ],
-  "contexte": "Résultat non connu au moment de la collecte : à mettre à jour.",
+  "contexte": "Les médias divergent sur le montant exact (54 millions ou « plus de 50 millions »).",
+  "acteurs": [
+   "Michel Platini",
+   "Gianni Infantino",
+   "FIFA"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Michel Platini assigne Gianni Infantino et la FIFA en justice et réclame 54 millions d’euros",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/football/4267982-20261204-michel-platini-assigne-gianni-infantino-fifa-justice-reclame-54-millions-euros"
+   },
+   {
+    "nom": "Europe 1 : Football : Michel Platini réclame plus de 50 millions d'euros à la Fifa devant le tribunal de Marseille",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/football-michel-platini-reclame-plus-de-50-millions-deuros-a-la-fifa-devant-le-tribunal-de-marseille-1251464"
+   },
+   {
+    "nom": "TF1 Info : Michel Platini assigne la Fifa en justice et réclame plus de 50 millions d'euros",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/michel-platini-assigne-la-fifa-en-justice-et-reclame-plus-de-50-millions-d-euros-2479997.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Devant quel tribunal Michel Platini a-t-il assigné la FIFA début décembre 2026 pour réclamer plus de 50 millions d'euros ?",
+    "choix": [
+     "Tribunal de Marseille",
+     "Tribunal de Paris",
+     "Tribunal arbitral du sport à Lausanne",
+     "Tribunal de Zurich"
+    ],
+    "bonne": 0,
+    "explication": "Michel Platini a assigné la FIFA à comparaître devant le tribunal de Marseille. Il estime que son éviction l'a empêché d'être élu à la tête de l'instance mondiale.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-platini-assigne-fifa-marseille"
+ },
+ {
+  "titre": "Périscolaire à Paris : 281 animateurs suspendus depuis début 2026",
+  "rubrique": "societe",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Le maire de Paris Emmanuel Grégoire a annoncé le 4 décembre 2026 que 281 animateurs du périscolaire ont été suspendus depuis début 2026, dont 108 pour violences sexuelles supposées.",
+  "retenir": [
+   "Bilan annoncé le vendredi 4 décembre 2026 par Emmanuel Grégoire : 281 animateurs suspendus depuis début 2026",
+   "108 suspensions pour « violences sexuelles supposées » sur des enfants",
+   "Bilan précédent, fin août : 195 suspensions, dont 74 pour violences sexuelles",
+   "Annonce dans le cadre du plan de refondation du périscolaire parisien"
+  ],
+  "contexte": "Chiffres communiqués par la mairie de Paris.",
+  "acteurs": [
+   "Emmanuel Grégoire",
+   "Mairie de Paris"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Périscolaire à Paris : 281 animateurs suspendus, dont 108 pour suspicions de violences sexuelles, depuis début 2026",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/periscolaire-a-paris-281-animateurs-suspendus-dont-108-pour-suspicions-de-violences-sexuelles-depuis-debut-2026-20261204_JQ6ERDPWZ5H77KQN54SXUXYPEE/"
+   },
+   {
+    "nom": "TF1 Info : Scandale du périscolaire à Paris : 281 animateurs suspendus depuis le début de l'année 2026",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/scandale-du-periscolaire-a-paris-281-animateurs-suspendus-depuis-le-debut-de-l-annee-2026-2479961.html"
+   },
+   {
+    "nom": "franceinfo : Violences dans le périscolaire à Paris : 281 animateurs ont été suspendus depuis début 2026, dont 108 pour suspicions",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien d'animateurs du périscolaire parisien ont été suspendus depuis début 2026, selon le bilan d'Emmanuel Grégoire du 4 décembre 2026 ?",
+    "choix": [
+     "195",
+     "241",
+     "281",
+     "320"
+    ],
+    "bonne": 2,
+    "explication": "Emmanuel Grégoire a annoncé 281 suspensions depuis début 2026, dont 108 pour violences sexuelles supposées. Fin août, le bilan était de 195 suspensions, dont 74 pour ces motifs.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-04-periscolaire-paris-281-animateurs-suspendus"
+ },
+ {
+  "titre": "Ski alpin : Odermatt gagne la première descente à Beaver Creek, abandon de Sarrazin",
+  "rubrique": "sport",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Marco Odermatt a remporté la première descente de la saison à Beaver Creek le 4 décembre 2026 ; Cyprien Sarrazin a abandonné pour son retour.",
+  "retenir": [
+   "Victoire de Marco Odermatt, première en Coupe du monde depuis février",
+   "Podium : Odermatt devant Marco Schwarz et Stefan Rogentin",
+   "Cyprien Sarrazin, 32 ans, de retour après près de deux ans d'absence, abandonne sur une faute de trajectoire"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "acteurs": [
+   "Marco Odermatt",
+   "Cyprien Sarrazin",
+   "Marco Schwarz",
+   "Stefan Rogentin"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Ski alpin : Marco Odermatt remporte la première descente de la saison à Beaver Creek, Cyprien Sarrazin abandonne pour s",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/ski-alpin-marco-odermatt-remporte-la-premiere-descente-de-la-saison-a-beaver-creek-cyprien-sarrazin-abandonne-pour-son-retour-1251494"
+   },
+   {
+    "nom": "franceinfo : Deux ans après sa terrible chute, Cyprien Sarrazin se fait peur pour son retour et abandonne la descente de Beaver Cr",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/sports-d-hiver/ski-alpin/deux-ans-apres-sa-terrible-chute-cyprien-sarrazin-se-fait-peur-pour-son-retour-et-abandonne-la-descente-de-beaver-creek_8313003.html"
+   },
+   {
+    "nom": "Sud Radio : Marco Odermatt remporte la première descente de la saison à Beaver Creek",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/ski-odermatt-retrouve-la-victoire-a-beaver-creek-sarrazin-abandonne-pour-son-retour"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui a remporté la première descente de la saison de Coupe du monde de ski alpin à Beaver Creek, le 4 décembre 2026 ?",
+    "choix": [
+     "Marco Odermatt",
+     "Marco Schwarz",
+     "Stefan Rogentin",
+     "Franjo von Allmen"
+    ],
+    "bonne": 0,
+    "explication": "Marco Odermatt a gagné la descente de Beaver Creek, sa première victoire en Coupe du monde depuis février. Cyprien Sarrazin, de retour après deux ans, a abandonné.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-odermatt-descente-beaver-creek-sarrazin"
+ },
+ {
+  "titre": "L'OCDE relève sa prévision de croissance mondiale à 3,2 %, la France reste atone",
+  "rubrique": "economie",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "L'OCDE a relevé le 4 décembre 2026 sa prévision de croissance mondiale à 3,2 % (contre 2,9 % envisagés), mais la France flirte avec 0 %.",
+  "retenir": [
+   "Nouvelles prévisions de l'OCDE publiées le vendredi 4 décembre 2026",
+   "Croissance mondiale : 3,2 % au lieu de 2,9 % d'abord envisagés",
+   "La France reste sur une perspective atone, proche de 0 %",
+   "L'économie mondiale encaisse le choc énergétique de la guerre au Moyen-Orient mieux que prévu"
+  ],
+  "contexte": "L'année de la prévision n'est pas précisée dans les extraits lus ; le chiffre de 0,2 % pour la France est à recouper.",
+  "acteurs": [
+   "OCDE"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : 0,2% contre 3,2% : l'OCDE revoit à la hausse ses prévisions de croissance globale, mais la France reste dans une perspe",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/02-contre-32-locde-revoit-a-la-hausse-ses-previsions-de-croissance-globale-mais-la-france-reste-dans-une-perspective-atone-1251065"
+   },
+   {
+    "nom": "RFI : Économie mondiale: l'OCDE revoit sa prévision de croissance à la hausse malgré la flambée de l'énergie",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261204-%C3%A9conomie-mondiale-l-ocde-revoit-sa-pr%C3%A9vision-de-croissance-%C3%A0-la-hausse-malgr%C3%A9-la-flamb%C3%A9e-de-l-%C3%A9nergie"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle croissance de l'économie mondiale l'OCDE prévoit-elle dans ses nouvelles prévisions publiées le 4 décembre 2026 ?",
+    "choix": [
+     "2,6 %",
+     "2,9 %",
+     "3,2 %",
+     "3,6 %"
+    ],
+    "bonne": 2,
+    "explication": "L'OCDE relève sa prévision de croissance mondiale à 3,2 %, contre 2,9 % d'abord envisagés. La France reste en revanche proche de 0 % de croissance.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-04-ocde-previsions-croissance-mondiale-3-2"
+ },
+ {
+  "titre": "Mondiaux de Pékin : Léon Marchand bat le record du monde du 200 m nage libre",
+  "rubrique": "sport",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "Léon Marchand a battu le record du monde du 200 m nage libre en petit bassin à Pékin le 4 décembre 2026, mais le relais français 4x200 m s'incline face aux États-Unis.",
+  "retenir": [
+   "Record du monde du 200 m nage libre en petit bassin : 1'38\"42, le 4 décembre 2026 à Pékin",
+   "Réalisé en lançant la finale du relais 4x200 m nage libre",
+   "Le relais français (Marchand, Grousset, Cristofini, Fuchs) prend l'argent derrière les États-Unis",
+   "La veille, Marchand avait déjà battu un record du monde sur 200 m papillon (voir fiche du 3 décembre)"
+  ],
+  "contexte": "Mondiaux de natation en petit bassin à Pékin.",
+  "acteurs": [
+   "Léon Marchand",
+   "Maxime Grousset",
+   "Sauveur Cristofini",
+   "Roman Fuchs"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Mondiaux petit bassin : Léon Marchand bat le record du monde du 200 m nage libre",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/mondiaux-petit-bassin-leon-marchand-bat-le-record-du-monde-du-200-m-nage-libre-1251218"
+   },
+   {
+    "nom": "Libération : Mondiaux de natation : les Français en argent derrière les Américains au 4x200 mètres, malgré le record du monde de L",
+    "type": "presse",
+    "url": "https://www.liberation.fr/sports/mondiaux-de-natation-malgre-leon-marchand-les-francais-en-argent-derriere-les-americains-20261204_OY76KMZJMJH3BJVQ3OS5LCC664/"
+   },
+   {
+    "nom": "TF1 Info : Mondiaux en petit bassin : le relais français en argent sur le 4x200m nage libre, nouveau record du monde pour Léon Mar",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/mondiaux-de-natation-en-petit-bassin-le-relais-francais-en-argent-sur-le-4x200-metres-nage-libre-nouveau-record-du-monde-pour-leon-marchand-2479956.html"
+   },
+   {
+    "nom": "franceinfo : Malgré un nouveau record du monde de Léon Marchand, les Français prennent l'argent sur le relais 4x200 mètres nage li",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/malgre-un-nouveau-record-du-monde-de-leon-marchand-les-francais-prennent-l-argent-sur-le-relais-4x200-metres-nage-libre-aux-mondiaux-en-petit-bassin_8314239.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Sur quelle épreuve Léon Marchand a-t-il battu le record du monde en petit bassin le 4 décembre 2026, aux Mondiaux de Pékin ?",
+    "choix": [
+     "200 m nage libre",
+     "200 m papillon",
+     "400 m quatre nages",
+     "200 m quatre nages"
+    ],
+    "bonne": 0,
+    "explication": "Marchand a battu le record du monde du 200 m nage libre en 1'38\"42, en lançant le relais 4x200 m. La France a terminé deuxième de la finale.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle nation a devancé le relais français 4x200 m nage libre en finale des Mondiaux de Pékin, le 4 décembre 2026 ?",
+    "choix": [
+     "Les États-Unis",
+     "L'Australie",
+     "La Chine",
+     "Le Royaume-Uni"
+    ],
+    "bonne": 0,
+    "explication": "Le relais français, mené par Léon Marchand, a décroché l'argent derrière les États-Unis. Maxime Grousset, Sauveur Cristofini et Roman Fuchs complétaient l'équipe.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-marchand-record-monde-200-nl-petit-bassin"
+ },
+ {
   "acteurs": [
    "LFP",
    "Vincent Labrune"
   ],
+  "ajoute": "2026-12-04",
+  "contexte": "Résultat non connu au moment de la collecte : à mettre à jour.",
+  "croise": false,
+  "date": "2026-12-04",
   "echeances": [
    {
     "date": "2026-12-04",
     "label": "Résultat de l'appel d'offres, 19 h"
    }
   ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "2026-2030",
+     "2027-2032",
+     "2028-2033",
+     "2027-2030"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle période couvre l'appel d'offres des droits TV de la Ligue 1 dont la décision est attendue le 4 décembre 2026 ?",
+    "explication": "L'appel d'offres de la LFP porte sur la saison 2027 à 2032. La décision était attendue le vendredi 4 décembre 2026 à 19 heures."
+   }
+  ],
+  "resume": "La décision sur l'appel d'offres des droits TV de la Ligue 1 pour 2027-2032 est attendue vendredi 4 décembre à 19 heures.",
+  "retenir": [
+   "Appel d'offres de la LFP portant sur la période 2027-2032",
+   "Décision attendue vendredi 4 décembre 2026 à 19 heures",
+   "franceinfo parle d'un moment charnière pour le football français"
+  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "franceinfo : Pourquoi le résultat de l'appel d'offres de la Ligue 1 est un moment charnière pour le football français",
@@ -164,28 +1087,100 @@
     "url": "https://www.franceinfo.fr/sports/foot/ligue-1/pourquoi-le-resultat-de-l-appel-d-offres-de-la-ligue-1-est-un-moment-charniere-pour-le-football-francais_8312604.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle période couvre l'appel d'offres des droits TV de la Ligue 1 dont la décision est attendue le 4 décembre 2026 ?",
-    "choix": [
-     "2026-2030",
-     "2027-2032",
-     "2028-2033",
-     "2027-2030"
-    ],
-    "bonne": 1,
-    "explication": "L'appel d'offres de la LFP porte sur la saison 2027 à 2032. La décision était attendue le vendredi 4 décembre 2026 à 19 heures.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Ligue 1 : décision attendue sur l'appel d'offres des droits TV 2027-2032",
+  "id": "2026-12-04-ligue-1-droits-tv-appel-d-offres-2027-2032"
  },
  {
-  "id": "2026-12-04-grippe-masque-obligatoire-hopitaux",
-  "titre": "Grippe et Covid-19 : des hôpitaux rendent le masque obligatoire",
-  "rubrique": "sciences",
+  "titre": "Christine Lagarde élue présidente du Forum économique mondial de Davos",
+  "rubrique": "economie",
   "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "Christine Lagarde a été élue le 4 décembre 2026 à la présidence du Forum économique mondial de Davos, seule candidate en lice.",
+  "retenir": [
+   "Élection par le conseil d'administration du WEF, le vendredi 4 décembre 2026",
+   "Prise de fonctions attendue en mars 2027",
+   "Elle quittera la présidence de la BCE le 7 février 2027 (annonce du 29 octobre)",
+   "Lagarde était seule en lice"
+  ],
+  "contexte": "Prise de fonctions prévue en pleine campagne présidentielle française (20 Minutes).",
+  "acteurs": [
+   "Christine Lagarde",
+   "Forum économique mondial",
+   "BCE"
+  ],
+  "echeances": [
+   {
+    "date": "2027-02-07",
+    "label": "Départ de Lagarde de la BCE"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Christine Lagarde prend la tête du Forum de Davos et s’éloigne de l’Elysée",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/economie/4267983-20261204-christine-lagarde-prend-tete-forum-davos-eloigne-elysee"
+   },
+   {
+    "nom": "Europe 1 : Christine Lagarde se dit «profondément honorée» d'être élue à la tête du Forum économique mondial",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/christine-lagarde-se-dit-profondement-honoree-detre-elue-a-la-tete-du-forum-economique-mondial-1251389"
+   },
+   {
+    "nom": "TF1 Info : \"Profondément honorée\" : Christine Lagarde élue à la tête du Forum économique mondial",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/economie/profondement-honoree-christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-2479979.html"
+   },
+   {
+    "nom": "Le Monde : Christine Lagarde élue à la tête du Forum économique mondial de Davos",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html"
+   },
+   {
+    "nom": "Libération : Christine Lagarde «profondément honorée» après son élection à la tête du Forum économique mondial de Davos",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/christine-lagarde-en-passe-detre-elue-a-la-tete-du-forum-economique-mondial-de-davos-20261204_THJY7HKCJZBUDOOG2OHEVFAOOA/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle institution Christine Lagarde a-t-elle été élue pour présider le 4 décembre 2026 ?",
+    "choix": [
+     "Le Forum économique mondial (Davos)",
+     "Le Fonds monétaire international",
+     "La Banque mondiale",
+     "L'Organisation mondiale du commerce"
+    ],
+    "bonne": 0,
+    "explication": "Christine Lagarde a été élue présidente du Forum économique mondial de Davos et devrait prendre ses fonctions en mars 2027. Elle quitte la BCE le 7 février 2027.",
+    "difficulte": 1
+   }
+  ],
+  "id": "2026-12-04-lagarde-presidente-forum-davos"
+ },
+ {
+  "acteurs": [
+   "Santé publique France"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Les taux de passages aux urgences dépassent ceux de l'an dernier à la même période en Île-de-France et dans les Hauts-de-France (Libération).",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Bretagne et Normandie",
+     "Île-de-France et Hauts-de-France",
+     "Occitanie et PACA",
+     "Grand Est et Auvergne-Rhône-Alpes"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelles deux régions de l'Hexagone sont passées en phase épidémique de grippe début décembre 2026 ?",
+    "explication": "Santé publique France a placé l'Île-de-France et les Hauts-de-France en phase épidémique, huit autres régions étant en pré-épidémie. Des hôpitaux rendent aussi le masque obligatoire."
+   }
+  ],
   "resume": "Face à la circulation de la grippe et du Covid-19, plusieurs hôpitaux imposent le port du masque. Deux régions sont déjà en phase épidémique.",
   "retenir": [
    "Santé publique France place l'Île-de-France et les Hauts-de-France en phase épidémique de grippe",
@@ -193,11 +1188,7 @@
    "Plusieurs hôpitaux rendent le masque obligatoire (BFMTV, 4 décembre 2026)",
    "Recours aux soins en hausse, surtout chez les enfants (TF1 Info)"
   ],
-  "contexte": "Les taux de passages aux urgences dépassent ceux de l'an dernier à la même période en Île-de-France et dans les Hauts-de-France (Libération).",
-  "acteurs": [
-   "Santé publique France"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "Libération : Grippe : deux premières régions françaises passent au stade «épidémie», huit autres en «pré-épidémie»",
@@ -215,38 +1206,39 @@
     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-face-a-la-propagation-de-la-grippe-et-du-covid-19-certains-hopitaux-rendent-obligatoire-le-port-du-masque_VN-202612040112.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelles deux régions de l'Hexagone sont passées en phase épidémique de grippe début décembre 2026 ?",
-    "choix": [
-     "Bretagne et Normandie",
-     "Île-de-France et Hauts-de-France",
-     "Occitanie et PACA",
-     "Grand Est et Auvergne-Rhône-Alpes"
-    ],
-    "bonne": 1,
-    "explication": "Santé publique France a placé l'Île-de-France et les Hauts-de-France en phase épidémique, huit autres régions étant en pré-épidémie. Des hôpitaux rendent aussi le masque obligatoire.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Grippe et Covid-19 : des hôpitaux rendent le masque obligatoire",
+  "id": "2026-12-04-grippe-masque-obligatoire-hopitaux"
  },
  {
-  "titre": "France Travail : 28 % des entreprises utilisent ou testent l'IA",
-  "rubrique": "economie",
-  "date": "2026-12-04",
+  "acteurs": [
+   "France Travail"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Les deux chiffres (28 % et près de 4 sur 10) ne désignent pas forcément la même base : ne pas poser de question sur le chiffre.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "France Travail",
+     "Unédic (assurance)",
+     "Apec (cadres)",
+     "Insee (statistiques)"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel organisme a publié, début décembre 2026, une étude sur l'usage de l'IA par les employeurs ?",
+    "explication": "C'est France Travail qui a publié l'étude sur l'usage de l'IA dans les entreprises. Elle montre qu'une part importante d'employeurs utilise ou teste déjà l'IA."
+   }
+  ],
   "resume": "Selon une étude de France Travail, 28 % des entreprises utilisent ou testent l'intelligence artificielle, soit près de 4 employeurs sur 10 selon BFMTV.",
   "retenir": [
    "Étude de France Travail publiée début décembre 2026",
    "28 % des entreprises utilisent ou testent l'IA",
    "BFMTV titre « près de 4 employeurs sur 10 »"
   ],
-  "contexte": "Les deux chiffres (28 % et près de 4 sur 10) ne désignent pas forcément la même base : ne pas poser de question sur le chiffre.",
-  "acteurs": [
-   "France Travail"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "BFMTV : Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA",
@@ -254,29 +1246,203 @@
     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-selon-france-travail-pres-de-4-employeurs-sur-10-utilisent-ou-testent-l-ia_VN-202612040108.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel organisme a publié, début décembre 2026, une étude sur l'usage de l'IA par les employeurs ?",
-    "choix": [
-     "France Travail",
-     "Unédic (assurance)",
-     "Apec (cadres)",
-     "Insee (statistiques)"
-    ],
-    "bonne": 0,
-    "explication": "C'est France Travail qui a publié l'étude sur l'usage de l'IA dans les entreprises. Elle montre qu'une part importante d'employeurs utilise ou teste déjà l'IA.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "France Travail : 28 % des entreprises utilisent ou testent l'IA",
   "id": "2026-12-04-france-travail-ia-employeurs"
  },
  {
-  "id": "2026-12-04-chenu-deux-enquetes-detournement",
-  "titre": "Deux enquêtes ouvertes visant le député RN Sébastien Chenu",
-  "rubrique": "politique",
+  "titre": "Flotte fantôme russe : une quarantaine de pays réunis à Paris",
+  "rubrique": "international",
   "date": "2026-12-04",
-  "ajoute": "2026-12-04",
+  "ajoute": "2026-12-05",
   "croise": false,
+  "resume": "Réunis à Paris le 4 décembre 2026, les représentants d'une quarantaine de pays cherchent à entraver la flotte fantôme russe qui contourne les sanctions.",
+  "retenir": [
+   "Réunion à Paris le vendredi 4 décembre 2026, une quarantaine de pays",
+   "Objectif : accentuer la pression sur les exportations maritimes de pétrole russe",
+   "Depuis un an et demi, 18 navires de la flotte fantôme ont été arraisonnés, dont 6 arrêtés par la France (Le Figaro)",
+   "France et Royaume-Uni veulent intensifier cette lutte"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "acteurs": [
+   "France",
+   "Royaume-Uni",
+   "Russie"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Figaro : La France et le Royaume-Uni veulent intensifier la lutte contre la flotte fantôme russe",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/international/la-france-et-le-royaume-uni-veulent-intensifier-la-lutte-contre-la-flotte-fantome-russe-20261204"
+   },
+   {
+    "nom": "Libération : A Paris, les alliés de Kyiv veulent entraver la flotte fantôme russe",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/a-paris-les-allies-de-kyiv-veulent-entraver-la-flotte-fantome-russe-20261204_GYUFVNQEERGQHALXILWGBYCOQI/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Selon Le Figaro du 4 décembre 2026, combien de navires de la flotte fantôme russe la France a-t-elle arrêtés en un an et demi ?",
+    "choix": [
+     "Trois",
+     "Six",
+     "Neuf",
+     "Douze"
+    ],
+    "bonne": 1,
+    "explication": "Sur 18 navires de la flotte fantôme arraisonnés en un an et demi, six ont été arrêtés par la France. Une quarantaine de pays étaient réunis à Paris le 4 décembre.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-04-flotte-fantome-russe-reunion-paris"
+ },
+ {
+  "titre": "Cuba : un avion largue des tracts appelant à des « élections » sur La Havane",
+  "rubrique": "international",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "Un petit avion a largué le 4 décembre 2026 des tracts appelant à des « élections transparentes » sur La Havane ; le président Díaz-Canel dénonce une « provocation ».",
+  "retenir": [
+   "Survol de La Havane le vendredi 4 décembre 2026 par un petit avion au cœur « peace and love » sur les ailes",
+   "Tracts appelant à des « élections transparentes » à Cuba",
+   "Le président Miguel Díaz-Canel dénonce une « violation flagrante de l'espace aérien » et une « provocation contre-révolutionnaire »",
+   "Contexte de regain de tensions entre La Havane et Washington (Le Monde)"
+  ],
+  "contexte": "L'origine du pilote et de l'avion reste à recouper.",
+  "acteurs": [
+   "Miguel Díaz-Canel",
+   "Cuba",
+   "États-Unis"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Cuba : un avion lance sur La Havane des tracts appelant à des \"élections\"",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-%C3%A0-des-%C3%A9lections"
+   },
+   {
+    "nom": "Le Monde : A la Havane, derrière le survol d’un petit avion appelant à l’« indépendance du peuple cubain », la piste d’une initiat",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/05/a-cuba-derriere-le-survol-d-un-petit-avion-appelant-a-l-independance-du-peuple-cubain-la-piste-d-une-initiative-individuelle_6818297_3211.html"
+   },
+   {
+    "nom": "RFI : Cuba: un avion survole La Havane et largue des tracts appelant à des élection transparentes",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-cuba-un-avion-survole-la-havane-et-largue-des-tracts-appelant-%C3%A0-des-%C3%A9lection-transparentes"
+   },
+   {
+    "nom": "TF1 Info : Cuba : un avion largue des tracts appelant à des \"élections transparentes\", La Havane dénonce une \"provocation\"",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-a-des-elections-transparentes-2480014.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Que réclamaient les tracts largués par un petit avion sur La Havane le 4 décembre 2026 ?",
+    "choix": [
+     "Des élections transparentes",
+     "La levée de l'embargo américain",
+     "La libération des prisonniers politiques",
+     "Le départ de Miguel Díaz-Canel"
+    ],
+    "bonne": 0,
+    "explication": "Les tracts appelaient à des « élections transparentes » à Cuba. Le président Miguel Díaz-Canel a dénoncé une provocation contre-révolutionnaire et une violation de l'espace aérien.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-cuba-avion-tracts-la-havane"
+ },
+ {
+  "titre": "Cyberattaque au CHU de Bordeaux : données de près de 4 millions de patients",
+  "rubrique": "sciences",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "Le CHU de Bordeaux a annoncé le 4 décembre 2026 une cyberattaque constatée le 23 novembre : les données de près de 4 millions de personnes sont sur le dark web.",
+  "retenir": [
+   "Cyberattaque constatée le 23 novembre 2026, annoncée le 4 décembre par la direction du CHU de Bordeaux",
+   "Près de 4 millions de personnes concernées, données personnelles et de santé publiées sur le dark web",
+   "Plus d'un téraoctet de données, selon la société de cybersécurité Ziwit (Europe 1)",
+   "Le parquet de Bordeaux s'est dessaisi au profit d'une section spécialisée du parquet de Paris",
+   "Plainte déposée par l'établissement"
+  ],
+  "contexte": "Les chiffres sont ceux annoncés par l'établissement, à recouper avec l'enquête en cours.",
+  "acteurs": [
+   "CHU de Bordeaux",
+   "Ziwit",
+   "Parquet de Paris"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cyberattaque au CHU de Bordeaux : Les données de près de quatre millions de patients sur le dark web",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4267895-20261204-cyberattaque-chu-bordeaux-donnees-pres-quatre-millions-patients-dark-web"
+   },
+   {
+    "nom": "BFMTV : Le CHU de Bordeaux porte plainte après une cyberattaque massive",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/police-justice/video-le-chu-de-bordeaux-porte-plainte-apres-une-cyberattaque-massive_VN-202612050112.html"
+   },
+   {
+    "nom": "Europe 1 : Bordeaux : les données de quatre millions de patients disponibles sur le dark web après une cyberattaque",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/bordeaux-les-donnees-de-quatre-millions-de-patients-disponibles-sur-le-dark-web-apres-une-cyberattaque-1251167"
+   },
+   {
+    "nom": "France Inter : Cyberattaque au CHU de Bordeaux : les données de quatre millions de patients sur le dark web",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/cyberattaque-au-chu-de-bordeaux-les-donnees-de-quatre-millions-de-patients-sur-le-dark-web-2482095"
+   },
+   {
+    "nom": "TF1 Info : Le CHU de Bordeaux victime d'une cyberattaque, les données de près de 4 millions de personnes concernées",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/le-chu-de-bordeaux-victime-d-une-cyberattaque-les-donnees-de-pres-de-4-millions-de-personnes-concernees-2479906.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel hôpital universitaire a annoncé le 4 décembre 2026 que les données de près de 4 millions de personnes avaient été volées lors d'une cyberattaque ?",
+    "choix": [
+     "CHU de Bordeaux",
+     "CHU de Lille",
+     "AP-HP (Paris)",
+     "CHU de la Guadeloupe"
+    ],
+    "bonne": 0,
+    "explication": "Le CHU de Bordeaux a annoncé une cyberattaque constatée le 23 novembre, touchant près de 4 millions de personnes. Le parquet de Bordeaux s'est dessaisi au profit du parquet de Paris.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-chu-bordeaux-cyberattaque-4-millions-patients"
+ },
+ {
+  "acteurs": [
+   "Sébastien Chenu",
+   "Rassemblement national"
+  ],
+  "ajoute": "2026-12-04",
+  "contexte": "Présomption d'innocence : les enquêtes n'ont pas abouti à une mise en cause judiciaire.",
+  "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Corruption électorale",
+     "Détournement de fonds publics",
+     "Prise illégale d'intérêts",
+     "Fraude fiscale"
+    ],
+    "difficulte": 2,
+    "enonce": "Pour quel motif principal une enquête est-elle ouverte contre le député RN Sébastien Chenu, début décembre 2026 ?",
+    "explication": "Une des deux enquêtes visant Sébastien Chenu porte sur un détournement de fonds publics. Il conteste toute infraction et dénonce une opération politique."
+   }
+  ],
   "resume": "Deux enquêtes sont ouvertes visant Sébastien Chenu, président du groupe RN à l'Assemblée, notamment pour détournement de fonds publics.",
   "retenir": [
    "Deux enquêtes ouvertes, dont une pour « détournement de fonds publics »",
@@ -284,12 +1450,7 @@
    "Il conteste « formellement toute infraction pénale »",
    "Il dénonce « une opération politique »"
   ],
-  "contexte": "Présomption d'innocence : les enquêtes n'ont pas abouti à une mise en cause judiciaire.",
-  "acteurs": [
-   "Sébastien Chenu",
-   "Rassemblement national"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "franceinfo : Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
@@ -297,39 +1458,312 @@
     "url": "https://www.franceinfo.fr/politique/front-national/deux-enquetes-ouvertes-concernant-le-depute-rn-sebastien-chenu-notamment-pour-detournement-de-fonds-publics_8313609.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Pour quel motif principal une enquête est-elle ouverte contre le député RN Sébastien Chenu, début décembre 2026 ?",
-    "choix": [
-     "Corruption électorale",
-     "Détournement de fonds publics",
-     "Prise illégale d'intérêts",
-     "Fraude fiscale"
-    ],
-    "bonne": 1,
-    "explication": "Une des deux enquêtes visant Sébastien Chenu porte sur un détournement de fonds publics. Il conteste toute infraction et dénonce une opération politique.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Deux enquêtes ouvertes visant le député RN Sébastien Chenu",
+  "id": "2026-12-04-chenu-deux-enquetes-detournement"
  },
  {
-  "titre": "Guadeloupe : le véhicule de Jordan Bardella encerclé à Pointe-à-Pitre",
+  "titre": "Campagnes du RN : Frédéric Chatillon et Axel Loustau mis en examen",
   "rubrique": "politique",
   "date": "2026-12-04",
-  "ajoute": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "Frédéric Chatillon et Axel Loustau, anciens proches de Marine Le Pen, ont été mis en examen le 4 décembre 2026 pour détournement de fonds publics en bande organisée.",
+  "retenir": [
+   "Mis en examen le vendredi 4 décembre 2026, après garde à vue les 2 et 3 décembre",
+   "Chef : détournement de fonds publics en bande organisée",
+   "Soupçons de surfacturations dans de récentes campagnes du Rassemblement national",
+   "Les deux hommes sont des figures de l'ex-GUD et des amis de jeunesse de Marine Le Pen"
+  ],
+  "contexte": "Enquête sur le financement illégal présumé de campagnes du RN.",
+  "acteurs": [
+   "Frédéric Chatillon",
+   "Axel Loustau",
+   "Marine Le Pen",
+   "Rassemblement national"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Enquête sur les campagnes électorales du RN : Frédéric Chatillon et Axel Loustau mis en examen",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/enquete-sur-les-campagnes-electorales-du-rn-les-anciens-gudards-frederic-chatillon-et-axel-loustau-presentes-a-la-justice-20261204_PHVECSJYQFHEBIHRHAXCGAMZDA/"
+   },
+   {
+    "nom": "RFI : Enquête sur les campagnes du RN: deux ex-proches de Marine Le Pen mis en examen",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20261204-enqu%C3%AAte-sur-les-campagnes-du-rn-deux-ex-proches-de-marine-le-pen-mis-en-examen"
+   },
+   {
+    "nom": "TF1 Info : Frais de campagne du RN : deux anciens proches de Marine Le Pen mis en examen pour \"détournement de fonds publics\"",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/frais-de-campagne-du-rn-deux-anciens-proches-de-marine-le-pen-mis-en-examen-pour-detournement-de-fonds-publics-2480011.html"
+   },
+   {
+    "nom": "Sud Radio : Enquête sur les campagnes du RN : Chatillon et Loustau mis en examen pour détournement de fonds publics en bande organ",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/enquete-sur-les-campagnes-electorales-du-rn-loustau-poursuivi-chatillon-aussi-presente-a-la-justice"
+   },
+   {
+    "nom": "franceinfo : Frédéric Chatillon et Axel Loustau, deux anciens proches de Marine Le Pen, ont été mis en examen, soupçonnés de surfa",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quels anciens proches de Marine Le Pen, issus de l'ex-GUD, ont été mis en examen le 4 décembre 2026 pour détournement de fonds publics en bande organisée ?",
+    "choix": [
+     "Frédéric Chatillon et Axel Loustau",
+     "Philippe Olivier et Louis Aliot",
+     "Wallerand de Saint-Just et Nicolas Bay",
+     "Julien Sanchez et Bruno Gollnisch"
+    ],
+    "bonne": 0,
+    "explication": "Frédéric Chatillon et Axel Loustau ont été mis en examen après deux jours de garde à vue. Ils sont soupçonnés de surfacturations dans des campagnes du RN.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-chatillon-loustau-mis-en-examen-rn"
+ },
+ {
+  "titre": "Céline Dion en concert à Hyde Park les 8 et 9 juillet 2027",
+  "rubrique": "culture",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
   "croise": false,
+  "resume": "Céline Dion se produira à Hyde Park, à Londres, les 8 et 9 juillet 2027, lors du festival British Summer Time.",
+  "retenir": [
+   "Annonce faite le vendredi 4 décembre 2026 par les organisateurs",
+   "Concerts les 8 et 9 juillet 2027 à Hyde Park (Londres)",
+   "Festival : British Summer Time",
+   "Retour sur scène en septembre 2026 avec une série de concerts à Paris"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "acteurs": [
+   "Céline Dion",
+   "British Summer Time"
+  ],
+  "echeances": [
+   {
+    "date": "2027-07-08",
+    "label": "Premier concert à Hyde Park"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Céline Dion en concert les 8 et 9 juillet à Londres",
+    "type": "radio",
+    "url": "https://www.europe1.fr/culture/celine-dion-en-concert-les-8-et-9-juillet-a-londres-1251158"
+   },
+   {
+    "nom": "TF1 Info : Après la France, Céline Dion fait son retour sur scène à Londres en juillet prochain",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/apres-la-france-celine-dion-fait-son-retour-sur-scene-a-londres-en-juillet-prochain-hyde-park-2479908.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel festival Céline Dion se produira-t-elle à Londres les 8 et 9 juillet 2027 ?",
+    "choix": [
+     "British Summer Time",
+     "Wireless Festival",
+     "All Points East",
+     "Glastonbury"
+    ],
+    "bonne": 0,
+    "explication": "Céline Dion sera à Hyde Park, dans le cadre du festival British Summer Time, les 8 et 9 juillet 2027. Elle avait fait son retour sur scène en septembre à Paris.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-04-celine-dion-hyde-park-juillet-2027"
+ },
+ {
+  "titre": "Le cannabis fumé classé « probablement cancérogène » par le CIRC",
+  "rubrique": "sciences",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Le Centre international de recherche sur le cancer (CIRC, OMS) classe le cannabis fumé sans tabac « probablement cancérogène », selon 20 experts.",
+  "retenir": [
+   "Évaluation du CIRC, agence de l'OMS, publiée dans The Lancet Oncology (début décembre 2026)",
+   "Cannabis fumé sans tabac : « probablement cancérogène »",
+   "20 experts internationaux ont mené l'évaluation",
+   "Première évaluation du cannabis fumé par le CIRC"
+  ],
+  "contexte": "Le niveau de classement exact (groupe) n'est pas détaillé dans les extraits lus.",
+  "acteurs": [
+   "CIRC",
+   "OMS",
+   "The Lancet Oncology"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Oui, fumer du cannabis est « probablement cancérogène », annoncent 20 experts internationaux",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sante/4267971-20261204-oui-fumer-cannabis-probablement-cancerogene-annoncent-20-experts-internationaux"
+   },
+   {
+    "nom": "franceinfo : Fumer du cannabis est \"probablement cancérogène\", selon une étude de l'OMS",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel organisme a classé le cannabis fumé comme « probablement cancérogène » début décembre 2026 ?",
+    "choix": [
+     "Le Centre international de recherche sur le cancer (CIRC)",
+     "L'Agence européenne des médicaments (EMA)",
+     "L'Observatoire européen des drogues (EUDA)",
+     "L'Agence nationale de sécurité du médicament (ANSM)"
+    ],
+    "bonne": 0,
+    "explication": "Le CIRC, agence de l'OMS, classe le cannabis fumé sans tabac « probablement cancérogène » après l'avis de 20 experts. L'évaluation est publiée dans The Lancet Oncology.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-cannabis-probablement-cancerogene-circ"
+ },
+ {
+  "titre": "John Bolton condamné à six mois de prison ferme",
+  "rubrique": "international",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "L'ancien conseiller à la sécurité nationale de Donald Trump, John Bolton, a été condamné le 4 décembre 2026 à six mois de prison ferme pour rétention de documents classifiés.",
+  "retenir": [
+   "Condamnation le vendredi 4 décembre 2026 : six mois de prison ferme",
+   "Motif : rétention de documents relevant de la défense nationale",
+   "Il avait plaidé coupable en juin d'un chef d'accusation, dans le cadre d'un accord avec l'accusation (franceinfo)",
+   "Donald Trump s'est félicité de la condamnation et a insulté son ex-conseiller (France 24, TF1 Info)"
+  ],
+  "contexte": "Le Monde y voit un tournant dans la lutte judiciaire de Trump contre d'anciens collaborateurs devenus critiques.",
+  "acteurs": [
+   "John Bolton",
+   "Donald Trump"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : John Bolton : pourquoi l'ancien conseiller de Donald Trump est condamné à de la prison ferme",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/john-bolton-pourquoi-lancien-conseiller-de-donald-trump-est-condamne-a-de-la-prison-ferme-1251452"
+   },
+   {
+    "nom": "France 24 : Donald Trump se félicite de la condamnation de John Bolton, son ex-conseiller, qualifié de \"raclure\"",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261204-donald-trump-se-f%C3%A9licite-de-la-condamnation-de-john-bolton-son-ex-conseiller-qualifi%C3%A9-de-raclure"
+   },
+   {
+    "nom": "Le Monde : John Bolton, ex-conseiller de Donald Trump, condamné à six mois de prison pour rétention de documents relevant de la dé",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/04/john-bolton-ex-conseiller-de-donald-trump-condamne-a-six-mois-de-prison-pour-retention-de-documents-relevant-de-la-defense-nationale_6818301_3210.html"
+   },
+   {
+    "nom": "RFI : États-Unis: John Bolton, ex-conseiller de Donald Trump devenu son adversaire, condamné à six mois de prison ferme",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261204-%C3%A9tats-unis-john-bolton-ex-conseiller-de-donald-trump-devenu-son-adversaire-condamn%C3%A9-%C3%A0-six-mois-de-prison-ferme"
+   },
+   {
+    "nom": "TF1 Info : John Bolton condamné à six mois de prison, Donald Trump réagit en insultant son ex-conseiller à la sécurité nationale",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/john-bolton-condamne-a-six-mois-de-prison-donald-trump-reagit-en-insultant-son-ex-conseiller-a-la-securite-nationale-2480002.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle peine a été prononcée le 4 décembre 2026 contre John Bolton, ancien conseiller à la sécurité nationale de Donald Trump ?",
+    "choix": [
+     "Un an de prison avec sursis",
+     "Six mois de prison ferme",
+     "Deux ans de prison ferme",
+     "Une amende de 250 000 dollars"
+    ],
+    "bonne": 1,
+    "explication": "John Bolton a été condamné à six mois de prison ferme pour rétention de documents relevant de la défense nationale. Il avait plaidé coupable en juin d'un chef d'accusation.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-bolton-condamne-six-mois-prison"
+ },
+ {
+  "titre": "Le bitcoin passe sous les 50 000 dollars, une première depuis 2024",
+  "rubrique": "economie",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-05",
+  "croise": false,
+  "resume": "Le bitcoin a chuté sous la barre des 50 000 dollars le 4 décembre 2026, une première depuis 2024, après une baisse d'environ 10 % la veille.",
+  "retenir": [
+   "Bitcoin sous 50 000 dollars le vendredi 4 décembre 2026, première fois depuis 2024",
+   "Chute d'environ 10 % jeudi 3 décembre (TF1 Info)",
+   "Cause avancée : inquiétudes liées à l'IA, notamment sur le chiffrement des cryptomonnaies"
+  ],
+  "contexte": "Explication des marchés rapportée par Europe 1 et TF1 Info, à recouper.",
+  "acteurs": [
+   "Bitcoin",
+   "Nicolas Doze"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Le bitcoin chute sous la barre des 50.000 dollars, une première depuis 2024",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/le-bitcoin-chute-sous-la-barre-des-50000-dollars-une-premiere-depuis-2024-1251416"
+   },
+   {
+    "nom": "TF1 Info : Chute du cours du Bitcoin : est-ce la fin des cryptomonnaies ? L'édito de Nicolas Doze",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/economie/video-chute-du-cours-du-bitcoin-est-ce-la-fin-des-cryptomonnaies-l-edito-de-nicolas-doze-2479894.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Sous quel seuil symbolique le cours du bitcoin est-il tombé le 4 décembre 2026, une première depuis 2024 ?",
+    "choix": [
+     "30 000 dollars",
+     "40 000 dollars",
+     "50 000 dollars",
+     "60 000 dollars"
+    ],
+    "bonne": 2,
+    "explication": "Le bitcoin est passé sous la barre des 50 000 dollars le 4 décembre, une première depuis 2024. Il avait déjà perdu environ 10 % jeudi 3 décembre.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-04-bitcoin-sous-50000-dollars"
+ },
+ {
+  "acteurs": [
+   "Jordan Bardella",
+   "Guadeloupe la Première"
+  ],
+  "ajoute": "2026-12-04",
+  "contexte": "Les manifestants jugeaient que Bardella n'était « pas le bienvenu ».",
+  "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Guadeloupe la Première",
+     "Canal 10 Guadeloupe",
+     "KTV Guadeloupe",
+     "ATV Guadeloupe"
+    ],
+    "difficulte": 3,
+    "enonce": "Sur quelle chaîne Jordan Bardella devait-il se rendre à Pointe-à-Pitre quand son véhicule a été encerclé le 3 décembre 2026 ?",
+    "explication": "Bardella se rendait sur le plateau de Guadeloupe la Première, chaîne publique locale, quand une cinquantaine de personnes ont encerclé ses voitures. Des militants LFI figuraient parmi elles."
+   }
+  ],
   "resume": "Une cinquantaine de manifestants ont tenté d'empêcher Jordan Bardella de se rendre sur le plateau de Guadeloupe la Première le soir du 3 décembre.",
   "retenir": [
    "Jeudi 3 décembre 2026, à Pointe-à-Pitre",
    "Environ 50 personnes, dont des militants LFI, encerclent les voitures",
    "Le président du RN devait aller sur la chaîne publique Guadeloupe la Première"
   ],
-  "contexte": "Les manifestants jugeaient que Bardella n'était « pas le bienvenu ».",
-  "acteurs": [
-   "Jordan Bardella",
-   "Guadeloupe la Première"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "BFMTV : Guadeloupe: le véhicule de Jordan Bardella encerclé et chahuté par des opposants",
@@ -347,119 +1781,264 @@
     "url": "https://www.ouest-france.fr/region-guadeloupe/jordan-bardella-chahute-en-guadeloupe-alors-quil-se-rendait-sur-la-chaine-publique-locale-guadeloupe-la-premiere-7e415608-ef8b-11f1-abac-4b71c6510ef6"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Sur quelle chaîne Jordan Bardella devait-il se rendre à Pointe-à-Pitre quand son véhicule a été encerclé le 3 décembre 2026 ?",
-    "choix": [
-     "Guadeloupe la Première",
-     "Canal 10 Guadeloupe",
-     "KTV Guadeloupe",
-     "ATV Guadeloupe"
-    ],
-    "bonne": 0,
-    "explication": "Bardella se rendait sur le plateau de Guadeloupe la Première, chaîne publique locale, quand une cinquantaine de personnes ont encerclé ses voitures. Des militants LFI figuraient parmi elles.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Guadeloupe : le véhicule de Jordan Bardella encerclé à Pointe-à-Pitre",
   "id": "2026-12-04-bardella-guadeloupe-chahute"
  },
  {
-  "acteurs": [
-   "Sébastien Lecornu",
-   "Pengo Bossio Wangi",
-   "Kévin Tessier",
-   "Mathilde Panot"
-  ],
-  "ajoute": "2026-11-28",
-  "contexte": "Les victimes estiment que des discours de haine ont alimenté le passage à l'acte. Le 27 novembre, Mathilde Panot (LFI) a saisi la justice après des menaces de mort contre quatre élus.",
-  "croise": true,
+  "titre": "Le militant suédois Andreas Malm interpellé à Paris puis expulsé",
+  "rubrique": "international",
   "date": "2026-12-04",
-  "echeances": [
+  "ajoute": "2026-12-05",
+  "croise": true,
+  "resume": "Le chercheur et militant suédois Andreas Malm, invité à Paris, a été expulsé de France vers la Suède le 4 décembre 2026, au lendemain de son interpellation.",
+  "retenir": [
+   "Interpellé le 3 décembre 2026 à Paris, expulsé vers Stockholm le 4 décembre",
+   "Il devait intervenir à une rencontre de l'université Paris 1 Panthéon-Sorbonne",
+   "Arrêté d'expulsion : « menace réelle et sérieuse à l'ordre public » (Le Monde)",
+   "Malm est connu pour des propos controversés sur le 7-Octobre 2023 et sa sympathie pour le FPLP"
+  ],
+  "contexte": "Les raisons précises de l'interpellation restaient peu détaillées dans les premiers articles (Libération).",
+  "acteurs": [
+   "Andreas Malm",
+   "Université Paris 1 Panthéon-Sorbonne"
+  ],
+  "echeances": [],
+  "sources": [
    {
-    "date": "2026-12-04",
-    "label": "Hommage national aux Invalides"
+    "nom": "France 24 : Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/france/20261204-militant-propalestinien-suedois-andreas-malm-interpellation-paris-france-expulsion-stockholm-laurent-nunez"
+   },
+   {
+    "nom": "Le Monde : L’arrestation à Paris et l’expulsion du chercheur suédois controversé Andreas Malm suscitent l’indignation",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/04/l-arrestation-a-paris-suivie-de-l-expulsion-du-chercheur-suedois-controverse-andreas-malm-suscitent-l-indignation_6818305_3224.html"
+   },
+   {
+    "nom": "RFI : Le militant pro-palestinien suédois Andreas Malm expulsé de France vers Stockholm",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261204-le-militant-pro-palestinien-su%C3%A9dois-andreas-malm-expuls%C3%A9-de-france-vers-stockholm"
+   },
+   {
+    "nom": "Libération : L’universitaire Andreas Malm, militant écologiste et pro-palestinien, expulsé après son interpellation",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/luniversitaire-andreas-malm-militant-ecologiste-et-pro-palestinien-interpelle-jeudi-soir-a-paris-20261204_VAGRLUI6URAA3GD7U3KSHLGQJY/"
+   },
+   {
+    "nom": "Sud Radio : Le militant suédois Andreas Malm expulsé de France vers Stockholm",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/le-militant-suedois-andreas-malm-expulse-vers-stockholm"
    }
   ],
   "questions": [
    {
-    "bonne": 2,
+    "enonce": "Dans quelle université parisienne le chercheur suédois Andreas Malm était-il invité avant son expulsion de France, le 4 décembre 2026 ?",
+    "choix": [
+     "Paris 1 Panthéon-Sorbonne",
+     "Paris-Nanterre",
+     "Sciences Po Paris",
+     "Paris 8 Vincennes-Saint-Denis"
+    ],
+    "bonne": 0,
+    "explication": "Andreas Malm, invité par l'université Paris 1 Panthéon-Sorbonne, a été interpellé puis expulsé vers la Suède le 4 décembre. L'arrêté invoquait une menace à l'ordre public.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-04-andreas-malm-expulse-de-france"
+ },
+ {
+  "titre": "Nvidia : Jensen Huang reconnaît une contrebande de puces vers la Chine et sera de nouveau entendu le 10 décembre",
+  "rubrique": "economie",
+  "date": "2026-12-04",
+  "ajoute": "2026-12-04",
+  "croise": false,
+  "resume": "Auditionné par le Sénat américain le 3 décembre 2026, Jensen Huang a admis une contrebande de puces Nvidia vers la Chine ; il sera de nouveau entendu le 10 décembre.",
+  "retenir": [
+   "Audition du 3 décembre 2026 devant la commission bancaire du Sénat américain (environ 3 h) : « J'aurais dû être plus prudent »",
+   "Il reconnaît une contrebande de puces Nvidia vers la Chine",
+   "4 décembre : Nvidia admet des « faiblesses importantes » dans ses procédures de contrôle financier",
+   "Nouvelle audition de Jensen Huang le 10 décembre, à huis clos, devant la commission du renseignement de la Chambre",
+   "Affaire mêlant adultère et espionnage (BFMTV) ; Megaspeed, selon Huang, sans lien direct avec Nvidia"
+  ],
+  "contexte": "Le dossier mêle trafic de puces et scandale d'adultère et d'espionnage, devenu affaire de sécurité nationale selon Le Monde.",
+  "acteurs": [
+   "Jensen Huang",
+   "Nvidia",
+   "Megaspeed",
+   "Sénat américain",
+   "Chambre des représentants"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-10",
+    "label": "Nouvelle audition de Jensen Huang à huis clos"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Libération : Nvidia : Jensen Huang reconnaît que des puces font l’objet d’une contrebande vers l’étranger",
+    "type": "presse",
+    "url": "https://www.liberation.fr/lifestyle/hightech/jensen-huang-reconnait-que-des-puces-nvidia-font-lobjet-dune-contrebande-vers-letranger-20261203_OJW37HLMMFEGVNQNVXIPTO43SE/"
+   },
+   {
+    "nom": "France 24 : Puces Nvidia : Jensen Huang aux aveux",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux"
+   },
+   {
+    "nom": "20 Minutes : Nvidia : Des « faiblesses importantes » dans les procédures de contrôle, Huang à nouveau entendu",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/high-tech/4267998-20261205-nvidia-faiblesses-importantes-procedures-controle-huang-nouveau-entendu"
+   },
+   {
+    "nom": "BFMTV : Scandale Nvidia: Jensen Huang sera à nouveau entendu au Congrès le 10 décembre, à huis clos",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/tech/scandale-nvidia-jensen-huang-sera-a-nouveau-entendu-au-congres-le-10-decembre-a-huis-clos_AD-202612040896.html"
+   },
+   {
+    "nom": "Le Monde : Affaire Nvidia : le groupe reconnaît des « faiblesses importantes » dans ses contrôles internes ; Donald Trump continue",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel dirigeant a reconnu, lors d'une audition au Sénat américain le 3 décembre 2026, que des puces de son entreprise avaient été envoyées clandestinement en Chine ?",
+    "choix": [
+     "Lisa Su (AMD)",
+     "Jensen Huang (Nvidia)",
+     "Pat Gelsinger (Intel)",
+     "Satya Nadella (Microsoft)"
+    ],
+    "bonne": 1,
+    "explication": "Jensen Huang, PDG de Nvidia, a admis le 3 décembre une contrebande de puces vers la Chine, en disant qu'il aurait dû être plus prudent. L'audition a duré environ trois heures devant la commission bancaire du Sénat.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "À quelle date Jensen Huang doit-il être de nouveau entendu à huis clos par la commission du renseignement de la Chambre des représentants ?",
+    "choix": [
+     "7 décembre 2026",
+     "10 décembre 2026",
+     "14 décembre 2026",
+     "17 décembre 2026"
+    ],
+    "bonne": 1,
+    "explication": "Jensen Huang sera de nouveau entendu le 10 décembre 2026, à huis clos. Nvidia a reconnu vendredi 4 décembre des « faiblesses importantes » dans ses contrôles financiers.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-03-nvidia-jensen-huang-audition-senat"
+ },
+ {
+  "titre": "Attentat de Trappes : l'hommage national a eu lieu le 4 décembre aux Invalides",
+  "rubrique": "societe",
+  "date": "2026-12-04",
+  "ajoute": "2026-11-28",
+  "croise": true,
+  "resume": "L'hommage national aux victimes de l'attentat raciste de Trappes et La Verrière a eu lieu le 4 décembre 2026 aux Invalides, avec un discours du Premier ministre Sébastien Lecornu.",
+  "retenir": [
+   "Hommage national le vendredi 4 décembre 2026 aux Invalides (Paris), discours du Premier ministre Sébastien Lecornu",
+   "Attentat raciste du 23 octobre 2026 à Trappes et La Verrière (Yvelines) : Pengo Bossio Wangi tué, sept blessés ; auteur : Kevin Tessier",
+   "Sa mère a rappelé que son fils « a été assassiné parce qu'il était noir » alors qu'il « allait simplement travailler » (franceinfo)",
+   "Le maire de Trappes, Ali Rabeh, a refusé de s'exprimer devant CNews à la sortie de la cérémonie (Europe 1)",
+   "Le même jour, environ un millier de personnes ont marché à Paris contre le racisme (Sud Radio)"
+  ],
+  "contexte": "Cérémonie jugée « bancale » par certains et controversée à cause de la présence du RN et de propos d'Emmanuel Macron (20 Minutes). Le bilan des victimes est celui rapporté par Europe 1.",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Pengo Bossio Wangi",
+   "Kevin Tessier",
+   "Ali Rabeh",
+   "Valérie Brouziza"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Attentat de Trappes : Un hommage national aux victimes « nécessaire » mais controversé à cause de Macron et du RN",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4267874-20261204-attentat-trappes-hommage-national-victimes-necessaire-cause-macron-rn"
+   },
+   {
+    "nom": "Libération : Hommage aux victimes de l’attentat de Trappes : le discours intégral de Valérie Brouziza, la mère de Pengo Bossio Wan",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/hommage-aux-victimes-de-lattentat-de-trappes-le-discours-integral-de-valerie-brouziza-la-mere-de-pengo-bossio-wangi-20261204_MPP7TGV3F5C2JOTCHX6HZXGX6Q/"
+   },
+   {
+    "nom": "franceinfo : L'émotion de la mère de Pengo Bossio Wangi, le discours de Sébastien Lecornu... Quatre moments marquants de l'hommage",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-emotion-de-la-mere-de-pengo-bossio-wangi-le-discours-de-sebastien-lecornu-quatre-moments-marquants-de-l-hommage-aux-victimes-de-trappes-et-la-verriere_8314200.html"
+   },
+   {
+    "nom": "Europe 1 : Hommage national aux victimes de l'attentat raciste de Trappes et La Verrière : Ali Rabeh, le maire de Trappes, souffle",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/hommage-national-aux-victimes-de-lattentat-raciste-de-trappes-et-la-verriere-ali-rabeh-le-maire-de-trappes-souffle-sur-les-braises-de-la-haine-1251419"
+   },
+   {
+    "nom": "France 24 : Dernier souvenir, situation en France : la soeur de Pengo Bossio Wangi prend la parole sur France 24",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-dernier-souvenir-situation-en-france-soeur-pengo-bossio-wangi-prend-parole-france-24"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel lieu parisien a eu lieu l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
     "choix": [
      "Au Panthéon",
      "À l'Hôtel de Ville de Paris",
      "Aux Invalides",
      "Au Palais de l'Élysée"
     ],
-    "difficulte": 2,
-    "enonce": "Dans quel lieu parisien se tient l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
-    "explication": "L'hommage national aura lieu aux Invalides le 4 décembre 2026, plus d'un mois après l'attentat raciste du 23 octobre. Il concerne les victimes de Trappes et de La Verrière."
+    "bonne": 2,
+    "explication": "L'hommage national s'est tenu le 4 décembre 2026 aux Invalides, six semaines après l'attentat du 23 octobre. Le Premier ministre Sébastien Lecornu y a prononcé un discours.",
+    "difficulte": 1
    },
    {
-    "bonne": 3,
+    "enonce": "Combien de personnes ont été blessées, en plus de Pengo Bossio Wangi tué, dans l'attentat raciste du 23 octobre 2026 à Trappes et La Verrière ?",
     "choix": [
-     "Emmanuel Macron",
-     "Laurent Nuñez",
-     "Gérard Larcher",
-     "Sébastien Lecornu"
+     "Trois",
+     "Cinq",
+     "Sept",
+     "Neuf"
     ],
-    "difficulte": 2,
-    "enonce": "Qui présidera l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
-    "explication": "Le Premier ministre Sébastien Lecornu présidera la cérémonie du 4 décembre aux Invalides, a indiqué son entourage. L'attentat du 23 octobre a coûté la vie à Pengo Bossio Wangi."
+    "bonne": 2,
+    "explication": "L'attentat du 23 octobre 2026 a fait un mort, Pengo Bossio Wangi, et sept blessés selon Europe 1. L'hommage national leur a été rendu le 4 décembre aux Invalides.",
+    "difficulte": 3
    }
   ],
-  "resume": "L'hommage national aux victimes de l'attentat raciste de Trappes et La Verrière a lieu le 4 décembre aux Invalides, présidé par Sébastien Lecornu.",
-  "retenir": [
-   "Hommage national le vendredi 4 décembre 2026, aux Invalides à Paris",
-   "Cérémonie présidée par le Premier ministre Sébastien Lecornu",
-   "Attentat raciste du 23 octobre 2026 à Trappes et La Verrière (Yvelines)",
-   "Victime : Pengo Bossio Wangi ; auteur : Kévin Tessier",
-   "3 décembre : des victimes demandent le retrait du RN de la cérémonie, dénonçant des « discours de haine »"
-  ],
-  "rubrique": "societe",
-  "sources": [
-   {
-    "nom": "20 Minutes : Attentat de Trappes : Les victimes appellent au retrait du RN lors de l’hommage national",
-    "type": "presse",
-    "url": "https://www.20minutes.fr/societe/4267709-20261203-attentat-trappes-victimes-appellent-retrait-rn-lors-hommage-national"
-   },
-   {
-    "nom": "France Inter : Trappes : Un hommage national aux victimes de l'attentat aura lieu le 4 décembre à Paris",
-    "type": "radio",
-    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/attentat-de-trappes-un-hommage-national-aura-lieu-le-4-decembre-4867619"
-   },
-   {
-    "nom": "franceinfo : L'hommage national aux victimes de l'attentat raciste de Trappes et de La Verrière aura lieu le 4 décembre …",
-    "type": "tv",
-    "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/l-hommage-national-aux-victimes-de-l-attentat-raciste-de-trappes-et-de-la-verriere-aura-lieu-le-4-decembre-aux-invalides_8303391.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "nom": "Libération : LFI : Mathilde Panot saisit la justice après des menaces de mort envoyées à des députés avec une adresse au…",
-    "type": "presse",
-    "url": "https://www.liberation.fr/politique/lfi-mathilde-panot-saisit-la-justice-apres-des-menaces-de-mort-envoyees-a-des-deputes-avec-une-adresse-au-nom-de-lassaillant-de-trappes-20261127_OUKDM3ITY5BRDHIYR77OUH4KXI/"
-   }
-  ],
-  "titre": "Attentat de Trappes : l'hommage national aura lieu le 4 décembre aux Invalides",
   "id": "2026-11-27-trappes-hommage-national-4-decembre"
  },
  {
-  "id": "2026-12-03-venezuela-gonzalez-urrutia-retour-exil",
-  "titre": "Venezuela : Edmundo Gonzalez Urrutia de retour d'exil à Caracas",
-  "rubrique": "international",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Edmundo Gonzalez Urrutia",
+   "María Corina Machado",
+   "Nicolas Maduro"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Il s'était réfugié en Espagne après le scrutin de 2024.",
   "croise": false,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Colombie",
+     "Panama",
+     "Espagne",
+     "États-Unis"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quel pays Edmundo Gonzalez Urrutia était-il en exil avant son retour à Caracas le 3 décembre 2026 ?",
+    "explication": "Edmundo Gonzalez Urrutia a passé plus de deux ans en exil en Espagne après la présidentielle vénézuélienne de 2024. Il a été accueilli à Caracas par María Corina Machado."
+   }
+  ],
   "resume": "Après plus de deux ans d'exil en Espagne, l'ex-candidat de l'opposition Edmundo Gonzalez Urrutia est arrivé à Caracas le 3 décembre au soir.",
   "retenir": [
    "Retour à Caracas jeudi 3 décembre 2026, après plus de deux ans d'exil en Espagne",
    "Accueilli par la cheffe de l'opposition María Corina Machado",
    "Candidat à la présidentielle de 2024, remportée selon le pouvoir par Nicolas Maduro"
   ],
-  "contexte": "Il s'était réfugié en Espagne après le scrutin de 2024.",
-  "acteurs": [
-   "Edmundo Gonzalez Urrutia",
-   "María Corina Machado",
-   "Nicolas Maduro"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "France 24 : Edmundo Gonzalez Urrutia, ex-candidat de l'opposition au Venezuela, est de retour d'exil",
@@ -472,20 +2051,8 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/04/venezuela-l-ex-candidat-de-l-opposition-a-la-presidentielle-edmundo-gonzalez-urrutia-de-retour-apres-deux-ans-d-exil_6818176_3210.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quel pays Edmundo Gonzalez Urrutia était-il en exil avant son retour à Caracas le 3 décembre 2026 ?",
-    "choix": [
-     "Colombie",
-     "Panama",
-     "Espagne",
-     "États-Unis"
-    ],
-    "bonne": 2,
-    "explication": "Edmundo Gonzalez Urrutia a passé plus de deux ans en exil en Espagne après la présidentielle vénézuélienne de 2024. Il a été accueilli à Caracas par María Corina Machado.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Venezuela : Edmundo Gonzalez Urrutia de retour d'exil à Caracas",
+  "id": "2026-12-03-venezuela-gonzalez-urrutia-retour-exil"
  },
  {
   "acteurs": [
@@ -530,12 +2097,29 @@
   "id": "2026-12-03-sondage-elabe-bfmtv-campagne-violente"
  },
  {
-  "id": "2026-12-03-senat-ame-coupe-400-millions",
-  "titre": "Budget 2027 : le Sénat réduit de 400 millions d'euros l'aide médicale d'État",
-  "rubrique": "politique",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Sénat",
+   "Aide médicale d'État"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "La gauche et le gouvernement se sont opposés à ces mesures ; selon BFMTV, l'AME était déjà sous-budgétisée d'après la Sécu.",
   "croise": false,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "200 millions",
+     "400 millions",
+     "600 millions",
+     "800 millions"
+    ],
+    "difficulte": 2,
+    "enonce": "De combien d'euros le Sénat a-t-il réduit les crédits de l'aide médicale d'État le 3 décembre 2026 ?",
+    "explication": "Le Sénat a retiré 400 millions d'euros à l'AME, de 1,2 milliard à 800 millions, contre l'avis du gouvernement. Les règles d'accès ont aussi été durcies."
+   }
+  ],
   "resume": "Contre l'avis du gouvernement, le Sénat a ramené le 3 décembre les crédits de l'AME de 1,2 milliard à 800 millions d'euros.",
   "retenir": [
    "Vote du jeudi 3 décembre 2026 dans le cadre du budget 2027",
@@ -543,12 +2127,7 @@
    "Mesure portée par la droite et le centre, avec l'appui du RN",
    "Règles durcies et réforme du panier de soins envisagée (Le Monde)"
   ],
-  "contexte": "La gauche et le gouvernement se sont opposés à ces mesures ; selon BFMTV, l'AME était déjà sous-budgétisée d'après la Sécu.",
-  "acteurs": [
-   "Sénat",
-   "Aide médicale d'État"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "BFMTV : Contre l'avis du gouvernement, le Sénat réduit les crédits pour l'aide médicale d'État aux étrangers (elle éta",
@@ -566,20 +2145,8 @@
     "url": "https://www.publicsenat.fr/actualites/sante/budget-la-majorite-senatoriale-vote-une-coupe-de-400-millions-deuros-dans-laide-medicale-detat-devenue-totem-politique"
    }
   ],
-  "questions": [
-   {
-    "enonce": "De combien d'euros le Sénat a-t-il réduit les crédits de l'aide médicale d'État le 3 décembre 2026 ?",
-    "choix": [
-     "200 millions",
-     "400 millions",
-     "600 millions",
-     "800 millions"
-    ],
-    "bonne": 1,
-    "explication": "Le Sénat a retiré 400 millions d'euros à l'AME, de 1,2 milliard à 800 millions, contre l'avis du gouvernement. Les règles d'accès ont aussi été durcies.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Budget 2027 : le Sénat réduit de 400 millions d'euros l'aide médicale d'État",
+  "id": "2026-12-03-senat-ame-coupe-400-millions"
  },
  {
   "acteurs": [
@@ -640,12 +2207,30 @@
   "id": "2026-12-03-securite-routiere-campagne-marteau"
  },
  {
-  "id": "2026-12-03-philippe-mandat-le-plus-rate-macron",
-  "titre": "Philippe juge le mandat de Macron « le plus raté de la Ve République »",
-  "rubrique": "politique",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Édouard Philippe",
+   "Emmanuel Macron",
+   "Marine Le Pen"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Édouard Philippe est le candidat d'Horizons.",
   "croise": false,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le Crayon",
+     "Brut",
+     "Konbini",
+     "Blast"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel média a publié la vidéo où Édouard Philippe qualifie le mandat de Macron de « plus raté de la Ve République », le 3 décembre 2026 ?",
+    "explication": "Philippe a tenu ces propos dans une vidéo du média Le Crayon. Il a aussi dit avoir ramené le déficit sous 3 % quand il était Premier ministre."
+   }
+  ],
   "resume": "Candidat à la présidentielle, Édouard Philippe étrille le second quinquennat d'Emmanuel Macron dans une vidéo du média Le Crayon.",
   "retenir": [
    "Jeudi 3 décembre 2026 : Philippe parle du mandat « le plus raté de la Ve République »",
@@ -653,13 +2238,7 @@
    "Il regrette qu'on ait laissé « les vannes ouvertes » après le Covid, alors qu'il avait ramené le déficit sous 3 %",
    "Macron, dans Politico et Time, dit qu'il battrait Marine Le Pen s'il pouvait se représenter (Public Sénat)"
   ],
-  "contexte": "Édouard Philippe est le candidat d'Horizons.",
-  "acteurs": [
-   "Édouard Philippe",
-   "Emmanuel Macron",
-   "Marine Le Pen"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Présidentielle 2027 : Le mandat « le plus raté de la Ve République », Philippe étrille Macron",
@@ -677,84 +2256,8 @@
     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-emmanuel-macron-estime-quil-battrait-marine-le-pen-sans-aucun-doute-sil-pouvait-se-presenter-en-2027-et-ouvre-la-porte-a-un-retour"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel média a publié la vidéo où Édouard Philippe qualifie le mandat de Macron de « plus raté de la Ve République », le 3 décembre 2026 ?",
-    "choix": [
-     "Le Crayon",
-     "Brut",
-     "Konbini",
-     "Blast"
-    ],
-    "bonne": 0,
-    "explication": "Philippe a tenu ces propos dans une vidéo du média Le Crayon. Il a aussi dit avoir ramené le déficit sous 3 % quand il était Premier ministre.",
-    "difficulte": 3
-   }
-  ]
- },
- {
-  "id": "2026-12-03-nvidia-jensen-huang-audition-senat",
-  "titre": "Nvidia : Jensen Huang reconnaît une contrebande de puces vers la Chine",
-  "rubrique": "economie",
-  "date": "2026-12-03",
-  "ajoute": "2026-12-04",
-  "croise": false,
-  "resume": "Auditionné trois heures par le Sénat américain le 3 décembre, le PDG de Nvidia a admis que des puces avaient été introduites clandestinement en Chine.",
-  "retenir": [
-   "Audition du 3 décembre 2026 devant la commission bancaire du Sénat américain, durée environ 3 heures",
-   "Jensen Huang : « J'aurais dû être plus prudent »",
-   "Il reconnaît une contrebande de puces Nvidia vers la Chine",
-   "Il affirme que Megaspeed, par qui le scandale est arrivé, n'a pas de lien direct avec l'entreprise (Libération)"
-  ],
-  "contexte": "Le dossier mêle trafic de puces et scandale d'adultère et d'espionnage, devenu affaire de sécurité nationale selon Le Monde. Les médias résument différemment le rôle de Megaspeed.",
-  "acteurs": [
-   "Jensen Huang",
-   "Nvidia",
-   "Megaspeed",
-   "Sénat américain"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "Le Monde : « J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puce",
-    "type": "presse",
-    "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html"
-   },
-   {
-    "nom": "Libération : Nvidia : Jensen Huang reconnaît que des puces font l’objet d’une contrebande vers l’étranger",
-    "type": "presse",
-    "url": "https://www.liberation.fr/lifestyle/hightech/jensen-huang-reconnait-que-des-puces-nvidia-font-lobjet-dune-contrebande-vers-letranger-20261203_OJW37HLMMFEGVNQNVXIPTO43SE/"
-   },
-   {
-    "nom": "Le Figaro : Affaire Nvidia : Jensen Huang auditionné sans ménagement au Sénat",
-    "type": "presse",
-    "url": "https://www.lefigaro.fr/international/quel-a-ete-le-premier-indice-sherlock-jensen-huang-auditionne-sans-menagement-au-senat-20261204"
-   },
-   {
-    "nom": "BFMTV : Audition de Jensen Huang devant le Sénat: l'échange tendu entre un sénateur américain et le PDG de Nvidia",
-    "type": "tv",
-    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-audition-de-jensen-huang-devant-le-senat-l-echange-tendu-entre-un-senateur-americain-et-le-pdg-de-nvidia_VN-202612030925.html"
-   },
-   {
-    "nom": "France 24 : Puces Nvidia : Jensen Huang aux aveux",
-    "type": "tv",
-    "url": "https://www.france24.com/fr/%C3%A9missions/questions-directes/20261203-puces-nvidia-jensen-huang-aux-aveux"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Quel dirigeant a reconnu, lors d'une audition au Sénat américain le 3 décembre 2026, que des puces de son entreprise avaient été envoyées clandestinement en Chine ?",
-    "choix": [
-     "Lisa Su (AMD)",
-     "Jensen Huang (Nvidia)",
-     "Pat Gelsinger (Intel)",
-     "Satya Nadella (Microsoft)"
-    ],
-    "bonne": 1,
-    "explication": "Jensen Huang, PDG de Nvidia, a admis le 3 décembre une contrebande de puces vers la Chine, en disant qu'il aurait dû être plus prudent. L'audition a duré environ trois heures devant la commission bancaire du Sénat.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Philippe juge le mandat de Macron « le plus raté de la Ve République »",
+  "id": "2026-12-03-philippe-mandat-le-plus-rate-macron"
  },
  {
   "acteurs": [
@@ -810,12 +2313,29 @@
   "id": "2026-12-03-nepal-3915-disparus-declares-morts"
  },
  {
-  "id": "2026-12-03-meteo-france-2026-annee-la-plus-chaude",
-  "titre": "Météo-France : 2026 sera l'année la plus chaude jamais enregistrée en France",
-  "rubrique": "environnement",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Monique Barbut",
+   "Météo-France"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Météo-France estime qu'à l'échelle de 2100, 2026 serait une année « ordinaire, voire un peu fraîche ». L'année n'est pas terminée : le chiffre est une estimation.",
   "croise": true,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "13 °C",
+     "14 °C",
+     "15 °C",
+     "16 °C"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle température moyenne Météo-France estime-t-elle pour la France en 2026, année la plus chaude jamais enregistrée ?",
+    "explication": "La température moyenne de 2026 est estimée à 15 °C, un record depuis 1900 selon le bilan du 3 décembre. Le bilan a été présenté avec la ministre Monique Barbut."
+   }
+  ],
   "resume": "Selon le bilan de Météo-France présenté le 3 décembre, la température moyenne de 2026 atteint 15 °C, un record depuis 1900.",
   "retenir": [
    "Bilan présenté le 3 décembre 2026 par la ministre de la Transition écologique Monique Barbut",
@@ -823,12 +2343,7 @@
    "Record depuis le début des mesures en 1900",
    "Année marquée par sécheresse extrême et incendies généralisés (franceinfo)"
   ],
-  "contexte": "Météo-France estime qu'à l'échelle de 2100, 2026 serait une année « ordinaire, voire un peu fraîche ». L'année n'est pas terminée : le chiffre est une estimation.",
-  "acteurs": [
-   "Monique Barbut",
-   "Météo-France"
-  ],
-  "echeances": [],
+  "rubrique": "environnement",
   "sources": [
    {
     "nom": "Europe 1 : Climat : l'année 2026 sera « la plus chaude jamais enregistrée en France »",
@@ -861,39 +2376,39 @@
     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/les-monuments-nationaux-augmentent-leur-budget-d-entretien-pour-faire-face-au-changement-climatique-6149167"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle température moyenne Météo-France estime-t-elle pour la France en 2026, année la plus chaude jamais enregistrée ?",
-    "choix": [
-     "13 °C",
-     "14 °C",
-     "15 °C",
-     "16 °C"
-    ],
-    "bonne": 2,
-    "explication": "La température moyenne de 2026 est estimée à 15 °C, un record depuis 1900 selon le bilan du 3 décembre. Le bilan a été présenté avec la ministre Monique Barbut.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Météo-France : 2026 sera l'année la plus chaude jamais enregistrée en France",
+  "id": "2026-12-03-meteo-france-2026-annee-la-plus-chaude"
  },
  {
-  "id": "2026-12-03-marchand-200-papillon-record-du-monde",
-  "titre": "Mondiaux petit bassin : Léon Marchand champion du monde du 200 m papillon avec record du monde",
-  "rubrique": "sport",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Léon Marchand"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Le nombre exact de titres de Marchand dans la compétition n'est pas confirmé de façon concordante.",
   "croise": false,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "200 m quatre nages",
+     "200 m papillon",
+     "400 m quatre nages",
+     "200 m brasse"
+    ],
+    "difficulte": 2,
+    "enonce": "Sur quelle épreuve Léon Marchand a-t-il décroché un record du monde aux Mondiaux en petit bassin de Pékin, le 3 décembre 2026 ?",
+    "explication": "Marchand a remporté le 200 m papillon le 3 décembre avec un record du monde. Il avait débuté la compétition le 1er décembre sur 200 m quatre nages."
+   }
+  ],
   "resume": "Léon Marchand a remporté jeudi 3 décembre le 200 m papillon aux Mondiaux en petit bassin à Pékin, avec un record du monde à la clé.",
   "retenir": [
    "Jeudi 3 décembre 2026, Mondiaux de natation en petit bassin à Pékin",
    "Titre sur 200 m papillon avec record du monde (Europe 1)",
    "Léon Marchand avait débuté le 1er décembre par le 200 m quatre nages"
   ],
-  "contexte": "Le nombre exact de titres de Marchand dans la compétition n'est pas confirmé de façon concordante.",
-  "acteurs": [
-   "Léon Marchand"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Europe 1 : Mondiaux petit bassin : Léon Marchand sacré sur 200 m papillon avec le record du monde",
@@ -911,39 +2426,39 @@
     "url": "https://www.tf1info.fr/economie/videos/video-piscines-municipales-le-naufrage-budgetaire-19221-2479805.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Sur quelle épreuve Léon Marchand a-t-il décroché un record du monde aux Mondiaux en petit bassin de Pékin, le 3 décembre 2026 ?",
-    "choix": [
-     "200 m quatre nages",
-     "200 m papillon",
-     "400 m quatre nages",
-     "200 m brasse"
-    ],
-    "bonne": 1,
-    "explication": "Marchand a remporté le 200 m papillon le 3 décembre avec un record du monde. Il avait débuté la compétition le 1er décembre sur 200 m quatre nages.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Mondiaux petit bassin : Léon Marchand champion du monde du 200 m papillon avec record du monde",
+  "id": "2026-12-03-marchand-200-papillon-record-du-monde"
  },
  {
-  "id": "2026-12-03-macron-trois-smr-france-2030",
-  "titre": "France 2030 : Macron annonce trois nouveaux projets de petits réacteurs nucléaires",
-  "rubrique": "economie",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Emmanuel Macron"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "France 2030 est le programme d'investissement public lancé en 2021.",
   "croise": false,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Deux",
+     "Trois",
+     "Cinq",
+     "Huit"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de nouveaux projets de petits réacteurs modulaires (SMR) Emmanuel Macron a-t-il annoncés le 3 décembre 2026 dans le cadre de France 2030 ?",
+    "explication": "Macron a annoncé la sélection de trois nouveaux projets de SMR, qui s'ajoutent à deux déjà validés. L'annonce marquait le cinquième anniversaire de France 2030."
+   }
+  ],
   "resume": "Emmanuel Macron a annoncé le 3 décembre la sélection de trois nouveaux projets de petits réacteurs modulaires (SMR) dans le cadre de France 2030.",
   "retenir": [
    "Annonce du jeudi 3 décembre 2026, pour le cinquième anniversaire de France 2030",
    "Trois nouveaux projets de SMR (petits réacteurs modulaires)",
    "Ils s'ajoutent à deux projets déjà validés"
   ],
-  "contexte": "France 2030 est le programme d'investissement public lancé en 2021.",
-  "acteurs": [
-   "Emmanuel Macron"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Europe 1 : France 2030 : Emmanuel Macron annonce trois nouveaux projets de petits réacteurs nucléaires innovants",
@@ -956,28 +2471,39 @@
     "url": "https://www.liberation.fr/economie/nucleaire-trois-nouveaux-projets-de-petits-reacteurs-modulaires-annonces-par-emmanuel-macron-20261203_2UA674VF4VCSFGHPTVWWQ7PORI/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de nouveaux projets de petits réacteurs modulaires (SMR) Emmanuel Macron a-t-il annoncés le 3 décembre 2026 dans le cadre de France 2030 ?",
-    "choix": [
-     "Deux",
-     "Trois",
-     "Cinq",
-     "Huit"
-    ],
-    "bonne": 1,
-    "explication": "Macron a annoncé la sélection de trois nouveaux projets de SMR, qui s'ajoutent à deux déjà validés. L'annonce marquait le cinquième anniversaire de France 2030.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "France 2030 : Macron annonce trois nouveaux projets de petits réacteurs nucléaires",
+  "id": "2026-12-03-macron-trois-smr-france-2030"
  },
  {
-  "id": "2026-12-03-macron-faux-burnham-ambassadeurs-moscou",
-  "titre": "Moscou convoque les ambassadeurs français et britannique après un « faux grossier »",
-  "rubrique": "international",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Emmanuel Macron",
+   "Andy Burnham",
+   "Ministère russe des Affaires étrangères"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Les médias divergent sur le jour de la convocation (jeudi 3 ou vendredi 4 décembre). Une conférence sur la « flotte fantôme » russe se tient à Paris le 4 décembre.",
   "croise": true,
+  "date": "2026-12-03",
+  "echeances": [
+   {
+    "date": "2026-12-04",
+    "label": "Conférence de Paris sur la flotte fantôme russe"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "2027",
+     "2028",
+     "2029",
+     "2030"
+    ],
+    "difficulte": 2,
+    "enonce": "Jusqu'à quelle année la Russie prête-t-elle à Emmanuel Macron l'intention de prolonger la guerre en Ukraine dans un faux document dénoncé le 3 décembre 2026 ?",
+    "explication": "Le faux échange attribué à Macron et Andy Burnham évoque une guerre prolongée « au moins jusqu'en 2029 ». Paris et Londres l'ont qualifié de « faux grossier » et Moscou a convoqué leurs ambassadeurs."
+   }
+  ],
   "resume": "La Russie a convoqué les ambassadeurs de France et du Royaume-Uni après la diffusion d'un faux échange entre Emmanuel Macron et Andy Burnham.",
   "retenir": [
    "Faux document prêtant à Macron l'intention de prolonger la guerre en Ukraine « au moins jusqu'en 2029 »",
@@ -985,18 +2511,7 @@
    "La transcription est datée du « 16 octobre 2008 » (Libération)",
    "Les ambassadeurs de France et du Royaume-Uni sont convoqués au ministère russe des Affaires étrangères"
   ],
-  "contexte": "Les médias divergent sur le jour de la convocation (jeudi 3 ou vendredi 4 décembre). Une conférence sur la « flotte fantôme » russe se tient à Paris le 4 décembre.",
-  "acteurs": [
-   "Emmanuel Macron",
-   "Andy Burnham",
-   "Ministère russe des Affaires étrangères"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-04",
-    "label": "Conférence de Paris sur la flotte fantôme russe"
-   }
-  ],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Le Figaro : Kaliningrad, guerre en Ukraine jusqu’en 2029 : l’Élysée dénonce le «faux grossier» d’une «conversation» entre ",
@@ -1029,20 +2544,8 @@
     "url": "https://www.rfi.fr/fr/europe/20261203-moscou-convoque-les-ambassadeurs-fran%C3%A7ais-et-britannique-apr%C3%A8s-une-fuite-un-faux-grossier-selon-paris"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Jusqu'à quelle année la Russie prête-t-elle à Emmanuel Macron l'intention de prolonger la guerre en Ukraine dans un faux document dénoncé le 3 décembre 2026 ?",
-    "choix": [
-     "2027",
-     "2028",
-     "2029",
-     "2030"
-    ],
-    "bonne": 2,
-    "explication": "Le faux échange attribué à Macron et Andy Burnham évoque une guerre prolongée « au moins jusqu'en 2029 ». Paris et Londres l'ont qualifié de « faux grossier » et Moscou a convoqué leurs ambassadeurs.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Moscou convoque les ambassadeurs français et britannique après un « faux grossier »",
+  "id": "2026-12-03-macron-faux-burnham-ambassadeurs-moscou"
  },
  {
   "acteurs": [
@@ -1150,23 +2653,36 @@
   "id": "2026-12-03-kiev-quartier-ambassades-frappe"
  },
  {
-  "titre": "GTA VI : Rockstar confie des archives de création à la BnF",
-  "rubrique": "culture",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Rockstar Games",
+   "BnF"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Le jeu vidéo entre ainsi dans les collections de l'institution.",
   "croise": false,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "La Cinémathèque",
+     "La BnF",
+     "Le Centre Pompidou",
+     "Le Louvre"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle institution française accueille des archives de création de GTA VI, selon une annonce du 3 décembre 2026 ?",
+    "explication": "Rockstar Games a confié des archives de GTA VI à la BnF, dans un partenariat inédit. Elles seront accessibles aux chercheurs dès 2027."
+   }
+  ],
   "resume": "Rockstar Games confie une partie des archives de création de GTA VI à la Bibliothèque nationale de France, accessibles aux chercheurs dès 2027.",
   "retenir": [
    "Partenariat inédit entre Rockstar Games et la BnF, annoncé le 3 décembre 2026",
    "Documents internes et archives sur la création de Grand Theft Auto VI",
    "Accès aux chercheurs dès 2027"
   ],
-  "contexte": "Le jeu vidéo entre ainsi dans les collections de l'institution.",
-  "acteurs": [
-   "Rockstar Games",
-   "BnF"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "Europe 1 : «GTA VI» : des documents inédits liés à la conception du jeu confiés à la BnF",
@@ -1179,29 +2695,33 @@
     "url": "https://www.liberation.fr/economie/economie-numerique/documents-internes-et-archives-inedites-gta-vi-fait-son-entree-a-la-bibliotheque-nationale-de-france-20261203_ZKTQLDAHC5BPFKL7UXHTIDDE3A/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle institution française accueille des archives de création de GTA VI, selon une annonce du 3 décembre 2026 ?",
-    "choix": [
-     "La Cinémathèque",
-     "La BnF",
-     "Le Centre Pompidou",
-     "Le Louvre"
-    ],
-    "bonne": 1,
-    "explication": "Rockstar Games a confié des archives de GTA VI à la BnF, dans un partenariat inédit. Elles seront accessibles aux chercheurs dès 2027.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "GTA VI : Rockstar confie des archives de création à la BnF",
   "id": "2026-12-03-gta-vi-archives-bnf-rockstar"
  },
  {
-  "id": "2026-12-03-francais-accuse-meurtre-minnesota-nebraska",
-  "titre": "États-Unis : un Français de 21 ans refuse son transfert vers le Nebraska",
-  "rubrique": "international",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Minnesota",
+   "Nebraska"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Les faits ne sont pas jugés : présomption d'innocence.",
   "croise": false,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Texas",
+     "Nebraska",
+     "Floride",
+     "Dakota du Nord"
+    ],
+    "difficulte": 2,
+    "enonce": "Vers quel État américain un Français accusé de meurtre refuse-t-il d'être transféré depuis le Minnesota, début décembre 2026 ?",
+    "explication": "Le Français de 21 ans refuse d'être envoyé au Nebraska, où le crime a été commis et où il risquerait la peine de mort. Il est détenu dans le Minnesota."
+   }
+  ],
   "resume": "Interpellé dans le Minnesota, un Français de 21 ans accusé d'avoir tué son ex-petite amie refuse d'être transféré au Nebraska, où la peine de mort existe.",
   "retenir": [
    "Français de 21 ans, détenu dans le Minnesota",
@@ -1209,12 +2729,7 @@
    "Crime commis dans le Nebraska, où il serait passible de la peine de mort",
    "Il refuse son transfert vers cet État"
   ],
-  "contexte": "Les faits ne sont pas jugés : présomption d'innocence.",
-  "acteurs": [
-   "Minnesota",
-   "Nebraska"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : États-Unis : Un Français accusé de meurtre refuse son transfert vers un État où il risque la peine de mort",
@@ -1227,28 +2742,33 @@
     "url": "https://www.europe1.fr/international/etats-unis-un-francais-accuse-de-meurtre-refuse-son-transfert-vers-un-etat-ou-il-risque-la-peine-de-mort-1250768"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Vers quel État américain un Français accusé de meurtre refuse-t-il d'être transféré depuis le Minnesota, début décembre 2026 ?",
-    "choix": [
-     "Texas",
-     "Nebraska",
-     "Floride",
-     "Dakota du Nord"
-    ],
-    "bonne": 1,
-    "explication": "Le Français de 21 ans refuse d'être envoyé au Nebraska, où le crime a été commis et où il risquerait la peine de mort. Il est détenu dans le Minnesota.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "États-Unis : un Français de 21 ans refuse son transfert vers le Nebraska",
+  "id": "2026-12-03-francais-accuse-meurtre-minnesota-nebraska"
  },
  {
-  "id": "2026-12-03-cancer-du-sein-maladie-professionnelle-resolution",
-  "titre": "Cancer du sein : l'Assemblée demande sa reconnaissance comme maladie professionnelle",
-  "rubrique": "sciences",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Danielle Simonnet",
+   "Assemblée nationale"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Une résolution n'a pas de valeur contraignante : tout dépend du décret.",
   "croise": false,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Le cancer du poumon",
+     "Le cancer du sein",
+     "Le cancer de la prostate",
+     "Le cancer du côlon"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle maladie les députés ont-ils demandé d'inscrire aux tableaux de maladies professionnelles par une résolution votée le 3 décembre 2026 ?",
+    "explication": "L'Assemblée a voté le 3 décembre une résolution réclamant la reconnaissance du cancer du sein comme maladie professionnelle. Le gouvernement peut l'inscrire par décret."
+   }
+  ],
   "resume": "L'Assemblée nationale a voté le 3 décembre une résolution demandant au gouvernement d'inscrire le cancer du sein aux tableaux de maladies professionnelles.",
   "retenir": [
    "Résolution votée jeudi 3 décembre 2026",
@@ -1256,12 +2776,7 @@
    "La députée Danielle Simonnet salue une victoire (Libération)",
    "Le gouvernement peut inscrire la maladie par décret (TF1 Info)"
   ],
-  "contexte": "Une résolution n'a pas de valeur contraignante : tout dépend du décret.",
-  "acteurs": [
-   "Danielle Simonnet",
-   "Assemblée nationale"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "LCP : Cancer du sein: les députés demandent au gouvernement de l'inscrire parmi les maladies professionnelles",
@@ -1284,28 +2799,34 @@
     "url": "https://www.franceinfo.fr/sante/travail-de-nuit-radiations-produits-chimiques-que-dit-la-science-sur-le-lien-entre-activite-professionnelle-et-cancer-du-sein_8312847.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle maladie les députés ont-ils demandé d'inscrire aux tableaux de maladies professionnelles par une résolution votée le 3 décembre 2026 ?",
-    "choix": [
-     "Le cancer du poumon",
-     "Le cancer du sein",
-     "Le cancer de la prostate",
-     "Le cancer du côlon"
-    ],
-    "bonne": 1,
-    "explication": "L'Assemblée a voté le 3 décembre une résolution réclamant la reconnaissance du cancer du sein comme maladie professionnelle. Le gouvernement peut l'inscrire par décret.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Cancer du sein : l'Assemblée demande sa reconnaissance comme maladie professionnelle",
+  "id": "2026-12-03-cancer-du-sein-maladie-professionnelle-resolution"
  },
  {
-  "id": "2026-12-03-assemblee-maisons-fissurees-secheresse",
-  "titre": "Maisons fissurées par la sécheresse : l'Assemblée vote une meilleure indemnisation",
-  "rubrique": "environnement",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Sandrine Rousseau",
+   "Julie Laernoes",
+   "Assemblée nationale"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Le texte vise à rééquilibrer les rapports entre assurés et assureurs.",
   "croise": true,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Marine Tondelier",
+     "Sandrine Rousseau",
+     "Cyrielle Chatelain",
+     "Mathilde Panot"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle députée a déposé la proposition de loi sur l'indemnisation des maisons fissurées par la sécheresse, adoptée le 3 décembre 2026 ?",
+    "explication": "La proposition de loi de Sandrine Rousseau a été adoptée à l'unanimité par l'Assemblée le 3 décembre. Elle concerne le retrait-gonflement des argiles, qui menace des millions de maisons."
+   }
+  ],
   "resume": "Les députés ont adopté à l'unanimité, le 3 décembre, une proposition de loi écologiste pour mieux indemniser les victimes du retrait-gonflement des argiles.",
   "retenir": [
    "Vote à l'unanimité le jeudi 3 décembre 2026, dans la niche parlementaire des Écologistes",
@@ -1313,13 +2834,7 @@
    "Douze millions de maisons exposées au retrait-gonflement des argiles (franceinfo)",
    "Le texte doit désormais passer au Sénat (Libération)"
   ],
-  "contexte": "Le texte vise à rééquilibrer les rapports entre assurés et assureurs.",
-  "acteurs": [
-   "Sandrine Rousseau",
-   "Julie Laernoes",
-   "Assemblée nationale"
-  ],
-  "echeances": [],
+  "rubrique": "environnement",
   "sources": [
    {
     "nom": "France Inter : Maisons fissurées par la sécheresse : ce que l’Assemblée nationale a voté",
@@ -1337,28 +2852,33 @@
     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/les-deputes-adoptent-a-l-unanimite-un-texte-pour-mieux-indemniser-les-degats-causes-par-la-secheresse_8313195.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle députée a déposé la proposition de loi sur l'indemnisation des maisons fissurées par la sécheresse, adoptée le 3 décembre 2026 ?",
-    "choix": [
-     "Marine Tondelier",
-     "Sandrine Rousseau",
-     "Cyrielle Chatelain",
-     "Mathilde Panot"
-    ],
-    "bonne": 1,
-    "explication": "La proposition de loi de Sandrine Rousseau a été adoptée à l'unanimité par l'Assemblée le 3 décembre. Elle concerne le retrait-gonflement des argiles, qui menace des millions de maisons.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Maisons fissurées par la sécheresse : l'Assemblée vote une meilleure indemnisation",
+  "id": "2026-12-03-assemblee-maisons-fissurees-secheresse"
  },
  {
-  "id": "2026-12-03-air-france-klm-devient-aravel-group",
-  "titre": "Air France-KLM change de nom et devient Aravel Group",
-  "rubrique": "economie",
-  "date": "2026-12-03",
+  "acteurs": [
+   "Air France-KLM",
+   "Aravel Group"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Le changement vise à mieux fédérer les marques du groupe, selon Libération.",
   "croise": true,
+  "date": "2026-12-03",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Aravel Group",
+     "Avelia Group",
+     "Skyvia Group",
+     "Nordair Group"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel nouveau nom le groupe Air France-KLM a-t-il dévoilé le 3 décembre 2026 ?",
+    "explication": "Air France-KLM devient Aravel Group, pour « art of travel », nom retenu parmi 2 000 propositions. Le changement vise à mieux fédérer les marques du groupe."
+   }
+  ],
   "resume": "Le groupe franco-néerlandais Air France-KLM dévoile le 3 décembre son nouveau nom : Aravel Group, pour « art of travel ».",
   "retenir": [
    "Nouveau nom : Aravel Group, dévoilé jeudi 3 décembre 2026 à Paris",
@@ -1366,12 +2886,7 @@
    "Nom choisi parmi 2 000 propositions : simple, court, facile à prononcer dans toutes les langues",
    "Reconduction pour quatre ans du directeur général annoncée en même temps (Europe 1)"
   ],
-  "contexte": "Le changement vise à mieux fédérer les marques du groupe, selon Libération.",
-  "acteurs": [
-   "Air France-KLM",
-   "Aravel Group"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Europe 1 : Transport aérien : Air France-KLM change de nom et devient Aravel Group",
@@ -1389,20 +2904,8 @@
     "url": "https://www.tf1info.fr/transports/transport-aerien-le-groupe-air-france-klm-devoile-son-nouveau-nom-2479820.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel nouveau nom le groupe Air France-KLM a-t-il dévoilé le 3 décembre 2026 ?",
-    "choix": [
-     "Aravel Group",
-     "Avelia Group",
-     "Skyvia Group",
-     "Nordair Group"
-    ],
-    "bonne": 0,
-    "explication": "Air France-KLM devient Aravel Group, pour « art of travel », nom retenu parmi 2 000 propositions. Le changement vise à mieux fédérer les marques du groupe.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Air France-KLM change de nom et devient Aravel Group",
+  "id": "2026-12-03-air-france-klm-devient-aravel-group"
  },
  {
   "acteurs": [
