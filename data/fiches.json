@@ -1,21 +1,527 @@
 [
  {
-  "titre": "Voitures électriques : seuls 14 % des réparateurs formés à l'entretien",
-  "rubrique": "economie",
-  "date": "2026-12-05",
-  "ajoute": "2026-12-05",
+  "titre": "Venezuela : le convoi de María Corina Machado caillassé",
+  "rubrique": "international",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
   "croise": false,
+  "resume": "Le convoi de l'opposante María Corina Machado, prix Nobel de la paix 2025, a été caillassé ; la présidente par intérim appelle à stopper la « violence politique ».",
+  "retenir": [
+   "Convoi de María Corina Machado caillassé (Le Monde, 6 décembre 2026)",
+   "Machado, prix Nobel de la paix 2025, est revenue en octobre après dix mois d'exil",
+   "La présidente par intérim Delcy Rodríguez appelle à la fin de la « violence politique »"
+  ],
+  "contexte": "Un seul média consulté (Le Monde).",
+  "acteurs": [
+   "María Corina Machado",
+   "Delcy Rodríguez"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Venezuela : le convoi de l’opposante Maria Corina Machado, qui prône des élections libres, caillassé",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/06/venezuela-le-convoi-de-l-opposante-maria-corina-machado-qui-prone-des-elections-libres-caillasse_6818778_3210.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui a appelé à la fin de la « violence politique » après que le convoi de María Corina Machado a été caillassé, début décembre 2026 ?",
+    "choix": [
+     "Delcy Rodríguez",
+     "Edmundo González Urrutia",
+     "Nicolás Maduro",
+     "Juan Guaidó"
+    ],
+    "bonne": 0,
+    "explication": "La présidente par intérim du Venezuela, Delcy Rodríguez, a appelé à stopper la violence politique. Machado, prix Nobel de la paix 2025, plaide pour des élections libres.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-06-venezuela-convoi-machado-caillasse"
+ },
+ {
+  "titre": "Téléthon 2026 : 83,8 millions d'euros de promesses de dons",
+  "rubrique": "societe",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "La 40e édition du Téléthon s'est achevée avec 83 819 032 euros de promesses de dons, un montant légèrement supérieur à 2025.",
+  "retenir": [
+   "83 819 032 € de promesses de dons pour la 40e édition, dimanche 6 décembre 2026",
+   "Légère hausse par rapport à 2025",
+   "Dons ouverts jusqu'au 11 décembre (3637 ou telethon.fr)",
+   "Record de 2006 : 106 millions d'euros au total"
+  ],
+  "contexte": "Le Téléthon finance la recherche sur les maladies génétiques rares.",
+  "acteurs": [
+   "Téléthon",
+   "AFM"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-11",
+    "label": "Fin de la collecte des dons"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "BFMTV : Téléthon 2026: 83,8 millions d'euros de promesses de dons pour la 40e édition, un chiffre en légère hausse par rapport à 2025",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/sante/telethon-2026-83-8-millions-d-euros-de-promesses-de-dons-pour-la-40e-edition-un-chiffre-en-legere-hausse-par-rapport-a-2025_AN-202612060062.html"
+   },
+   {
+    "nom": "Le Monde : La 40ᵉ édition du Téléthon récolte près de 84 millions d’euros de promesses de dons, un montant similaire à l’année précédente",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/sante/article/2026/12/06/la-40e-edition-du-telethon-recolte-pres-de-84-millions-d-euros-de-promesses-de-dons-un-montant-similaire-a-l-annee-precedente_6818728_1651302.html"
+   },
+   {
+    "nom": "Ouest-France : Téléthon 2026 : 83,8 millions d’euros de promesses de dons, en hausse pour la 40e édition",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/sante/telethon/telethon-2026-83-8-millions-deuros-de-promesses-de-dons-en-hausse-pour-la-40e-edition-56da0ee6-f0ff-11f1-92a4-d1a3d49e8576"
+   },
+   {
+    "nom": "TF1 Info : Atteinte d'une maladie génétique très rare, Eléna enfin soignée grâce aux dons du Téléthon",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/video-atteinte-d-une-maladie-genetique-tres-rare-elena-enfin-soignee-grace-aux-dons-du-telethon-2480067.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien d'euros de promesses de dons la 40e édition du Téléthon a-t-elle recueillis à sa clôture, le 6 décembre 2026 ?",
+    "choix": [
+     "73,8 millions",
+     "83,8 millions",
+     "93,8 millions",
+     "103,8 millions"
+    ],
+    "bonne": 1,
+    "explication": "La 40e édition a recueilli 83 819 032 euros de promesses de dons, un peu plus qu'en 2025. Les dons restent ouverts jusqu'au 11 décembre.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "En quelle année le Téléthon a-t-il établi son record, avec 106 millions d'euros récoltés au total ?",
+    "choix": [
+     "2004",
+     "2006",
+     "2010",
+     "2012"
+    ],
+    "bonne": 1,
+    "explication": "Le record du Téléthon date de 2006, avec 106 millions d'euros. L'édition 2026 en reste loin, avec près de 84 millions de promesses.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-06-telethon-2026-83-8-millions"
+ },
+ {
+  "titre": "Sécurité routière : campagne sur les voitures tombées dans l'eau",
+  "rubrique": "societe",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "La Sécurité routière lance une campagne nationale : une personne meurt chaque semaine bloquée dans une voiture immergée.",
+  "retenir": [
+   "Campagne nationale lancée le 2 décembre 2026",
+   "Une personne meurt chaque semaine en France dans une voiture immergée",
+   "Reportage à Cogolin (Var), commune touchée par les inondations"
+  ],
+  "contexte": "Un seul média consulté (BFMTV).",
+  "acteurs": [
+   "Sécurité routière",
+   "Cogolin"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Voitures tombées dans l'eau: la Sécurité routière lance une campagne de prévention",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/societe/video-voitures-tombees-dans-l-eau-la-securite-routiere-lance-une-campagne-de-prevention_VN-202612060070.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Selon la Sécurité routière, à quelle fréquence une personne meurt-elle en France bloquée dans une voiture immergée, d'après la campagne lancée le 2 décembre 2026 ?",
+    "choix": [
+     "Une par jour",
+     "Une par semaine",
+     "Une par mois",
+     "Une par an"
+    ],
+    "bonne": 1,
+    "explication": "La Sécurité routière compte un mort par semaine. Sa campagne nationale, lancée le 2 décembre, explique les bons réflexes à adopter.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-06-securite-routiere-voitures-immergees"
+ },
+ {
+  "titre": "Moyen-Orient : cinq pétroliers touchés près d'Ormuz, les Houthis menacent Riyad",
+  "rubrique": "international",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "Les Gardiens de la Révolution affirment que cinq pétroliers ont été touchés par des explosions près d'Ormuz ; les Houthis menacent Riyad.",
+  "retenir": [
+   "Les Gardiens de la Révolution iraniens : cinq pétroliers touchés par des explosions près d'Ormuz (5 décembre 2026)",
+   "Au Yémen, les Houthis menacent de frapper des bâtiments emblématiques de Riyad"
+  ],
+  "contexte": "Annonce iranienne non recoupée par les médias consultés (Ouest-France seul).",
+  "acteurs": [
+   "Gardiens de la Révolution",
+   "Houthis",
+   "Arabie saoudite"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Ouest-France : Guerre au Moyen-Orient : cinq pétroliers touchés près d’Ormuz, les Houthis menacent Riyad… Les dernières infos",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-cinq-petroliers-touches-pres-dormuz-les-houthis-menacent-riyad-les-dernieres-infos-95afd80a-f120-11f1-bc2f-c3f38f7e51a5"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de pétroliers les Gardiens de la Révolution disent-ils avoir été touchés par des explosions près d'Ormuz le 5 décembre 2026 ?",
+    "choix": [
+     "3",
+     "5",
+     "7",
+     "9"
+    ],
+    "bonne": 1,
+    "explication": "Les Gardiens de la Révolution iraniens affirment que cinq pétroliers ont été touchés. Les Houthis menacent de leur côté de frapper Riyad.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-06-ormuz-cinq-petroliers-houthis-riyad"
+ },
+ {
+  "titre": "Harry Potter : la série débarque sur HBO Max à Noël",
+  "rubrique": "culture",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "La nouvelle série Harry Potter arrive sur HBO Max à Noël ; Amazon casse les prix de sets LEGO.",
+  "retenir": [
+   "Série Harry Potter diffusée sur HBO Max à Noël 2026",
+   "Promotions Amazon sur les sets LEGO Harry Potter (6 décembre 2026)"
+  ],
+  "contexte": "Un seul média consulté (Le Figaro) ; date exacte de diffusion à recouper.",
+  "acteurs": [
+   "Harry Potter",
+   "HBO Max",
+   "LEGO",
+   "Amazon"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Figaro : Harry Potter débarque sur HBO Max à Noël : ces sets LEGO iconiques sont à prix sacrifiés ce dimanche 6 décembre",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/bons-plans/harry-potter-debarque-sur-hbo-max-a-noel-ces-sets-lego-iconiques-sont-a-prix-sacrifies-ce-dimanche-6-decembre-20261206"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Sur quelle plateforme la nouvelle série Harry Potter arrive-t-elle à Noël, selon Le Figaro le 6 décembre 2026 ?",
+    "choix": [
+     "Netflix",
+     "Disney+",
+     "Prime Video",
+     "HBO Max"
+    ],
+    "bonne": 3,
+    "explication": "La nouvelle série Harry Potter est diffusée sur HBO Max à partir de Noël 2026. Amazon en profite pour proposer des promotions sur de nombreux sets LEGO Harry Potter.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-06-harry-potter-serie-hbo-max-noel"
+ },
+ {
+  "titre": "F1 : Isack Hadjar, première pole position à Abou Dhabi",
+  "rubrique": "sport",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
+  "croise": true,
+  "resume": "Le Français Isack Hadjar (Red Bull) s'élance en pole position du Grand Prix d'Abou Dhabi, dimanche 6 décembre, dernière course de la saison.",
+  "retenir": [
+   "Isack Hadjar (Red Bull), 22 ans : première pole de sa carrière, qualifications du 5 décembre 2026",
+   "Deuxième Français à décrocher une pole cette saison, après Pierre Gasly",
+   "Grand Prix d'Abou Dhabi le dimanche 6 décembre, dernière course de la saison"
+  ],
+  "contexte": "Le résultat de la course n'était pas connu au moment de la rédaction ; à compléter.",
+  "acteurs": [
+   "Isack Hadjar",
+   "Pierre Gasly",
+   "Red Bull"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-06",
+    "label": "Grand Prix d'Abou Dhabi"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Formule 1 : le Français Isack Hadjar décroche à Abou Dhabi la première pole position de sa carrière",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/formule-1-le-francais-isack-hadjar-decroche-a-abou-dhabi-la-premiere-pole-position-de-sa-carriere-1251815"
+   },
+   {
+    "nom": "Sud Radio : F1 : à Abou Dhabi, le Français Hadjar a une (petite) chance de gagner son premier GP",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/f1-a-abou-dhabi-le-francais-hadjar-a-une-petite-chance-de-gagner-son-premier-gp"
+   },
+   {
+    "nom": "Ouest-France : F1. À quelle heure et sur quelle chaîne TV voir le Grand Prix d’Abu Dhabi, avec Isack Hadjar en pole position",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/sport/formule-1/f1-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-grand-prix-dabu-dhabi-avec-isack-hadjar-en-pole-position-19cad02c-f0c7-11f1-bc2f-c3f38f7e51a5"
+   },
+   {
+    "nom": "franceinfo : Le Français Isack Hadjar signe à Abu Dhabi la première pole position de sa carrière en Formule 1",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/auto-moto/formule-1/le-francais-isack-hadjar-signe-a-abu-dhabi-la-premiere-pole-position-de-sa-carriere-en-formule-1_8316282.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel pilote français a décroché sa première pole position en Formule 1 le 5 décembre 2026 à Abou Dhabi ?",
+    "choix": [
+     "Pierre Gasly",
+     "Esteban Ocon",
+     "Isack Hadjar",
+     "Théo Pourchaire"
+    ],
+    "bonne": 2,
+    "explication": "Isack Hadjar (Red Bull) a signé la première pole de sa carrière lors des qualifications. Il est le deuxième Français à en obtenir une cette saison, après Pierre Gasly.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-06-f1-abou-dhabi-hadjar-pole"
+ },
+ {
+  "titre": "Équateur : inondations meurtrières liées à El Niño",
+  "rubrique": "environnement",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "Des pluies diluviennes liées à El Niño ont inondé la côte équatorienne : au moins trois morts, plusieurs disparus.",
+  "retenir": [
+   "Au moins 3 morts et plusieurs disparus sur la côte de l'Équateur (6 décembre 2026)",
+   "Environ 100 logements touchés",
+   "Pluies diluviennes liées au phénomène El Niño"
+  ],
+  "contexte": "Bilan provisoire (Ouest-France seul).",
+  "acteurs": [
+   "Équateur",
+   "El Niño"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Ouest-France : Équateur : au moins trois morts et plusieurs disparus dans des inondations",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/monde/equateur/equateur-au-moins-trois-morts-et-plusieurs-disparus-dans-des-inondations-c633e9c8-f132-11f1-92a4-d1a3d49e8576"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel phénomène climatique est lié aux pluies diluviennes qui ont inondé la côte de l'Équateur début décembre 2026 ?",
+    "choix": [
+     "La Niña",
+     "Le dipôle de l'océan Indien",
+     "El Niño",
+     "La mousson"
+    ],
+    "bonne": 2,
+    "explication": "Ouest-France relie les pluies diluviennes à El Niño. Elles ont fait au moins trois morts et touché une centaine de logements.",
+    "difficulte": 1
+   }
+  ],
+  "id": "2026-12-06-equateur-inondations-el-nino"
+ },
+ {
+  "titre": "Budget 2027 : ce que 49-3 ou ordonnances changeraient pour les retraités",
+  "rubrique": "politique",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "Désindexation des pensions ou suppression de l'abattement : l'effort demandé aux retraités dépendrait du recours au 49-3 ou aux ordonnances.",
+  "retenir": [
+   "Si le gouvernement recourt au 49-3 ou aux ordonnances, l'effort pour les retraités varie (BFMTV, 6 décembre 2026)",
+   "Pistes : désindexation des pensions ou suppression de l'abattement",
+   "Les ordonnances n'ont jamais été utilisées en matière budgétaire (LCP)"
+  ],
+  "contexte": "Scénarios prospectifs, aucune décision officielle.",
+  "acteurs": [
+   "Gouvernement",
+   "Retraités"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Désindexation des pensions ou suppression de l'abattement? Voici les efforts auxquels doivent s'attendre les retraités en cas de recours du gouvernement au 49-3 ou aux ordonnances pour le budget",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/patrimoine/retraite/desindexation-des-pensions-ou-suppression-de-l-abattement-voici-les-efforts-auxquels-doivent-s-attendre-les-retraites-en-cas-de-recours-du-gouvernement-au-49-3-ou-aux-ordonnances-pour-le-budget_AV-202612060056.html"
+   },
+   {
+    "nom": "LCP : Budget 2027: que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser?",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel dispositif, jamais utilisé en matière budgétaire, le gouvernement pourrait-il employer en plus du 49-3 pour adopter le budget 2027 ?",
+    "choix": [
+     "Les ordonnances",
+     "Le référendum",
+     "L'article 16",
+     "La dissolution"
+    ],
+    "bonne": 0,
+    "explication": "LCP rappelle que les ordonnances n'ont jamais servi pour un budget. Le gouvernement les envisage avec le 49-3 pour faire passer le budget 2027.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-06-budget-2027-retraites-49-3-ordonnances"
+ },
+ {
+  "titre": "Bondi : un homme arrêté avant la cérémonie en mémoire des victimes",
+  "rubrique": "international",
+  "date": "2026-12-06",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "Un homme a été arrêté dimanche 6 décembre sur la plage de Bondi, à Sydney, juste avant la cérémonie commémorative de l'attentat de Hanouka.",
+  "retenir": [
+   "Arrestation le 6 décembre 2026 sur la plage de Bondi (Sydney) avant une cérémonie",
+   "Attentat commis par deux terroristes lors de la fête juive de Hanouka",
+   "BFMTV parle de 16 morts"
+  ],
+  "contexte": "Un seul média consulté (BFMTV) ; bilan et motif de l'arrestation à recouper.",
+  "acteurs": [
+   "Bondi",
+   "Sydney"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Attentat de Bondi: un homme arrêté sur la plage avant une cérémonie commémorative de la tuerie qui avait fait 16 morts",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/oceanie/australie/attentat-de-bondi-un-homme-arrete-sur-la-plage-avant-une-ceremonie-commemorative-de-la-tuerie-qui-avait-fait-16-morts_AD-202612060071.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville australienne se trouve la plage de Bondi, où un homme a été arrêté le 6 décembre 2026 avant une cérémonie ?",
+    "choix": [
+     "Melbourne",
+     "Sydney",
+     "Perth",
+     "Brisbane"
+    ],
+    "bonne": 1,
+    "explication": "La plage de Bondi est à Sydney. La cérémonie rendait hommage aux victimes de l'attentat commis pendant la fête juive de Hanouka.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Lors de quelle fête juive l'attentat de Bondi, commémoré le 6 décembre 2026, avait-il eu lieu ?",
+    "choix": [
+     "Pessah",
+     "Hanouka",
+     "Souccot",
+     "Yom Kippour"
+    ],
+    "bonne": 1,
+    "explication": "Deux terroristes avaient attaqué une célébration de Hanouka à Bondi. Une cérémonie commémorative s'est tenue le 6 décembre 2026.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-06-bondi-ceremonie-commemorative-arrestation"
+ },
+ {
+  "titre": "Éric Zemmour chahuté à Amiens, trois interpellations",
+  "rubrique": "politique",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "Éric Zemmour a écourté sa visite au marché de Noël d'Amiens, ciblé par des slogans hostiles et des jets de projectiles.",
+  "retenir": [
+   "Éric Zemmour, candidat Reconquête, ciblé à Amiens le samedi 5 décembre 2026",
+   "Il se réfugie dans la cathédrale Notre-Dame d'Amiens",
+   "Trois personnes interpellées",
+   "Jets d'œufs selon franceinfo"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Éric Zemmour",
+   "Amiens"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Eric Zemmour, chahuté à Amiens, trouve refuge dans la cathédrale",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/elections/eric-zemmour-chahute-a-amiens-trouve-refuge-dans-la-cathedrale-20261205_BGOYFSQ63RDKFMDP5JFXNP53MY/"
+   },
+   {
+    "nom": "BFMTV : Amiens: Éric Zemmour victime de jets de projectiles lors d'un déplacement, trois personnes ont été interpellées",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/police-justice/video-amiens-eric-zemmour-victime-de-jets-de-projectiles-lors-d-un-deplacement-trois-personnes-ont-ete-interpellees_VN-202612060065.html"
+   },
+   {
+    "nom": "franceinfo : Eric Zemmour ciblé par des slogans hostiles et des jets d'œufs lors d'un déplacement à Amiens",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/politique/eric-zemmour/eric-zemmour-cible-par-des-slogans-hostiles-et-des-jets-d-ufs-lors-d-un-deplacement-a-amiens_8316459.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville Éric Zemmour a-t-il été ciblé par des jets de projectiles le 5 décembre 2026 ?",
+    "choix": [
+     "Lille",
+     "Amiens",
+     "Rouen",
+     "Reims"
+    ],
+    "bonne": 1,
+    "explication": "Zemmour a écourté sa visite du marché de Noël d'Amiens et s'est réfugié dans la cathédrale. Trois personnes ont été interpellées.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-05-zemmour-chahute-amiens"
+ },
+ {
+  "acteurs": [
+   "Garagistes"
+  ],
+  "ajoute": "2026-12-05",
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "croise": false,
+  "date": "2026-12-05",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "4 %",
+     "14 %",
+     "24 %",
+     "44 %"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle part des réparateurs automobiles est formée à l'entretien des voitures électriques en France, selon BFMTV le 5 décembre 2026 ?",
+    "explication": "Seuls 14 % des réparateurs sont formés à l'entretien des électriques, devenues majoritaires dans les immatriculations de novembre. La filière doit donc former beaucoup plus de garagistes."
+   }
+  ],
   "resume": "Seuls 14 % des réparateurs sont formés à l'entretien des voitures électriques, alors qu'elles sont devenues majoritaires dans les immatriculations de novembre.",
   "retenir": [
    "14 % des réparateurs formés à l'entretien des voitures électriques (BFMTV, 5 décembre 2026)",
    "Les électriques neuves sont plus vendues que les thermiques en novembre 2026, une première en France",
    "Question posée : la France peut-elle entretenir des millions de voitures électriques ?"
   ],
-  "contexte": "Faits tirés des titres et résumés des médias cités.",
-  "acteurs": [
-   "Garagistes"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "BFMTV : Voitures électriques: seuls 14% des réparateurs formés pour l'entretien",
@@ -23,28 +529,104 @@
     "url": "https://www.bfmtv.com/auto/video-voitures-electriques-seuls-14-des-reparateurs-formes-pour-l-entretien_VN-202612050110.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle part des réparateurs automobiles est formée à l'entretien des voitures électriques en France, selon BFMTV le 5 décembre 2026 ?",
-    "choix": [
-     "4 %",
-     "14 %",
-     "24 %",
-     "44 %"
-    ],
-    "bonne": 1,
-    "explication": "Seuls 14 % des réparateurs sont formés à l'entretien des électriques, devenues majoritaires dans les immatriculations de novembre. La filière doit donc former beaucoup plus de garagistes.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Voitures électriques : seuls 14 % des réparateurs formés à l'entretien",
   "id": "2026-12-05-voitures-electriques-14-pourcent-reparateurs-formes"
  },
  {
-  "titre": "Mort de Quentin Deranque : Raphaël Arnault sous pression après la révélation de ses messages",
+  "titre": "Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
   "rubrique": "politique",
   "date": "2026-12-05",
-  "ajoute": "2026-12-05",
+  "ajoute": "2026-12-06",
   "croise": false,
+  "resume": "Bruno Retailleau conteste les dates du 18 avril et du 2 mai retenues pour la présidentielle et demande de les avancer d'une semaine.",
+  "retenir": [
+   "Bruno Retailleau, candidat LR, saisit le Conseil constitutionnel le 5 décembre 2026",
+   "Dates retenues par le gouvernement : 18 avril (1er tour) et 2 mai (2nd tour)",
+   "Il demande d'avancer les dates d'une semaine",
+   "Crainte : les manifestations du 1er mai, veille du second tour, pèseraient sur le scrutin"
+  ],
+  "contexte": "Il invoque une « atteinte grave à la sincérité du scrutin ».",
+  "acteurs": [
+   "Bruno Retailleau",
+   "Conseil constitutionnel",
+   "Gouvernement"
+  ],
+  "echeances": [
+   {
+    "date": "2027-04-18",
+    "label": "Premier tour de la présidentielle (date contestée)"
+   },
+   {
+    "date": "2027-05-02",
+    "label": "Second tour (date contestée)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Libération : Mort de Quentin Deranque : Lisnard et Retailleau réclament la démission du député LFI Raphaël Arnault",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/mort-de-quentin-deranque-lisnard-et-retailleau-reclament-la-demission-du-depute-lfi-raphael-arnault-20261205_45FESZAO6RH6ZG6NCV52D7DPWA/"
+   },
+   {
+    "nom": "Europe 1 : Mort de Quentin Deranque : « Il est impossible qu'on laisse siéger » Raphaël Arnault, dit Retailleau",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/mort-de-quentin-deranque-il-est-impossible-quon-laisse-sieger-raphael-arnault-dit-retailleau-1251773"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle institution Bruno Retailleau a-t-il saisie le 5 décembre 2026 pour contester les dates de la présidentielle ?",
+    "choix": [
+     "Le Conseil d'État",
+     "Le Conseil constitutionnel",
+     "La Cour de cassation",
+     "Le Conseil supérieur de la magistrature"
+    ],
+    "bonne": 1,
+    "explication": "Le candidat LR a saisi le Conseil constitutionnel, craignant une atteinte à la sincérité du scrutin. Il veut avancer les deux tours d'une semaine.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quelle date le gouvernement a-t-il retenue pour le second tour de la présidentielle, que Bruno Retailleau conteste en décembre 2026 ?",
+    "choix": [
+     "25 avril",
+     "2 mai",
+     "9 mai",
+     "16 mai"
+    ],
+    "bonne": 1,
+    "explication": "Le second tour est fixé au 2 mai, le premier au 18 avril. Retailleau craint l'effet des manifestations du 1er mai, la veille du vote.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-05-retailleau-conseil-constitutionnel-dates-presidentielle"
+ },
+ {
+  "acteurs": [
+   "Raphaël Arnault",
+   "Quentin Deranque",
+   "Jeune Garde",
+   "La France insoumise"
+  ],
+  "ajoute": "2026-12-05",
+  "contexte": "Contenu exact des messages à recouper auprès du Figaro.",
+  "croise": false,
+  "date": "2026-12-05",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Raphaël Arnault",
+     "Sébastien Delogu",
+     "Louis Boyard",
+     "Thomas Portes"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel député LFI est sous pression après la révélation par Le Figaro, le 4 décembre 2026, de ses échanges avec des militants de la Jeune Garde ?",
+    "explication": "Raphaël Arnault est visé par la révélation de ses messages avec la Jeune Garde après la mort de Quentin Deranque à Lyon. Des appels à son départ de l'Assemblée sont lancés."
+   }
+  ],
   "resume": "Le Figaro a révélé le 4 décembre 2026 les messages échangés par le député LFI Raphaël Arnault avec des militants de la Jeune Garde après la mort de Quentin Deranque à Lyon.",
   "retenir": [
    "Révélation du Figaro le vendredi 4 décembre 2026",
@@ -52,14 +634,7 @@
    "Près de dix mois après la mort de Quentin Deranque",
    "Les appels à son départ de l'Assemblée s'intensifient (Europe 1)"
   ],
-  "contexte": "Contenu exact des messages à recouper auprès du Figaro.",
-  "acteurs": [
-   "Raphaël Arnault",
-   "Quentin Deranque",
-   "Jeune Garde",
-   "La France insoumise"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "Europe 1 : Mort de Quentin Deranque : Raphaël Arnault sous pression après la divulgation de ses échanges avec des militants de la ",
@@ -67,28 +642,81 @@
     "url": "https://www.europe1.fr/politique/mort-de-quentin-deranque-raphael-arnault-sous-pression-apres-la-divulgation-de-ses-echanges-avec-des-militants-de-la-jeune-garde-1251377"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel député LFI est sous pression après la révélation par Le Figaro, le 4 décembre 2026, de ses échanges avec des militants de la Jeune Garde ?",
-    "choix": [
-     "Raphaël Arnault",
-     "Sébastien Delogu",
-     "Louis Boyard",
-     "Thomas Portes"
-    ],
-    "bonne": 0,
-    "explication": "Raphaël Arnault est visé par la révélation de ses messages avec la Jeune Garde après la mort de Quentin Deranque à Lyon. Des appels à son départ de l'Assemblée sont lancés.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Mort de Quentin Deranque : Raphaël Arnault sous pression après la révélation de ses messages",
   "id": "2026-12-05-raphael-arnault-messages-jeune-garde"
  },
  {
-  "titre": "Détroit d'Ormuz : un F-16 américain s'écrase, son pilote est secouru",
+  "titre": "Pakistan : attaque d'un site minier et prise d'otages au Baloutchistan",
   "rubrique": "international",
   "date": "2026-12-05",
-  "ajoute": "2026-12-05",
+  "ajoute": "2026-12-06",
   "croise": false,
+  "resume": "Des séparatistes ont attaqué le 5 décembre un camp minier du Baloutchistan, suivi d'une prise d'otages.",
+  "retenir": [
+   "Attaque d'un site minier de Barrick, au Baloutchistan (sud-ouest du Pakistan), le 5 décembre 2026",
+   "Prise d'otages en cours selon France 24",
+   "Au moins 14 blessés ; plusieurs morts"
+  ],
+  "contexte": "Bilan des morts différent selon les médias (au moins 5 selon France 24, davantage selon RFI) : pas de question sur ce chiffre.",
+  "acteurs": [
+   "Barrick",
+   "Baloutchistan",
+   "Groupe séparatiste"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Pakistan : la prise d'otages est toujours en cours",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261205-pakistan-la-prise-d-otages-est-toujours-en-cours"
+   },
+   {
+    "nom": "RFI : Pakistan: plusieurs morts dans l'attaque d'une mine suivie d'une prise d'otages au Baloutchistan",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-pakistan-plusieurs-morts-dans-l-attaque-d-une-mine-suivie-d-une-prise-d-otages-au-baloutchistan"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel géant minier canadien exploite le site attaqué au Baloutchistan le 5 décembre 2026 ?",
+    "choix": [
+     "Barrick",
+     "Glencore",
+     "Rio Tinto",
+     "BHP"
+    ],
+    "bonne": 0,
+    "explication": "Le site minier attaqué au Baloutchistan, dans le sud-ouest du Pakistan, appartient au géant canadien Barrick. Un groupe séparatiste a mené l'attaque, suivie d'une prise d'otages.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-pakistan-baloutchistan-mine-barrick-otages"
+ },
+ {
+  "acteurs": [
+   "Donald Trump",
+   "Iran",
+   "Armée américaine"
+  ],
+  "ajoute": "2026-12-05",
+  "contexte": "Cause du crash non confirmée.",
+  "croise": false,
+  "date": "2026-12-05",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "F-16",
+     "F-35",
+     "F-15",
+     "F/A-18"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel type d'avion de combat américain s'est écrasé près du détroit d'Ormuz le 4 décembre 2026, son pilote ayant été secouru ?",
+    "explication": "Un F-16 américain s'est écrasé près d'Ormuz et son pilote a été secouru, a confirmé Donald Trump. La cause reste inconnue, un tir de missile iranien n'étant pas exclu."
+   }
+  ],
   "resume": "Donald Trump a confirmé le 4 décembre 2026 le sauvetage du pilote d'un F-16 américain écrasé près du détroit d'Ormuz ; la cause du crash reste inconnue.",
   "retenir": [
    "Crash d'un F-16 américain près du détroit d'Ormuz, vendredi 4 décembre 2026",
@@ -96,13 +724,7 @@
    "Cause inconnue : tir de missile sol-air iranien évoqué par une source du Washington Post",
    "Le Monde : de plus en plus de navires attaqués dans le détroit, par des drones et missiles iraniens plutôt que par des mines"
   ],
-  "contexte": "Cause du crash non confirmée.",
-  "acteurs": [
-   "Donald Trump",
-   "Iran",
-   "Armée américaine"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Guerre en Iran : Trump affirme qu’un pilote de F-16 a été secouru dans le détroit d’Ormuz",
@@ -120,28 +742,261 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/05/dans-le-detroit-d-ormuz-de-plus-en-plus-de-navires-attaques-mais-des-mines-introuvables_6818500_3210.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel type d'avion de combat américain s'est écrasé près du détroit d'Ormuz le 4 décembre 2026, son pilote ayant été secouru ?",
-    "choix": [
-     "F-16",
-     "F-35",
-     "F-15",
-     "F/A-18"
-    ],
-    "bonne": 0,
-    "explication": "Un F-16 américain s'est écrasé près d'Ormuz et son pilote a été secouru, a confirmé Donald Trump. La cause reste inconnue, un tir de missile iranien n'étant pas exclu.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Détroit d'Ormuz : un F-16 américain s'écrase, son pilote est secouru",
   "id": "2026-12-05-ormuz-pilote-f16-secouru"
  },
  {
-  "titre": "Malik Oussekine : Paris rend hommage quarante ans après sa mort",
-  "rubrique": "societe",
+  "titre": "Nidal Hasan fusillé au Texas, 17 ans après l'attentat de Fort Hood",
+  "rubrique": "international",
   "date": "2026-12-05",
-  "ajoute": "2026-12-05",
+  "ajoute": "2026-12-06",
+  "croise": true,
+  "resume": "L'auteur de l'attentat de Fort Hood (2009) a été exécuté samedi 5 décembre 2026 par un peloton d'exécution de l'armée américaine.",
+  "retenir": [
+   "Nidal Hasan, 56 ans, ancien psychiatre militaire, fusillé le 5 décembre 2026 à Fort Hood (Texas)",
+   "Attentat de 2009 : 13 morts dont 12 militaires et plus de 30 blessés",
+   "La Cour suprême avait rejeté son dernier recours la veille, le 4 décembre",
+   "Donald Trump a renoncé à la retransmission en direct, après des critiques"
+  ],
+  "contexte": "Première exécution par peloton ordonnée par l'armée américaine depuis des décennies ; les médias divergent sur la date du précédent (1945 selon TF1, RFI et Le Monde, 1961 selon franceinfo).",
+  "acteurs": [
+   "Nidal Hasan",
+   "Donald Trump",
+   "Armée américaine",
+   "Cour suprême des États-Unis"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Le soldat Nidal Hasan a été fusillé par un peloton militaire au Texas, une première pour l’armée américaine depuis le précédent désastreux de 1945",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html"
+   },
+   {
+    "nom": "franceinfo : Auteur d'un attentat mortel contre des soldats américains en 2009, Nidal Hasan a été fusillé au Texas par l'armée américaine",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/usa/auteur-d-un-attentat-mortel-contre-des-soldats-americains-en-2009-nidal-hasan-a-ete-fusille-au-texas-par-l-armee-americaine_8316528.html"
+   },
+   {
+    "nom": "Europe 1 : États-Unis : Nidal Hasan fusillé au Texas pour le meurtre de soldats américains",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/etats-unis-nidal-hasan-fusille-au-texas-pour-le-meurtre-de-soldats-americains-1251902"
+   },
+   {
+    "nom": "TF1 Info : Nidal Hasan a été fusillé au Texas par un peloton d'exécution pour le meurtre de soldats américains",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/etats-unis-nidal-hasan-a-ete-fusille-au-texas-par-un-peloton-d-execution-pour-le-meurtre-de-soldats-americains-2480122.html"
+   },
+   {
+    "nom": "Libération : Avec l’exécution de Nidal Hasan, l’armée américaine renoue avec la peine capitale",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/amerique/etats-unis-nidal-hassan-sera-fusille-samedi-une-premiere-execution-de-ce-type-dans-le-pays-depuis-la-seconde-guerre-mondiale-20261203_GGLVL5FDGJF35HPPFQAMQCQEZE/"
+   },
+   {
+    "nom": "RFI : États-Unis: l'auteur de la tuerie de la base de Fort Hood a été exécuté par un peloton de l'armée, une première depuis 1945",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261205-%C3%A9tats-unis-un-peloton-d-ex%C3%A9cution-de-l-arm%C3%A9e-a-fusill%C3%A9-l-auteur-de-la-tuerie-de-la-base-de-fort-hood"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel ancien psychiatre militaire a été fusillé le 5 décembre 2026 à Fort Hood, au Texas, pour l'attentat de 2009 ?",
+    "choix": [
+     "Nidal Hasan",
+     "Dzhokhar Tsarnaev",
+     "Dylann Roof",
+     "Robert Bowers"
+    ],
+    "bonne": 0,
+    "explication": "Nidal Hasan, 56 ans, a été exécuté par un peloton de l'armée à Fort Hood, sur les lieux de son attaque. La Cour suprême avait rejeté son dernier recours le 4 décembre.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Combien de personnes Nidal Hasan avait-il tuées lors de l'attentat de Fort Hood en 2009, avant d'être fusillé le 5 décembre 2026 ?",
+    "choix": [
+     "11",
+     "12",
+     "13",
+     "15"
+    ],
+    "bonne": 2,
+    "explication": "L'attaque de 2009 avait fait 13 morts, dont 12 militaires, et plus de 30 blessés. Hasan a été exécuté sur les lieux mêmes de l'attentat.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-nidal-hasan-fusille-fort-hood"
+ },
+ {
+  "titre": "Mike Waltz nommé porte-parole de la Maison-Blanche",
+  "rubrique": "international",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-06",
   "croise": false,
+  "resume": "Donald Trump nomme son ex-conseiller à la sécurité nationale Mike Waltz porte-parole de la Maison-Blanche, à partir du 1er janvier.",
+  "retenir": [
+   "Mike Waltz, actuel ambassadeur des États-Unis à l'ONU, nommé porte-parole de la Maison-Blanche (5 décembre 2026)",
+   "Prise de fonctions le 1er janvier",
+   "Il avait perdu son poste de conseiller à la sécurité nationale en mai 2025 après le « Signalgate »",
+   "Ancien officier des Bérets verts"
+  ],
+  "contexte": "Le Signalgate : un journaliste avait été ajouté par erreur à une conversation avant des frappes au Yémen.",
+  "acteurs": [
+   "Mike Waltz",
+   "Donald Trump"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Prise de fonctions de Mike Waltz"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Figaro : Ancien officier des Bérets verts, à l’origine du «Signalgate»… Qui est Mike Waltz, le nouveau porte-parole de la Maison-Blanche ?",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/international/ancien-officier-des-berets-verts-a-l-origine-du-signalgate-qui-est-mike-waltz-le-nouveau-porte-parole-de-la-maison-blanche-20261205"
+   },
+   {
+    "nom": "Libération : Donald Trump nomme son ex-conseiller à la sécurité gaffeur Mike Waltz porte-parole de la Maison Blanche",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/amerique/donald-trump-nomme-son-ex-conseiller-a-la-securite-gaffeur-mike-waltz-porte-parole-de-la-maison-blanche-20261205_E4GEEX6QW5FCNNOJBPNQ7EYWDY/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui Donald Trump a-t-il nommé porte-parole de la Maison-Blanche le 5 décembre 2026 ?",
+    "choix": [
+     "Marco Rubio",
+     "Mike Waltz",
+     "Pete Hegseth",
+     "Steve Witkoff"
+    ],
+    "bonne": 1,
+    "explication": "Mike Waltz, ambassadeur à l'ONU, prendra ses fonctions le 1er janvier. Il avait quitté la Sécurité nationale après le Signalgate en mai 2025.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "À partir de quelle date Mike Waltz doit-il exercer comme porte-parole de la Maison-Blanche, selon l'annonce du 5 décembre 2026 ?",
+    "choix": [
+     "15 décembre",
+     "1er janvier",
+     "20 janvier",
+     "1er février"
+    ],
+    "bonne": 1,
+    "explication": "Il prendra ses fonctions le 1er janvier. Son passé au Conseil de sécurité nationale est marqué par le scandale du Signalgate.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-mike-waltz-porte-parole-maison-blanche"
+ },
+ {
+  "titre": "Léon Marchand, record du monde du 400 m 4 nages en petit bassin à Pékin",
+  "rubrique": "sport",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-06",
+  "croise": true,
+  "resume": "Léon Marchand s'est offert samedi 5 décembre un troisième titre mondial en petit bassin, avec un record du monde sur 400 m 4 nages en 3 min 52 s 23.",
+  "retenir": [
+   "400 m 4 nages en 3'52\"23, record du monde battu de plus de 2 secondes (Mondiaux petit bassin, Pékin, 5 décembre 2026)",
+   "Troisième titre en trois épreuves individuelles pour Marchand",
+   "Maxime Grousset sacré sur 100 m papillon aux mêmes Mondiaux"
+  ],
+  "contexte": "Le 400 m 4 nages était la dernière course individuelle de Marchand à ces Mondiaux en petit bassin.",
+  "acteurs": [
+   "Léon Marchand",
+   "Maxime Grousset"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Mondiaux petit bassin : Léon Marchand sacré sur 400 m quatre nages avec un nouveau record du monde",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/mondiaux-petit-bassin-leon-marchand-sacre-sur-400-m-quatre-nages-avec-un-nouveau-record-du-monde-1251779"
+   },
+   {
+    "nom": "RFI : Mondiaux petit bassin: Léon Marchand rafle l’or sur le 400m quatre nages avec un nouveau record du monde",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/sports/20261205-mondiaux-petit-bassin-l%C3%A9on-marchand-rafle-l-or-sur-le-400m-4-nages-avec-un-nouveau-record-du-monde"
+   },
+   {
+    "nom": "Libération : Mondiaux de natation : Léon Marchand décroche l’or et le record du monde en 400 m quatre nages",
+    "type": "presse",
+    "url": "https://www.liberation.fr/sports/mondiaux-de-natation-leon-marchand-decroche-lor-et-le-record-du-monde-en-400-m-quatre-nages-20261205_D6P4C7LECBC7FE56ABL6PBSBG4/"
+   },
+   {
+    "nom": "franceinfo : Léon Marchand s'offre un troisième titre mondial en petit bassin, sur 400 m 4 nages avec un nouveau record du monde",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/leon-marchand-s-offre-un-troisieme-titre-mondial-en-petit-bassin-sur-400-m-4-ages-avec-un-nouveau-record-du-monde_8316132.html"
+   },
+   {
+    "nom": "TF1 Info : Trois médailles d'or, quatre records : jusqu'où ira Léon Marchand ?",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/videos/video-trois-medailles-d-or-quatre-records-jusqu-ou-ira-leon-marchand-87476-2480135.html"
+   },
+   {
+    "nom": "France 24 : 🔴 Natation : records du monde en cascade pour Léon Marchand aux Mondiaux en petit bassin de Pékin",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/sports/20261205-records-leon-marchand-natation-mondiaux-raisons-succes"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Sur quelle épreuve Léon Marchand a-t-il battu le record du monde le 5 décembre 2026 aux Mondiaux en petit bassin de Pékin ?",
+    "choix": [
+     "200 m 4 nages",
+     "400 m 4 nages",
+     "200 m papillon",
+     "400 m nage libre"
+    ],
+    "bonne": 1,
+    "explication": "Marchand a remporté le 400 m 4 nages en 3 min 52 s 23, battant le record de plus de deux secondes. C'était son troisième titre en trois courses individuelles.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quelle épreuve Maxime Grousset a-t-il été sacré lors des Mondiaux de natation en petit bassin de Pékin, en décembre 2026 ?",
+    "choix": [
+     "50 m papillon",
+     "100 m nage libre",
+     "100 m papillon",
+     "50 m nage libre"
+    ],
+    "bonne": 2,
+    "explication": "Maxime Grousset a décroché le titre mondial sur 100 m papillon. Il s'ajoute aux trois titres de Léon Marchand pour les Bleus à Pékin.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-marchand-400-4-nages-record-monde-pekin"
+ },
+ {
+  "acteurs": [
+   "Malik Oussekine",
+   "Emmanuel Grégoire"
+  ],
+  "ajoute": "2026-12-05",
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "croise": false,
+  "date": "2026-12-05",
+  "echeances": [
+   {
+    "date": "2026-12-06",
+    "label": "Hommage à Paris, 40 ans après"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "La loi Devaquet",
+     "La loi Pasqua",
+     "La loi Savary",
+     "La loi Falloux"
+    ],
+    "difficulte": 3,
+    "enonce": "Contre quelle loi manifestaient les étudiants lors de la nuit du 5 au 6 décembre 1986, où Malik Oussekine a été tué par des policiers ?",
+    "explication": "Malik Oussekine, 22 ans, est mort dans la nuit du 5 au 6 décembre 1986, frappé par des policiers pendant les manifestations contre la loi Devaquet. Paris lui rend hommage quarante ans après."
+   }
+  ],
   "resume": "Quarante ans après sa mort dans la nuit du 5 au 6 décembre 1986, Paris rend hommage à Malik Oussekine, tué par des policiers pendant les manifestations contre la loi Devaquet.",
   "retenir": [
    "Malik Oussekine, étudiant de 22 ans, mort dans la nuit du 5 au 6 décembre 1986 à Paris sous les coups de policiers",
@@ -149,17 +1004,7 @@
    "Hommage de la mairie de Paris, par Emmanuel Grégoire, dimanche 6 décembre 2026",
    "Il reste un symbole des violences policières"
   ],
-  "contexte": "Faits tirés des titres et résumés des médias cités.",
-  "acteurs": [
-   "Malik Oussekine",
-   "Emmanuel Grégoire"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-06",
-    "label": "Hommage à Paris, 40 ans après"
-   }
-  ],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Violences policières : Qui était Malik Oussekine, auquel Paris rend hommage quarante ans après sa mort ?",
@@ -172,40 +1017,110 @@
     "url": "https://www.ouest-france.fr/societe/police/recit-il-hurlait-laissez-moi-il-y-a-40-ans-malik-oussekine-etait-tue-par-des-policiers-en-marge-dune-mobilisation-etudiante-f7a506be-ea65-11f1-bb2d-c71dc7920c2a"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Contre quelle loi manifestaient les étudiants lors de la nuit du 5 au 6 décembre 1986, où Malik Oussekine a été tué par des policiers ?",
-    "choix": [
-     "La loi Devaquet",
-     "La loi Pasqua",
-     "La loi Savary",
-     "La loi Falloux"
-    ],
-    "bonne": 0,
-    "explication": "Malik Oussekine, 22 ans, est mort dans la nuit du 5 au 6 décembre 1986, frappé par des policiers pendant les manifestations contre la loi Devaquet. Paris lui rend hommage quarante ans après.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Malik Oussekine : Paris rend hommage quarante ans après sa mort",
   "id": "2026-12-05-malik-oussekine-40-ans-hommage-paris"
  },
  {
-  "titre": "États-Unis : un agent de l'ICE blesse grièvement un homme par balle à San Antonio",
-  "rubrique": "international",
+  "titre": "Pub de Noël : Intermarché relance son loup avec « Le Mal-Aimé 2 »",
+  "rubrique": "medias",
   "date": "2026-12-05",
-  "ajoute": "2026-12-05",
+  "ajoute": "2026-12-06",
   "croise": false,
+  "resume": "Intermarché a diffusé samedi 5 décembre au soir sur France 2 « Le Mal-Aimé 2 », film de 2 min 30 où le loup est rejoint par un louveteau.",
+  "retenir": [
+   "Enseigne : Intermarché ; film « Le Mal-Aimé 2 » de 2 min 30, diffusé le 5 décembre 2026 sur France 2",
+   "Le loup tente de convertir un louveteau aux légumes",
+   "Agence : Romance (cofondateur Christophe Lichtenstein), studio d'animation français, sans IA, 9 mois de travail",
+   "Premier volet (2025) : un milliard de vues dans le monde ; produits dérivés (porte-clés, peluches)"
+  ],
+  "contexte": "La page franceinfo précise que la pub n'utilise pas d'intelligence artificielle.",
+  "acteurs": [
+   "Intermarché",
+   "Agence Romance",
+   "France 2"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : VIDEO. Le Loup « mal-aimé » d’Intermarché fait son retour dans une nouvelle publicité… tout aussi émouvante",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4268087-20261205-loup-mal-aime-intermarche-fait-retour-nouvelle-publicite-tout-aussi-emouvante"
+   },
+   {
+    "nom": "Libération : Le loup star de la pub Intermarché revient dans la bergerie avec un louveteau",
+    "type": "presse",
+    "url": "https://www.liberation.fr/lifestyle/consommation/le-loup-star-de-la-pub-intermarche-revient-dans-la-bergerie-avec-un-louveteau-20261205_2GEP7EC5B5ABVESOB77MRSSQ6M/"
+   },
+   {
+    "nom": "TF1 Info : Le célèbre loup \"mal aimé\" d'Intermarché de retour dans une nouvelle pub",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/le-celebre-loup-mal-aime-d-intermarche-de-retour-dans-une-nouvelle-pub-2480154.html"
+   },
+   {
+    "nom": "franceinfo : \"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/le-mal-aime-2-le-loup-d-intermarche-fait-son-retour-dans-une-nouvelle-publicite-de-noel_8316516.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle enseigne a diffusé le 5 décembre 2026 « Le Mal-Aimé 2 », suite de sa pub de Noël au loup ?",
+    "choix": [
+     "Carrefour",
+     "Intermarché",
+     "Lidl",
+     "E.Leclerc"
+    ],
+    "bonne": 1,
+    "explication": "Intermarché a dévoilé le deuxième volet de son film au loup, avec un louveteau. Le premier volet avait cumulé un milliard de vues dans le monde.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quelle agence a conçu la publicité « Le Mal-Aimé 2 » d'Intermarché, diffusée en décembre 2026 ?",
+    "choix": [
+     "BETC",
+     "Romance",
+     "Publicis Conseil",
+     "Havas Paris"
+    ],
+    "bonne": 1,
+    "explication": "C'est l'agence Romance, dont Christophe Lichtenstein est cofondateur, qui a conçu le film, animé par un studio français. Le travail a duré neuf mois, sans intelligence artificielle.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-intermarche-mal-aime-2-loup-louveteau"
+ },
+ {
+  "acteurs": [
+   "ICE",
+   "Police de San Antonio"
+  ],
+  "ajoute": "2026-12-05",
+  "contexte": "Circonstances à recouper.",
+  "croise": false,
+  "date": "2026-12-05",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "San Antonio",
+     "Houston",
+     "Dallas",
+     "Austin"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quelle ville du Texas un agent de l'ICE a-t-il grièvement blessé par balle un homme le 4 décembre 2026 ?",
+    "explication": "Un agent de l'ICE a blessé par balle un homme à San Antonio, qui est dans un état critique. La police locale enquête sur les circonstances."
+   }
+  ],
   "resume": "Un agent de l'ICE, la police de l'immigration américaine, a grièvement blessé par balle un homme à San Antonio (Texas) le 4 décembre 2026.",
   "retenir": [
    "Tir d'un agent de l'ICE à San Antonio (Texas), vendredi 4 décembre 2026",
    "L'homme est dans un état critique, opéré à l'hôpital (chef de la police de San Antonio)",
    "La police locale enquête sur les circonstances"
   ],
-  "contexte": "Circonstances à recouper.",
-  "acteurs": [
-   "ICE",
-   "Police de San Antonio"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Etats-Unis : Un homme grièvement blessé par un agent de l’ICE à San Antonio",
@@ -218,28 +1133,101 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/05/l-ice-la-police-de-l-immigration-americaine-blesse-grievement-par-balle-un-homme-au-texas_6818431_3210.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle ville du Texas un agent de l'ICE a-t-il grièvement blessé par balle un homme le 4 décembre 2026 ?",
-    "choix": [
-     "San Antonio",
-     "Houston",
-     "Dallas",
-     "Austin"
-    ],
-    "bonne": 0,
-    "explication": "Un agent de l'ICE a blessé par balle un homme à San Antonio, qui est dans un état critique. La police locale enquête sur les circonstances.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "États-Unis : un agent de l'ICE blesse grièvement un homme par balle à San Antonio",
   "id": "2026-12-05-ice-san-antonio-homme-blesse-par-balle"
  },
  {
-  "titre": "Fête des lumières de Lyon : 27e édition du 5 au 8 décembre",
-  "rubrique": "culture",
+  "titre": "Grève des remorqueurs : des navires bloqués dans les ports français",
+  "rubrique": "economie",
   "date": "2026-12-05",
-  "ajoute": "2026-12-05",
+  "ajoute": "2026-12-06",
   "croise": false,
+  "resume": "Les marins remorqueurs ont reconduit leur grève jusqu'à mardi pour défendre le pavillon français, contesté par Bruxelles.",
+  "retenir": [
+   "Grève reconduite le 5 décembre 2026 jusqu'au mardi 8 décembre",
+   "Cause : procédure d'infraction de la Commission européenne contre la France, l'Italie et l'Espagne",
+   "Elle vise l'obligation de battre pavillon national pour les navires de remorquage",
+   "Des navires commerciaux restent bloqués dans les grands ports"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Marins remorqueurs",
+   "Commission européenne"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-08",
+    "label": "Échéance de la grève reconduite"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Grève des remorqueurs reconduite dans les ports français, des navires commerciaux toujours bloqués",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/greve-des-remorqueurs-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques-1251854"
+   },
+   {
+    "nom": "franceinfo : La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Jusqu'à quel jour les marins remorqueurs des ports français ont-ils reconduit leur grève le 5 décembre 2026 ?",
+    "choix": [
+     "Lundi",
+     "Mardi",
+     "Mercredi",
+     "Vendredi"
+    ],
+    "bonne": 1,
+    "explication": "La grève des remorqueurs est reconduite jusqu'à mardi 8 décembre 2026. Elle continue de bloquer des navires commerciaux dans les principaux ports commerciaux français.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle institution a lancé la procédure d'infraction contestée par les remorqueurs français en décembre 2026 ?",
+    "choix": [
+     "Le Parlement européen",
+     "La Commission européenne",
+     "La Cour de justice de l'UE",
+     "Le Conseil de l'UE"
+    ],
+    "bonne": 1,
+    "explication": "La Commission européenne demande à la France, l'Italie et l'Espagne de supprimer l'obligation de pavillon national pour le remorquage. Les marins y voient une menace.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-05-greve-remorqueurs-ports-francais"
+ },
+ {
+  "acteurs": [
+   "Ville de Lyon"
+  ],
+  "ajoute": "2026-12-05",
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "croise": false,
+  "date": "2026-12-05",
+  "echeances": [
+   {
+    "date": "2026-12-08",
+    "label": "Fin de la Fête des lumières"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Pac-Man",
+     "Tetris",
+     "Space Invaders",
+     "Super Mario"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel jeu vidéo emblématique inspire une œuvre de la 27e Fête des Lumières de Lyon (5-8 décembre 2026) ?",
+    "explication": "La 27e Fête des Lumières de Lyon, du 5 au 8 décembre 2026, mêle climat, IA et Pac-Man. Les 27 œuvres ont été testées en répétition générale le 4 décembre."
+   }
+  ],
   "resume": "La 27e Fête des Lumières de Lyon se tient du 5 au 8 décembre 2026, avec 27 œuvres et des thèmes comme le climat, l'IA et Pac-Man.",
   "retenir": [
    "27e édition, du samedi 5 au mardi 8 décembre 2026 à Lyon",
@@ -247,16 +1235,7 @@
    "Thèmes : périls climatiques, intelligence artificielle, jeu Pac-Man",
    "Dispositifs d'accessibilité pour malentendants, malvoyants et neuro-atypiques (Libération)"
   ],
-  "contexte": "Faits tirés des titres et résumés des médias cités.",
-  "acteurs": [
-   "Ville de Lyon"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-08",
-    "label": "Fin de la Fête des lumières"
-   }
-  ],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "20 Minutes : EN IMAGES. Les illuminations de la 27e édition de la Fête des lumières de Lyon en exclusivité",
@@ -274,28 +1253,311 @@
     "url": "https://www.liberation.fr/forums/fete-des-lumieres-a-lyon-romain-tamayo-et-emma-clerc-gagnoux-pour-le-festif-inclusif-20261204_FPWUKTGGCVFU5B5BSUUPUPHMNQ/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel jeu vidéo emblématique inspire une œuvre de la 27e Fête des Lumières de Lyon (5-8 décembre 2026) ?",
-    "choix": [
-     "Pac-Man",
-     "Tetris",
-     "Space Invaders",
-     "Super Mario"
-    ],
-    "bonne": 0,
-    "explication": "La 27e Fête des Lumières de Lyon, du 5 au 8 décembre 2026, mêle climat, IA et Pac-Man. Les 27 œuvres ont été testées en répétition générale le 4 décembre.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Fête des lumières de Lyon : 27e édition du 5 au 8 décembre",
   "id": "2026-12-05-fete-des-lumieres-lyon-27e-edition"
  },
  {
-  "titre": "Canon français : banquet sous haute sécurité à Vannes le 5 décembre",
+  "titre": "Euro de handball : les Bleues battent la Pologne 30-17",
+  "rubrique": "sport",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "Pour leur entrée à l'Euro féminin, les Bleues ont dominé la Pologne 30-17 à Katowice, samedi 5 décembre.",
+  "retenir": [
+   "France bat Pologne 30-17 à Katowice, le 5 décembre 2026",
+   "Premier match des Bleues à l'Euro féminin de handball"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Équipe de France féminine de handball",
+   "Pologne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Euro de hand 2026 : les Bleues soignent leur entrée face aux Polonaises",
+    "type": "presse",
+    "url": "https://www.liberation.fr/sports/euro-de-hand-2026-les-bleues-soignent-leur-entree-face-aux-polonaises-20261205_OXNJXSLTLRAARK25UW4J2VJUNY/"
+   },
+   {
+    "nom": "Sud Radio : Euro de hand : les Bleues soignent leur entrée",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/euro-de-hand-les-bleues-soignent-leur-entree"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel score les Bleues ont-elles réalisé face à la Pologne à l'Euro de handball, le 5 décembre 2026 à Katowice ?",
+    "choix": [
+     "27-21",
+     "30-17",
+     "28-25",
+     "32-24"
+    ],
+    "bonne": 1,
+    "explication": "Les Françaises se sont imposées 30-17 pour leur entrée en lice. Le match se jouait à Katowice, chez la Pologne, pays hôte.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-euro-hand-bleues-pologne"
+ },
+ {
+  "titre": "Diphtérie : trois cas dans une même famille à Lille",
+  "rubrique": "sciences",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "L'ARS des Hauts-de-France a annoncé samedi 5 décembre trois cas de diphtérie dans une même famille à Lille.",
+  "retenir": [
+   "3 cas de diphtérie dans une même famille à Lille, annoncés le 5 décembre 2026 par l'ARS des Hauts-de-France",
+   "Premier cas : un enfant en bas âge admis aux urgences pédiatriques du CHU de Lille",
+   "Deux autres cas repérés grâce au dépistage de la famille et des soignants",
+   "Maladie bactérienne devenue rare grâce à la vaccination"
+  ],
+  "contexte": "Seuls deux médias télé ont été consultés ; à recouper.",
+  "acteurs": [
+   "ARS Hauts-de-France",
+   "CHU de Lille"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "TF1 Info : Trois cas de diphtérie diagnostiqués au sein d'une même famille à Lille : ce que l'on sait",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/diphterie-trois-cas-de-bacterie-diagnostiques-au-sein-d-une-meme-famille-a-lille-ce-que-l-on-sait-2480116.html"
+   },
+   {
+    "nom": "franceinfo : Trois cas de diphtérie diagnostiqués au sein d'une même famille au CHU de Lille",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sante/maladie/trois-cas-de-diphterie-diagnostiques-au-sein-d-une-meme-famille-au-chu-de-lille_8316237.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de cas de diphtérie l'ARS des Hauts-de-France a-t-elle annoncés dans une même famille à Lille le 5 décembre 2026 ?",
+    "choix": [
+     "2",
+     "3",
+     "5",
+     "7"
+    ],
+    "bonne": 1,
+    "explication": "Trois cas ont été identifiés : un enfant en bas âge, puis deux proches grâce au dépistage. La diphtérie est devenue rare en France grâce à la vaccination.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-05-diphterie-lille-trois-cas-famille"
+ },
+ {
+  "titre": "Clichy-la-Garenne : l'élue PS Julie Martinez agressée",
   "rubrique": "societe",
   "date": "2026-12-05",
-  "ajoute": "2026-12-05",
+  "ajoute": "2026-12-06",
+  "croise": true,
+  "resume": "Julie Martinez, élue d'opposition PS et enceinte, a été agressée et menacée devant chez elle mercredi 2 décembre ; un suspect sera jugé en mars.",
+  "retenir": [
+   "Julie Martinez, 33 ans, élue PS de Clichy-la-Garenne (Hauts-de-Seine), agressée le 2 décembre 2026",
+   "Un homme a tenté de lui voler son sac en la menaçant de viol ; garde à vue de 48 heures",
+   "Le suspect sera jugé en mars pour menaces",
+   "Son avocat dénonce une motivation politique ; elle avait dénoncé de fausses procurations en faveur du maire de droite"
+  ],
+  "contexte": "L'élue est enceinte de plusieurs mois et a été hospitalisée ; l'enquête doit établir s'il existe un lien avec ses accusations de fraude électorale.",
+  "acteurs": [
+   "Julie Martinez",
+   "Clichy-la-Garenne",
+   "Parti socialiste"
+  ],
+  "echeances": [
+   {
+    "date": "2027-03",
+    "label": "Procès du suspect pour menaces"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Hauts-de-Seine : Une élue enceinte agressée à Clichy-la-Garenne, « une violence intolérable » réagit une eurodéputée",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4268028-20261205-hauts-seine-elue-opposition-ps-clichy-garenne-enceinte-agressee"
+   },
+   {
+    "nom": "Libération : Agression de Julie Martinez : ce que l’on sait des accusations de fraude électorale à Clichy",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/agression-de-julie-martinez-ce-que-lon-sait-des-accusations-de-fraude-electorales-a-clichy-20261205_3Q77JSPNPFDQPNFGIKKGTZOY7Y/"
+   },
+   {
+    "nom": "BFMTV : Élue socialiste agressée: son avocat dénonce \"une motivation politique\"",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/police-justice/video-elue-socialiste-agressee-son-avocat-denonce-une-motivation-politique_VN-202612060064.html"
+   },
+   {
+    "nom": "Europe 1 : L'élue PS Julie Martinez agressée à Clichy, un homme jugé en mars pour menaces",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/lelue-ps-julie-martinez-agressee-a-clichy-un-homme-juge-en-mars-pour-menaces-1251797"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville des Hauts-de-Seine l'élue PS Julie Martinez a-t-elle été agressée le 2 décembre 2026 ?",
+    "choix": [
+     "Levallois-Perret",
+     "Colombes",
+     "Nanterre",
+     "Clichy-la-Garenne"
+    ],
+    "bonne": 3,
+    "explication": "Julie Martinez, élue d'opposition de Clichy-la-Garenne, a été agressée devant son domicile. Enceinte, elle a été hospitalisée.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "À quel mois un homme doit-il être jugé pour les menaces contre l'élue PS Julie Martinez, agressée le 2 décembre 2026 ?",
+    "choix": [
+     "Janvier",
+     "Février",
+     "Mars",
+     "Avril"
+    ],
+    "bonne": 2,
+    "explication": "Le parquet a annoncé que le suspect sera jugé en mars pour menaces. Il a passé 48 heures en garde à vue après l'agression.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-clichy-julie-martinez-agression-elue-ps"
+ },
+ {
+  "titre": "Biélorussie : un Français de 65 ans détenu depuis avril",
+  "rubrique": "international",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-06",
   "croise": false,
+  "resume": "Boris Chomenko, retraité français de 65 ans, est détenu en Biélorussie depuis avril, sans accusation officielle, selon Le Monde.",
+  "retenir": [
+   "Boris Chomenko, 65 ans, détenu en Biélorussie depuis avril 2026",
+   "Information révélée le vendredi 4 décembre par Le Monde",
+   "Aucune accusation officielle ; arrêté dans le sud du pays",
+   "Sa compagne : « je lui avais dit de ne pas prendre de photos »"
+  ],
+  "contexte": "Les circonstances exactes de l'arrestation restent à recouper.",
+  "acteurs": [
+   "Boris Chomenko",
+   "Biélorussie"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Biélorussie : ce que l'on sait du Français de 65 ans détenu depuis avril dernier",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/bielorussie-ce-que-lon-sait-du-francais-de-65-ans-detenu-depuis-avril-dernier-1251869"
+   },
+   {
+    "nom": "TF1 Info : \"Je lui avais dit de ne pas prendre de photos\" : un citoyen français de 65 ans détenu en Biélorussie depuis avril",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/je-lui-avais-dit-de-ne-pas-prendre-de-photos-boris-chomenko-un-citoyen-francais-de-65-ans-detenu-en-bielorussie-depuis-avril-2480055.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel pays le Français Boris Chomenko, 65 ans, est-il détenu depuis avril 2026 ?",
+    "choix": [
+     "Russie",
+     "Biélorussie",
+     "Ukraine",
+     "Kazakhstan"
+    ],
+    "bonne": 1,
+    "explication": "Boris Chomenko est détenu en Biélorussie depuis huit mois, sans accusation officielle. L'information a été révélée par Le Monde le 4 décembre.",
+    "difficulte": 1
+   }
+  ],
+  "id": "2026-12-05-chomenko-francais-detenu-bielorussie"
+ },
+ {
+  "titre": "Chine : 26 morts dans l'incendie d'un tunnel autoroutier",
+  "rubrique": "international",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-06",
+  "croise": false,
+  "resume": "Un camion en feu a provoqué le 4 décembre un incendie dans le tunnel de Jikeng, dans l'est de la Chine : 26 morts selon les médias d'État.",
+  "retenir": [
+   "26 morts dans l'incendie du tunnel de Jikeng, vendredi 4 décembre 2026",
+   "Autoroute Shenyang-Haikou, est de la Chine",
+   "Les pneus du semi-remorque ont pris feu",
+   "L'un des incendies de tunnel routier les plus meurtriers depuis des années"
+  ],
+  "contexte": "Bilan communiqué par les médias d'État chinois, susceptible d'évoluer.",
+  "acteurs": [
+   "Chine",
+   "Médias d'État chinois"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "RFI : Chine: plus d'une vingtaine de morts dans l'incendie d'un tunnel autoroutier dans l'est du pays",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/asie-pacifique/20261205-chine-une-vingtaine-de-morts-dans-l-incendie-d-un-tunnel-autoroutier-dans-l-est-du-pays"
+   },
+   {
+    "nom": "TF1 Info : Chine : 26 morts dans l'incendie d'un tunnel autoroutier, l'un des plus meurtriers dans le monde depuis des années",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/chine-26-morts-dans-l-incendie-d-un-tunnel-autoroutier-l-un-des-plus-meurtriers-dans-le-monde-depuis-des-annees-2480056.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de personnes sont mortes dans l'incendie du tunnel de Jikeng, en Chine, le 4 décembre 2026 ?",
+    "choix": [
+     "16",
+     "26",
+     "36",
+     "46"
+    ],
+    "bonne": 1,
+    "explication": "L'incendie d'un camion a fait 26 morts dans le tunnel de l'autoroute Shenyang-Haikou. C'est l'un des plus meurtriers du monde depuis des années.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-05-chine-tunnel-jikeng-incendie-26-morts"
+ },
+ {
+  "acteurs": [
+   "Canon français",
+   "Préfecture du Morbihan"
+  ],
+  "ajoute": "2026-12-05",
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "croise": false,
+  "date": "2026-12-05",
+  "echeances": [
+   {
+    "date": "2026-12-05",
+    "label": "Banquet du Canon français à Vannes"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Vannes",
+     "Lorient",
+     "Rennes",
+     "Saint-Malo"
+    ],
+    "difficulte": 1,
+    "enonce": "Dans quelle ville se tient le banquet du Canon français le 5 décembre 2026, après les tensions de Biarritz le 28 novembre ?",
+    "explication": "Le banquet du Canon français se tient à Vannes (Morbihan) le 5 décembre. Une cinquantaine d'organisations appellent à manifester."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "250",
+     "450",
+     "650",
+     "1 000"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de policiers et gendarmes sont mobilisés pour sécuriser le banquet du Canon français à Vannes, le 5 décembre 2026 ?",
+    "explication": "Environ 650 policiers et gendarmes, dont une unité spécialisée, sont déployés à Vannes. Le banquet de Biarritz, le 28 novembre, avait été émaillé de heurts."
+   }
+  ],
   "resume": "Le banquet du Canon français se tient à Vannes le 5 décembre 2026 sous la protection de 650 policiers et gendarmes, après les heurts de Biarritz le 28 novembre.",
   "retenir": [
    "Banquet à Vannes (Morbihan) le samedi 5 décembre 2026",
@@ -303,17 +1565,7 @@
    "Précédent banquet à Biarritz le 28 novembre : tensions et heurts",
    "Des responsables de gauche ont demandé en vain l'interdiction ; une cinquantaine de syndicats et d'organisations appellent à manifester"
   ],
-  "contexte": "Faits tirés des titres et résumés des médias cités.",
-  "acteurs": [
-   "Canon français",
-   "Préfecture du Morbihan"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-05",
-    "label": "Banquet du Canon français à Vannes"
-   }
-  ],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "BFMTV : Canon français: un dispositif de sécurité important à Vannes",
@@ -341,40 +1593,93 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/reportage-on-sait-que-ca-va-etre-agite-a-vannes-les-autorites-et-les-habitants-inquiets-avant-le-banquet-du-canon-francais-2479985.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle ville se tient le banquet du Canon français le 5 décembre 2026, après les tensions de Biarritz le 28 novembre ?",
-    "choix": [
-     "Vannes",
-     "Lorient",
-     "Rennes",
-     "Saint-Malo"
-    ],
-    "bonne": 0,
-    "explication": "Le banquet du Canon français se tient à Vannes (Morbihan) le 5 décembre. Une cinquantaine d'organisations appellent à manifester.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Combien de policiers et gendarmes sont mobilisés pour sécuriser le banquet du Canon français à Vannes, le 5 décembre 2026 ?",
-    "choix": [
-     "250",
-     "450",
-     "650",
-     "1 000"
-    ],
-    "bonne": 2,
-    "explication": "Environ 650 policiers et gendarmes, dont une unité spécialisée, sont déployés à Vannes. Le banquet de Biarritz, le 28 novembre, avait été émaillé de heurts.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Canon français : banquet sous haute sécurité à Vannes le 5 décembre",
   "id": "2026-12-05-canon-francais-banquet-vannes"
  },
  {
-  "titre": "L'aéroport de Vatry fermera progressivement, victime de la taxe sur les petits colis",
-  "rubrique": "economie",
-  "date": "2026-12-04",
-  "ajoute": "2026-12-05",
+  "titre": "Biathlon : Julia Simon et Éric Perrot gagnent à Hochfilzen",
+  "rubrique": "sport",
+  "date": "2026-12-05",
+  "ajoute": "2026-12-06",
   "croise": false,
+  "resume": "Julia Simon et Éric Perrot ont remporté les poursuites de Hochfilzen (Autriche) samedi 5 décembre ; Océane Michelon prend le dossard jaune.",
+  "retenir": [
+   "Julia Simon remporte la poursuite dames de Hochfilzen (5 décembre 2026)",
+   "Océane Michelon, 5e, prend le dossard jaune du général",
+   "Éric Perrot gagne la poursuite hommes (12,5 km) devant le Norvégien Sturla Laegreid (+23 s) et l'Américain Campbell Wright (+28 s)"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Julia Simon",
+   "Océane Michelon",
+   "Éric Perrot",
+   "Sturla Laegreid"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Biathlon : Julia Simon remporte la poursuite de Hochfilzen, Océane Michelon prend le dossard jaune",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/4268044-20261205-biathlon-julia-simon-remporte-poursuite-hochfilzen-oceane-michelon-prend-dossard-jaune"
+   },
+   {
+    "nom": "Europe 1 : Biathlon : après Julia Simon, le Français Éric Perrot s'impose sur la poursuite de Hochfilzen",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/biathlon-apres-julia-simon-le-francais-eric-perrot-simpose-sur-la-poursuite-de-hochfilzen-1251806"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle biathlète française a pris le dossard jaune du général de la Coupe du monde le 5 décembre 2026 à Hochfilzen ?",
+    "choix": [
+     "Julia Simon",
+     "Lou Jeanmonnot",
+     "Océane Michelon",
+     "Justine Braisaz-Bouchet"
+    ],
+    "bonne": 2,
+    "explication": "Océane Michelon, cinquième de la poursuite de Hochfilzen, s'est emparée du dossard jaune de leader de la Coupe du monde. Julia Simon avait remporté la course féminine.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quel Norvégien a terminé deuxième de la poursuite de Hochfilzen remportée par Éric Perrot le 5 décembre 2026 ?",
+    "choix": [
+     "Johannes Boe",
+     "Vetle Christiansen",
+     "Sturla Laegreid",
+     "Tarjei Boe"
+    ],
+    "bonne": 2,
+    "explication": "Sturla Laegreid a fini à 23 secondes d'Éric Perrot, devant l'Américain Campbell Wright. C'était la poursuite de 12,5 km.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-05-biathlon-hochfilzen-simon-perrot"
+ },
+ {
+  "acteurs": [
+   "Département de la Marne",
+   "Aéroport de Vatry"
+  ],
+  "ajoute": "2026-12-05",
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "La taxe sur les petits colis",
+     "La taxe sur les billets d'avion",
+     "La taxe sur le kérosène",
+     "La taxe sur les vols low cost"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle taxe a provoqué l'effondrement des revenus de l'aéroport de Vatry en 2026, conduisant à sa fermeture progressive votée début décembre ?",
+    "explication": "Le conseil départemental de la Marne a voté l'arrêt progressif de Vatry, avec quinze mois d'activité restants. Ses revenus ont chuté après la taxe sur les petits colis."
+   }
+  ],
   "resume": "Le conseil départemental de la Marne a voté à l'unanimité l'arrêt progressif de l'aéroport de Vatry, dont les revenus se sont effondrés en 2026 après la taxe sur les petits colis.",
   "retenir": [
    "Vote à l'unanimité du conseil départemental de la Marne, début décembre 2026",
@@ -382,12 +1687,7 @@
    "Revenus effondrés en 2026 après l'instauration de la taxe sur les petits colis",
    "RMC : la taxe n'a pas profité aux enseignes de la mode (étude Joko)"
   ],
-  "contexte": "Faits tirés des titres et résumés des médias cités.",
-  "acteurs": [
-   "Département de la Marne",
-   "Aéroport de Vatry"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Europe 1 : L'aéroport de Vatry fermera progressivement, victime de la taxe sur les petits colis",
@@ -400,28 +1700,53 @@
     "url": "https://rmc.bfmtv.com/actualites/societe/video-info-rmc-la-taxe-sur-les-petits-colis-n-a-pas-profite-aux-enseignes-de-la-mode_VN-202612040201.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle taxe a provoqué l'effondrement des revenus de l'aéroport de Vatry en 2026, conduisant à sa fermeture progressive votée début décembre ?",
-    "choix": [
-     "La taxe sur les petits colis",
-     "La taxe sur les billets d'avion",
-     "La taxe sur le kérosène",
-     "La taxe sur les vols low cost"
-    ],
-    "bonne": 0,
-    "explication": "Le conseil départemental de la Marne a voté l'arrêt progressif de Vatry, avec quinze mois d'activité restants. Ses revenus ont chuté après la taxe sur les petits colis.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "L'aéroport de Vatry fermera progressivement, victime de la taxe sur les petits colis",
   "id": "2026-12-04-vatry-aeroport-fermeture-taxe-petits-colis"
  },
  {
-  "titre": "Ligue 1, 13e journée : le PSG s'impose 2-0 à Toulouse malgré le rouge de Mayulu",
-  "rubrique": "sport",
-  "date": "2026-12-04",
+  "acteurs": [
+   "PSG",
+   "Toulouse FC",
+   "Senny Mayulu",
+   "Matveï Safonov",
+   "Jens Berthel Askou"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Le PSG joue sans Khvicha Kvaratskhelia et Désiré Doué, absents probablement toute la saison (Sud Radio).",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [
+   {
+    "date": "2026-12-09",
+    "label": "Aston Villa - PSG (Ligue des champions)"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "PSG vainqueur 2-0",
+     "PSG vainqueur 1-0",
+     "Match nul 1-1",
+     "PSG vainqueur 3-1"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel est le score de Toulouse-PSG, match d'ouverture de la 13e journée de Ligue 1, le 4 décembre 2026 ?",
+    "explication": "Le PSG s'est imposé 2-0 à Toulouse, sa dixième victoire de suite en championnat. Il compte 32 points, devant le Paris FC (23 points)."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Senny Mayulu",
+     "Warren Zaïre-Emery",
+     "Vitinha",
+     "Désiré Doué"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel joueur du PSG a été expulsé à la 64e minute à Toulouse, le 4 décembre 2026, après un second carton jaune ?",
+    "explication": "Senny Mayulu a reçu un deuxième carton jaune à la 64e minute et le PSG a fini à dix. Il a tenu grâce notamment à Matveï Safonov, décisif à la 69e minute."
+   }
+  ],
   "resume": "Le PSG a battu Toulouse 2-0 le 4 décembre 2026 en ouverture de la 13e journée, malgré l'exclusion de Senny Mayulu à la 64e minute.",
   "retenir": [
    "Toulouse 0-2 PSG, vendredi 4 décembre 2026, 13e journée de Ligue 1",
@@ -430,20 +1755,7 @@
    "PSG leader avec 32 points, devant le Paris FC (23 pts) ; Toulouse 10e (17 pts)",
    "Prochain match du PSG : à Aston Villa, en Ligue des champions, cinq jours plus tard"
   ],
-  "contexte": "Le PSG joue sans Khvicha Kvaratskhelia et Désiré Doué, absents probablement toute la saison (Sud Radio).",
-  "acteurs": [
-   "PSG",
-   "Toulouse FC",
-   "Senny Mayulu",
-   "Matveï Safonov",
-   "Jens Berthel Askou"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-09",
-    "label": "Aston Villa - PSG (Ligue des champions)"
-   }
-  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Toulouse FC - PSG : Paris s'impose avec maîtrise malgré le rouge de Mayulu... Revivez ce match avec nous",
@@ -456,57 +1768,45 @@
     "url": "https://www.sudradio.fr/sport-rugby/sport/ligue-1-le-psg-simpose-sans-forcer-ni-briller-a-toulouse"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel est le score de Toulouse-PSG, match d'ouverture de la 13e journée de Ligue 1, le 4 décembre 2026 ?",
-    "choix": [
-     "PSG vainqueur 2-0",
-     "PSG vainqueur 1-0",
-     "Match nul 1-1",
-     "PSG vainqueur 3-1"
-    ],
-    "bonne": 0,
-    "explication": "Le PSG s'est imposé 2-0 à Toulouse, sa dixième victoire de suite en championnat. Il compte 32 points, devant le Paris FC (23 points).",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel joueur du PSG a été expulsé à la 64e minute à Toulouse, le 4 décembre 2026, après un second carton jaune ?",
-    "choix": [
-     "Senny Mayulu",
-     "Warren Zaïre-Emery",
-     "Vitinha",
-     "Désiré Doué"
-    ],
-    "bonne": 0,
-    "explication": "Senny Mayulu a reçu un deuxième carton jaune à la 64e minute et le PSG a fini à dix. Il a tenu grâce notamment à Matveï Safonov, décisif à la 69e minute.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Ligue 1, 13e journée : le PSG s'impose 2-0 à Toulouse malgré le rouge de Mayulu",
   "id": "2026-12-04-toulouse-psg-13e-journee-ligue-1"
  },
  {
-  "titre": "Tesla : la France favorable à sa conduite assistée en Europe, vote le 15 décembre",
-  "rubrique": "economie",
-  "date": "2026-12-04",
-  "ajoute": "2026-12-05",
-  "croise": false,
-  "resume": "La France donnera son feu vert au système de conduite assistée de Tesla lors du vote du 15 décembre 2026 à Bruxelles, rejoignant 12 États membres favorables.",
-  "retenir": [
-   "Vote prévu le 15 décembre 2026 à Bruxelles sur le déploiement du système de conduite assistée de Tesla en Europe",
-   "La France rejoint les 12 États membres déjà favorables",
-   "Le système a été largement modifié par Tesla pour lever les réticences (20 Minutes)"
-  ],
-  "contexte": "Le vote n'a pas encore eu lieu.",
   "acteurs": [
    "Tesla",
    "Commission européenne"
   ],
+  "ajoute": "2026-12-05",
+  "contexte": "Le vote n'a pas encore eu lieu.",
+  "croise": false,
+  "date": "2026-12-04",
   "echeances": [
    {
     "date": "2026-12-15",
     "label": "Vote à Bruxelles sur la conduite assistée de Tesla"
    }
   ],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "8 décembre 2026",
+     "11 décembre 2026",
+     "15 décembre 2026",
+     "18 décembre 2026"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel jour est prévu à Bruxelles le vote sur le déploiement en Europe du système de conduite assistée de Tesla ?",
+    "explication": "Le vote sur le déploiement en Europe de la conduite assistée de Tesla est prévu le 15 décembre 2026 à Bruxelles. La France y sera favorable, rejoignant 12 États membres."
+   }
+  ],
+  "resume": "La France donnera son feu vert au système de conduite assistée de Tesla lors du vote du 15 décembre 2026 à Bruxelles, rejoignant 12 États membres favorables.",
+  "retenir": [
+   "Vote prévu le 15 décembre 2026 à Bruxelles sur le déploiement du système de conduite assistée de Tesla en Europe",
+   "La France rejoint les 12 États membres déjà favorables",
+   "Le système a été largement modifié par Tesla pour lever les réticences (20 Minutes)"
+  ],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "20 Minutes : Europe : Les propriétaires de Tesla pourront bientôt laisser leur voiture conduire (presque) toute seule",
@@ -519,28 +1819,34 @@
     "url": "https://www.tf1info.fr/transports/tesla-la-france-favorable-au-systeme-de-conduite-assistee-en-europe-2479959.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel jour est prévu à Bruxelles le vote sur le déploiement en Europe du système de conduite assistée de Tesla ?",
-    "choix": [
-     "8 décembre 2026",
-     "11 décembre 2026",
-     "15 décembre 2026",
-     "18 décembre 2026"
-    ],
-    "bonne": 2,
-    "explication": "Le vote sur le déploiement en Europe de la conduite assistée de Tesla est prévu le 15 décembre 2026 à Bruxelles. La France y sera favorable, rejoignant 12 États membres.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Tesla : la France favorable à sa conduite assistée en Europe, vote le 15 décembre",
   "id": "2026-12-04-tesla-conduite-assistee-vote-15-decembre"
  },
  {
-  "titre": "Téléthon : les Dévalideuses dénoncent le misérabilisme et veulent « renverser le validisme »",
-  "rubrique": "medias",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Les Dévalideuses",
+   "Téléthon",
+   "AFM-Téléthon"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Voir la fiche sur la 40e édition parrainée par Patrick Fiori.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Les Dévalideuses",
+     "Les Colleuses",
+     "Nous Toutes",
+     "Les Glorieuses"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel collectif handiféministe a dénoncé le misérabilisme du Téléthon à l'ouverture de sa 40e édition, le 4 décembre 2026 ?",
+    "explication": "Le collectif Les Dévalideuses reproche au Téléthon de montrer des personnes handicapées comme de pauvres enfants malades. Il demande des droits et des investissements de l'État."
+   }
+  ],
   "resume": "À l'ouverture du Téléthon, le collectif handiféministe Les Dévalideuses dénonce le misérabilisme de la grand-messe télévisée et réclame des droits plutôt que de la charité.",
   "retenir": [
    "Téléthon lancé le vendredi 4 décembre 2026 (40e édition, slogan « renverser la maladie »)",
@@ -548,13 +1854,7 @@
    "Critique : « Nous étions des mascottes, filmées comme de pauvres enfants malades »",
    "Demande : des droits et des investissements de l'État pour les personnes handicapées"
   ],
-  "contexte": "Voir la fiche sur la 40e édition parrainée par Patrick Fiori.",
-  "acteurs": [
-   "Les Dévalideuses",
-   "Téléthon",
-   "AFM-Téléthon"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "Europe 1 : «Renverser la maladie» : le téléthon revient pour une 40e édition",
@@ -567,20 +1867,7 @@
     "url": "https://www.liberation.fr/societe/nous-etions-des-mascottes-filmees-comme-de-pauvres-enfants-malades-a-loree-du-telethon-les-devalideuses-entendent-renverser-le-validisme-20261204_3LGRTDU5ENH7XAGB35G6S2TTVM/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel collectif handiféministe a dénoncé le misérabilisme du Téléthon à l'ouverture de sa 40e édition, le 4 décembre 2026 ?",
-    "choix": [
-     "Les Dévalideuses",
-     "Les Colleuses",
-     "Nous Toutes",
-     "Les Glorieuses"
-    ],
-    "bonne": 0,
-    "explication": "Le collectif Les Dévalideuses reproche au Téléthon de montrer des personnes handicapées comme de pauvres enfants malades. Il demande des droits et des investissements de l'État.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Téléthon : les Dévalideuses dénoncent le misérabilisme et veulent « renverser le validisme »",
   "id": "2026-12-04-telethon-devalideuses-validisme"
  },
  {
@@ -637,11 +1924,29 @@
   "id": "2026-12-04-telethon-40e-edition-patrick-fiori"
  },
  {
-  "titre": "Russie : cinq morts dans un incendie sur le site nucléaire de Sarov",
-  "rubrique": "international",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Rosatom",
+   "Sarov"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Cause exacte de l'explosion non précisée dans les premiers articles.",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Sarov",
+     "Obninsk",
+     "Dimitrovgrad",
+     "Seversk"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quelle ville russe un incendie sur un site nucléaire a-t-il fait cinq morts le 3 décembre 2026 ?",
+    "explication": "Une explosion suivie d'un incendie a fait cinq morts à Sarov, à 400 km de Moscou, selon Rosatom. Le site, ex-Arzamas-16, est le plus grand centre de recherche nucléaire du pays."
+   }
+  ],
   "resume": "Une explosion suivie d'un incendie a fait cinq morts jeudi 3 décembre 2026 sur le site nucléaire de Sarov, à 400 km à l'est de Moscou, selon Rosatom.",
   "retenir": [
    "Incident jeudi soir 3 décembre 2026 à Sarov, annoncé par Rosatom le lendemain",
@@ -649,12 +1954,7 @@
    "Sarov, ex-Arzamas-16 : plus grand centre de recherche nucléaire russe, créé en 1946",
    "Aucune menace pour la population selon le centre (Libération)"
   ],
-  "contexte": "Cause exacte de l'explosion non précisée dans les premiers articles.",
-  "acteurs": [
-   "Rosatom",
-   "Sarov"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Europe 1 : Russie : cinq morts dans un incendie sur un site nucléaire",
@@ -672,20 +1972,7 @@
     "url": "https://www.tf1info.fr/international/explosion-sur-un-site-nucleaire-en-russie-ce-que-l-on-sait-sur-sarov-cette-ville-ultrasecrete-rayee-des-cartes-sous-l-urss-2479975.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle ville russe un incendie sur un site nucléaire a-t-il fait cinq morts le 3 décembre 2026 ?",
-    "choix": [
-     "Sarov",
-     "Obninsk",
-     "Dimitrovgrad",
-     "Seversk"
-    ],
-    "bonne": 0,
-    "explication": "Une explosion suivie d'un incendie a fait cinq morts à Sarov, à 400 km de Moscou, selon Rosatom. Le site, ex-Arzamas-16, est le plus grand centre de recherche nucléaire du pays.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Russie : cinq morts dans un incendie sur le site nucléaire de Sarov",
   "id": "2026-12-04-sarov-incendie-site-nucleaire-russe"
  },
  {
@@ -770,11 +2057,30 @@
   "id": "2026-12-04-pompiers-sainte-barbe-casques-prefectures"
  },
  {
-  "titre": "Michel Platini assigne la FIFA en justice et réclame plus de 50 millions d'euros",
-  "rubrique": "sport",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Michel Platini",
+   "Gianni Infantino",
+   "FIFA"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Les médias divergent sur le montant exact (54 millions ou « plus de 50 millions »).",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Tribunal de Marseille",
+     "Tribunal de Paris",
+     "Tribunal arbitral du sport à Lausanne",
+     "Tribunal de Zurich"
+    ],
+    "difficulte": 2,
+    "enonce": "Devant quel tribunal Michel Platini a-t-il assigné la FIFA début décembre 2026 pour réclamer plus de 50 millions d'euros ?",
+    "explication": "Michel Platini a assigné la FIFA à comparaître devant le tribunal de Marseille. Il estime que son éviction l'a empêché d'être élu à la tête de l'instance mondiale."
+   }
+  ],
   "resume": "Michel Platini a assigné la FIFA et Gianni Infantino devant le tribunal de Marseille pour réclamer plus de 50 millions d'euros d'indemnités.",
   "retenir": [
    "Assignation devant le tribunal de Marseille, annoncée le 4 décembre 2026",
@@ -782,13 +2088,7 @@
    "Platini estime avoir été écarté de la présidence de la FIFA par la FIFA et Gianni Infantino",
    "Audience annoncée pour mardi (Europe 1)"
   ],
-  "contexte": "Les médias divergent sur le montant exact (54 millions ou « plus de 50 millions »).",
-  "acteurs": [
-   "Michel Platini",
-   "Gianni Infantino",
-   "FIFA"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Michel Platini assigne Gianni Infantino et la FIFA en justice et réclame 54 millions d’euros",
@@ -806,28 +2106,33 @@
     "url": "https://www.tf1info.fr/sport/michel-platini-assigne-la-fifa-en-justice-et-reclame-plus-de-50-millions-d-euros-2479997.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Devant quel tribunal Michel Platini a-t-il assigné la FIFA début décembre 2026 pour réclamer plus de 50 millions d'euros ?",
-    "choix": [
-     "Tribunal de Marseille",
-     "Tribunal de Paris",
-     "Tribunal arbitral du sport à Lausanne",
-     "Tribunal de Zurich"
-    ],
-    "bonne": 0,
-    "explication": "Michel Platini a assigné la FIFA à comparaître devant le tribunal de Marseille. Il estime que son éviction l'a empêché d'être élu à la tête de l'instance mondiale.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Michel Platini assigne la FIFA en justice et réclame plus de 50 millions d'euros",
   "id": "2026-12-04-platini-assigne-fifa-marseille"
  },
  {
-  "titre": "Périscolaire à Paris : 281 animateurs suspendus depuis début 2026",
-  "rubrique": "societe",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Emmanuel Grégoire",
+   "Mairie de Paris"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Chiffres communiqués par la mairie de Paris.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "195",
+     "241",
+     "281",
+     "320"
+    ],
+    "difficulte": 3,
+    "enonce": "Combien d'animateurs du périscolaire parisien ont été suspendus depuis début 2026, selon le bilan d'Emmanuel Grégoire du 4 décembre 2026 ?",
+    "explication": "Emmanuel Grégoire a annoncé 281 suspensions depuis début 2026, dont 108 pour violences sexuelles supposées. Fin août, le bilan était de 195 suspensions, dont 74 pour ces motifs."
+   }
+  ],
   "resume": "Le maire de Paris Emmanuel Grégoire a annoncé le 4 décembre 2026 que 281 animateurs du périscolaire ont été suspendus depuis début 2026, dont 108 pour violences sexuelles supposées.",
   "retenir": [
    "Bilan annoncé le vendredi 4 décembre 2026 par Emmanuel Grégoire : 281 animateurs suspendus depuis début 2026",
@@ -835,12 +2140,7 @@
    "Bilan précédent, fin août : 195 suspensions, dont 74 pour violences sexuelles",
    "Annonce dans le cadre du plan de refondation du périscolaire parisien"
   ],
-  "contexte": "Chiffres communiqués par la mairie de Paris.",
-  "acteurs": [
-   "Emmanuel Grégoire",
-   "Mairie de Paris"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "Libération : Périscolaire à Paris : 281 animateurs suspendus, dont 108 pour suspicions de violences sexuelles, depuis début 2026",
@@ -858,42 +2158,42 @@
     "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/violences-dans-le-periscolaire-a-paris-281-animateurs-ont-ete-suspendus-depuis-debut-2026-dont-108-pour-suspicions-de-faits-sexuels_8314968.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien d'animateurs du périscolaire parisien ont été suspendus depuis début 2026, selon le bilan d'Emmanuel Grégoire du 4 décembre 2026 ?",
-    "choix": [
-     "195",
-     "241",
-     "281",
-     "320"
-    ],
-    "bonne": 2,
-    "explication": "Emmanuel Grégoire a annoncé 281 suspensions depuis début 2026, dont 108 pour violences sexuelles supposées. Fin août, le bilan était de 195 suspensions, dont 74 pour ces motifs.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Périscolaire à Paris : 281 animateurs suspendus depuis début 2026",
   "id": "2026-12-04-periscolaire-paris-281-animateurs-suspendus"
  },
  {
-  "titre": "Ski alpin : Odermatt gagne la première descente à Beaver Creek, abandon de Sarrazin",
-  "rubrique": "sport",
-  "date": "2026-12-04",
-  "ajoute": "2026-12-05",
-  "croise": false,
-  "resume": "Marco Odermatt a remporté la première descente de la saison à Beaver Creek le 4 décembre 2026 ; Cyprien Sarrazin a abandonné pour son retour.",
-  "retenir": [
-   "Victoire de Marco Odermatt, première en Coupe du monde depuis février",
-   "Podium : Odermatt devant Marco Schwarz et Stefan Rogentin",
-   "Cyprien Sarrazin, 32 ans, de retour après près de deux ans d'absence, abandonne sur une faute de trajectoire"
-  ],
-  "contexte": "Faits tirés des titres et résumés des médias cités.",
   "acteurs": [
    "Marco Odermatt",
    "Cyprien Sarrazin",
    "Marco Schwarz",
    "Stefan Rogentin"
   ],
+  "ajoute": "2026-12-05",
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
+  "croise": false,
+  "date": "2026-12-04",
   "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Marco Odermatt",
+     "Marco Schwarz",
+     "Stefan Rogentin",
+     "Franjo von Allmen"
+    ],
+    "difficulte": 2,
+    "enonce": "Qui a remporté la première descente de la saison de Coupe du monde de ski alpin à Beaver Creek, le 4 décembre 2026 ?",
+    "explication": "Marco Odermatt a gagné la descente de Beaver Creek, sa première victoire en Coupe du monde depuis février. Cyprien Sarrazin, de retour après deux ans, a abandonné."
+   }
+  ],
+  "resume": "Marco Odermatt a remporté la première descente de la saison à Beaver Creek le 4 décembre 2026 ; Cyprien Sarrazin a abandonné pour son retour.",
+  "retenir": [
+   "Victoire de Marco Odermatt, première en Coupe du monde depuis février",
+   "Podium : Odermatt devant Marco Schwarz et Stefan Rogentin",
+   "Cyprien Sarrazin, 32 ans, de retour après près de deux ans d'absence, abandonne sur une faute de trajectoire"
+  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Europe 1 : Ski alpin : Marco Odermatt remporte la première descente de la saison à Beaver Creek, Cyprien Sarrazin abandonne pour s",
@@ -911,28 +2211,32 @@
     "url": "https://www.sudradio.fr/sport-rugby/sport/ski-odermatt-retrouve-la-victoire-a-beaver-creek-sarrazin-abandonne-pour-son-retour"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Qui a remporté la première descente de la saison de Coupe du monde de ski alpin à Beaver Creek, le 4 décembre 2026 ?",
-    "choix": [
-     "Marco Odermatt",
-     "Marco Schwarz",
-     "Stefan Rogentin",
-     "Franjo von Allmen"
-    ],
-    "bonne": 0,
-    "explication": "Marco Odermatt a gagné la descente de Beaver Creek, sa première victoire en Coupe du monde depuis février. Cyprien Sarrazin, de retour après deux ans, a abandonné.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Ski alpin : Odermatt gagne la première descente à Beaver Creek, abandon de Sarrazin",
   "id": "2026-12-04-odermatt-descente-beaver-creek-sarrazin"
  },
  {
-  "titre": "L'OCDE relève sa prévision de croissance mondiale à 3,2 %, la France reste atone",
-  "rubrique": "economie",
-  "date": "2026-12-04",
+  "acteurs": [
+   "OCDE"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "L'année de la prévision n'est pas précisée dans les extraits lus ; le chiffre de 0,2 % pour la France est à recouper.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "2,6 %",
+     "2,9 %",
+     "3,2 %",
+     "3,6 %"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle croissance de l'économie mondiale l'OCDE prévoit-elle dans ses nouvelles prévisions publiées le 4 décembre 2026 ?",
+    "explication": "L'OCDE relève sa prévision de croissance mondiale à 3,2 %, contre 2,9 % d'abord envisagés. La France reste en revanche proche de 0 % de croissance."
+   }
+  ],
   "resume": "L'OCDE a relevé le 4 décembre 2026 sa prévision de croissance mondiale à 3,2 % (contre 2,9 % envisagés), mais la France flirte avec 0 %.",
   "retenir": [
    "Nouvelles prévisions de l'OCDE publiées le vendredi 4 décembre 2026",
@@ -940,11 +2244,7 @@
    "La France reste sur une perspective atone, proche de 0 %",
    "L'économie mondiale encaisse le choc énergétique de la guerre au Moyen-Orient mieux que prévu"
   ],
-  "contexte": "L'année de la prévision n'est pas précisée dans les extraits lus ; le chiffre de 0,2 % pour la France est à recouper.",
-  "acteurs": [
-   "OCDE"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Europe 1 : 0,2% contre 3,2% : l'OCDE revoit à la hausse ses prévisions de croissance globale, mais la France reste dans une perspe",
@@ -957,28 +2257,47 @@
     "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261204-%C3%A9conomie-mondiale-l-ocde-revoit-sa-pr%C3%A9vision-de-croissance-%C3%A0-la-hausse-malgr%C3%A9-la-flamb%C3%A9e-de-l-%C3%A9nergie"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle croissance de l'économie mondiale l'OCDE prévoit-elle dans ses nouvelles prévisions publiées le 4 décembre 2026 ?",
-    "choix": [
-     "2,6 %",
-     "2,9 %",
-     "3,2 %",
-     "3,6 %"
-    ],
-    "bonne": 2,
-    "explication": "L'OCDE relève sa prévision de croissance mondiale à 3,2 %, contre 2,9 % d'abord envisagés. La France reste en revanche proche de 0 % de croissance.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "L'OCDE relève sa prévision de croissance mondiale à 3,2 %, la France reste atone",
   "id": "2026-12-04-ocde-previsions-croissance-mondiale-3-2"
  },
  {
-  "titre": "Mondiaux de Pékin : Léon Marchand bat le record du monde du 200 m nage libre",
-  "rubrique": "sport",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Léon Marchand",
+   "Maxime Grousset",
+   "Sauveur Cristofini",
+   "Roman Fuchs"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Mondiaux de natation en petit bassin à Pékin.",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "200 m nage libre",
+     "200 m papillon",
+     "400 m quatre nages",
+     "200 m quatre nages"
+    ],
+    "difficulte": 2,
+    "enonce": "Sur quelle épreuve Léon Marchand a-t-il battu le record du monde en petit bassin le 4 décembre 2026, aux Mondiaux de Pékin ?",
+    "explication": "Marchand a battu le record du monde du 200 m nage libre en 1'38\"42, en lançant le relais 4x200 m. La France a terminé deuxième de la finale."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Les États-Unis",
+     "L'Australie",
+     "La Chine",
+     "Le Royaume-Uni"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle nation a devancé le relais français 4x200 m nage libre en finale des Mondiaux de Pékin, le 4 décembre 2026 ?",
+    "explication": "Le relais français, mené par Léon Marchand, a décroché l'argent derrière les États-Unis. Maxime Grousset, Sauveur Cristofini et Roman Fuchs complétaient l'équipe."
+   }
+  ],
   "resume": "Léon Marchand a battu le record du monde du 200 m nage libre en petit bassin à Pékin le 4 décembre 2026, mais le relais français 4x200 m s'incline face aux États-Unis.",
   "retenir": [
    "Record du monde du 200 m nage libre en petit bassin : 1'38\"42, le 4 décembre 2026 à Pékin",
@@ -986,14 +2305,7 @@
    "Le relais français (Marchand, Grousset, Cristofini, Fuchs) prend l'argent derrière les États-Unis",
    "La veille, Marchand avait déjà battu un record du monde sur 200 m papillon (voir fiche du 3 décembre)"
   ],
-  "contexte": "Mondiaux de natation en petit bassin à Pékin.",
-  "acteurs": [
-   "Léon Marchand",
-   "Maxime Grousset",
-   "Sauveur Cristofini",
-   "Roman Fuchs"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Europe 1 : Mondiaux petit bassin : Léon Marchand bat le record du monde du 200 m nage libre",
@@ -1016,32 +2328,7 @@
     "url": "https://www.franceinfo.fr/sports/natation/championnats-du-monde/malgre-un-nouveau-record-du-monde-de-leon-marchand-les-francais-prennent-l-argent-sur-le-relais-4x200-metres-nage-libre-aux-mondiaux-en-petit-bassin_8314239.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Sur quelle épreuve Léon Marchand a-t-il battu le record du monde en petit bassin le 4 décembre 2026, aux Mondiaux de Pékin ?",
-    "choix": [
-     "200 m nage libre",
-     "200 m papillon",
-     "400 m quatre nages",
-     "200 m quatre nages"
-    ],
-    "bonne": 0,
-    "explication": "Marchand a battu le record du monde du 200 m nage libre en 1'38\"42, en lançant le relais 4x200 m. La France a terminé deuxième de la finale.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle nation a devancé le relais français 4x200 m nage libre en finale des Mondiaux de Pékin, le 4 décembre 2026 ?",
-    "choix": [
-     "Les États-Unis",
-     "L'Australie",
-     "La Chine",
-     "Le Royaume-Uni"
-    ],
-    "bonne": 0,
-    "explication": "Le relais français, mené par Léon Marchand, a décroché l'argent derrière les États-Unis. Maxime Grousset, Sauveur Cristofini et Roman Fuchs complétaient l'équipe.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Mondiaux de Pékin : Léon Marchand bat le record du monde du 200 m nage libre",
   "id": "2026-12-04-marchand-record-monde-200-nl-petit-bassin"
  },
  {
@@ -1091,11 +2378,35 @@
   "id": "2026-12-04-ligue-1-droits-tv-appel-d-offres-2027-2032"
  },
  {
-  "titre": "Christine Lagarde élue présidente du Forum économique mondial de Davos",
-  "rubrique": "economie",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Christine Lagarde",
+   "Forum économique mondial",
+   "BCE"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Prise de fonctions prévue en pleine campagne présidentielle française (20 Minutes).",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [
+   {
+    "date": "2027-02-07",
+    "label": "Départ de Lagarde de la BCE"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le Forum économique mondial (Davos)",
+     "Le Fonds monétaire international",
+     "La Banque mondiale",
+     "L'Organisation mondiale du commerce"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle institution Christine Lagarde a-t-elle été élue pour présider le 4 décembre 2026 ?",
+    "explication": "Christine Lagarde a été élue présidente du Forum économique mondial de Davos et devrait prendre ses fonctions en mars 2027. Elle quitte la BCE le 7 février 2027."
+   }
+  ],
   "resume": "Christine Lagarde a été élue le 4 décembre 2026 à la présidence du Forum économique mondial de Davos, seule candidate en lice.",
   "retenir": [
    "Élection par le conseil d'administration du WEF, le vendredi 4 décembre 2026",
@@ -1103,18 +2414,7 @@
    "Elle quittera la présidence de la BCE le 7 février 2027 (annonce du 29 octobre)",
    "Lagarde était seule en lice"
   ],
-  "contexte": "Prise de fonctions prévue en pleine campagne présidentielle française (20 Minutes).",
-  "acteurs": [
-   "Christine Lagarde",
-   "Forum économique mondial",
-   "BCE"
-  ],
-  "echeances": [
-   {
-    "date": "2027-02-07",
-    "label": "Départ de Lagarde de la BCE"
-   }
-  ],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "20 Minutes : Christine Lagarde prend la tête du Forum de Davos et s’éloigne de l’Elysée",
@@ -1142,20 +2442,7 @@
     "url": "https://www.liberation.fr/economie/christine-lagarde-en-passe-detre-elue-a-la-tete-du-forum-economique-mondial-de-davos-20261204_THJY7HKCJZBUDOOG2OHEVFAOOA/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle institution Christine Lagarde a-t-elle été élue pour présider le 4 décembre 2026 ?",
-    "choix": [
-     "Le Forum économique mondial (Davos)",
-     "Le Fonds monétaire international",
-     "La Banque mondiale",
-     "L'Organisation mondiale du commerce"
-    ],
-    "bonne": 0,
-    "explication": "Christine Lagarde a été élue présidente du Forum économique mondial de Davos et devrait prendre ses fonctions en mars 2027. Elle quitte la BCE le 7 février 2027.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Christine Lagarde élue présidente du Forum économique mondial de Davos",
   "id": "2026-12-04-lagarde-presidente-forum-davos"
  },
  {
@@ -1250,11 +2537,30 @@
   "id": "2026-12-04-france-travail-ia-employeurs"
  },
  {
-  "titre": "Flotte fantôme russe : une quarantaine de pays réunis à Paris",
-  "rubrique": "international",
-  "date": "2026-12-04",
+  "acteurs": [
+   "France",
+   "Royaume-Uni",
+   "Russie"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Trois",
+     "Six",
+     "Neuf",
+     "Douze"
+    ],
+    "difficulte": 3,
+    "enonce": "Selon Le Figaro du 4 décembre 2026, combien de navires de la flotte fantôme russe la France a-t-elle arrêtés en un an et demi ?",
+    "explication": "Sur 18 navires de la flotte fantôme arraisonnés en un an et demi, six ont été arrêtés par la France. Une quarantaine de pays étaient réunis à Paris le 4 décembre."
+   }
+  ],
   "resume": "Réunis à Paris le 4 décembre 2026, les représentants d'une quarantaine de pays cherchent à entraver la flotte fantôme russe qui contourne les sanctions.",
   "retenir": [
    "Réunion à Paris le vendredi 4 décembre 2026, une quarantaine de pays",
@@ -1262,13 +2568,7 @@
    "Depuis un an et demi, 18 navires de la flotte fantôme ont été arraisonnés, dont 6 arrêtés par la France (Le Figaro)",
    "France et Royaume-Uni veulent intensifier cette lutte"
   ],
-  "contexte": "Faits tirés des titres et résumés des médias cités.",
-  "acteurs": [
-   "France",
-   "Royaume-Uni",
-   "Russie"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Le Figaro : La France et le Royaume-Uni veulent intensifier la lutte contre la flotte fantôme russe",
@@ -1281,28 +2581,34 @@
     "url": "https://www.liberation.fr/international/europe/a-paris-les-allies-de-kyiv-veulent-entraver-la-flotte-fantome-russe-20261204_GYUFVNQEERGQHALXILWGBYCOQI/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Selon Le Figaro du 4 décembre 2026, combien de navires de la flotte fantôme russe la France a-t-elle arrêtés en un an et demi ?",
-    "choix": [
-     "Trois",
-     "Six",
-     "Neuf",
-     "Douze"
-    ],
-    "bonne": 1,
-    "explication": "Sur 18 navires de la flotte fantôme arraisonnés en un an et demi, six ont été arrêtés par la France. Une quarantaine de pays étaient réunis à Paris le 4 décembre.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Flotte fantôme russe : une quarantaine de pays réunis à Paris",
   "id": "2026-12-04-flotte-fantome-russe-reunion-paris"
  },
  {
-  "titre": "Cuba : un avion largue des tracts appelant à des « élections » sur La Havane",
-  "rubrique": "international",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Miguel Díaz-Canel",
+   "Cuba",
+   "États-Unis"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "L'origine du pilote et de l'avion reste à recouper.",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Des élections transparentes",
+     "La levée de l'embargo américain",
+     "La libération des prisonniers politiques",
+     "Le départ de Miguel Díaz-Canel"
+    ],
+    "difficulte": 2,
+    "enonce": "Que réclamaient les tracts largués par un petit avion sur La Havane le 4 décembre 2026 ?",
+    "explication": "Les tracts appelaient à des « élections transparentes » à Cuba. Le président Miguel Díaz-Canel a dénoncé une provocation contre-révolutionnaire et une violation de l'espace aérien."
+   }
+  ],
   "resume": "Un petit avion a largué le 4 décembre 2026 des tracts appelant à des « élections transparentes » sur La Havane ; le président Díaz-Canel dénonce une « provocation ».",
   "retenir": [
    "Survol de La Havane le vendredi 4 décembre 2026 par un petit avion au cœur « peace and love » sur les ailes",
@@ -1310,13 +2616,7 @@
    "Le président Miguel Díaz-Canel dénonce une « violation flagrante de l'espace aérien » et une « provocation contre-révolutionnaire »",
    "Contexte de regain de tensions entre La Havane et Washington (Le Monde)"
   ],
-  "contexte": "L'origine du pilote et de l'avion reste à recouper.",
-  "acteurs": [
-   "Miguel Díaz-Canel",
-   "Cuba",
-   "États-Unis"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "France 24 : Cuba : un avion lance sur La Havane des tracts appelant à des \"élections\"",
@@ -1339,28 +2639,34 @@
     "url": "https://www.tf1info.fr/international/cuba-un-avion-lance-sur-la-havane-des-tracts-appelant-a-des-elections-transparentes-2480014.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Que réclamaient les tracts largués par un petit avion sur La Havane le 4 décembre 2026 ?",
-    "choix": [
-     "Des élections transparentes",
-     "La levée de l'embargo américain",
-     "La libération des prisonniers politiques",
-     "Le départ de Miguel Díaz-Canel"
-    ],
-    "bonne": 0,
-    "explication": "Les tracts appelaient à des « élections transparentes » à Cuba. Le président Miguel Díaz-Canel a dénoncé une provocation contre-révolutionnaire et une violation de l'espace aérien.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Cuba : un avion largue des tracts appelant à des « élections » sur La Havane",
   "id": "2026-12-04-cuba-avion-tracts-la-havane"
  },
  {
-  "titre": "Cyberattaque au CHU de Bordeaux : données de près de 4 millions de patients",
-  "rubrique": "sciences",
-  "date": "2026-12-04",
+  "acteurs": [
+   "CHU de Bordeaux",
+   "Ziwit",
+   "Parquet de Paris"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Les chiffres sont ceux annoncés par l'établissement, à recouper avec l'enquête en cours.",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "CHU de Bordeaux",
+     "CHU de Lille",
+     "AP-HP (Paris)",
+     "CHU de la Guadeloupe"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel hôpital universitaire a annoncé le 4 décembre 2026 que les données de près de 4 millions de personnes avaient été volées lors d'une cyberattaque ?",
+    "explication": "Le CHU de Bordeaux a annoncé une cyberattaque constatée le 23 novembre, touchant près de 4 millions de personnes. Le parquet de Bordeaux s'est dessaisi au profit du parquet de Paris."
+   }
+  ],
   "resume": "Le CHU de Bordeaux a annoncé le 4 décembre 2026 une cyberattaque constatée le 23 novembre : les données de près de 4 millions de personnes sont sur le dark web.",
   "retenir": [
    "Cyberattaque constatée le 23 novembre 2026, annoncée le 4 décembre par la direction du CHU de Bordeaux",
@@ -1369,13 +2675,7 @@
    "Le parquet de Bordeaux s'est dessaisi au profit d'une section spécialisée du parquet de Paris",
    "Plainte déposée par l'établissement"
   ],
-  "contexte": "Les chiffres sont ceux annoncés par l'établissement, à recouper avec l'enquête en cours.",
-  "acteurs": [
-   "CHU de Bordeaux",
-   "Ziwit",
-   "Parquet de Paris"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "20 Minutes : Cyberattaque au CHU de Bordeaux : Les données de près de quatre millions de patients sur le dark web",
@@ -1403,20 +2703,7 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/le-chu-de-bordeaux-victime-d-une-cyberattaque-les-donnees-de-pres-de-4-millions-de-personnes-concernees-2479906.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel hôpital universitaire a annoncé le 4 décembre 2026 que les données de près de 4 millions de personnes avaient été volées lors d'une cyberattaque ?",
-    "choix": [
-     "CHU de Bordeaux",
-     "CHU de Lille",
-     "AP-HP (Paris)",
-     "CHU de la Guadeloupe"
-    ],
-    "bonne": 0,
-    "explication": "Le CHU de Bordeaux a annoncé une cyberattaque constatée le 23 novembre, touchant près de 4 millions de personnes. Le parquet de Bordeaux s'est dessaisi au profit du parquet de Paris.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Cyberattaque au CHU de Bordeaux : données de près de 4 millions de patients",
   "id": "2026-12-04-chu-bordeaux-cyberattaque-4-millions-patients"
  },
  {
@@ -1462,11 +2749,31 @@
   "id": "2026-12-04-chenu-deux-enquetes-detournement"
  },
  {
-  "titre": "Campagnes du RN : Frédéric Chatillon et Axel Loustau mis en examen",
-  "rubrique": "politique",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Frédéric Chatillon",
+   "Axel Loustau",
+   "Marine Le Pen",
+   "Rassemblement national"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Enquête sur le financement illégal présumé de campagnes du RN.",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Frédéric Chatillon et Axel Loustau",
+     "Philippe Olivier et Louis Aliot",
+     "Wallerand de Saint-Just et Nicolas Bay",
+     "Julien Sanchez et Bruno Gollnisch"
+    ],
+    "difficulte": 2,
+    "enonce": "Quels anciens proches de Marine Le Pen, issus de l'ex-GUD, ont été mis en examen le 4 décembre 2026 pour détournement de fonds publics en bande organisée ?",
+    "explication": "Frédéric Chatillon et Axel Loustau ont été mis en examen après deux jours de garde à vue. Ils sont soupçonnés de surfacturations dans des campagnes du RN."
+   }
+  ],
   "resume": "Frédéric Chatillon et Axel Loustau, anciens proches de Marine Le Pen, ont été mis en examen le 4 décembre 2026 pour détournement de fonds publics en bande organisée.",
   "retenir": [
    "Mis en examen le vendredi 4 décembre 2026, après garde à vue les 2 et 3 décembre",
@@ -1474,14 +2781,7 @@
    "Soupçons de surfacturations dans de récentes campagnes du Rassemblement national",
    "Les deux hommes sont des figures de l'ex-GUD et des amis de jeunesse de Marine Le Pen"
   ],
-  "contexte": "Enquête sur le financement illégal présumé de campagnes du RN.",
-  "acteurs": [
-   "Frédéric Chatillon",
-   "Axel Loustau",
-   "Marine Le Pen",
-   "Rassemblement national"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "Libération : Enquête sur les campagnes électorales du RN : Frédéric Chatillon et Axel Loustau mis en examen",
@@ -1509,28 +2809,38 @@
     "url": "https://www.franceinfo.fr/politique/front-national/frederic-chatillon-et-axel-loustau-deux-anciens-proches-de-marine-le-pen-ont-ete-mis-en-examen-soupconnes-de-surfacturations-dans-de-recentes-campagnes-du-rn_8314914.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quels anciens proches de Marine Le Pen, issus de l'ex-GUD, ont été mis en examen le 4 décembre 2026 pour détournement de fonds publics en bande organisée ?",
-    "choix": [
-     "Frédéric Chatillon et Axel Loustau",
-     "Philippe Olivier et Louis Aliot",
-     "Wallerand de Saint-Just et Nicolas Bay",
-     "Julien Sanchez et Bruno Gollnisch"
-    ],
-    "bonne": 0,
-    "explication": "Frédéric Chatillon et Axel Loustau ont été mis en examen après deux jours de garde à vue. Ils sont soupçonnés de surfacturations dans des campagnes du RN.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Campagnes du RN : Frédéric Chatillon et Axel Loustau mis en examen",
   "id": "2026-12-04-chatillon-loustau-mis-en-examen-rn"
  },
  {
-  "titre": "Céline Dion en concert à Hyde Park les 8 et 9 juillet 2027",
-  "rubrique": "culture",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Céline Dion",
+   "British Summer Time"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Faits tirés des titres et résumés des médias cités.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [
+   {
+    "date": "2027-07-08",
+    "label": "Premier concert à Hyde Park"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "British Summer Time",
+     "Wireless Festival",
+     "All Points East",
+     "Glastonbury"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quel festival Céline Dion se produira-t-elle à Londres les 8 et 9 juillet 2027 ?",
+    "explication": "Céline Dion sera à Hyde Park, dans le cadre du festival British Summer Time, les 8 et 9 juillet 2027. Elle avait fait son retour sur scène en septembre à Paris."
+   }
+  ],
   "resume": "Céline Dion se produira à Hyde Park, à Londres, les 8 et 9 juillet 2027, lors du festival British Summer Time.",
   "retenir": [
    "Annonce faite le vendredi 4 décembre 2026 par les organisateurs",
@@ -1538,17 +2848,7 @@
    "Festival : British Summer Time",
    "Retour sur scène en septembre 2026 avec une série de concerts à Paris"
   ],
-  "contexte": "Faits tirés des titres et résumés des médias cités.",
-  "acteurs": [
-   "Céline Dion",
-   "British Summer Time"
-  ],
-  "echeances": [
-   {
-    "date": "2027-07-08",
-    "label": "Premier concert à Hyde Park"
-   }
-  ],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "Europe 1 : Céline Dion en concert les 8 et 9 juillet à Londres",
@@ -1561,28 +2861,34 @@
     "url": "https://www.tf1info.fr/culture/apres-la-france-celine-dion-fait-son-retour-sur-scene-a-londres-en-juillet-prochain-hyde-park-2479908.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quel festival Céline Dion se produira-t-elle à Londres les 8 et 9 juillet 2027 ?",
-    "choix": [
-     "British Summer Time",
-     "Wireless Festival",
-     "All Points East",
-     "Glastonbury"
-    ],
-    "bonne": 0,
-    "explication": "Céline Dion sera à Hyde Park, dans le cadre du festival British Summer Time, les 8 et 9 juillet 2027. Elle avait fait son retour sur scène en septembre à Paris.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Céline Dion en concert à Hyde Park les 8 et 9 juillet 2027",
   "id": "2026-12-04-celine-dion-hyde-park-juillet-2027"
  },
  {
-  "titre": "Le cannabis fumé classé « probablement cancérogène » par le CIRC",
-  "rubrique": "sciences",
-  "date": "2026-12-04",
+  "acteurs": [
+   "CIRC",
+   "OMS",
+   "The Lancet Oncology"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Le niveau de classement exact (groupe) n'est pas détaillé dans les extraits lus.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le Centre international de recherche sur le cancer (CIRC)",
+     "L'Agence européenne des médicaments (EMA)",
+     "L'Observatoire européen des drogues (EUDA)",
+     "L'Agence nationale de sécurité du médicament (ANSM)"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel organisme a classé le cannabis fumé comme « probablement cancérogène » début décembre 2026 ?",
+    "explication": "Le CIRC, agence de l'OMS, classe le cannabis fumé sans tabac « probablement cancérogène » après l'avis de 20 experts. L'évaluation est publiée dans The Lancet Oncology."
+   }
+  ],
   "resume": "Le Centre international de recherche sur le cancer (CIRC, OMS) classe le cannabis fumé sans tabac « probablement cancérogène », selon 20 experts.",
   "retenir": [
    "Évaluation du CIRC, agence de l'OMS, publiée dans The Lancet Oncology (début décembre 2026)",
@@ -1590,13 +2896,7 @@
    "20 experts internationaux ont mené l'évaluation",
    "Première évaluation du cannabis fumé par le CIRC"
   ],
-  "contexte": "Le niveau de classement exact (groupe) n'est pas détaillé dans les extraits lus.",
-  "acteurs": [
-   "CIRC",
-   "OMS",
-   "The Lancet Oncology"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "20 Minutes : Oui, fumer du cannabis est « probablement cancérogène », annoncent 20 experts internationaux",
@@ -1609,28 +2909,33 @@
     "url": "https://www.franceinfo.fr/sante/fumer-du-cannabis-est-probablement-cancerogene-selon-une-etude-de-l-oms_8315280.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel organisme a classé le cannabis fumé comme « probablement cancérogène » début décembre 2026 ?",
-    "choix": [
-     "Le Centre international de recherche sur le cancer (CIRC)",
-     "L'Agence européenne des médicaments (EMA)",
-     "L'Observatoire européen des drogues (EUDA)",
-     "L'Agence nationale de sécurité du médicament (ANSM)"
-    ],
-    "bonne": 0,
-    "explication": "Le CIRC, agence de l'OMS, classe le cannabis fumé sans tabac « probablement cancérogène » après l'avis de 20 experts. L'évaluation est publiée dans The Lancet Oncology.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Le cannabis fumé classé « probablement cancérogène » par le CIRC",
   "id": "2026-12-04-cannabis-probablement-cancerogene-circ"
  },
  {
-  "titre": "John Bolton condamné à six mois de prison ferme",
-  "rubrique": "international",
-  "date": "2026-12-04",
+  "acteurs": [
+   "John Bolton",
+   "Donald Trump"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Le Monde y voit un tournant dans la lutte judiciaire de Trump contre d'anciens collaborateurs devenus critiques.",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Un an de prison avec sursis",
+     "Six mois de prison ferme",
+     "Deux ans de prison ferme",
+     "Une amende de 250 000 dollars"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle peine a été prononcée le 4 décembre 2026 contre John Bolton, ancien conseiller à la sécurité nationale de Donald Trump ?",
+    "explication": "John Bolton a été condamné à six mois de prison ferme pour rétention de documents relevant de la défense nationale. Il avait plaidé coupable en juin d'un chef d'accusation."
+   }
+  ],
   "resume": "L'ancien conseiller à la sécurité nationale de Donald Trump, John Bolton, a été condamné le 4 décembre 2026 à six mois de prison ferme pour rétention de documents classifiés.",
   "retenir": [
    "Condamnation le vendredi 4 décembre 2026 : six mois de prison ferme",
@@ -1638,12 +2943,7 @@
    "Il avait plaidé coupable en juin d'un chef d'accusation, dans le cadre d'un accord avec l'accusation (franceinfo)",
    "Donald Trump s'est félicité de la condamnation et a insulté son ex-conseiller (France 24, TF1 Info)"
   ],
-  "contexte": "Le Monde y voit un tournant dans la lutte judiciaire de Trump contre d'anciens collaborateurs devenus critiques.",
-  "acteurs": [
-   "John Bolton",
-   "Donald Trump"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Europe 1 : John Bolton : pourquoi l'ancien conseiller de Donald Trump est condamné à de la prison ferme",
@@ -1671,40 +2971,40 @@
     "url": "https://www.tf1info.fr/international/john-bolton-condamne-a-six-mois-de-prison-donald-trump-reagit-en-insultant-son-ex-conseiller-a-la-securite-nationale-2480002.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle peine a été prononcée le 4 décembre 2026 contre John Bolton, ancien conseiller à la sécurité nationale de Donald Trump ?",
-    "choix": [
-     "Un an de prison avec sursis",
-     "Six mois de prison ferme",
-     "Deux ans de prison ferme",
-     "Une amende de 250 000 dollars"
-    ],
-    "bonne": 1,
-    "explication": "John Bolton a été condamné à six mois de prison ferme pour rétention de documents relevant de la défense nationale. Il avait plaidé coupable en juin d'un chef d'accusation.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "John Bolton condamné à six mois de prison ferme",
   "id": "2026-12-04-bolton-condamne-six-mois-prison"
  },
  {
-  "titre": "Le bitcoin passe sous les 50 000 dollars, une première depuis 2024",
-  "rubrique": "economie",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Bitcoin",
+   "Nicolas Doze"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Explication des marchés rapportée par Europe 1 et TF1 Info, à recouper.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "30 000 dollars",
+     "40 000 dollars",
+     "50 000 dollars",
+     "60 000 dollars"
+    ],
+    "difficulte": 2,
+    "enonce": "Sous quel seuil symbolique le cours du bitcoin est-il tombé le 4 décembre 2026, une première depuis 2024 ?",
+    "explication": "Le bitcoin est passé sous la barre des 50 000 dollars le 4 décembre, une première depuis 2024. Il avait déjà perdu environ 10 % jeudi 3 décembre."
+   }
+  ],
   "resume": "Le bitcoin a chuté sous la barre des 50 000 dollars le 4 décembre 2026, une première depuis 2024, après une baisse d'environ 10 % la veille.",
   "retenir": [
    "Bitcoin sous 50 000 dollars le vendredi 4 décembre 2026, première fois depuis 2024",
    "Chute d'environ 10 % jeudi 3 décembre (TF1 Info)",
    "Cause avancée : inquiétudes liées à l'IA, notamment sur le chiffrement des cryptomonnaies"
   ],
-  "contexte": "Explication des marchés rapportée par Europe 1 et TF1 Info, à recouper.",
-  "acteurs": [
-   "Bitcoin",
-   "Nicolas Doze"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Europe 1 : Le bitcoin chute sous la barre des 50.000 dollars, une première depuis 2024",
@@ -1717,20 +3017,7 @@
     "url": "https://www.tf1info.fr/economie/video-chute-du-cours-du-bitcoin-est-ce-la-fin-des-cryptomonnaies-l-edito-de-nicolas-doze-2479894.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Sous quel seuil symbolique le cours du bitcoin est-il tombé le 4 décembre 2026, une première depuis 2024 ?",
-    "choix": [
-     "30 000 dollars",
-     "40 000 dollars",
-     "50 000 dollars",
-     "60 000 dollars"
-    ],
-    "bonne": 2,
-    "explication": "Le bitcoin est passé sous la barre des 50 000 dollars le 4 décembre, une première depuis 2024. Il avait déjà perdu environ 10 % jeudi 3 décembre.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Le bitcoin passe sous les 50 000 dollars, une première depuis 2024",
   "id": "2026-12-04-bitcoin-sous-50000-dollars"
  },
  {
@@ -1785,11 +3072,29 @@
   "id": "2026-12-04-bardella-guadeloupe-chahute"
  },
  {
-  "titre": "Le militant suédois Andreas Malm interpellé à Paris puis expulsé",
-  "rubrique": "international",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Andreas Malm",
+   "Université Paris 1 Panthéon-Sorbonne"
+  ],
   "ajoute": "2026-12-05",
+  "contexte": "Les raisons précises de l'interpellation restaient peu détaillées dans les premiers articles (Libération).",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Paris 1 Panthéon-Sorbonne",
+     "Paris-Nanterre",
+     "Sciences Po Paris",
+     "Paris 8 Vincennes-Saint-Denis"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quelle université parisienne le chercheur suédois Andreas Malm était-il invité avant son expulsion de France, le 4 décembre 2026 ?",
+    "explication": "Andreas Malm, invité par l'université Paris 1 Panthéon-Sorbonne, a été interpellé puis expulsé vers la Suède le 4 décembre. L'arrêté invoquait une menace à l'ordre public."
+   }
+  ],
   "resume": "Le chercheur et militant suédois Andreas Malm, invité à Paris, a été expulsé de France vers la Suède le 4 décembre 2026, au lendemain de son interpellation.",
   "retenir": [
    "Interpellé le 3 décembre 2026 à Paris, expulsé vers Stockholm le 4 décembre",
@@ -1797,12 +3102,7 @@
    "Arrêté d'expulsion : « menace réelle et sérieuse à l'ordre public » (Le Monde)",
    "Malm est connu pour des propos controversés sur le 7-Octobre 2023 et sa sympathie pour le FPLP"
   ],
-  "contexte": "Les raisons précises de l'interpellation restaient peu détaillées dans les premiers articles (Libération).",
-  "acteurs": [
-   "Andreas Malm",
-   "Université Paris 1 Panthéon-Sorbonne"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "France 24 : Le militant pro-palestinien suédois Andreas Malm interpellé à Paris et expulsé à Stockholm",
@@ -1830,28 +3130,53 @@
     "url": "https://www.sudradio.fr/societe/le-militant-suedois-andreas-malm-expulse-vers-stockholm"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle université parisienne le chercheur suédois Andreas Malm était-il invité avant son expulsion de France, le 4 décembre 2026 ?",
-    "choix": [
-     "Paris 1 Panthéon-Sorbonne",
-     "Paris-Nanterre",
-     "Sciences Po Paris",
-     "Paris 8 Vincennes-Saint-Denis"
-    ],
-    "bonne": 0,
-    "explication": "Andreas Malm, invité par l'université Paris 1 Panthéon-Sorbonne, a été interpellé puis expulsé vers la Suède le 4 décembre. L'arrêté invoquait une menace à l'ordre public.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Le militant suédois Andreas Malm interpellé à Paris puis expulsé",
   "id": "2026-12-04-andreas-malm-expulse-de-france"
  },
  {
-  "titre": "Nvidia : Jensen Huang reconnaît une contrebande de puces vers la Chine et sera de nouveau entendu le 10 décembre",
-  "rubrique": "economie",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Jensen Huang",
+   "Nvidia",
+   "Megaspeed",
+   "Sénat américain",
+   "Chambre des représentants"
+  ],
   "ajoute": "2026-12-04",
+  "contexte": "Le dossier mêle trafic de puces et scandale d'adultère et d'espionnage, devenu affaire de sécurité nationale selon Le Monde.",
   "croise": false,
+  "date": "2026-12-04",
+  "echeances": [
+   {
+    "date": "2026-12-10",
+    "label": "Nouvelle audition de Jensen Huang à huis clos"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Lisa Su (AMD)",
+     "Jensen Huang (Nvidia)",
+     "Pat Gelsinger (Intel)",
+     "Satya Nadella (Microsoft)"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel dirigeant a reconnu, lors d'une audition au Sénat américain le 3 décembre 2026, que des puces de son entreprise avaient été envoyées clandestinement en Chine ?",
+    "explication": "Jensen Huang, PDG de Nvidia, a admis le 3 décembre une contrebande de puces vers la Chine, en disant qu'il aurait dû être plus prudent. L'audition a duré environ trois heures devant la commission bancaire du Sénat."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "7 décembre 2026",
+     "10 décembre 2026",
+     "14 décembre 2026",
+     "17 décembre 2026"
+    ],
+    "difficulte": 3,
+    "enonce": "À quelle date Jensen Huang doit-il être de nouveau entendu à huis clos par la commission du renseignement de la Chambre des représentants ?",
+    "explication": "Jensen Huang sera de nouveau entendu le 10 décembre 2026, à huis clos. Nvidia a reconnu vendredi 4 décembre des « faiblesses importantes » dans ses contrôles financiers."
+   }
+  ],
   "resume": "Auditionné par le Sénat américain le 3 décembre 2026, Jensen Huang a admis une contrebande de puces Nvidia vers la Chine ; il sera de nouveau entendu le 10 décembre.",
   "retenir": [
    "Audition du 3 décembre 2026 devant la commission bancaire du Sénat américain (environ 3 h) : « J'aurais dû être plus prudent »",
@@ -1860,20 +3185,7 @@
    "Nouvelle audition de Jensen Huang le 10 décembre, à huis clos, devant la commission du renseignement de la Chambre",
    "Affaire mêlant adultère et espionnage (BFMTV) ; Megaspeed, selon Huang, sans lien direct avec Nvidia"
   ],
-  "contexte": "Le dossier mêle trafic de puces et scandale d'adultère et d'espionnage, devenu affaire de sécurité nationale selon Le Monde.",
-  "acteurs": [
-   "Jensen Huang",
-   "Nvidia",
-   "Megaspeed",
-   "Sénat américain",
-   "Chambre des représentants"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-10",
-    "label": "Nouvelle audition de Jensen Huang à huis clos"
-   }
-  ],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Libération : Nvidia : Jensen Huang reconnaît que des puces font l’objet d’une contrebande vers l’étranger",
@@ -1901,40 +3213,48 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/05/affaire-nvidia-le-groupe-reconnait-des-faiblesses-importantes-dans-ses-controles-internes-donald-trump-continue-de-soutenir-jensen-huang_6818332_3210.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel dirigeant a reconnu, lors d'une audition au Sénat américain le 3 décembre 2026, que des puces de son entreprise avaient été envoyées clandestinement en Chine ?",
-    "choix": [
-     "Lisa Su (AMD)",
-     "Jensen Huang (Nvidia)",
-     "Pat Gelsinger (Intel)",
-     "Satya Nadella (Microsoft)"
-    ],
-    "bonne": 1,
-    "explication": "Jensen Huang, PDG de Nvidia, a admis le 3 décembre une contrebande de puces vers la Chine, en disant qu'il aurait dû être plus prudent. L'audition a duré environ trois heures devant la commission bancaire du Sénat.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "À quelle date Jensen Huang doit-il être de nouveau entendu à huis clos par la commission du renseignement de la Chambre des représentants ?",
-    "choix": [
-     "7 décembre 2026",
-     "10 décembre 2026",
-     "14 décembre 2026",
-     "17 décembre 2026"
-    ],
-    "bonne": 1,
-    "explication": "Jensen Huang sera de nouveau entendu le 10 décembre 2026, à huis clos. Nvidia a reconnu vendredi 4 décembre des « faiblesses importantes » dans ses contrôles financiers.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Nvidia : Jensen Huang reconnaît une contrebande de puces vers la Chine et sera de nouveau entendu le 10 décembre",
   "id": "2026-12-03-nvidia-jensen-huang-audition-senat"
  },
  {
-  "titre": "Attentat de Trappes : l'hommage national a eu lieu le 4 décembre aux Invalides",
-  "rubrique": "societe",
-  "date": "2026-12-04",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Pengo Bossio Wangi",
+   "Kevin Tessier",
+   "Ali Rabeh",
+   "Valérie Brouziza"
+  ],
   "ajoute": "2026-11-28",
+  "contexte": "Cérémonie jugée « bancale » par certains et controversée à cause de la présence du RN et de propos d'Emmanuel Macron (20 Minutes). Le bilan des victimes est celui rapporté par Europe 1.",
   "croise": true,
+  "date": "2026-12-04",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Au Panthéon",
+     "À l'Hôtel de Ville de Paris",
+     "Aux Invalides",
+     "Au Palais de l'Élysée"
+    ],
+    "difficulte": 1,
+    "enonce": "Dans quel lieu parisien a eu lieu l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
+    "explication": "L'hommage national s'est tenu le 4 décembre 2026 aux Invalides, six semaines après l'attentat du 23 octobre. Le Premier ministre Sébastien Lecornu y a prononcé un discours."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Trois",
+     "Cinq",
+     "Sept",
+     "Neuf"
+    ],
+    "difficulte": 3,
+    "enonce": "Combien de personnes ont été blessées, en plus de Pengo Bossio Wangi tué, dans l'attentat raciste du 23 octobre 2026 à Trappes et La Verrière ?",
+    "explication": "L'attentat du 23 octobre 2026 a fait un mort, Pengo Bossio Wangi, et sept blessés selon Europe 1. L'hommage national leur a été rendu le 4 décembre aux Invalides."
+   }
+  ],
   "resume": "L'hommage national aux victimes de l'attentat raciste de Trappes et La Verrière a eu lieu le 4 décembre 2026 aux Invalides, avec un discours du Premier ministre Sébastien Lecornu.",
   "retenir": [
    "Hommage national le vendredi 4 décembre 2026 aux Invalides (Paris), discours du Premier ministre Sébastien Lecornu",
@@ -1943,15 +3263,7 @@
    "Le maire de Trappes, Ali Rabeh, a refusé de s'exprimer devant CNews à la sortie de la cérémonie (Europe 1)",
    "Le même jour, environ un millier de personnes ont marché à Paris contre le racisme (Sud Radio)"
   ],
-  "contexte": "Cérémonie jugée « bancale » par certains et controversée à cause de la présence du RN et de propos d'Emmanuel Macron (20 Minutes). Le bilan des victimes est celui rapporté par Europe 1.",
-  "acteurs": [
-   "Sébastien Lecornu",
-   "Pengo Bossio Wangi",
-   "Kevin Tessier",
-   "Ali Rabeh",
-   "Valérie Brouziza"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Attentat de Trappes : Un hommage national aux victimes « nécessaire » mais controversé à cause de Macron et du RN",
@@ -1979,32 +3291,7 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261204-dernier-souvenir-situation-en-france-soeur-pengo-bossio-wangi-prend-parole-france-24"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quel lieu parisien a eu lieu l'hommage national aux victimes de l'attentat de Trappes, le 4 décembre 2026 ?",
-    "choix": [
-     "Au Panthéon",
-     "À l'Hôtel de Ville de Paris",
-     "Aux Invalides",
-     "Au Palais de l'Élysée"
-    ],
-    "bonne": 2,
-    "explication": "L'hommage national s'est tenu le 4 décembre 2026 aux Invalides, six semaines après l'attentat du 23 octobre. Le Premier ministre Sébastien Lecornu y a prononcé un discours.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Combien de personnes ont été blessées, en plus de Pengo Bossio Wangi tué, dans l'attentat raciste du 23 octobre 2026 à Trappes et La Verrière ?",
-    "choix": [
-     "Trois",
-     "Cinq",
-     "Sept",
-     "Neuf"
-    ],
-    "bonne": 2,
-    "explication": "L'attentat du 23 octobre 2026 a fait un mort, Pengo Bossio Wangi, et sept blessés selon Europe 1. L'hommage national leur a été rendu le 4 décembre aux Invalides.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Attentat de Trappes : l'hommage national a eu lieu le 4 décembre aux Invalides",
   "id": "2026-11-27-trappes-hommage-national-4-decembre"
  },
  {
