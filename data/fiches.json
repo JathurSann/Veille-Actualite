@@ -1,5 +1,546 @@
 [
  {
+  "id": "2026-12-08-budget-2027-49-3-secu-rn-ne-censurera-pas",
+  "titre": "Budget 2027 : Lecornu prêt au 49.3, le RN laisse entendre qu'il ne censurera pas",
+  "rubrique": "politique",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": true,
+  "resume": "Sébastien Lecornu pourrait déclencher le 49.3 dès le mardi 8 décembre 2026 sur le budget de la Sécurité sociale. Le RN laisse entendre qu'il ne censurera pas.",
+  "retenir": [
+   "Lundi 7 décembre 2026 : Lecornu se dit prêt à « prendre ses responsabilités » pour faire adopter les budgets de l'État et de la Sécu",
+   "49.3 envisagé dès mardi 8 décembre sur le PLFSS, premier d'une série possible",
+   "Marine Le Pen et Jordan Bardella évoquent un « risque de crise financière » en cas de chute du gouvernement",
+   "Bardella (20 Heures de France 2) : le RN votera contre le budget mais « ne fera pas le choix du désordre »",
+   "Objectif du gouvernement : budgets adoptés avant Noël"
+  ],
+  "contexte": "Le gouvernement cherche un compromis sur les retraites avant le 49.3. La position finale du RN devait être tranchée « dans les toutes prochaines heures » (à recouper).",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Marine Le Pen",
+   "Jordan Bardella"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-08",
+    "label": "Débat du PLFSS à l'Assemblée, 49.3 possible"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Budget 2027 : Sébastien Lecornu prêt à « prendre ses responsabilités », quitte à y laisser son poste",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4268537-20261208-budget-2027-sebastien-lecornu-pret-prendre-responsabilites-quitte-laisser-poste"
+   },
+   {
+    "nom": "LCP : Budget 2027: le premier 49.3 d'une longue série déclenché ce mardi?",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472"
+   },
+   {
+    "nom": "Europe 1 : Budget : le RN laisse entendre qu'il ne censurera pas le gouvernement",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/budget-le-rn-laisse-entendre-quil-ne-censurera-pas-le-gouvernement-1253165"
+   },
+   {
+    "nom": "Le Monde : Budget 2027 : Sébastien Lecornu en passe d’enclencher une série de 49.3 avec le soutien tacite du RN",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/08/budget-2027-sebastien-lecornu-en-passe-d-enclencher-une-serie-de-49-3-avec-le-soutien-tacite-du-rn_6819355_823448.html"
+   },
+   {
+    "nom": "Libération : Fonctionnaires, retraités, lycéens : avant le 49.3, Lecornu sur un fil pour financer des concessions aux oppositions sans faire déraper le budget",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/fonctionnaires-retraites-lyceens-avant-le-493-lecornu-sur-un-fil-pour-financer-des-concessions-aux-oppositions-sans-faire-deraper-le-budget-20261208_WHWG5QVJLNDRFPMFNKUTDA66IY/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel parti, par la voix de Jordan Bardella, a laissé entendre le 7 décembre 2026 qu'il ne voterait pas de motion de censure après un 49.3 sur le budget ?",
+    "choix": [
+     "Les Républicains",
+     "Le Rassemblement national",
+     "Le Parti socialiste",
+     "Les Écologistes"
+    ],
+    "bonne": 1,
+    "explication": "Le RN de Marine Le Pen et Jordan Bardella votera contre le budget mais « ne fera pas le choix du désordre ». Il invoque le risque de crise financière si le gouvernement tombait.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-lecornu-60000-places-superieur-lyceens",
+  "titre": "Mobilisation lycéenne : Lecornu annonce 60 000 places dans le supérieur",
+  "rubrique": "societe",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": true,
+  "resume": "Face au mouvement lycéen et étudiant qui dure depuis septembre, Lecornu annonce le 7 décembre 2026 la création de 60 000 places dans le supérieur.",
+  "retenir": [
+   "Annonce du lundi 7 décembre 2026 par le Premier ministre Sébastien Lecornu",
+   "60 000 places supplémentaires dans le supérieur, dont 30 000 dès l'année prochaine",
+   "Plan pour soutenir 100 000 boursiers supplémentaires",
+   "Mesures aussi pour rénover les lycées, visant à faire adopter le budget",
+   "Mobilisation lycéenne et étudiante depuis septembre 2026"
+  ],
+  "contexte": "Les mesures répondent à la hausse démographique et à la colère des jeunes. Leur financement complique le budget (Libération).",
+  "acteurs": [
+   "Sébastien Lecornu"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Sébastien Lecornu annonce 60 000 places supplémentaires dans le supérieur",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261207-s%C3%A9bastien-lecornu-annonce-60-000-places-suppl%C3%A9mentaires-dans-le-sup%C3%A9rieur"
+   },
+   {
+    "nom": "Libération : Fonctionnaires, retraités, lycéens : avant le 49.3, Lecornu sur un fil pour financer des concessions aux oppositions sans faire déraper le budget",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/fonctionnaires-retraites-lyceens-avant-le-493-lecornu-sur-un-fil-pour-financer-des-concessions-aux-oppositions-sans-faire-deraper-le-budget-20261208_WHWG5QVJLNDRFPMFNKUTDA66IY/"
+   },
+   {
+    "nom": "Ouest-France : ÉDITORIAL. Un plan pour répondre à la colère des jeunes",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/reflexion/editorial/editorial-un-plan-pour-repondre-a-la-colere-des-jeunes-b18de380-f24e-11f1-92a4-d1a3d49e8576"
+   },
+   {
+    "nom": "RFI : Mouvement lycéen en France: le gouvernement annonce 60 000 nouvelles places d'étudiants et 100 000 nouveaux boursiers",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20261207-mouvement-lyc%C3%A9en-en-france-le-gouvernement-annonce-60-000-nouvelles-places-d-%C3%A9tudiants-et-100-000-nouveaux-boursiers"
+   },
+   {
+    "nom": "RMC : Universités : 60 000 places en plus, les bourses revalorisées",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-universites-60-000-places-en-plus-les-bourses-revalorisees_VN-202612080083.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de places supplémentaires dans l'enseignement supérieur Sébastien Lecornu a-t-il annoncées le 7 décembre 2026 ?",
+    "choix": [
+     "40 000",
+     "50 000",
+     "60 000",
+     "80 000"
+    ],
+    "bonne": 2,
+    "explication": "Lecornu a annoncé 60 000 places supplémentaires, dont 30 000 dès l'année prochaine. Il a ajouté un dispositif pour soutenir 100 000 boursiers de plus.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-grenoble-morgane-samu-embolie-plainte",
+  "titre": "Grenoble : mort de Morgane après un appel au Samu, ses parents portent plainte",
+  "rubrique": "societe",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": true,
+  "resume": "Morgane, 28 ans, est morte d'une embolie pulmonaire le 2 avril 2026 à Grenoble après plus d'une heure d'attente au Samu. Ses parents ont porté plainte le 7 décembre.",
+  "retenir": [
+   "Décès le 2 avril 2026 à Grenoble (Isère), d'une embolie pulmonaire",
+   "Plus d'une heure d'attente au 15 avant un médecin régulateur",
+   "Plainte déposée le lundi 7 décembre 2026 pour homicide involontaire",
+   "Le parquet de Grenoble rouvre l'enquête préliminaire, classée sans suite auparavant",
+   "La ministre de la Santé Stéphanie Rist promet d'être « particulièrement attentive »"
+  ],
+  "contexte": "L'affaire rappelle celle de Naomi Musenga (22 ans), morte après deux appels au Samu.",
+  "acteurs": [
+   "Morgane",
+   "Stéphanie Rist",
+   "Naomi Musenga"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Grenoble : Protocole, embolie, plainte… Le point sur la mort de Morgane, 1h15 après son « appel de détresse » au Samu",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4268531-20261207-grenoble-protocole-embolie-plainte-point-mort-morgane-1h15-apres-appel-detresse-samu"
+   },
+   {
+    "nom": "TF1 Info : Appels d'urgence : des prises en charge défaillantes ?",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/videos/video-appels-d-urgence-des-prises-en-charge-defaillantes-23620-2480483.html"
+   },
+   {
+    "nom": "Europe 1 : Décès d'une femme à Grenoble malgré un appel au Samu : la ministre de la Santé promet d'être «particulièrement attentive»",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/deces-dune-femme-a-grenoble-malgre-un-appel-au-samu-la-ministre-de-la-sante-promet-detre-particulierement-attentive-1253066"
+   },
+   {
+    "nom": "Libération : «Pourquoi ce régulateur n’a pas voulu écouter notre fille ?» : les parents de Morgane, 28 ans, morte lors d’un appel au Samu, portent plainte pour «homicide involontaire»",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/les-parents-dune-jeune-femme-morte-lors-dun-appel-au-samu-portent-plainte-pour-homicide-involontaire-20261207_FVF4NPTX4RGNZDTX7KEVCR3AJY/"
+   },
+   {
+    "nom": "RMC : Une étudiante meurt d'une embolie pulmonaire après plus d'une heure d'attente au Samu: \"Comment peut-on en arriver là?\"",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/sante/une-etudiante-meurt-d-une-embolie-pulmonaire-apres-plus-d-une-heure-d-attente-au-samu-comment-peut-on-en-arriver-la_AV-202612070638.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "De quelle cause est morte Morgane, 28 ans, le 2 avril 2026 à Grenoble après son appel au Samu ?",
+    "choix": [
+     "Un infarctus du myocarde",
+     "Une embolie pulmonaire",
+     "Un accident vasculaire cérébral",
+     "Une crise d'asthme sévère"
+    ],
+    "bonne": 1,
+    "explication": "Morgane est morte d'une embolie pulmonaire après plus d'une heure d'attente au 15. Ses parents ont porté plainte le 7 décembre 2026 pour homicide involontaire.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-golden-globes-2027-nominations-odyssee",
+  "titre": "Golden Globes 2027 : « L'Odyssée » de Nolan en tête avec 9 nominations",
+  "rubrique": "culture",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": true,
+  "resume": "Les nominations de la 84e cérémonie des Golden Globes sont tombées le 7 décembre 2026. « L'Odyssée » de Christopher Nolan en compte neuf.",
+  "retenir": [
+   "« L'Odyssée » de Christopher Nolan : 9 nominations, en tête",
+   "Cérémonie le 10 janvier 2027 à Los Angeles (84e édition)",
+   "Virginie Efira et Léa Seydoux nommées ensemble meilleure actrice dans un film dramatique, une première depuis 1964",
+   "Zendaya et Taylor Swift figurent aussi parmi les nommés",
+   "Oscars attendus le 14 mars 2027"
+  ],
+  "contexte": "Les Golden Globes sont souvent vus comme l'antichambre des Oscars.",
+  "acteurs": [
+   "Christopher Nolan",
+   "Virginie Efira",
+   "Léa Seydoux"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-10",
+    "label": "Cérémonie des Golden Globes à Los Angeles"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : « L'Odyssée », « La Bola Negra »… Retour sur les principales nominations des Golden Globes 2027",
+    "type": "radio",
+    "url": "https://www.europe1.fr/culture/lodyssee-la-bola-negra-retour-sur-les-principales-nominations-des-golden-globes-2027-1253069"
+   },
+   {
+    "nom": "Libération : Avec neuf nominations, «l’Odyssée» domine les Golden globes",
+    "type": "presse",
+    "url": "https://www.liberation.fr/culture/cinema/avec-neuf-nominations-lodyssee-domine-les-golden-globes-20261207_KNNYBI4XVZBABI7SQCA4ZOLATU/"
+   },
+   {
+    "nom": "TF1 Info : Golden Globes 2027 : \"L'Odyssée\" en tête des nominations, Virginie Efira face à Léa Seydoux",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/golden-globes-2027-l-odyssee-en-tete-des-nominations-virginie-efira-face-a-lea-seydoux-2480405.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de nominations « L'Odyssée » de Christopher Nolan a-t-il obtenues aux Golden Globes 2027, annoncées le 7 décembre 2026 ?",
+    "choix": [
+     "Sept",
+     "Huit",
+     "Neuf",
+     "Onze"
+    ],
+    "bonne": 2,
+    "explication": "« L'Odyssée » de Christopher Nolan arrive en tête avec neuf nominations. La 84e cérémonie aura lieu le 10 janvier 2027 à Los Angeles, avant les Oscars du 14 mars.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-nasa-telescope-roman-premieres-images",
+  "titre": "Nasa : premières images du télescope spatial Nancy Grace Roman",
+  "rubrique": "sciences",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": false,
+  "resume": "Le 7 décembre 2026, la Nasa a dévoilé les premières images de son télescope Roman, lancé en août, qui doit cartographier le cosmos.",
+  "retenir": [
+   "Télescope spatial Nancy Grace Roman, envoyé dans l'espace en août 2026",
+   "Premières images publiées le lundi 7 décembre 2026",
+   "Objectif : des milliers d'exoplanètes et des dizaines de milliers de supernovas",
+   "Images dont la nébuleuse de la Carène et le Grand nuage de Magellan"
+  ],
+  "contexte": "Lancé en août 2026, le télescope doit cartographier le cosmos.",
+  "acteurs": [
+   "Nasa"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : La Nasa dévoile les premiers clichés de son télescope Roman, qui cartographie le cosmos",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-la-nasa-devoile-les-premiers-cliches-de-son-telescope-roman-qui-cartographie-le-cosmos_VN-202612080088.html"
+   },
+   {
+    "nom": "France 24 : En images : la Nasa dévoile les premiers clichés de son télescope Roman, qui cartographie le cosmos",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9co-tech/20261207-en-images-la-nasa-d%C3%A9voile-les-premiers-clich%C3%A9s-de-son-t%C3%A9lescope-roman-qui-cartographie-le-cosmos"
+   },
+   {
+    "nom": "Ouest-France : EN IMAGES. La Nasa dévoile les premières images de son nouveau télescope spatial Roman",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/sciences/espace/en-images-la-nasa-devoile-les-premieres-images-de-son-nouveau-telescope-spatial-roman-93102308-f28c-11f1-bc2f-c3f38f7e51a5"
+   },
+   {
+    "nom": "franceinfo : La Nasa dévoile les premières images du télescope Roman, chargé de cartographier le cosmos",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sciences/espace/la-nasa-devoile-les-premieres-images-du-telescope-roman-charge-de-cartographier-le-cosmos_8319048.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel télescope spatial de la Nasa a livré ses premières images le 7 décembre 2026 ?",
+    "choix": [
+     "James Webb",
+     "Roman",
+     "Hubble",
+     "Euclid"
+    ],
+    "bonne": 1,
+    "explication": "Le télescope Nancy Grace Roman, lancé en août 2026, a livré ses premières images. Il doit repérer des milliers d'exoplanètes et des dizaines de milliers de supernovas.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-inserm-contaminants-colorants-nutrinet",
+  "titre": "Inserm : contaminants et colorants alimentaires liés à des maladies cardiométaboliques",
+  "rubrique": "sciences",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": false,
+  "resume": "Deux études de l'Inserm publiées le 8 décembre 2026 associent contaminants chimiques et colorants alimentaires à l'hypertension et au diabète de type 2.",
+  "retenir": [
+   "Deux études publiées le mardi 8 décembre 2026",
+   "Suivi de plus de 100 000 Français de la cohorte NutriNet-Santé",
+   "Associations avec hypertension, diabète de type 2 et maladies cardiovasculaires",
+   "Coordination : l'épidémiologiste Mathilde Touvier, qui réclame la mention « aliment ultratransformé »"
+  ],
+  "contexte": "Ce sont des associations observées, pas une preuve de causalité.",
+  "acteurs": [
+   "Mathilde Touvier",
+   "Inserm"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Deux études de l'Inserm alertent sur le lien entre les contaminants chimiques et les additifs colorants avec le diabète de type 2, l’hypertension et les maladies cardiovasculaires",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/sante/deux-etudes-de-l-inserm-alertent-sur-le-lien-entre-les-contaminants-chimiques-et-les-additifs-colorants-avec-le-diabete-de-type-2-l-hypertension-et-les-maladies-cardiovasculaires_AN-202612080030.html"
+   },
+   {
+    "nom": "Le Monde : Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/08/contaminants-chimiques-dans-l-alimentation-une-nouvelle-etude-confirme-les-risques-pour-la-sante_6819324_3244.html"
+   },
+   {
+    "nom": "Libération : Colorants et contaminants alimentaires : l’Inserm pointe des «associations» inquiétantes avec l’hypertension et les maladies cardiovasculaires",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/sante/colorants-et-contaminants-alimentaires-linserm-pointe-des-associations-inquietantes-avec-lhypertension-et-les-maladies-cardiovasculaires-20261208_BS7X7FSFFBB6TKWBFXJQKWHPGU/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle cohorte de plus de 100 000 Français a servi aux deux études de l'Inserm publiées le 8 décembre 2026 sur les contaminants et colorants alimentaires ?",
+    "choix": [
+     "Constances (Inserm)",
+     "NutriNet-Santé",
+     "E3N (femmes)",
+     "Elfe (enfants)"
+    ],
+    "bonne": 1,
+    "explication": "Les études reposent sur la cohorte NutriNet-Santé et sont coordonnées par Mathilde Touvier. Elles lient colorants et contaminants à l'hypertension et au diabète de type 2.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-drees-redistribution-pauvrete-4-millions",
+  "titre": "Drees : sans redistribution, 4 millions de pauvres de plus en 2024",
+  "rubrique": "economie",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": false,
+  "resume": "Selon la Drees (7 décembre 2026), sans impôts directs ni prestations sociales, le taux de pauvreté serait passé de 15,4 % à 21,7 % en 2024.",
+  "retenir": [
+   "Publication de la Drees le lundi 7 décembre 2026",
+   "Taux de pauvreté de 15,4 % à 21,7 % sans redistribution (France métropolitaine, 2024)",
+   "Plus de 4 millions de personnes évitent le seuil de pauvreté grâce aux aides sociales et à la fiscalité directe"
+  ],
+  "contexte": "Étude sur l'année 2024.",
+  "acteurs": [
+   "Drees"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Quatre millions de personnes auraient basculé sous le seuil de pauvreté en 2024 sans la redistribution, selon une étude",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/social/quatre-millions-de-personnes-auraient-bascule-sous-le-seuil-de-pauvrete-en-2024-sans-la-redistribution-selon-une-etude-20261207_KCHTDQYNDNA43EF2QPPBZR4K5I/"
+   },
+   {
+    "nom": "TF1 Info : Aides sociales, fiscalité directe... Sans la redistribution, la France aurait compté 4 millions de pauvres en plus en 2024",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/societe/aides-sociales-fiscalite-directe-sans-la-redistribution-la-france-aurait-compte-4-millions-de-pauvres-en-plus-en-2024-2480491.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel taux de pauvreté la Drees calcule-t-elle pour 2024 en France métropolitaine sans redistribution (étude du 7 décembre 2026) ?",
+    "choix": [
+     "17,8 %",
+     "19,6 %",
+     "21,7 %",
+     "24,3 %"
+    ],
+    "bonne": 2,
+    "explication": "Sans impôts directs ni prestations, le taux de pauvreté serait de 21,7 % au lieu de 15,4 %. Cela représente plus de 4 millions de personnes évitées sous le seuil.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-ccne-avis-gpa-altruiste-bioethique",
+  "titre": "Comité d'éthique : l'avis sur la GPA « altruiste » et la bioéthique",
+  "rubrique": "societe",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": false,
+  "resume": "Dans son avis du 7 décembre 2026, le CCNE n'exclut plus en bloc une GPA « altruiste » dans un cadre intrafamilial, selon Le Figaro.",
+  "retenir": [
+   "Avis du Comité consultatif national d'éthique publié le lundi 7 décembre 2026",
+   "Opposé à une GPA « commerciale », il envisage une GPA intrafamiliale pour les femmes privées d'utérus",
+   "Propositions sur les tests génétiques, le diagnostic prénatal et la PMA",
+   "Préparation de la prochaine loi de bioéthique après 2027",
+   "Président : Jean-François Delfraissy, qui plaide pour une stratégie de prévention"
+  ],
+  "contexte": "La GPA altruiste est révélée par Le Figaro : à recouper avec l'avis complet.",
+  "acteurs": [
+   "Jean-François Delfraissy"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Figaro : Le comité d’éthique entrouvre la porte à une GPA «altruiste»",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/actualite-france/le-comite-d-ethique-entrouvre-la-porte-a-une-gpa-altruiste-20261207"
+   },
+   {
+    "nom": "Le Monde : Jean-François Delfraissy, président du Comité consultatif national d’éthique : « Soigner ne suffit plus, il faut prendre le virage de la prévention »",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/07/jean-francois-delfraissy-president-du-comite-consultatif-national-d-ethique-soigner-ne-suffit-plus-il-faut-prendre-le-virage-de-la-prevention_6819172_3224.html"
+   },
+   {
+    "nom": "RMC : PMA, GPA, DPI-A... le Comité d'éthique rend son avis",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-pma-gpa-dpi-a-le-comite-d-ethique-rend-son-avis_VN-202612080090.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle forme de GPA le Comité d'éthique n'exclut-il plus dans son avis du 7 décembre 2026, selon Le Figaro ?",
+    "choix": [
+     "Une GPA altruiste intrafamiliale",
+     "Une GPA commerciale encadrée",
+     "Une GPA rémunérée à l'étranger",
+     "Une GPA via une agence agréée"
+    ],
+    "bonne": 0,
+    "explication": "Le CCNE reste opposé à la GPA commerciale mais envisage une GPA altruiste intrafamiliale pour les femmes sans utérus. L'avis prépare la prochaine loi de bioéthique.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-pub-noel-lego-daft-punk",
+  "titre": "Pub de Noël 2026 : LEGO réunit les Daft Punk",
+  "rubrique": "medias",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": false,
+  "resume": "LEGO réunit les Daft Punk dans son film publicitaire de Noël 2026, selon La Réclame.",
+  "retenir": [
+   "Marque : LEGO",
+   "Film publicitaire de Noël 2026 avec les Daft Punk",
+   "Date de lancement et chaîne de diffusion non confirmées"
+  ],
+  "contexte": "Fiche faite d'après le titre d'un article de La Réclame vu dans une recherche (page non lue) : à recouper.",
+  "acteurs": [
+   "LEGO",
+   "Daft Punk"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "La Réclame : LEGO réunit les Daft Punk dans son film publicitaire pour Noël 2026",
+    "type": "web",
+    "url": "https://lareclame.fr/lego-noel-2026-daft-punk-343394"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel duo musical LEGO réunit-il dans son film publicitaire de Noël 2026 ?",
+    "choix": [
+     "Justice",
+     "Daft Punk",
+     "Air",
+     "Cassius"
+    ],
+    "bonne": 1,
+    "explication": "Les Daft Punk sont réunis dans le film de Noël 2026 de LEGO, selon La Réclame. La date de lancement et la chaîne de diffusion restent à confirmer.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-08-pub-noel-john-lewis-20e-chien-en-bois",
+  "titre": "Pub de Noël 2026 : John Lewis donne vie à un vieux chien en bois",
+  "rubrique": "medias",
+  "date": "2026-12-08",
+  "ajoute": "2026-12-08",
+  "croise": false,
+  "resume": "Pour sa 20e pub de Noël, l'enseigne britannique John Lewis donne vie à un vieux chien en bois, selon La Réclame.",
+  "retenir": [
+   "Marque : John Lewis (Royaume-Uni)",
+   "20e pub de Noël de l'enseigne",
+   "Personnage : un vieux chien en bois qui prend vie",
+   "Date de diffusion non confirmée"
+  ],
+  "contexte": "Fiche faite d'après le titre d'un article de La Réclame vu dans une recherche (page non lue) : à recouper.",
+  "acteurs": [
+   "John Lewis"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "La Réclame : Pour sa 20e pub de Noël, John Lewis donne vie à un vieux chien en bois",
+    "type": "web",
+    "url": "https://lareclame.fr/johnlewis-noel-2026-343283"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel personnage prend vie dans la 20e pub de Noël de John Lewis en 2026 ?",
+    "choix": [
+     "Un ours en peluche",
+     "Un vieux chien en bois",
+     "Un renne en tissu",
+     "Un soldat de plomb"
+    ],
+    "bonne": 1,
+    "explication": "Dans sa 20e pub de Noël, John Lewis fait vivre un vieux chien en bois. L'enseigne britannique est connue pour ses films de Noël annuels.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
   "titre": "Vitry-sur-Seine : les habitants rejettent un méga-incinérateur",
   "rubrique": "environnement",
   "date": "2026-12-07",
