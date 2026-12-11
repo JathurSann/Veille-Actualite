@@ -412,6 +412,70 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .of { display: flex; align-items: center; gap: 10px; margin-top: 12px; padding: 10px 14px; border-radius: 24px; font-size: 12px; font-weight: 700; line-height: 1.35; }
 .of svg { flex: none; }
 .scr.offl .deck { height: clamp(300px, calc(100dvh - 428px), 520px); }
+
+/* ============ Correctifs : pas de défilement horizontal, pages texte ============ */
+html { overflow-x: hidden; overscroll-behavior-x: none; }
+body { overflow-x: clip; max-width: 100vw; overscroll-behavior-x: none; }
+#root { overflow-x: clip; }
+.deck, .deck .cd { touch-action: pan-y; }
+.txtp { margin-top: 16px; }
+.txtp h3 { font-size: 14px; font-weight: 800; margin: 18px 0 4px; }
+.txtp p { font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+.txtp .grp { margin-top: 14px; }
+.txtp .soon2 { margin-top: 14px; color: var(--mute); font-weight: 600; }
+
+/* ============ Thème clair ============ */
+html[data-theme="clair"] {
+  --bg: #F6EEE7; --ink: #2B1D13; --ink-2: #4B3A2E; --ink-3: #5A483B; --mute: #7A6858; --ph: #9B8B7D;
+  color-scheme: light;
+}
+html[data-theme="clair"] .bg i:nth-child(1) { opacity: .55; }
+html[data-theme="clair"] .bg i:nth-child(2) { opacity: .5; }
+html[data-theme="clair"] .bg i:nth-child(3) { opacity: .45; }
+html[data-theme="clair"] .g { background: linear-gradient(160deg, rgba(255,255,255,.82), rgba(255,255,255,.46)); border-color: rgba(255,255,255,.95); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.95), 0 8px 26px rgba(120,70,20,.14); }
+html[data-theme="clair"] .g.t, html[data-theme="clair"] .t { background: linear-gradient(160deg, rgba(255,176,90,.95), rgba(238,114,3,.85)); border-color: rgba(255,215,170,.8); color: #fff; }
+html[data-theme="clair"] .g.ok, html[data-theme="clair"] .ok { background: linear-gradient(160deg, rgba(60,200,140,.9), rgba(30,160,110,.8)); color: #fff; }
+html[data-theme="clair"] .g.ko, html[data-theme="clair"] .ko { background: linear-gradient(160deg, rgba(255,120,110,.9), rgba(225,70,70,.8)); color: #fff; }
+html[data-theme="clair"] .ic svg { stroke: var(--ink); }
+html[data-theme="clair"] .li { border-bottom-color: rgba(60,30,10,.1); }
+html[data-theme="clair"] .fld { background: rgba(255,255,255,.7); border-color: rgba(60,30,10,.12); }
+html[data-theme="clair"] .fld input { color: var(--ink); }
+html[data-theme="clair"] .pbar { background: rgba(60,30,10,.12); }
+html[data-theme="clair"] .st3 small, html[data-theme="clair"] .vide p, html[data-theme="clair"] .sheet p { color: var(--ink-2); }
+html[data-theme="clair"] .sheet { background: linear-gradient(160deg, rgba(255,255,255,.96), rgba(250,240,232,.94)); }
+html[data-theme="clair"] .dim { background: rgba(60,30,10,.35); }
+html[data-theme="clair"] .tgl { background: rgba(60,30,10,.22); }
+html[data-theme="clair"] .tgl.on { background: #2bc48a; }
+html[data-theme="clair"] .op.s { color: #fff; }
+html[data-theme="clair"] .op .soon { background: rgba(60,30,10,.1); }
+html[data-theme="clair"] .sc .tab, html[data-theme="clair"] .cd { color: #fff; }
+/* Clair : textes, barre, onglets */
+html[data-theme="clair"] .tb button { color: var(--ink-2); }
+html[data-theme="clair"] .tb button.a { color: #fff; }
+html[data-theme="clair"] .act > button { color: var(--ink-2); }
+html[data-theme="clair"] .seg button, html[data-theme="clair"] .sg button { color: var(--ink-2); }
+html[data-theme="clair"] .seg button.a, html[data-theme="clair"] .sg button.a { background: rgba(255,255,255,.98); color: var(--ink); box-shadow: 0 1px 4px rgba(120,70,20,.2); }
+html[data-theme="clair"] .sbx svg { stroke: var(--ink); }
+html[data-theme="clair"] .sbx .x { background: rgba(60,30,10,.12); }
+html[data-theme="clair"] .it { background: rgba(255,255,255,.72); border-color: rgba(60,30,10,.08); }
+html[data-theme="clair"] .tile span, html[data-theme="clair"] .rr .k, html[data-theme="clair"] .vide p, html[data-theme="clair"] .apb p, html[data-theme="clair"] .done7 .sub { color: var(--ink-2); }
+html[data-theme="clair"] .ch2 button.sel { outline-color: var(--ink); }
+html[data-theme="clair"] .rr.me, html[data-theme="clair"] .rr.me .k, html[data-theme="clair"] .rr.me small, html[data-theme="clair"] .pin { color: #fff; }
+html[data-theme="clair"] .pbar i { background: var(--orange); }
+/* Les cartes sombres gardent leurs textes clairs */
+html[data-theme="clair"] .cd, html[data-theme="clair"] .sc, html[data-theme="clair"] .bk {
+  --ink: #F3E9E0; --ink-2: #d9cfc6; --ink-3: #c9bdb2; --mute: #b8aca2; --ph: #8f857c;
+}
+html[data-theme="clair"] .cd { color: #F3E9E0; }
+html[data-theme="clair"] .cd .seg button { color: #e4d9ce; }
+html[data-theme="clair"] .cd .seg button.a { background: rgba(255,255,255,.3); color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,.6); }
+html[data-theme="clair"] .ab.kc { background: linear-gradient(160deg, rgba(255,130,120,.95), rgba(230,70,70,.85)); border-color: rgba(255,200,195,.8); }
+html[data-theme="clair"] .ab.mc { background: linear-gradient(160deg, rgba(60,200,140,.95), rgba(30,160,110,.9)); border-color: rgba(190,255,225,.8); }
+html[data-theme="clair"] .ab:not(.kc):not(.mc) svg { stroke: var(--ink); }
+html[data-theme="clair"] .av { background: linear-gradient(160deg, rgba(255,176,90,.95), rgba(238,114,3,.85)); border-color: rgba(255,215,170,.8); color: #fff; }
+html[data-theme="clair"] .cd .g { background: linear-gradient(160deg, rgba(255,255,255,.26), rgba(255,255,255,.07)); border-color: rgba(255,255,255,.28); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.55), 0 8px 20px rgba(0,0,0,.2); }
+html[data-theme="clair"] .kk { color: #C85A00; }
+html[data-theme="clair"] .cd .kk { color: var(--amber); }
 </style>
 </head>
 <body>
@@ -541,7 +605,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
       go = el("button", "btn g t", "Envoyer le lien");
     } else {  /* recovery : lien reçu par email */
       s.classList.add("login");
-      if (S.fromProfil) { var bk = html("button", "g rd", BACK); bk.type = "button"; bk.setAttribute("aria-label", "Retour"); bk.addEventListener("click", function () { S.fromProfil = false; S.sub = "profil"; mount(root); draw(); }); s.appendChild(bk); }
+      if (S.fromProfil) { var bk = html("button", "g rd", BACK); bk.type = "button"; bk.setAttribute("aria-label", "Retour"); bk.addEventListener("click", function () { S.fromProfil = false; S.sub = "profil"; recovering = false; document.querySelector(".bg").classList.remove("vert"); draw(); window.scrollTo(0, 0); }); s.appendChild(bk); }
       s.appendChild(el("h1", null, "Nouveau mot de passe"));
       s.appendChild(el("div", "sub", "Choisis un mot de passe, tu l'utiliseras pour te connecter."));
       form.appendChild(field({ id: "a-pass", label: "Nouveau mot de passe", type: "password", ph: "10 caractères minimum", ac: "new-password", eye: true }));
@@ -761,9 +825,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     if (!ignoreHide && S.f.hide && S.done[f.id]) return false;
     return true;
   }
-  function filtered() {
+  function pool() {
     var base = S.docs.slice();
     if (S.f.sort === "couv") { var top = {}; base.sort(function (a, b) { return score(b) - score(a) || byDate(a, b); }).slice(0, 20).forEach(function (f) { top[f.id] = 1; }); base = base.filter(function (f) { return top[f.id]; }); }
+    return base;
+  }
+  function filtered() {
+    var base = pool();
     return base.filter(function (f) { return matches(f); }).sort(S.f.sort === "couv" ? function (a, b) { return score(b) - score(a) || byDate(a, b); } : byDate);
   }
   function byId(id) { for (var i = 0; i < S.docs.length; i++) if (S.docs[i].id === id) return S.docs[i]; return null; }
@@ -967,7 +1035,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
     var ch = el("div", "ch2");
     RUBS.forEach(function (r) {
-      var n = S.docs.filter(function (f) { return f.rubrique === r.id && (!S.f.q || hay(f).indexOf(norm(S.f.q)) >= 0); }).length;
+      var n = pool().filter(function (f) { return f.rubrique === r.id && (!S.f.q || hay(f).indexOf(norm(S.f.q)) >= 0) && !(S.f.hide && S.done[f.id]); }).length;
       if (!n) return;
       var b = html("button", "g" + (S.f.rubs[r.id] ? " sel" : ""), '<i style="background:' + r.dot + '"></i>' + esc(r.label) + " <b>" + n + "</b>"); b.type = "button"; b.setAttribute("aria-pressed", String(!!S.f.rubs[r.id]));
       b.addEventListener("click", function () { if (S.f.rubs[r.id]) delete S.f.rubs[r.id]; else S.f.rubs[r.id] = 1; draw(); });
@@ -1223,8 +1291,16 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
   /* ============ Profil ============ */
   var THEMES = { sombre: "Sombre", clair: "Clair", auto: "Automatique" };
+  function applyTheme() {
+    var t = lsGet("veille-theme", "sombre"), light = t === "clair" || (t === "auto" && window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches);
+    document.documentElement.setAttribute("data-theme", light ? "clair" : "sombre");
+    var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute("content", light ? "#F6EEE7" : "#0E0B0A");
+    var c = document.querySelector('meta[name="color-scheme"]'); if (c) c.setAttribute("content", light ? "light" : "dark");
+  }
+  try { window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", applyTheme); } catch (e) {}
   function lsGet(k, d) { try { var v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  applyTheme();
   S.sub = null;
 
   function nav3(titre, retour) {
@@ -1247,7 +1323,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     s.appendChild(html("div", "me2", "<div class=\"avl g t\">" + ini(S.pseudo) + "</div><b>" + esc(S.pseudo || "—") + "</b><small>" + esc((user && user.email) || "") + "</small>"));
     s.appendChild(html("div", "st3", stat(nb + "/" + S.docs.length, "Fiches révisées") + stat(S.streak == null ? "—" : S.streak + " j", "De suite") + stat(me ? me.rang + (me.rang === 1 ? "er" : "e") : "—", "Classement")));
     var g1 = el("div", "grp g");
-    g1.appendChild(li("Pseudo", S.pseudo || "—")); g1.appendChild(li("Email", "")); g1.appendChild(li("Mot de passe", "", function () { if (S.preview) return; S.fromProfil = true; renderAuth("recovery"); }));
+    g1.appendChild(li("Pseudo", S.pseudo || "—", function () { if (S.preview) return; S.sub = "edit-pseudo"; draw(); window.scrollTo(0, 0); })); g1.appendChild(li("Email", (user && user.email) || "", function () { if (S.preview) return; S.sub = "edit-email"; draw(); window.scrollTo(0, 0); })); g1.appendChild(li("Mot de passe", "", function () { if (S.preview) return; S.fromProfil = true; renderAuth("recovery"); }));
     [].forEach.call(g1.querySelectorAll("em"), function (e) { if (e.textContent === " ›") e.textContent = "›"; });
     s.appendChild(g1);
     var g2 = el("div", "grp g");
@@ -1268,20 +1344,87 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     return s;
   }
 
+  function editView(kind) {
+    var isP = kind === "pseudo";
+    var s = el("section", "scr pf");
+    s.appendChild(nav3(isP ? "Pseudo" : "Email", function () { S.sub = "profil"; draw(); window.scrollTo(0, 0); }));
+    var form = document.createElement("form"); form.className = "form"; form.style.marginTop = "22px";
+    form.appendChild(field(isP
+      ? { id: "a-pseudo", label: "Pseudo", type: "text", ph: "ex : lea.m", ac: "nickname", hint: "Affiché dans le classement. 3 à 20 caractères : lettres, chiffres, _ . -", value: S.pseudo }
+      : { id: "a-email", label: "Nouvel email", type: "email", ph: "prenom@exemple.fr", ac: "email", hint: "Un lien de confirmation est envoyé à la nouvelle adresse. Ton email actuel reste valable tant que tu n'as pas confirmé." }));
+    form.appendChild(msgEl());
+    var go = el("button", "btn g t", "Enregistrer"); go.type = "submit"; form.appendChild(go);
+    form.addEventListener("submit", function (e) {
+      e.preventDefault(); if (S.preview || go.disabled) return;
+      var v = val(isP ? "a-pseudo" : "a-email"); setMsg("");
+      function fin() { go.disabled = false; }
+      function fail(err) { setMsg(frErr(err), false); fin(); }
+      go.disabled = true;
+      if (isP) {
+        if (!/^[A-Za-z0-9_.-]{3,20}$/.test(v)) { setMsg("Pseudo : 3 à 20 caractères (lettres, chiffres, _ . -).", false, "a-pseudo"); fin(); return; }
+        if (v === S.pseudo) { S.sub = "profil"; draw(); return; }
+        sb.from("profiles").update({ pseudo: v }).eq("id", user.id).select("pseudo").then(function (r) {
+          if (r.error) { setMsg(String(r.error.code) === "23505" || /duplicate|unique/i.test(r.error.message || "") ? "Ce pseudo est déjà pris." : frErr(r.error), false, "a-pseudo"); fin(); return; }
+          if (!r.data || !r.data.length) { setMsg("Le pseudo n'a pas pu être modifié. Réessaie.", false, "a-pseudo"); fin(); return; }
+          S.pseudo = v; saveCache(); if (S.rank) S.rank.forEach(function (x) { if (x.moi) x.pseudo = v; });
+          S.sub = "profil"; draw(); window.scrollTo(0, 0);
+        }, fail);
+      } else {
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)) { setMsg("Email invalide.", false, "a-email"); fin(); return; }
+        if (user && v.toLowerCase() === String(user.email || "").toLowerCase()) { setMsg("C'est déjà ton email.", false, "a-email"); fin(); return; }
+        sb.auth.updateUser({ email: v }).then(function (r) {
+          if (r.error) { setMsg(frErr(r.error), false, "a-email"); fin(); return; }
+          setMsg("Lien de confirmation envoyé à " + v + ". Clique dessus pour valider le changement.", true); fin();
+        }, fail);
+      }
+    });
+    s.appendChild(form); return s;
+  }
+
+  var SRC_PAGES = { "ap-sources": "Sources des fiches", "ap-confid": "Confidentialité", "ap-contact": "Nous contacter" };
+  var CONTACT = "";   /* adresse de contact à renseigner */
+  function textPage(kind) {
+    var s = el("section", "scr pf");
+    s.appendChild(nav3(SRC_PAGES[kind], function () { S.sub = "apropos"; draw(); window.scrollTo(0, 0); }));
+    var wrap = el("div", "txtp");
+    if (kind === "ap-sources") {
+      wrap.appendChild(el("p", null, "Chaque fiche est construite à partir de plusieurs articles de presse. Voici les médias utilisés, classés par nombre de fiches où ils apparaissent."));
+      var cnt = {}, nom = {};
+      S.docs.forEach(function (f) { uniqSources(f).forEach(function (x) { var k = mediaKey(x).toLowerCase(); cnt[k] = (cnt[k] || 0) + 1; nom[k] = nom[k] || mediaKey(x); }); });
+      var ks = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a] || (nom[a] < nom[b] ? -1 : 1); });
+      var g = el("div", "grp g");
+      if (!ks.length) g.appendChild(el("div", "li", "Aucune source pour l'instant."));
+      ks.forEach(function (k) { var r = el("div", "li", nom[k]); r.appendChild(el("em", null, cnt[k] + " fiche" + (cnt[k] > 1 ? "s" : ""))); g.appendChild(r); });
+      wrap.appendChild(g);
+    } else if (kind === "ap-confid") {
+      [["Ce qui est enregistré", "Ton email, ton pseudo, les fiches que tu as marquées comme révisées et les scores de tes tests."],
+       ["À quoi ça sert", "Faire fonctionner ton compte, retrouver ta progression d'un appareil à l'autre et construire le classement du jour. Ton pseudo et ton score sont visibles des autres membres du classement, pas ton email."],
+       ["Ce qui n'est pas fait", "Aucune publicité, aucun traceur, aucune revente de données."],
+       ["Où sont les données", "Elles sont hébergées chez Supabase. Seul toi y accèdes pour ta progression ; les fiches sont communes à tous."],
+       ["Tes droits", "Tu peux changer ton pseudo, ton email et ton mot de passe depuis le profil, et demander la suppression de ton compte via « Nous contacter »."]
+      ].forEach(function (x) { wrap.appendChild(el("h3", null, x[0])); wrap.appendChild(el("p", null, x[1])); });
+    } else {
+      wrap.appendChild(el("p", null, "Un bug, une fiche qui cloche, une idée, une demande de suppression de compte : écris-nous, on répond dès que possible."));
+      if (CONTACT) { var a = el("a", "btn g t", "Envoyer un email"); a.href = "mailto:" + CONTACT + "?subject=" + encodeURIComponent("Veille d'actualité"); a.style.marginTop = "18px"; a.style.textDecoration = "none"; wrap.appendChild(a); }
+      else wrap.appendChild(el("p", "soon2", "L'adresse de contact sera ajoutée prochainement."));
+    }
+    s.appendChild(wrap); return s;
+  }
+
   function apparenceView() {
     var s = el("section", "scr pf");
     s.appendChild(nav3("Apparence", function () { S.sub = "profil"; draw(); window.scrollTo(0, 0); }));
     var cur = lsGet("veille-theme", "sombre");
     var O = [
       ["sombre", "Sombre", "Fond nuit, accents orange", "#0E0B0A", "rgba(255,255,255,.25)", ""],
-      ["clair", "Clair", "Fond brume, idéal en journée", "#F3E9E0", "rgba(0,0,0,.15)", "off"],
-      ["auto", "Automatique", "Suit le réglage de l'iPhone", "linear-gradient(90deg,#0E0B0A 50%,#F3E9E0 50%)", "", "off"]
+      ["clair", "Clair", "Fond brume, idéal en journée", "#F3E9E0", "rgba(0,0,0,.15)", ""],
+      ["auto", "Automatique", "Suit le réglage de l'iPhone", "linear-gradient(90deg,#0E0B0A 50%,#F3E9E0 50%)", "", ""]
     ];
     O.forEach(function (o) {
       var b = el("button", "op g" + (cur === o[0] ? " s" : "") + (o[5] ? " off" : "")); b.type = "button";
       var m = '<div class="mini" style="background:' + o[3] + '"><i style="background:#EE7203;width:70%"></i>' + (o[4] ? '<i style="background:' + o[4] + '"></i><i style="background:' + o[4] + ';width:60%"></i>' : "") + "</div>";
       b.innerHTML = m + "<div><b>" + o[1] + "</b><small>" + o[2] + "</small></div>" + (cur === o[0] ? '<span class="ck">✓</span>' : o[5] ? '<span class="soon">Bientôt</span>' : "");
-      if (!o[5]) b.addEventListener("click", function () { lsSet("veille-theme", o[0]); draw(); });
+      if (!o[5]) b.addEventListener("click", function () { lsSet("veille-theme", o[0]); applyTheme(); draw(); });
       s.appendChild(b);
     });
     return s;
@@ -1292,7 +1435,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     s.appendChild(nav3("À propos", function () { S.sub = "profil"; draw(); window.scrollTo(0, 0); }));
     s.appendChild(html("div", "apb", "<div class=\"lg2\">" + LOGO92 + "</div><h2>Veille d'actualité</h2><p>Révise l'actualité de la semaine, une fiche à la fois, puis teste-toi.</p>"));
     var g = el("div", "grp g");
-    ["Sources des fiches", "Confidentialité", "Nous contacter"].forEach(function (t) { g.appendChild(li(t, "")); });
+    [["Sources des fiches", "ap-sources"], ["Confidentialité", "ap-confid"], ["Nous contacter", "ap-contact"]].forEach(function (t) { g.appendChild(li(t[0], "", function () { S.sub = t[1]; draw(); window.scrollTo(0, 0); })); });
     [].forEach.call(g.querySelectorAll("em"), function (e) { e.textContent = "›"; });
     s.appendChild(g); return s;
   }
@@ -1314,7 +1457,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   }
 
   function draw() {
-    var v = S.sub === "apparence" ? apparenceView() : S.sub === "apropos" ? aproposView() : S.sub === "profil" ? profilView() : S.tab === "accueil" ? accueil() : S.tab === "fiches" ? fiches() : S.tab === "test" ? testView() : S.tab === "rang" ? rangView() : stub(S.tab === "fiches" ? "Fiches" : S.tab === "test" ? "Test" : "Classement");
+    var v = S.sub === "edit-pseudo" ? editView("pseudo") : S.sub === "edit-email" ? editView("email") : SRC_PAGES[S.sub] ? textPage(S.sub) : S.sub === "apparence" ? apparenceView() : S.sub === "apropos" ? aproposView() : S.sub === "profil" ? profilView() : S.tab === "accueil" ? accueil() : S.tab === "fiches" ? fiches() : S.tab === "test" ? testView() : S.tab === "rang" ? rangView() : stub(S.tab === "fiches" ? "Fiches" : S.tab === "test" ? "Test" : "Classement");
     root.textContent = ""; root.className = "has-tabs"; root.appendChild(v);
     var bgEl = document.querySelector(".bg"), cf = S.tab === "fiches" && S.mode === "deck" && S.queue && byId(S.queue[S.idx]);
     bgEl.classList.toggle("fi", !!cf); bgEl.classList.toggle("res", S.tab === "test" && S.tmode === "resultat"); if (cf) bgEl.style.setProperty("--b1", "rgba(" + rgbOf(cf) + ",.55)"); else bgEl.style.removeProperty("--b1");
