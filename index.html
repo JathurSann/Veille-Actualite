@@ -476,6 +476,12 @@ html[data-theme="clair"] .av { background: linear-gradient(160deg, rgba(255,176,
 html[data-theme="clair"] .cd .g { background: linear-gradient(160deg, rgba(255,255,255,.26), rgba(255,255,255,.07)); border-color: rgba(255,255,255,.28); box-shadow: inset 0 1.5px 0 rgba(255,255,255,.55), 0 8px 20px rgba(0,0,0,.2); }
 html[data-theme="clair"] .kk { color: #C85A00; }
 html[data-theme="clair"] .cd .kk { color: var(--amber); }
+html[data-theme="clair"] .op.g.s { background: linear-gradient(160deg, rgba(255,176,90,.98), rgba(238,114,3,.88)); border-color: rgba(255,215,170,.85); color: #fff; }
+html[data-theme="clair"] .op.g.s small { color: #fff; opacity: .92; }
+html[data-theme="clair"] .row2 button.on, html[data-theme="clair"] .row2 button.on * { color: #fff; }
+html[data-theme="clair"] .av2 { color: #C85A00; }
+html[data-theme="clair"] .pod .n { color: #C85A00; }
+html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html[data-theme="clair"] .pin .av2 { color: #fff; }
 </style>
 </head>
 <body>
@@ -1260,7 +1266,7 @@ html[data-theme="clair"] .cd .kk { color: var(--amber); }
       if (!S.offline) { var c = el("button", "cta4 g t", "Faire le test"); c.type = "button"; c.addEventListener("click", function () { S.tab = "test"; S.tmode = "choix"; draw(); window.scrollTo(0, 0); }); v.appendChild(c); }
       s.appendChild(v); return s;
     }
-    var top = rk.slice(0, 3), order = [1, 0, 2], hs = [165, 205, 145];
+    var top = rk.slice(0, 3), order = [1, 0, 2], hs = [205, 165, 145];
     var pod = el("div", "pod");
     order.forEach(function (k) {
       var x = top[k]; if (!x) return;
