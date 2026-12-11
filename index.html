@@ -1372,7 +1372,7 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
     s.appendChild(g1);
     var g2 = el("div", "grp g");
     g2.appendChild(li("Apparence", THEMES[lsGet("veille-theme", "sombre")], function () { S.sub = "apparence"; draw(); window.scrollTo(0, 0); }));
-    var rp = el("button", "li", "Rappel du test, 18 h"); rp.type = "button";
+    var rp = el("button", "li", "Rappel du test, 8 h 30"); rp.type = "button";
     var on0 = lsGet("veille-rappel", "0") === "1";
     var tg = el("span", "tgl" + (on0 ? " on" : "")); rp.appendChild(tg);
     rp.setAttribute("role", "switch"); rp.setAttribute("aria-checked", on0 ? "true" : "false");
