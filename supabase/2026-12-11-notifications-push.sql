@@ -9,3 +9,6 @@ alter table public.push_subscriptions enable row level security;
 -- policies : select / insert / update / delete limitées à user_id = auth.uid()
 create table if not exists public.push_keys (cle text primary key, valeur text not null);
 alter table public.push_keys enable row level security;   -- aucune règle : lisible uniquement par la fonction « notifier »
+
+-- Envoi automatique : tous les jours à 8 h 30 (heure de Paris) via pg_cron + pg_net
+-- job « rappel-test-8h30 » : '30 6,7 * * *' (UTC) -> public.lancer_rappel() n'envoie que s'il est 8 h à Paris

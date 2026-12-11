@@ -1122,15 +1122,6 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
       return sub.unsubscribe().then(function () { return sb.from("push_subscriptions").delete().eq("endpoint", ep); });
     }).catch(function () {});
   }
-  function pushTest(btn) {
-    btn.disabled = true; var lab = btn.firstChild; var old = lab.textContent; lab.textContent = "Envoi en cours…";
-    sb.functions.invoke("notifier", { body: { mode: "test" } }).then(function (r) {
-      btn.disabled = false; lab.textContent = old;
-      if (r.error || !r.data) { info("Envoi impossible", "Le serveur n'a pas répondu. Réessaie dans un instant."); return; }
-      if (!r.data.abonnements) info("Aucun appareil inscrit", "Désactive puis réactive le rappel depuis l'app installée sur l'écran d'accueil.");
-      else if (!r.data.envoyes) info("Envoi refusé", "L'appareil est inscrit mais la notification n'est pas partie (code " + (r.data.erreurs || []).join(",") + ").");
-    }, function () { btn.disabled = false; lab.textContent = old; info("Envoi impossible", "Vérifie ta connexion."); });
-  }
 
   function myRank() { return S.rank && S.rank.filter(function (x) { return x.moi; })[0]; }
 
@@ -1383,7 +1374,6 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
       pushOn().then(function (err) { rp.disabled = false; if (err) { info("Rappel non activé", err); return; } lsSet("veille-rappel", "1"); draw(); });
     });
     g2.appendChild(rp);
-    if (on0) { var tb = el("button", "li", "Envoyer une notification d'essai"); tb.type = "button"; tb.appendChild(el("em", null, "›")); tb.addEventListener("click", function () { if (!S.preview) pushTest(tb); }); g2.appendChild(tb); }
     g2.appendChild(li("À propos", "", function () { S.sub = "apropos"; draw(); window.scrollTo(0, 0); }));
     [].forEach.call(g2.querySelectorAll("em"), function (e) { if (e.textContent === " ›") e.textContent = "›"; });
     s.appendChild(g2);
