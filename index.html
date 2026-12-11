@@ -10,6 +10,8 @@
 <meta name="apple-mobile-web-app-title" content="Veille">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Veille d'actualité</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap">
@@ -1087,11 +1089,47 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
   function sheet(o) {
     var d = el("div", "dim"), sh = el("div", "sheet");
     sh.innerHTML = "<h2>" + esc(o.title) + "</h2><p>" + esc(o.text) + "</p>";
-    var b1 = el("button", "btn g ko", o.ok); b1.type = "button"; var b2 = el("button", "btn g", o.cancel || "Annuler"); b2.type = "button";
+    var b1 = el("button", "btn g " + (o.okClass || "ko"), o.ok); b1.type = "button"; var b2 = el("button", "btn g", o.cancel || "Annuler"); b2.type = "button";
     function close() { if (d.parentNode) d.parentNode.removeChild(d); }
-    b1.addEventListener("click", function () { close(); o.onOk(); }); b2.addEventListener("click", close);
+    b1.addEventListener("click", function () { close(); if (o.onOk) o.onOk(); }); b2.addEventListener("click", close);
     d.addEventListener("click", function (e) { if (e.target === d) close(); });
-    sh.appendChild(b1); sh.appendChild(b2); d.appendChild(sh); document.body.appendChild(d);
+    sh.appendChild(b1); if (o.cancel !== false) sh.appendChild(b2); d.appendChild(sh); document.body.appendChild(d);
+  }
+
+  /* ---------- Notifications (rappel du test) ---------- */
+  var VAPID_PUBLIC = "BAioU4sWcYMCPF4DxhadiLcqxw3riyuPhaglP9_22P-AH4rvRQjAmJ-ACpR4CxVYK8SWtDpTh2GX22PdueDOHaQ";
+  function info(title, text) { sheet({ title: title, text: text, ok: "Compris", okClass: "t", cancel: false }); }
+  function b64ToBytes(b) { var p = "=".repeat((4 - b.length % 4) % 4), r = atob((b + p).replace(/-/g, "+").replace(/_/g, "/")), o = new Uint8Array(r.length); for (var i = 0; i < r.length; i++) o[i] = r.charCodeAt(i); return o; }
+  function isStandalone() { return (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true; }
+  function pushReady() { return "serviceWorker" in navigator && "PushManager" in window && "Notification" in window; }
+  function getReg() { return navigator.serviceWorker.register("sw.js").then(function () { return navigator.serviceWorker.ready; }); }
+  function pushOn() {   /* renvoie une promesse : null si ok, sinon le message d'erreur */
+    if (!pushReady()) return Promise.resolve(isStandalone() ? "Ce navigateur ne gère pas les notifications." : "Sur iPhone, ajoute d'abord l'app à l'écran d'accueil (Partager puis « Sur l'écran d'accueil »), puis ouvre-la depuis son icône.");
+    return Notification.requestPermission().then(function (perm) {
+      if (perm !== "granted") return "Les notifications sont refusées. Autorise-les dans les réglages de l'iPhone (Réglages, Notifications, Veille).";
+      return getReg().then(function (reg) {
+        return reg.pushManager.getSubscription().then(function (sub) { return sub || reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(VAPID_PUBLIC) }); });
+      }).then(function (sub) {
+        var j = sub.toJSON();
+        return sb.from("push_subscriptions").upsert({ user_id: user.id, endpoint: j.endpoint, p256dh: j.keys.p256dh, auth: j.keys.auth }, { onConflict: "endpoint" }).then(function (r) { return r.error ? "Inscription impossible : " + (r.error.message || "erreur") : null; });
+      });
+    }).catch(function (e) { return "Activation impossible : " + String((e && e.message) || e).slice(0, 120); });
+  }
+  function pushOff() {
+    if (!pushReady()) return Promise.resolve();
+    return navigator.serviceWorker.getRegistration().then(function (reg) { return reg && reg.pushManager.getSubscription(); }).then(function (sub) {
+      if (!sub) return; var ep = sub.endpoint;
+      return sub.unsubscribe().then(function () { return sb.from("push_subscriptions").delete().eq("endpoint", ep); });
+    }).catch(function () {});
+  }
+  function pushTest(btn) {
+    btn.disabled = true; var lab = btn.firstChild; var old = lab.textContent; lab.textContent = "Envoi en cours…";
+    sb.functions.invoke("notifier", { body: { mode: "test" } }).then(function (r) {
+      btn.disabled = false; lab.textContent = old;
+      if (r.error || !r.data) { info("Envoi impossible", "Le serveur n'a pas répondu. Réessaie dans un instant."); return; }
+      if (!r.data.abonnements) info("Aucun appareil inscrit", "Désactive puis réactive le rappel depuis l'app installée sur l'écran d'accueil.");
+      else if (!r.data.envoyes) info("Envoi refusé", "L'appareil est inscrit mais la notification n'est pas partie (code " + (r.data.erreurs || []).join(",") + ").");
+    }, function () { btn.disabled = false; lab.textContent = old; info("Envoi impossible", "Vérifie ta connexion."); });
   }
 
   function myRank() { return S.rank && S.rank.filter(function (x) { return x.moi; })[0]; }
@@ -1335,10 +1373,17 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
     var g2 = el("div", "grp g");
     g2.appendChild(li("Apparence", THEMES[lsGet("veille-theme", "sombre")], function () { S.sub = "apparence"; draw(); window.scrollTo(0, 0); }));
     var rp = el("button", "li", "Rappel du test, 18 h"); rp.type = "button";
-    var tg = el("span", "tgl" + (lsGet("veille-rappel", "0") === "1" ? " on" : "")); rp.appendChild(tg);
-    rp.setAttribute("role", "switch"); rp.setAttribute("aria-checked", tg.classList.contains("on") ? "true" : "false");
-    rp.addEventListener("click", function () { var on = !tg.classList.contains("on"); tg.classList.toggle("on", on); rp.setAttribute("aria-checked", on ? "true" : "false"); lsSet("veille-rappel", on ? "1" : "0"); });
+    var on0 = lsGet("veille-rappel", "0") === "1";
+    var tg = el("span", "tgl" + (on0 ? " on" : "")); rp.appendChild(tg);
+    rp.setAttribute("role", "switch"); rp.setAttribute("aria-checked", on0 ? "true" : "false");
+    rp.addEventListener("click", function () {
+      if (S.preview || rp.disabled) return;
+      var on = !tg.classList.contains("on"); rp.disabled = true;
+      if (!on) { pushOff().then(function () { lsSet("veille-rappel", "0"); draw(); }); return; }
+      pushOn().then(function (err) { rp.disabled = false; if (err) { info("Rappel non activé", err); return; } lsSet("veille-rappel", "1"); draw(); });
+    });
     g2.appendChild(rp);
+    if (on0) { var tb = el("button", "li", "Envoyer une notification d'essai"); tb.type = "button"; tb.appendChild(el("em", null, "›")); tb.addEventListener("click", function () { if (!S.preview) pushTest(tb); }); g2.appendChild(tb); }
     g2.appendChild(li("À propos", "", function () { S.sub = "apropos"; draw(); window.scrollTo(0, 0); }));
     [].forEach.call(g2.querySelectorAll("em"), function (e) { if (e.textContent === " ›") e.textContent = "›"; });
     s.appendChild(g2);
