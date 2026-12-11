@@ -1423,7 +1423,6 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
   }
 
   var SRC_PAGES = { "ap-sources": "Sources des fiches", "ap-confid": "Confidentialité", "ap-contact": "Nous contacter" };
-  var CONTACT = "";   /* adresse de contact à renseigner */
   function textPage(kind) {
     var s = el("section", "scr pf");
     s.appendChild(nav3(SRC_PAGES[kind], function () { S.sub = "apropos"; draw(); window.scrollTo(0, 0); }));
@@ -1445,9 +1444,7 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
        ["Tes droits", "Tu peux changer ton pseudo, ton email et ton mot de passe depuis le profil, et demander la suppression de ton compte via « Nous contacter »."]
       ].forEach(function (x) { wrap.appendChild(el("h3", null, x[0])); wrap.appendChild(el("p", null, x[1])); });
     } else {
-      wrap.appendChild(el("p", null, "Un bug, une fiche qui cloche, une idée, une demande de suppression de compte : écris-nous, on répond dès que possible."));
-      if (CONTACT) { var a = el("a", "btn g t", "Envoyer un email"); a.href = "mailto:" + CONTACT + "?subject=" + encodeURIComponent("Veille d'actualité"); a.style.marginTop = "18px"; a.style.textDecoration = "none"; wrap.appendChild(a); }
-      else wrap.appendChild(el("p", "soon2", "L'adresse de contact sera ajoutée prochainement."));
+      wrap.appendChild(el("p", null, "Un bug, une fiche qui cloche, une idée, une demande de suppression de compte : va voir Jathursan."));
     }
     s.appendChild(wrap); return s;
   }
