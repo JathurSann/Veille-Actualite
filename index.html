@@ -484,6 +484,10 @@ html[data-theme="clair"] .row2 button.on, html[data-theme="clair"] .row2 button.
 html[data-theme="clair"] .av2 { color: #C85A00; }
 html[data-theme="clair"] .pod .n { color: #C85A00; }
 html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html[data-theme="clair"] .pin .av2 { color: #fff; }
+.pg .st { grid-template-columns: 1.55fr 1fr; gap: 12px; }
+.pg .st > div { display: flex; align-items: center; gap: 9px; flex: 1; min-width: 0; }
+.pg .st b { display: block; font-size: 24px; line-height: 1; flex: none; }
+.pg .st span { font-size: 11.5px; line-height: 1.25; }
 </style>
 </head>
 <body>
@@ -773,7 +777,7 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
 
     var pg = el("div", "g t pg");
     pg.innerHTML = '<div class="kk">Progression</div><div class="big"><b>' + rev + "</b><span>/ " + total + ' fiches révisées</span></div><div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pct + '"><i style="width:' + pct + '%"></i></div>'
-      + '<div class="st"><div><b>' + total + "</b><span>fiches sur 2 semaines</span></div><div><b>" + cr + "</b><span>recoupées P, T, R</span></div><div><b>" + (total - rev) + "</b><span>à réviser</span></div></div>";
+      + '<div class="st"><div><b>' + total + "</b><span>fiches sur 2 semaines</span></div><div><b>" + (total - rev) + "</b><span>à réviser</span></div></div>";
     var wb = el("button", "wb", "Réviser les fiches restantes"); wb.type = "button";
     wb.addEventListener("click", function () { S.f.hide = true; S.f.q = ""; S.f.rubs = {}; openDeck(); });
     pg.appendChild(wb); s.appendChild(pg);
