@@ -316,7 +316,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sheet .btn { margin-top: 10px; font-size: 15px; font-weight: 800; }
 
 /* ============ Classement ============ */
-.scr.rk { width: 100%; align-items: stretch; box-sizing: border-box; padding-top: calc(var(--safe-t) + 15px); padding-left: 18px; padding-right: 18px; padding-bottom: calc(var(--safe-b) + 190px); }
+.scr.rk { width: 100%; justify-content: flex-start; align-items: stretch; box-sizing: border-box; padding-top: calc(var(--safe-t) + 15px); padding-left: 18px; padding-right: 18px; padding-bottom: calc(var(--safe-b) + 190px); }
 .rk h1 { font-size: 26px; font-weight: 800; letter-spacing: -.02em; margin: 0; line-height: 1.1; }
 .rk .sub2 { font-size: 12px; color: var(--mute); font-weight: 600; margin-top: 3px; }
 .pod { display: flex; align-items: flex-end; gap: 10px; margin-top: 18px; height: 220px; }
@@ -343,6 +343,14 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .pin .av2 { width: 34px; height: 34px; font-size: 13px; background: rgba(255,255,255,.3); }
 .sk2 { background: rgba(255,255,255,.1); border-radius: 20px; }
 .pod .sk2 { flex: 1; border-radius: 22px 22px 14px 14px; padding: 0; }
+.solo { margin-top: 18px; border-radius: 26px; padding: 16px 12px 14px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.solo .av2 { width: 52px; height: 52px; font-size: 20px; margin-bottom: 2px; }
+.solo b { font-size: 15px; font-weight: 800; }
+.solo .sc { font-size: 30px; font-weight: 900; line-height: 1.1; }
+.solo .bd { margin-top: 5px; background: #fff; color: #B04A00; border-radius: 14px; padding: 3px 12px; font-size: 12px; font-weight: 800; }
+.rk .cta4 { display: flex; margin: 14px auto 0; padding: 14px 28px; border-radius: 30px; font-size: 15px; font-weight: 800; color: #fff; }
+.rk .solo b, .rk .solo .sc, html[data-theme="clair"] .rk .solo b, html[data-theme="clair"] .rk .solo .sc { color: #fff; }
+.msg1 { font-size: 13px; color: var(--mute); text-align: center; line-height: 1.45; margin: 14px 10px 0; font-weight: 600; }
 .rr.sk { height: 52px; padding: 0 12px; background: rgba(255,255,255,.07); border: 0; }
 .rr.sk i { width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.12); }
 .rr.sk u { height: 10px; border-radius: 6px; background: rgba(255,255,255,.12); }
@@ -483,7 +491,7 @@ html[data-theme="clair"] .op.g.s small { color: #fff; opacity: .92; }
 html[data-theme="clair"] .row2 button.on, html[data-theme="clair"] .row2 button.on * { color: #fff; }
 html[data-theme="clair"] .av2 { color: #C85A00; }
 html[data-theme="clair"] .pod .n { color: #C85A00; }
-html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html[data-theme="clair"] .pin .av2 { color: #fff; }
+html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html[data-theme="clair"] .solo .av2, html[data-theme="clair"] .pin .av2 { color: #fff; }
 .pg .st { grid-template-columns: 1.55fr 1fr; gap: 12px; }
 .pg .st > div { display: flex; align-items: center; gap: 9px; flex: 1; min-width: 0; }
 .pg .st b { display: block; font-size: 24px; line-height: 1; flex: none; }
@@ -1304,6 +1312,20 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
       if (!S.offline) { var c = el("button", "cta4 g t", "Faire le test"); c.type = "button"; c.addEventListener("click", function () { S.tab = "test"; S.tmode = "choix"; draw(); window.scrollTo(0, 0); }); v.appendChild(c); }
       s.appendChild(v); return s;
     }
+    if (rk.length < 3) {
+      var h = rk[0], card = el("div", "g t solo");
+      card.innerHTML = '<div class="av2">' + ini(h.pseudo) + "</div><b>" + (h.moi ? "Toi" : esc(h.pseudo)) + '</b><span class="sc">' + h.points + " / " + (h.total || 20) + '</span><span class="bd">1re place</span>';
+      s.appendChild(card);
+      if (rk.length === 2) {
+        var x2 = rk[1], r2 = el("div", "rr " + (x2.moi ? "me" : "g")); r2.style.marginTop = "12px";
+        r2.innerHTML = '<span class="k">' + x2.rang + '</span><span class="av2">' + ini(x2.pseudo) + '</span><div class="nm">' + (x2.moi ? "Toi" : esc(x2.pseudo)) + "<small>" + essais(x2) + "</small></div><em>" + x2.points + " / " + (x2.total || 20) + "</em>";
+        s.appendChild(r2);
+      } else {
+        s.appendChild(el("p", "msg1", h.moi ? "Tu es seul au classement aujourd'hui. Les autres arrivent dès qu'ils ont fait le test." : "Une seule personne au classement pour l'instant. Fais le test pour la rejoindre."));
+        if (!h.moi && !S.offline) { var c1 = el("button", "cta4 g t", "Faire le test"); c1.type = "button"; c1.addEventListener("click", function () { S.tab = "test"; S.tmode = "choix"; draw(); window.scrollTo(0, 0); }); s.appendChild(c1); }
+      }
+      return s;
+    }
     var top = rk.slice(0, 3), order = [1, 0, 2], hs = [205, 165, 145];
     var pod = el("div", "pod");
     order.forEach(function (k) {
@@ -1584,6 +1606,10 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
         var P = ["Léa", "Karim", "Sofia", "Théo", "Inès", "Hugo", "Jathu", "Adam", "Manon", "Rayan", "Camille", "Nina", "Yanis", "Emma", "Omar"], PT = [19, 18, 17, 16, 15, 15, 14, 13, 13, 12, 12, 11, 10, 10, 9], ES = [1, 1, 1, 2, 3, 2, 2, 2, 4, 2, 3, 2, 2, 3, 2];
         S.rank = P.map(function (n, k) { return { rang: k + 1, pseudo: n, points: PT[k], total: 20, nb_essais: ES[k], moi: n === "Jathu" }; });
         if (q === "rang-vide") S.rank = [];
+        if (q === "rang-1") S.rank = [{ rang: 1, pseudo: "Jathu", points: 6, total: 20, nb_essais: 1, moi: true }];
+        if (q === "rang-1x") S.rank = [{ rang: 1, pseudo: "Léa", points: 17, total: 20, nb_essais: 1, moi: false }];
+        if (q === "rang-2") S.rank = [{ rang: 1, pseudo: "Léa", points: 17, total: 20, nb_essais: 1 }, { rang: 2, pseudo: "Jathu", points: 6, total: 20, nb_essais: 2, moi: true }];
+        if (q === "rang-3") S.rank = S.rank.slice(0, 3);
         if (q === "rang-chargement") S.ready = false;
       }
       if (q.indexOf("test") === 0) {
