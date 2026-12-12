@@ -1,5 +1,419 @@
 [
  {
+  "id": "2026-12-12-pompiers-casernes-vols-materiel-interpellations",
+  "titre": "Vols dans des casernes de pompiers : deux hommes interpellés près de Lyon et en Allemagne",
+  "rubrique": "societe",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "Deux hommes sont interpellés près de Lyon et en Allemagne dans l'enquête sur des vols de matériel de désincarcération dans huit casernes de pompiers.",
+  "retenir": [
+   "Deux hommes interpellés, l'un près de Lyon, l'autre en Allemagne (annonce du 11 décembre 2026)",
+   "Vols de matériel de désincarcération dans huit casernes de pompiers",
+   "Outils retrouvés sur des casses en Allemagne et en Suisse",
+   "Enquête de la section de recherches de Lyon ; piste d'un commanditaire"
+  ],
+  "contexte": "Outils ensuite utilisés pour des cambriolages de plus grande ampleur, notamment dans un entrepôt de téléphonie en Allemagne ; commanditaire non identifié.",
+  "acteurs": [
+   "Gendarmerie",
+   "Section de recherches de Lyon"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cambriolages de casernes de pompiers : Deux suspects identifiés, les gendarmes sur la piste d’un commandita",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4269483-20261211-cambriolages-casernes-pompiers-deux-suspects-identifies-gendarmes-piste-commanditaire?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "BFMTV : Cambriolages de casernes de pompiers: deux hommes interpellés près de Lyon et en Allemagne",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/police-justice/video-cambriolages-de-casernes-de-pompiers-deux-hommes-interpelles-pres-de-lyon-et-en-allemagne_VN-202612120068.html"
+   },
+   {
+    "nom": "Europe 1 : Vol de matériel de pompiers : deux hommes interpellés près de Lyon et en Allemagne",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/vol-de-materiel-de-pompiers-deux-hommes-interpelles-pres-de-lyon-et-en-allemagne-1256057?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans combien de casernes de pompiers du matériel de désincarcération aurait-il été volé, selon l'enquête révélée le 11 décembre 2026 ?",
+    "choix": [
+     "Cinq",
+     "Huit",
+     "Douze",
+     "Quinze"
+    ],
+    "bonne": 1,
+    "explication": "Deux hommes du bassin lyonnais sont soupçonnés d'avoir volé du matériel dans huit casernes. Des outils ont été retrouvés sur des casses en Allemagne et en Suisse.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quelle section de recherches enquête sur les vols de matériel dans des casernes de pompiers, avec des interpellations le 11 décembre 2026 ?",
+    "choix": [
+     "Celle de Marseille",
+     "Celle de Lyon",
+     "Celle de Paris",
+     "Celle de Bordeaux"
+    ],
+    "bonne": 1,
+    "explication": "Les gendarmes de la section de recherches de Lyon suivaient cette vague de vols d'outillage. Deux hommes ont été interpellés, près de Lyon et en Allemagne.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-macron-antilles-tournee-bilan-martinique-guadeloupe",
+  "titre": "Macron en tournée-bilan aux Antilles, Mélenchon et Le Pen aussi en outre-mer",
+  "rubrique": "politique",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Emmanuel Macron fait un mea culpa en Martinique le 11 décembre 2026 puis poursuit en Guadeloupe ; Mélenchon est en Martinique et Marine Le Pen à Mayotte.",
+  "retenir": [
+   "Vendredi 11 décembre 2026 : Macron en Martinique, samedi 12 en Guadeloupe",
+   "Macron : « pas à la hauteur » mais « nous l'emporterons », nouvelles mesures annoncées",
+   "Jean-Luc Mélenchon en Martinique",
+   "Marine Le Pen à Mayotte"
+  ],
+  "contexte": "Pas de presse écrite lue sur ce thème.",
+  "acteurs": [
+   "Emmanuel Macron",
+   "Jean-Luc Mélenchon",
+   "Marine Le Pen"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Sud Radio : Aux Antilles, Macron fait son mea culpa et annonce de nouvelles mesures",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/attendu-aux-antilles-macron-reconnait-un-bilan-pas-a-la-hauteur"
+   },
+   {
+    "nom": "RMC : Présidentielle 2027 : \"La France nous a abandonné\", les candidats en campagne dans les outre-mer",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/politique/video-presidentielle-2027-la-france-nous-a-abandonne-les-candidats-en-campagne-dans-les-outre-mer_VN-202612110882.html"
+   },
+   {
+    "nom": "BFMTV : DIRECT. Emmanuel Macron en déplacement en Guadeloupe, Jean-Luc Mélenchon attendu en Martinique",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-emmanuel-macron-en-deplacement-en-guadeloupe-jean-luc-melenchon-attendu-en-martinique_LN-202612120076.html"
+   },
+   {
+    "nom": "TF1 Info : EN DIRECT - Présidentielle : Mélenchon et Le Pen tous les deux en campagne dans les Outre-mer",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/elections/presidentielle/direct-campagne-presidentielle-budget-2027-secu-etat-jean-luc-melenchon-et-marine-le-pen-tous-les-deux-en-campagne-dans-les-outre-mer-les-dernieres-informations-de-ce-samedi-12-decembre-2026-2481470.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel territoire d'outre-mer Marine Le Pen est-elle en campagne le week-end des 11 et 12 décembre 2026 ?",
+    "choix": [
+     "La Guyane",
+     "Mayotte",
+     "La Réunion",
+     "La Nouvelle-Calédonie"
+    ],
+    "bonne": 1,
+    "explication": "Marine Le Pen est à Mayotte pendant que Macron et Mélenchon sont aux Antilles. L'outre-mer est l'épicentre de la campagne ce week-end.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Dans quelle île Emmanuel Macron a-t-il entamé, le 11 décembre 2026, sa tournée-bilan aux Antilles ?",
+    "choix": [
+     "La Guadeloupe",
+     "La Martinique",
+     "Saint-Martin",
+     "La Réunion"
+    ],
+    "bonne": 1,
+    "explication": "Macron a débuté sa tournée en Martinique le 11 décembre avant la Guadeloupe le 12. Il a reconnu ne pas avoir été « à la hauteur ».",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-joshua-fury-cardiff-ceinture-wba",
+  "titre": "Boxe : Anthony Joshua bat Tyson Fury aux points à Cardiff",
+  "rubrique": "sport",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Dans la nuit du 11 au 12 décembre 2026 à Cardiff, Anthony Joshua bat son compatriote Tyson Fury aux points, par décision majoritaire, et décroche la ceinture WBA.",
+  "retenir": [
+   "Nuit du vendredi 11 au samedi 12 décembre 2026, Cardiff",
+   "Anthony Joshua gagne aux points, décision majoritaire",
+   "Ceinture WBA remportée",
+   "Combat attendu depuis une dizaine d'années"
+  ],
+  "contexte": "Seules deux radios sont rattachées ; pas de presse ni de télé lues.",
+  "acteurs": [
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "RFI : Boxe: Anthony Joshua bat son rival Tyson Fury aux points par décision majoritaire",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/sports/20261212-boxe-anthony-joshua-bat-son-rival-tyson-fury-aux-points-par-d%C3%A9cision-majoritaire"
+   },
+   {
+    "nom": "Sud Radio : Anthony Joshua bat Tyson Fury aux points et décroche la ceinture WBA",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/boxe-joshua-bat-fury-au-terme-dune-bataille-dangleterre-sans-etincelle"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui a battu Tyson Fury aux points à Cardiff dans la nuit du 11 au 12 décembre 2026 ?",
+    "choix": [
+     "Oleksandr Usyk",
+     "Anthony Joshua",
+     "Deontay Wilder",
+     "Daniel Dubois"
+    ],
+    "bonne": 1,
+    "explication": "Anthony Joshua l'a emporté par décision majoritaire et a décroché la ceinture WBA. Le combat entre les deux Britanniques était attendu depuis une décennie.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quelle ville a eu lieu le combat Joshua-Fury de la nuit du 11 au 12 décembre 2026 ?",
+    "choix": [
+     "Londres",
+     "Manchester",
+     "Cardiff",
+     "Liverpool"
+    ],
+    "bonne": 2,
+    "explication": "Le combat s'est tenu à Cardiff, au pays de Galles, dans la nuit du 11 au 12 décembre 2026. Anthony Joshua y a battu Tyson Fury aux points et décroché la ceinture WBA.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-creche-paris-13e-bebe-oublie",
+  "titre": "Paris 13e : un bébé de 7 mois oublié deux heures dans une crèche",
+  "rubrique": "societe",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "Un bébé de sept mois a été oublié jeudi 10 décembre 2026 dans une micro-crèche du 13e arrondissement de Paris ; une enquête pour « délaissement de mineurs » est ouverte.",
+  "retenir": [
+   "Jeudi 10 décembre 2026, vers 21 h, micro-crèche du 13e arrondissement de Paris",
+   "Bébé de 7 mois laissé seul au moins deux heures",
+   "Enquête de la section mineurs du parquet de Paris",
+   "Chef : délaissement de mineurs ; plainte du père"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Parquet de Paris"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : INFO BFM. Bébé de sept mois oublié dans une crèche: une enquête ouverte par la section mineurs du parquet de Par",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/police-justice/info-bfm-bebe-de-sept-mois-oublie-dans-une-creche-une-enquete-ouverte-par-la-section-mineurs-du-parquet-de-paris_AN-202612120069.html"
+   },
+   {
+    "nom": "Europe 1 : INFO EUROPE 1 – Paris : un bébé de 7 mois laissé seul dans une crèche fermée pendant au moins deux heures",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/info-europe-1-paris-un-bebe-de-7-mois-laisse-seul-dans-une-creche-fermee-pendant-au-moins-deux-heures-1256072?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Libération : A Paris, le père d’un bébé de 7 mois oublié plusieurs heures dans une crèche porte plainte pour délaissemen",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/a-paris-le-pere-dun-bebe-de-7-mois-oublie-plusieurs-heures-dans-une-creche-porte-plainte-pour-delaissement-de-mineur-20261211_BCVL7MZY3BHCHEOBTBHNFUAKC4/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel arrondissement de Paris un bébé de 7 mois a-t-il été oublié dans une crèche le 10 décembre 2026 ?",
+    "choix": [
+     "11e",
+     "13e",
+     "15e",
+     "19e"
+    ],
+    "bonne": 1,
+    "explication": "L'enfant a été oublié plus de deux heures dans une micro-crèche du 13e arrondissement de Paris, le jeudi 10 décembre 2026. Son père a trouvé la porte close et porté plainte.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Pour quel délit la section mineurs du parquet de Paris a-t-elle ouvert une enquête après l'oubli du bébé dans une crèche (décembre 2026) ?",
+    "choix": [
+     "Abandon de famille",
+     "Délaissement de mineurs",
+     "Mise en danger de la vie d'autrui",
+     "Non-assistance à personne en danger"
+    ],
+    "bonne": 1,
+    "explication": "L'enquête de la section mineurs du parquet de Paris vise un délaissement de mineurs. La petite fille a été retrouvée dans son lit vers 21 h, après l'alerte de son père.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-compte-courant-francais-6758-euros",
+  "titre": "Compte courant : les Français y détiennent en moyenne 6 758 euros",
+  "rubrique": "economie",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "D'après la Banque de France et l'Insee, les Français détiennent en moyenne 6 758 euros sur leur compte courant, un chiffre qui cache de forts écarts.",
+  "retenir": [
+   "Chiffre relayé le 12 décembre 2026 : 6 758 euros en moyenne",
+   "Sources : Banque de France et Insee",
+   "Moyenne qui cache de forts écarts"
+  ],
+  "contexte": "Une seule source (télé) lue.",
+  "acteurs": [
+   "Banque de France",
+   "Insee"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Compte courant: les Français détiennent en moyenne 6.758 euros, un chiffre qui cache de forts écarts",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/video-compte-courant-les-francais-detiennent-en-moyenne-6-758-euros-un-chiffre-qui-cache-de-forts-ecarts_VN-202612120079.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle somme moyenne les Français détiennent-ils sur leur compte courant, selon la Banque de France et l'Insee (chiffres relayés le 12 décembre 2026) ?",
+    "choix": [
+     "4 758 euros",
+     "5 958 euros",
+     "6 758 euros",
+     "7 658 euros"
+    ],
+    "bonne": 2,
+    "explication": "Selon la Banque de France et l'Insee, les Français conservent en moyenne 6 758 euros sur leur compte courant. Ce montant élevé s'explique avant tout par un effet de moyenne, avec de forts écarts.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-alcool-publicite-ligue-contre-cancer-avertissement",
+  "titre": "Alcool : la Ligue contre le cancer veut durcir l'avertissement sanitaire sur les publicités",
+  "rubrique": "medias",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "À quelques semaines du Dry January, la Ligue contre le cancer demande de remplacer, dans les publicités, la mention « l'abus d'alcool est dangereux » par « l'alcool est dangereux pour la santé ».",
+  "retenir": [
+   "Demande de la Ligue contre le cancer, relayée le 12 décembre 2026",
+   "Mention actuelle : « l'abus d'alcool est dangereux pour la santé »",
+   "Mention demandée : « l'alcool est dangereux pour la santé »",
+   "Contexte : lancement prochain du Dry January"
+  ],
+  "contexte": "Une seule source (télé) lue.",
+  "acteurs": [
+   "Ligue contre le cancer"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Alcool : la Ligue contre le cancer veut durcir l'avertissement sanitaire sur les publicités",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/sante/video-alcool-la-ligue-contre-le-cancer-veut-durcir-l-avertissement-sanitaire-sur-les-publicites_VN-202612120073.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle association demande en décembre 2026 de durcir l'avertissement sanitaire sur les publicités pour l'alcool ?",
+    "choix": [
+     "La Ligue contre le cancer",
+     "Santé publique France",
+     "La Fédération française de cardiologie",
+     "L'Arcom"
+    ],
+    "bonne": 0,
+    "explication": "La Ligue contre le cancer veut supprimer le mot « abus » de la mention obligatoire. Elle réclame « l'alcool est dangereux pour la santé ».",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quelle opération de sobriété lancée en janvier est citée à l'occasion de la demande de la Ligue contre le cancer sur la publicité pour l'alcool (décembre 2026) ?",
+    "choix": [
+     "Le Dry January",
+     "Octobre rose",
+     "Le Mois sans tabac",
+     "Movember"
+    ],
+    "bonne": 0,
+    "explication": "Le Dry January consiste à ne pas boire d'alcool durant janvier. La demande de la Ligue intervient à quelques semaines de son lancement.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-xv-de-france-servat-ecarte",
+  "titre": "XV de France : William Servat écarté du staff par Fabien Galthié",
+  "rubrique": "sport",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "La FFR annonce le 11 décembre 2026 que William Servat, entraîneur du XV de France depuis 2019, est écarté du staff, deux semaines après le sacre au Championnat des Nations.",
+  "retenir": [
+   "Annonce de la Fédération française de rugby le vendredi 11 décembre 2026",
+   "William Servat, entraîneur des avants depuis sept ans (2019)",
+   "Décision de Fabien Galthié ; raisons non précisées",
+   "Écarté deux semaines après le sacre en Championnat des Nations"
+  ],
+  "contexte": "TF1 Info cite aussi le titre de « défense » pour Servat, les autres sources parlent des avants ; raisons non confirmées.",
+  "acteurs": [
+   "William Servat",
+   "Fabien Galthié"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "TF1 Info : William Servat, l'entraîneur de la défense du XV de France, \"écarté\" par Fabien Galthié",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/rugby-william-servat-l-entraineur-de-la-defense-du-xv-de-france-ecarte-par-fabien-galthie-2481465.html"
+   },
+   {
+    "nom": "franceinfo : L'entraîneur des avants William Servat \"écarté\" du staff du XV de France deux semaines après le sacre en Ch",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/rugby/xv-de-france/l-entraineur-des-avants-william-servat-ecarte-du-staff-du-xv-de-france-deux-semaines-apres-le-sacre-en-championnat-des-nations_8325996.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Sud Radio : Les raisons de la mise à l’écart de William Servat par le staff du XV de France",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/rugby/les-raisons-de-la-mise-a-lecart-de-william-servat-par-le-staff-du-xv-de-france"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel entraîneur du XV de France a été écarté du staff par la FFR, annoncé le 11 décembre 2026 ?",
+    "choix": [
+     "Laurent Labit",
+     "William Servat",
+     "Karim Ghezal",
+     "Jean-Baptiste Élissalde"
+    ],
+    "bonne": 1,
+    "explication": "William Servat, en poste depuis 2019, a été écarté du staff de Fabien Galthié. La décision a été annoncée par la FFR le 11 décembre 2026.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quelle compétition le XV de France a-t-il remportée fin novembre 2026, deux semaines avant cette annonce ?",
+    "choix": [
+     "Le Tournoi des Six Nations",
+     "Le Championnat des Nations",
+     "La Coupe du monde",
+     "Le Rugby Championship"
+    ],
+    "bonne": 1,
+    "explication": "Le XV de France a remporté le Championnat des Nations, son premier trophée dans cette compétition. William Servat a été écarté deux semaines plus tard.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
   "titre": "Ukraine : 16 missiles sur Kiev et Dnipro, le patron de la banque centrale démissionne",
   "rubrique": "international",
   "date": "2026-12-11",
@@ -75,6 +489,144 @@
   "id": "2026-12-11-ukraine-frappes-kiev-dnipro-banque-centrale"
  },
  {
+  "id": "2026-12-11-ue-taxes-tabac-vapotage-sachets-nicotine",
+  "titre": "L'UE relève les taxes sur le tabac et les étend au vapotage et aux sachets de nicotine",
+  "rubrique": "economie",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "Le 11 décembre 2026, les 27 pays de l'UE relèvent les taxes minimales sur le tabac et les étendent au vapotage et aux sachets de nicotine.",
+  "retenir": [
+   "Vendredi 11 décembre 2026 : décision des 27 États de l'UE",
+   "Taxes minimales relevées sur le tabac, étendues au vapotage et aux sachets de nicotine",
+   "Cigarettes ramenées d'un autre pays de l'UE : limite abaissée de 800 à 200",
+   "Nouveaux taux appliqués après une période de transition"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Union européenne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : L'UE relève les taxes minimales sur le tabac et les étend au vapotage et aux sachets de nicotine",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/lue-releve-les-taxes-minimales-sur-le-tabac-et-les-etend-au-vapotage-et-aux-sachets-de-nicotine-1256063?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Libération : Le vapotage et les sachets de nicotine bientôt taxés dans l’UE, restriction sur les cigarettes ramenées d’u",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/sante/le-vapotage-et-les-sachets-de-nicotine-bientot-taxes-dans-lue-restriction-sur-les-cigarettes-ramenees-dun-autre-pays-20261211_AZYJ5EK2B5FJPGOSSCKIQPOVPA/"
+   },
+   {
+    "nom": "TF1 Info : \"Ne pas perdre tous les progrès réalisés\" : le vapotage bientôt taxé par l'Union européenne, au nom de la san",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/economie/ne-pas-perdre-tous-les-progres-realises-le-vapotage-bientot-taxe-par-l-union-europeenne-au-nom-de-la-sante-publique-2481393.html"
+   },
+   {
+    "nom": "franceinfo : La taxe sur les produits de vapotage dans l'UE jugée \"décevante\" par une association de lutte contre le tab",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sante/drogue-addictions/cigarette-electronique/la-taxe-sur-les-produits-de-vapotage-dans-l-ue-jugee-decevante-par-une-association-de-lutte-contre-le-tabagisme_8325945.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À combien de cigarettes la limite pour celles ramenées d'un autre pays de l'UE est-elle abaissée, depuis la décision du 11 décembre 2026 ?",
+    "choix": [
+     "100",
+     "200",
+     "400",
+     "600"
+    ],
+    "bonne": 1,
+    "explication": "La limite passe de 800 à 200 cigarettes par personne pour celles ramenées d'un autre pays de l'UE. Les 27 États ont aussi étendu les taxes minimales au vapotage, le 11 décembre 2026.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quel produit, en plus du vapotage, l'UE soumet-elle à une taxe minimale selon la décision du 11 décembre 2026 ?",
+    "choix": [
+     "Les cigares artisanaux",
+     "Les sachets de nicotine",
+     "Les chewing-gums à la nicotine",
+     "Le tabac à pipe à l'eau"
+    ],
+    "bonne": 1,
+    "explication": "Les sachets de nicotine rejoignent le vapotage dans le champ de la fiscalité européenne du tabac. Les taxes minimales sur le tabac sont aussi relevées.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-trump-poutine-deux-treves-ukraine",
+  "titre": "Ukraine : Trump annonce deux trêves de courte durée accordées par Poutine",
+  "rubrique": "international",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "Après un appel avec Vladimir Poutine, Donald Trump annonce le 11 décembre 2026 deux courtes trêves en Ukraine pour les fêtes et un échange de 3 404 prisonniers.",
+  "retenir": [
+   "Vendredi 11 décembre 2026 : Donald Trump annonce que Vladimir Poutine a accepté deux trêves courtes en Ukraine",
+   "Une trêve au Nouvel An, une autre au Noël orthodoxe (début janvier)",
+   "Échange de 3 404 prisonniers entre Kiev et Moscou annoncé",
+   "Volodymyr Zelensky soutient le projet de cessez-le-feu"
+  ],
+  "contexte": "Les médias divergent sur les dates exactes (31 décembre au 1er ou 2 janvier ; 6 au 7 ou 8 janvier) : à recouper avant tout usage.",
+  "acteurs": [
+   "Donald Trump",
+   "Vladimir Poutine",
+   "Volodymyr Zelensky"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Guerre en Ukraine : Donald Trump annonce deux trêves de courte durée",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/guerre-en-ukraine-donald-trump-annonce-deux-treves-de-courte-duree-1256456?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "RFI : Ukraine : Vladimir Poutine accepte deux trêves pour les fêtes, selon Donald Trump",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/monde/20261211-ukraine-vladimir-poutine-accepte-deux-tr%C3%AAves-pour-les-f%C3%AAtes-selon-donald-trump"
+   },
+   {
+    "nom": "Le Monde : Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukrai",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html"
+   },
+   {
+    "nom": "franceinfo : Volodymyr Zelensky soutient le projet de cessez-le-feu pour les fêtes de fin d'année proposé par les Etats-",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de prisonniers Kiev et Moscou vont-ils échanger, selon Donald Trump après son appel avec Vladimir Poutine le 11 décembre 2026 ?",
+    "choix": [
+     "2 404",
+     "3 044",
+     "3 404",
+     "4 304"
+    ],
+    "bonne": 2,
+    "explication": "Donald Trump a annoncé un échange de 3 404 prisonniers entre l'Ukraine et la Russie le 11 décembre 2026. Il l'a présenté avec deux courtes trêves pour les fêtes de fin d'année.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quelle fête est liée à la seconde trêve en Ukraine annoncée par Donald Trump le 11 décembre 2026 ?",
+    "choix": [
+     "L'Épiphanie",
+     "Le Noël orthodoxe",
+     "Pâques orthodoxe",
+     "Le Nouvel An chinois"
+    ],
+    "bonne": 1,
+    "explication": "La seconde trêve, début janvier, correspond au Noël orthodoxe, selon Donald Trump après son appel avec Vladimir Poutine. La première est prévue autour du Nouvel An, avec un échange de prisonniers.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
   "titre": "TF1-M6 : le pari sur l'Autorité de la concurrence",
   "rubrique": "medias",
   "date": "2026-12-11",
@@ -127,6 +679,425 @@
   "id": "2026-12-11-tf1-m6-autorite-concurrence-marche-video"
  },
  {
+  "id": "2026-12-11-rivesaltes-directrice-menacee-aldebert",
+  "titre": "Rivesaltes : une directrice d'école menacée de mort après une chanson de Noël d'Aldebert",
+  "rubrique": "societe",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Une directrice d'école de Rivesaltes (Pyrénées-Orientales) reçoit des menaces de mort après la lettre du maire RN sur une chanson de Noël d'Aldebert ; l'Académie de Montpellier porte plainte le 11 décembre 2026.",
+  "retenir": [
+   "Rivesaltes (Pyrénées-Orientales)",
+   "Chanson humoristique de Noël d'Aldebert, choisie pour un spectacle d'école",
+   "Le maire RN avait demandé à la directrice de justifier son choix",
+   "Plainte de l'Académie de Montpellier le vendredi 11 décembre 2026"
+  ],
+  "contexte": "Presse et radio seulement ; pas de télé lue.",
+  "acteurs": [
+   "Aldebert",
+   "Académie de Montpellier"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France Inter : Pyrénées-Orientales : une chanson de Noël d'Aldebert déclenche des menaces de mort envers une directrice ",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/pyrenees-atlantiques-une-chanson-de-noel-d-aldebert-declenche-des-menaces-de-mort-envers-une-directrice-d-ecole-1578494"
+   },
+   {
+    "nom": "Libération : «On en a marre de Noël» : une directrice d’école menacée de mort à Rivesaltes pour une chanson humoristique",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/on-en-a-marre-de-noel-une-directrice-decole-menacee-de-mort-a-rivesaltes-pour-une-chanson-humoristique-20261211_LNRYOIDN35AH5MSE2ECBZQ3Z6I/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel artiste est l'auteur de la chanson humoristique de Noël au cœur de la polémique de Rivesaltes, en décembre 2026 ?",
+    "choix": [
+     "Bénabar",
+     "Aldebert",
+     "Vianney",
+     "Cali"
+    ],
+    "bonne": 1,
+    "explication": "La chanson d'Aldebert avait été choisie pour un spectacle d'école. Le maire RN avait écrit à la directrice, qui a ensuite reçu des menaces de mort.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Dans quelle commune des Pyrénées-Orientales une directrice d'école a-t-elle été menacée de mort après une chanson de Noël (décembre 2026) ?",
+    "choix": [
+     "Perpignan",
+     "Rivesaltes",
+     "Argelès-sur-Mer",
+     "Canet-en-Roussillon"
+    ],
+    "bonne": 1,
+    "explication": "Les menaces visent une directrice d'école de Rivesaltes, dans les Pyrénées-Orientales. L'Académie de Montpellier a porté plainte le 11 décembre 2026, après le courrier du maire RN sur la chanson.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-punch-macaque-peluche-mort",
+  "titre": "Japon : Punch, le petit macaque à la peluche devenu star du web, est mort",
+  "rubrique": "medias",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Punch, jeune macaque du zoo d'Ichikawa devenu viral avec sa peluche d'orang-outan, est mort le 11 décembre 2026.",
+  "retenir": [
+   "Zoo d'Ichikawa, près de Tokyo (Japon)",
+   "Abandonné par sa mère à la naissance",
+   "S'était attaché à une peluche orang-outan",
+   "Mort le vendredi 11 décembre 2026"
+  ],
+  "contexte": "Radio et télé seulement ; pas de presse lue.",
+  "acteurs": [
+   "Punch",
+   "Zoo d'Ichikawa"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Japon : Punch, le petit macaque qui avait ému le monde entier avec sa peluche, est mort",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/japon-punch-le-petit-macaque-qui-avait-emu-le-monde-entier-avec-sa-peluche-est-mort-1256030?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "France 24 : Punch, le petit singe qui avait marqué les réseaux sociaux, est mort",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-punch-le-petit-singe-qui-avait-marqu%C3%A9-les-r%C3%A9seaux-sociaux-est-mort"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel animal représentait la peluche à laquelle s'était attaché Punch, le macaque devenu viral, mort le 11 décembre 2026 ?",
+    "choix": [
+     "Un gorille",
+     "Un orang-outan",
+     "Un ours",
+     "Un chimpanzé"
+    ],
+    "bonne": 1,
+    "explication": "Punch serrait contre lui une peluche orang-outan, une image devenue virale sur les réseaux sociaux. Abandonné par sa mère à la naissance, il est mort le 11 décembre 2026 au zoo d'Ichikawa.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quel zoo vivait Punch, le macaque à la peluche mort le 11 décembre 2026 ?",
+    "choix": [
+     "Ueno",
+     "Ichikawa",
+     "Tama",
+     "Asahiyama"
+    ],
+    "bonne": 1,
+    "explication": "Punch vivait au zoo d'Ichikawa, près de Tokyo, au Japon. Ce jeune macaque était devenu une star des réseaux sociaux grâce à sa peluche d'orang-outan, avant sa mort le 11 décembre 2026.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-psg-stade-luis-enrique-decisions-difficiles",
+  "titre": "PSG : Luis Enrique évoque l'avenir du stade, Parc des Princes, Poissy ou Massy",
+  "rubrique": "sport",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Le 11 décembre 2026, Luis Enrique estime qu'il faut « prendre des décisions difficiles » sur l'avenir du stade du PSG : Parc des Princes agrandi, Poissy ou Massy.",
+  "retenir": [
+   "Conférence de presse de Luis Enrique, vendredi 11 décembre 2026",
+   "Options : Parc des Princes agrandi, nouveau stade à Poissy ou à Massy",
+   "« Il faut prendre des décisions difficiles dans l'avenir d'un club »"
+  ],
+  "contexte": "Pas de presse écrite lue.",
+  "acteurs": [
+   "Luis Enrique",
+   "PSG"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : «Il faut prendre des décisions difficiles» : Luis Enrique s'exprime sur l'avenir du stade du PSG",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/il-faut-prendre-des-decisions-difficiles-luis-enrique-sexprime-sur-lavenir-du-stade-du-psg-1256186?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "TF1 Info : Le PSG va-t-il quitter le Parc des Princes ? \"Il faut prendre des décisions difficiles\", prévient Luis Enriqu",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/le-psg-va-t-il-quitter-le-parc-des-princes-il-faut-prendre-des-decisions-difficiles-previent-luis-enrique-2481404.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle commune est évoquée, avec Massy, pour accueillir un nouveau stade du PSG (déclarations de Luis Enrique, 11 décembre 2026) ?",
+    "choix": [
+     "Poissy",
+     "Nanterre",
+     "Versailles",
+     "Saint-Denis"
+    ],
+    "bonne": 0,
+    "explication": "Le PSG hésite entre un Parc des Princes agrandi et un nouveau stade à Poissy ou Massy. Luis Enrique a parlé de « décisions difficiles ».",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-mondial-feminin-2027-tirage-bleues",
+  "titre": "Mondial féminin 2027 : les Bleues dans le groupe F avec l'Islande, la Jamaïque et le Cameroun",
+  "rubrique": "sport",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "Le tirage au sort du 11 décembre 2026 place les Bleues dans le groupe F du Mondial féminin 2027 (Brésil), avec l'Islande, la Jamaïque et le Cameroun.",
+  "retenir": [
+   "Tirage le vendredi 11 décembre 2026 à Rio de Janeiro",
+   "Groupe F : France, Islande, Jamaïque, Cameroun",
+   "Coupe du monde au Brésil du 24 juin au 25 juillet 2027",
+   "Sélectionneur : Laurent Bonadei ; tirage jugé « abordable »"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Laurent Bonadei",
+   "Équipe de France féminine"
+  ],
+  "echeances": [
+   {
+    "date": "2027-06-24",
+    "label": "Début du Mondial féminin au Brésil"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Mondial féminin 2027 : Les Bleues affronteront la Jamaïque, l’Islande et le Cameroun lors du premier tour a",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/football/4269515-20261211-mondial-feminin-2027-bleues-affronteront-jamaique-islande-cameroun-lors-premier-tour-bresil?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Mondial-2027 féminin : un premier tour abordable pour les Bleues, qui affronteront l'Islande, la Jamaïque et ",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/mondial-2027-feminin-un-premier-tour-abordable-pour-les-bleues-qui-affronteront-lislande-la-jamaique-et-le-cameroun-1256393?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "RFI : Mondial féminin 2027: la France affrontera l'Islande, la Jamaïque et le Cameroun selon le tirage au sort",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/sports/20261211-mondial-f%C3%A9minin-2027-la-france-affrontera-l-islande-la-jama%C3%AFque-et-le-cameroun-selon-le-tirage-au-sort"
+   },
+   {
+    "nom": "TF1 Info : \"On sait qu'on est favoris\" : l'équipe de France féminine hérite d'un tirage \"abordable\" pour le Mondial 2027",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/on-sait-qu-on-est-favoris-l-equipe-de-france-feminine-herite-d-un-tirage-abordable-pour-le-mondial-2027-2481442.html"
+   },
+   {
+    "nom": "franceinfo : L’équipe de France hérite de l'Islande, la Jamaïque et le Cameroun lors de la Coupe du monde féminine 2027",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville s'est déroulé, le 11 décembre 2026, le tirage au sort du Mondial féminin 2027 ?",
+    "choix": [
+     "São Paulo",
+     "Rio de Janeiro",
+     "Brasília",
+     "Salvador"
+    ],
+    "bonne": 1,
+    "explication": "Le tirage au sort a eu lieu à Rio de Janeiro, au Brésil. Les Bleues y ont hérité du groupe F, avec l'Islande, la Jamaïque et le Cameroun, pour un Mondial du 24 juin au 25 juillet 2027.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle équipe d'Europe du Nord figure dans le groupe F des Bleues au Mondial féminin 2027, selon le tirage du 11 décembre 2026 ?",
+    "choix": [
+     "Norvège",
+     "Danemark",
+     "Islande",
+     "Suède"
+    ],
+    "bonne": 2,
+    "explication": "L'Islande est dans le groupe F avec la France, la Jamaïque et le Cameroun. Le Mondial se jouera au Brésil du 24 juin au 25 juillet 2027.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-milwaukee-fusillade-centre-islamique",
+  "titre": "Milwaukee : un tireur de 19 ans à la croix gammée attaque un centre islamique",
+  "rubrique": "international",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "Le 11 décembre 2026, un tireur de 19 ans portant une croix gammée tue une personne et en blesse une autre devant le centre islamique Dawa de Milwaukee (Wisconsin).",
+  "retenir": [
+   "Vendredi 11 décembre 2026, centre islamique Dawa, Milwaukee (Wisconsin)",
+   "Tireur de 19 ans, croix gammée sur son gilet pare-balles",
+   "1 mort et 1 blessé, tireur abattu",
+   "Police et FBI sur place"
+  ],
+  "contexte": "Les médias divergent sur qui a abattu le tireur (agent de sécurité, témoin ou individu armé) ; le bilan peut compter le tireur (2 morts selon France 24).",
+  "acteurs": [
+   "Police de Milwaukee",
+   "FBI"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Etats-Unis : un tireur a fait un mort et un blessé dans une fusillade au centre islamique de Milwaukee",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/etats-unis-deux-morts-et-un-blesse-dans-une-fusillade-au-centre-islamique-de-milwaukee_6820807_3210.html"
+   },
+   {
+    "nom": "BFMTV : Un tireur de 19 ans arborant une croix gammée fait un mort et un blessé dans un centre islamique à Milwaukee ava",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/une-fusillade-eclate-dans-un-centre-islamique-a-milwaukee-dans-le-wisconsin-la-police-mobilisee_AD-202612110880.html"
+   },
+   {
+    "nom": "RFI : États-Unis: un tireur fait plusieurs victimes dans un centre islamique à Milwaukee",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261211-%C3%A9tats-unis-un-tireur-fait-plusieurs-victimes-dans-un-centre-islamique-%C3%A0-milwaukee"
+   },
+   {
+    "nom": "20 Minutes : Etats-Unis : Une fusillade fait un mort et un blessé dans le centre islamique de Milwaukee",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4269545-20261212-etats-unis-fusillade-fait-mort-blesse-centre-islamique-milwaukee?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "France 24 : Aux États-Unis, une fusillade mortelle dans un centre islamique de Milwaukee",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel âge avait le tireur de l'attaque contre le centre islamique de Milwaukee, le 11 décembre 2026 ?",
+    "choix": [
+     "17 ans",
+     "19 ans",
+     "23 ans",
+     "28 ans"
+    ],
+    "bonne": 1,
+    "explication": "Le tireur avait 19 ans et portait une croix gammée sur son gilet pare-balles. Il a tué une personne et en a blessé une autre avant d'être abattu.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quel État américain se situe le centre islamique Dawa visé par une fusillade le 11 décembre 2026 ?",
+    "choix": [
+     "Michigan",
+     "Wisconsin",
+     "Illinois",
+     "Minnesota"
+    ],
+    "bonne": 1,
+    "explication": "Le centre islamique Dawa visé le 11 décembre 2026 se trouve à Milwaukee, dans le Wisconsin. Un tireur de 19 ans a tué une personne et en a blessé une autre, avant d'être abattu.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-lille-annoeullin-incendie-surveillants",
+  "titre": "Nord : le domicile de deux surveillants de Lille-Annœullin incendié",
+  "rubrique": "societe",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "Le domicile d'un couple de surveillants de la prison de Lille-Annœullin a été volontairement incendié mercredi 9 décembre 2026 ; les syndicats réclament l'anonymisation des agents.",
+  "retenir": [
+   "Mercredi 9 décembre 2026 : incendie volontaire du domicile de deux surveillants",
+   "Prison de Lille-Annœullin (Nord)",
+   "Deux individus cagoulés aperçus ; piste de représailles évoquée",
+   "Les syndicats demandent une identification par simple matricule"
+  ],
+  "contexte": "Piste des représailles non confirmée par l'enquête.",
+  "acteurs": [
+   "Syndicats pénitentiaires"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Nord : Après l’incendie criminel du domicile de deux agents pénitentiaires, les syndicats réclament leur an",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4269459-20261211-nord-apres-incendie-criminel-domicile-deux-agents-penitentiaires-syndicats-reclament-anonymisation?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Nord : le domicile de deux surveillants pénitentiaires incendié, la piste de représailles évoquée",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/nord-le-domicile-de-deux-surveillants-penitentiaires-incendie-la-piste-de-represailles-evoquee-1256379?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "RMC : \"On a franchi un cap dans les violences\": deux agents pénitentiaires victimes d'un incendie à leur domicile, un ac",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/police-justice/on-a-franchi-un-cap-dans-les-violences-deux-agents-penitentiaires-victimes-d-un-incendie-a-leur-domicile-un-acte-de-represailles-suspecte_AV-202612110348.html"
+   },
+   {
+    "nom": "TF1 Info : Surveillants pénitentiaires attaqués : comment les protéger ?",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-surveillants-penitentiaires-attaques-comment-les-proteger-13793-2481435.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle prison travaillent les deux surveillants dont le domicile a été incendié le 9 décembre 2026 dans le Nord ?",
+    "choix": [
+     "Lille-Annœullin",
+     "Vendin-le-Vieil",
+     "Maubeuge",
+     "Béthune"
+    ],
+    "bonne": 0,
+    "explication": "Le couple travaille à la prison de Lille-Annœullin. Les syndicats évoquent des représailles et réclament l'anonymisation des agents.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-juan-branco-non-lieu-viols",
+  "titre": "L'avocat Juan Branco obtient un non-lieu dans l'affaire de viols",
+  "rubrique": "societe",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Poursuivi pour viols sur deux femmes et agressions sexuelles sur une troisième, Juan Branco bénéficie d'un non-lieu le 11 décembre 2026 ; les plaignantes font appel.",
+  "retenir": [
+   "Décision rendue le vendredi 11 décembre 2026",
+   "Poursuites pour viols (deux femmes) et agressions sexuelles (une troisième)",
+   "Les réquisitions du parquet n'ont pas été suivies",
+   "Les trois plaignantes ont fait appel"
+  ],
+  "contexte": "Décision non définitive : appel interjeté.",
+  "acteurs": [
+   "Juan Branco"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Poursuivi pour viols et agressions sexuelles sur trois femmes, l’avocat Juan Branco obtient un non-lieu",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/poursuivi-pour-viols-et-agressions-sexuelles-sur-trois-femmes-lavocat-juan-branco-obtient-un-non-lieu-20261211_OMLMX2MOMRHZRFC6P33OI5SD5A/"
+   },
+   {
+    "nom": "Sud Radio : L'avocat Juan Branco, accusé de viols, obtient un non-lieu ; les plaignantes font appel",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/lavocat-juan-branco-accuse-de-viols-obtient-un-non-lieu"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle décision judiciaire a obtenu l'avocat Juan Branco le 11 décembre 2026, dans l'enquête pour viols le visant ?",
+    "choix": [
+     "Une relaxe",
+     "Un acquittement",
+     "Un non-lieu",
+     "Un classement sans suite"
+    ],
+    "bonne": 2,
+    "explication": "Le non-lieu a été rendu le 11 décembre 2026, contre les réquisitions du parquet. Les trois plaignantes ont aussitôt fait appel.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
   "titre": "Intermarché : le loup de Noël génère des centaines de milliers de produits dérivés",
   "rubrique": "medias",
   "date": "2026-12-11",
@@ -167,6 +1138,80 @@
    }
   ],
   "id": "2026-12-11-intermarche-loup-produits-derives"
+ },
+ {
+  "id": "2026-12-11-hugo-lloris-retraite",
+  "titre": "Hugo Lloris prend sa retraite à 39 ans",
+  "rubrique": "sport",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "L'ancien capitaine des Bleus Hugo Lloris, champion du monde 2018, annonce le 11 décembre 2026 sa retraite à 39 ans, après trois saisons au Los Angeles FC.",
+  "retenir": [
+   "Annonce le vendredi 11 décembre 2026, à 39 ans",
+   "Champion du monde 2018 et finaliste en 2022",
+   "Recordman des sélections en Bleus : 145",
+   "Trois dernières saisons au Los Angeles FC (MLS)"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Hugo Lloris",
+   "Los Angeles FC"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Football : L’ancien capitaine des Bleus Hugo Lloris raccroche les crampons",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/football/4269523-20261211-football-ancien-capitaine-bleus-hugo-lloris-raccroche-crampons?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Football : Hugo Lloris, ancien capitaine des Bleus et champion du monde en 2018, prend sa retraite",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/football-hugo-lloris-ancien-capitaine-des-bleus-et-champion-du-monde-en-2018-prend-sa-retraite-1256384?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "TF1 Info : Hugo Lloris, légende des Bleus et champion du monde en 2018, tire sa révérence",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/football-hugo-lloris-champion-du-monde-en-2018-prend-sa-retraite-2481424.html"
+   },
+   {
+    "nom": "franceinfo : L'ancien capitaine de l'équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Sud Radio : Hugo Lloris prend sa retraite après près de 20 ans au plus haut niveau",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/foot-hugo-lloris-capitaine-des-bleus-lors-du-deuxieme-titre-mondial-prend-sa-retraite-2"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel club Hugo Lloris a-t-il terminé sa carrière, annoncée le 11 décembre 2026 ?",
+    "choix": [
+     "Inter Miami",
+     "Los Angeles FC",
+     "LA Galaxy",
+     "New York City FC"
+    ],
+    "bonne": 1,
+    "explication": "Hugo Lloris a passé ses trois dernières saisons au Los Angeles FC, en MLS, avant d'annoncer sa retraite le 11 décembre 2026. Il avait 39 ans et était champion du monde 2018.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Combien de sélections en équipe de France Hugo Lloris comptait-il à sa retraite, le 11 décembre 2026 ?",
+    "choix": [
+     "122",
+     "135",
+     "145",
+     "158"
+    ],
+    "bonne": 2,
+    "explication": "Hugo Lloris est le recordman de sélections chez les Bleus avec 145 capes. Il avait été champion du monde en 2018 comme capitaine.",
+    "difficulte": 3
+   }
+  ]
  },
  {
   "titre": "« GTA VI » sacré jeu de l'année aux Game Awards",
@@ -231,6 +1276,130 @@
    }
   ],
   "id": "2026-12-11-game-awards-gta-vi-jeu-de-l-annee"
+ },
+ {
+  "id": "2026-12-11-euromillions-157-millions-france",
+  "titre": "EuroMillions : un jackpot de plus de 157 millions d'euros gagné en France",
+  "rubrique": "societe",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Le jackpot EuroMillions de plus de 157 millions d'euros a été remporté en France le vendredi 11 décembre 2026, annonce FDJ United.",
+  "retenir": [
+   "Tirage du vendredi 11 décembre 2026",
+   "Jackpot de plus de 157 millions d'euros remporté par une grille validée en France",
+   "Combinaison : 22-25-32-37-39, étoiles 3 et 4",
+   "Record français de 250 millions d'euros en 2025"
+  ],
+  "contexte": "Pas d'article de presse écrite lu.",
+  "acteurs": [
+   "FDJ United"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : EuroMillions: le jackpot de plus de 157 millions d'euros remporté en France",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/societe/video-euro-millions-le-jackpot-de-plus-de-157-millions-d-euros-remporte-en-france_VN-202612120066.html"
+   },
+   {
+    "nom": "Europe 1 : EuroMillions : le jackpot de 157 millions d'euros remporté en France",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/euromillions-le-jackpot-de-157-millions-deuros-remporte-en-france-1256492?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "TF1 Info : Le jackpot de 157 millions d'euros à l'EuroMillions remporté en France",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/societe/le-jackpot-de-157-millions-d-euros-a-l-euromillions-remporte-en-france-2481467.html"
+   },
+   {
+    "nom": "franceinfo : EuroMillions : le jackpot de 157 millions d'euros remporté en France",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/culture/euromillions-le-jackpot-de-157-millions-d-euros-remporte-en-france_8325975.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel est le montant du jackpot EuroMillions remporté en France le 11 décembre 2026 ?",
+    "choix": [
+     "Plus de 130 millions d'euros",
+     "Plus de 157 millions d'euros",
+     "Plus de 175 millions d'euros",
+     "Plus de 215 millions d'euros"
+    ],
+    "bonne": 1,
+    "explication": "Un joueur a remporté plus de 157 millions d'euros avec la combinaison 22-25-32-37-39 et les étoiles 3 et 4. Le record français est de 250 millions d'euros, en 2025.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-ethel-caterham-doyenne-humanite-morte",
+  "titre": "Ethel Caterham, doyenne de l'humanité, est morte à 117 ans",
+  "rubrique": "societe",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": true,
+  "resume": "La Britannique Ethel Caterham, doyenne de l'humanité, est morte jeudi 10 décembre 2026 à 117 ans et 111 jours, annoncent deux organisations spécialisées le 11 décembre.",
+  "retenir": [
+   "Décès jeudi 10 décembre 2026, « paisiblement dans son sommeil »",
+   "Née en 1909, 117 ans et 111 jours",
+   "Dernière personne en vie à avoir été sujet du roi Édouard VII",
+   "Annonce par deux organisations de longévité, dont le Gerontology Research Group"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Ethel Caterham"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Royaume-Uni : Doyenne de l’humanité, la Britannique Ethel Caterham est décédée à 117 ans",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/royaume-uni/4269531-20261211-royaume-uni-doyenne-humanite-britannique-ethel-caterham-decedee-117-ans?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "RFI : Royaume-Uni : la Britannique Ethel Caterham, doyenne de l'humanité, est morte à 117 ans",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/monde/20261211-royaume-uni-la-britannique-ethel-caterham-doyenne-de-l-humanit%C3%A9-est-morte-%C3%A0-117-ans"
+   },
+   {
+    "nom": "TF1 Info : La doyenne de l'humanité, la Britannique Ethel Caterham, est décédée à 117 ans",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-decedee-a-117-ans-2481466.html"
+   },
+   {
+    "nom": "franceinfo : La doyenne de l'humanité, la Britannique Ethel Caterham, est morte à l'âge de 117 ans et 111 jours",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel âge avait Ethel Caterham, doyenne de l'humanité, à sa mort le 10 décembre 2026 ?",
+    "choix": [
+     "114 ans",
+     "115 ans",
+     "117 ans",
+     "119 ans"
+    ],
+    "bonne": 2,
+    "explication": "Née en 1909, Ethel Caterham est morte à 117 ans et 111 jours, le jeudi 10 décembre 2026. Doyenne de l'humanité, elle est partie paisiblement dans son sommeil, en Angleterre.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "De quel roi Ethel Caterham était-elle la dernière sujet encore en vie ?",
+    "choix": [
+     "George V",
+     "Édouard VII",
+     "Édouard VIII",
+     "George VI"
+    ],
+    "bonne": 1,
+    "explication": "Née en 1909, Ethel Caterham était la dernière personne encore en vie à avoir été sujet du roi Édouard VII, qui régna de 1901 à 1910. Elle est morte le 10 décembre 2026.",
+    "difficulte": 3
+   }
+  ]
  },
  {
   "titre": "Don McLean, l'auteur d'« American Pie », est mort à 81 ans",
@@ -329,6 +1498,121 @@
    }
   ],
   "id": "2026-12-11-covid-nouveau-variant-urgences-hausse"
+ },
+ {
+  "id": "2026-12-11-budget-2027-49-3-recettes-rn-abstention",
+  "titre": "Budget 2027 : Lecornu engage le 49.3 sur les recettes, le RN ne censurera pas",
+  "rubrique": "politique",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Sébastien Lecornu engage le 11 décembre 2026 le 49.3 sur la partie recettes du budget 2027. Le RN juge le compromis sur les retraités suffisant pour ne pas censurer.",
+  "retenir": [
+   "Vendredi 11 décembre 2026 : Sébastien Lecornu engage la responsabilité du gouvernement (article 49.3) sur la partie recettes du budget 2027",
+   "Le RN estime qu'un compromis sur l'abattement fiscal des retraités suffit à ne pas censurer",
+   "Lecornu : « la perspective d'une crise financière est, à cette heure, écartée »",
+   "Le gouvernement veut aussi faire davantage contribuer les grandes entreprises (surtaxe d'impôt sur les sociétés réduite moins que prévu)"
+  ],
+  "contexte": "Seules la presse et la télé sont rattachées ; aucun article de radio lu sur ce point précis.",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Rassemblement national"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/moyen-orient/en-direct-examens-des-motions-de-censure-et-nouveaux-493-suivez-la-journee-chargee-du-gouvernement-lecornu-20261211_LJXKNDFWTJH6FD2D6LNAKVAXPM/"
+   },
+   {
+    "nom": "LCP : Budget 2027: \"la perspective d'une crise financière est à cette heure écartée\", se félicite Sébastien Lecornu, apr",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/budget-2027-la-perspective-d-une-crise-financiere-est-a-cette-heure-ecartee-se-felicite"
+   },
+   {
+    "nom": "20 Minutes : Présidentielle 2027 : Le RN va encore s'abstenir de censurer Lecornu, « la perspective d'une crise financiè",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4269205-20261211-direct-presidentielle-2027-pourvoi-cassation-pen-examine-4-mars-lisnard-veut-antidote-extremes?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Public Sénat : Budget 2027 : le gouvernement veut mettre les grandes entreprises davantage à contribution",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-gouvernement-veut-mettre-les-grandes-entreprises-davantage-a-contribution"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel Premier ministre a engagé, le 11 décembre 2026, la responsabilité du gouvernement par le 49.3 sur la partie recettes du budget 2027 ?",
+    "choix": [
+     "Gabriel Attal",
+     "Sébastien Lecornu",
+     "Michel Barnier",
+     "François Bayrou"
+    ],
+    "bonne": 1,
+    "explication": "Sébastien Lecornu a engagé le 49.3 sur la partie recettes du budget le 11 décembre 2026. Il a estimé que la perspective d'une crise financière était écartée.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quel parti a jugé, le 11 décembre 2026, qu'un compromis sur l'abattement fiscal des retraités suffisait à ne pas censurer le gouvernement Lecornu ?",
+    "choix": [
+     "Le Parti socialiste",
+     "Les Républicains",
+     "Le Rassemblement national",
+     "Les Écologistes"
+    ],
+    "bonne": 2,
+    "explication": "Le Rassemblement national a estimé que le compromis proposé sur l'abattement fiscal des retraités pouvait suffire à ne pas censurer. Le risque de motion de censure s'éloigne donc sur le budget 2027.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-11-anthropic-etude-ia-depasser-humains-2028",
+  "titre": "IA : des économistes d'Anthropic jugent possible un dépassement des meilleurs humains d'ici fin 2028",
+  "rubrique": "sciences",
+  "date": "2026-12-11",
+  "ajoute": "2026-12-12",
+  "croise": false,
+  "resume": "Selon des économistes d'Anthropic, l'IA aurait plus de 50 % de chances de dépasser les meilleurs humains dans la plupart des domaines du savoir d'ici fin 2028.",
+  "retenir": [
+   "Étude relayée le 11 décembre 2026",
+   "Plus de 50 % de chances",
+   "Horizon : d'ici fin 2028",
+   "Estimation d'économistes d'Anthropic"
+  ],
+  "contexte": "Estimation prospective, non un fait établi.",
+  "acteurs": [
+   "Anthropic"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : «Plus de 50 % de chances» : l'intelligence artificielle pourrait dépasser les meilleurs humains dès 2028, sel",
+    "type": "radio",
+    "url": "https://www.europe1.fr/technologies/plus-de-50-de-chances-lintelligence-artificielle-pourrait-depasser-les-meilleurs-humains-des-2028-selon-une-etude-1255982?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "RMC : L'IA pourrait dépasser les humains d'ici à 2028",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/tech/video-l-ia-pourrait-depasser-les-humains-d-ici-a-2028_VN-202612110287.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Selon des économistes d'Anthropic (étude relayée le 11 décembre 2026), d'ici quelle année l'IA pourrait dépasser les meilleurs humains dans la plupart des domaines du savoir ?",
+    "choix": [
+     "Fin 2026",
+     "Fin 2028",
+     "Fin 2030",
+     "Fin 2035"
+    ],
+    "bonne": 1,
+    "explication": "Ces économistes estiment à plus de 50 % la probabilité d'un dépassement d'ici fin 2028. Il s'agit d'une projection et non d'un fait établi.",
+    "difficulte": 3
+   }
+  ]
  },
  {
   "titre": "L'UE veut interdire l'élevage des poules en cage dans 12 ans",
