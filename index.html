@@ -948,7 +948,7 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
     hd.innerHTML = "<div><h1>Fiches</h1><small>" + todo + " à réviser</small></div>";
     [[ICON_S, "Rechercher", true], [ICON_F, "Filtres", false]].forEach(function (x) {
       var b = html("button", "g ic", x[0]); b.type = "button"; b.setAttribute("aria-label", x[1]);
-      b.addEventListener("click", function () { S.mode = "liste"; S.focusSearch = x[2]; draw(); window.scrollTo(0, 0); });
+      b.addEventListener("click", function () { S.fSnap = JSON.parse(JSON.stringify(S.f)); S.mode = "liste"; S.focusSearch = x[2]; draw(); window.scrollTo(0, 0); });
       hd.appendChild(b);
     });
     s.appendChild(hd);
@@ -1031,9 +1031,14 @@ html[data-theme="clair"] .pod .t .n, html[data-theme="clair"] .pod .t .av2, html
   });
 
   /* --- filtres et recherche --- */
+  function closeList() { if (S.fSnap) S.f = S.fSnap; S.fSnap = null; S.mode = "deck"; S.cardTab = "retenir"; draw(); window.scrollTo(0, 0); }
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && S.tab === "fiches" && S.mode === "liste") closeList(); });
   function listView() {
     var s = el("section", "scr fi");
-    s.appendChild(html("div", "hd", "<div><h1>Fiches</h1></div>"));
+    var lhd = html("div", "hd", "<div><h1>Fiches</h1></div>");
+    var cl = html("button", "g ic", '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>');
+    cl.type = "button"; cl.setAttribute("aria-label", "Fermer");
+    cl.addEventListener("click", closeList); lhd.appendChild(cl); s.appendChild(lhd);
     var sbx = el("div", "g sbx"); sbx.innerHTML = ICON_S;
     var inp = document.createElement("input"); inp.type = "search"; inp.placeholder = "Rechercher une fiche"; inp.value = S.f.q; inp.setAttribute("enterkeyhint", "search"); inp.setAttribute("autocomplete", "off"); inp.setAttribute("aria-label", "Rechercher");
     inp.addEventListener("input", function () { S.f.q = inp.value; var pos = inp.selectionStart; draw(); var n = document.querySelector(".sbx input"); if (n) { n.focus(); try { n.setSelectionRange(pos, pos); } catch (e) {} } });
