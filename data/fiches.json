@@ -1,11 +1,741 @@
 [
  {
-  "id": "2026-12-12-pompiers-casernes-vols-materiel-interpellations",
-  "titre": "Vols dans des casernes de pompiers : deux hommes interpellés près de Lyon et en Allemagne",
-  "rubrique": "societe",
-  "date": "2026-12-12",
-  "ajoute": "2026-12-12",
+  "id": "2026-12-13-trump-cuba-quelque-chose-va-se-passer",
+  "titre": "Trump : « Quelque chose va se passer à Cuba »",
+  "rubrique": "international",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Le 12 décembre 2026, Trump écarte une action militaire prochaine à Cuba mais juge une intervention possible « dans un futur pas trop lointain ».",
+  "retenir": [
+   "Déclaration du samedi 12 décembre 2026",
+   "Pas d'action militaire prévue prochainement",
+   "Rumeurs de pressions pour un exil des dirigeants cubains"
+  ],
+  "contexte": "Source unique (Ouest-France).",
+  "acteurs": [
+   "Donald Trump",
+   "Cuba"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Ouest-France : « Quelque chose va se passer à Cuba dans un futur pas trop lointain » assure Donald Trump, concernant une poss",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/monde/etats-unis/donald-trump/quelque-chose-va-se-passer-a-cuba-dans-un-futur-pas-trop-lointain-assure-donald-trump-concernant-une-possible-action-militaire-f049e93c-f6a6-11f1-a42a-9e0dd52ecb90"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Que dit Donald Trump le 12 décembre 2026 au sujet d'une action américaine à Cuba, dans un futur pas trop lointain ?",
+    "choix": [
+     "Une intervention est possible bientôt",
+     "Une intervention aura lieu avant Noël",
+     "Les États-Unis lèvent l'embargo",
+     "Il rencontrera les dirigeants cubains"
+    ],
+    "bonne": 0,
+    "explication": "Trump a répondu à des rumeurs de presse évoquant des pressions américaines pour un exil des dirigeants cubains. Il a parlé samedi 12 décembre 2026.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-transnistrie-election-presidentielle",
+  "titre": "Transnistrie : présidentielle non reconnue le 13 décembre",
+  "rubrique": "international",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Le 13 décembre 2026, la Transnistrie, région prorusse séparatiste, élit son président.",
+  "retenir": [
+   "Scrutin le 13 décembre 2026",
+   "Région séparatiste entre Moldavie et Ukraine",
+   "Sécession dans les années 1990",
+   "Moins d'un demi-million d'habitants"
+  ],
+  "contexte": "Scrutin non reconnu internationalement.",
+  "acteurs": [
+   "Transnistrie",
+   "Moldavie"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "RFI : Transnistrie: le paradoxe d'une élection présidentielle «à la fois importante et non reconnue»",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261213-transnistrie-le-paradoxe-d-une-%C3%A9lection-pr%C3%A9sidentielle-%C3%A0-la-fois-importante-et-non-reconnue"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Entre quels pays se trouve la Transnistrie, qui élit son président le 13 décembre 2026 ?",
+    "choix": [
+     "Moldavie et Ukraine",
+     "Roumanie et Bulgarie",
+     "Pologne et Biélorussie",
+     "Géorgie et Arménie"
+    ],
+    "bonne": 0,
+    "explication": "La région séparatiste prorusse a fait sécession au début des années 1990. Elle compte moins d'un demi-million d'habitants et son scrutin n'est pas reconnu.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-presidentielle-sondage-elabe-lisnard-melenchon",
+  "titre": "Présidentielle 2027 : sondage Elabe, Lisnard seul face à Le Pen au second tour",
+  "rubrique": "politique",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
   "croise": true,
+  "resume": "Un sondage Elabe publié le 13 décembre 2026 place Mélenchon et Lisnard à égalité pour la 2e place du premier tour. Lisnard reste le seul à tenir tête à Marine Le Pen au second tour.",
+  "retenir": [
+   "Sondage Elabe du 13 décembre 2026 : Mélenchon et Lisnard se disputent la 2e place au premier tour",
+   "David Lisnard reste le seul à tenir tête à Marine Le Pen au second tour",
+   "Raphaël Glucksmann reste en embuscade",
+   "Les Écologistes se prononcent dimanche 13 décembre sur un ralliement à Mélenchon ; Marine Tondelier exige des « mots très forts » contre l'antisémitisme"
+  ],
+  "contexte": "Les écologistes votaient dimanche sur un accord avec LFI (coalition gouvernementale, répartition de circonscriptions) annoncé par Marine Tondelier.",
+  "acteurs": [
+   "David Lisnard",
+   "Marine Le Pen",
+   "Jean-Luc Mélenchon",
+   "Raphaël Glucksmann",
+   "Marine Tondelier"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-13",
+    "label": "Vote des militants écologistes sur le ralliement à Mélenchon"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Présidentielle 2027 : Lisnard toujours seul à tenir tête à Le Pen au second tour, selon un sondage",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4269643-20261213-presidentielle-2027-lisnard-toujours-seul-tenir-tete-pen-second-tour-selon-sondage?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Présidentielle 2027 : Les Ecologistes dans l’attente des résultats de leur consultation sur le ralliement à Je",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-les-ecologistes-dans-l-attente-des-resultats-de-la-consultation-sur-le-ralliement-a-jean-luc-melenchon_6821269_823448.html"
+   },
+   {
+    "nom": "BFMTV : Présidentielle: Marine Tondelier estime que Jean-Luc Mélenchon \"ne pourra pas s'exonérer\" de \"mots très forts\"",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/presidentielle-marine-tondelier-estime-que-jean-luc-melenchon-ne-pourra-pas-s-exonerer-de-mots-tres-forts-sur-l-antisemitisme_AD-202612130075.html"
+   },
+   {
+    "nom": "France 24 : Belgique : le Premier ministre démissionne, faute d'accord sur le budget",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/europe/20261212-belgique-le-premier-ministre-d%C3%A9missionne-faute-d-accord-sur-le-budget"
+   },
+   {
+    "nom": "Europe 1 : Budget 2027 : L'État et ses opérateurs fourniront «plus de la moitié» de l'effort supplémentaire de 4 milliard",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/budget-2027-letat-et-ses-operateurs-fourniront-plus-de-la-moitie-de-leffort-supplementaire-de-4-milliards-deuros-annonce-1256882?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Selon le sondage Elabe du 13 décembre 2026, quel candidat à la présidentielle 2027 est le seul à tenir tête à Marine Le Pen au second tour ?",
+    "choix": [
+     "David Lisnard",
+     "Édouard Philippe",
+     "Raphaël Glucksmann",
+     "Gabriel Attal"
+    ],
+    "bonne": 0,
+    "explication": "Selon Elabe (13 décembre 2026), David Lisnard est le seul à rester au contact de Marine Le Pen au second tour. Mélenchon et lui se disputent la 2e place au premier tour.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle dirigeante écologiste a exigé de Jean-Luc Mélenchon des « mots très forts » contre l'antisémitisme avant le vote du 13 décembre 2026 ?",
+    "choix": [
+     "Sandrine Rousseau",
+     "Marine Tondelier",
+     "Clémentine Autain",
+     "Mathilde Panot"
+    ],
+    "bonne": 1,
+    "explication": "Marine Tondelier, patronne des Écologistes, a posé cette exigence avant le vote des militants du 13 décembre 2026 sur le ralliement à Mélenchon. Un protocole d'accord avec LFI prévoyait coalition et répartition de circonscriptions.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-jeunes-diplomes-premier-emploi-sept-mois",
+  "titre": "Jeunes diplômés : sept mois pour un premier emploi",
+  "rubrique": "societe",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Selon une étude, il faut en moyenne sept mois aux jeunes diplômés pour décrocher un premier emploi ; un jeune de 15 à 24 ans sur cinq est au chômage.",
+  "retenir": [
+   "Sept mois en moyenne",
+   "Un jeune de 15 à 24 ans sur cinq au chômage"
+  ],
+  "contexte": "Source unique (BFMTV).",
+  "acteurs": [
+   "Jeunes diplômés"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Marché du travail: un accès au premier emploi toujours difficile pour les jeunes diplômés",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/emploi/video-marche-du-travail-un-acces-au-premier-emploi-toujours-difficile-pour-les-jeunes-diplomes_VN-202612130076.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de mois faut-il en moyenne aux jeunes diplômés pour décrocher un premier emploi, selon l'étude citée le 13 décembre 2026 ?",
+    "choix": [
+     "Trois mois",
+     "Cinq mois",
+     "Sept mois",
+     "Neuf mois"
+    ],
+    "bonne": 2,
+    "explication": "Un jeune de 15 à 24 ans sur cinq est aujourd'hui au chômage, selon BFMTV. L'insertion des jeunes diplômés reste donc difficile.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-jean-christophe-mitterrand-mort",
+  "titre": "Mort de Jean-Christophe Mitterrand, fils aîné de François Mitterrand",
+  "rubrique": "societe",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
+  "croise": true,
+  "resume": "Jean-Christophe Mitterrand est mort samedi 12 décembre 2026 à Paris, à 79 ans. Ancien conseiller aux affaires africaines de son père, il avait été condamné dans l'affaire de l'Angolagate.",
+  "retenir": [
+   "Mort samedi 12 décembre 2026, vers 11h, à l'hôpital Saint-Louis (Paris), à 79 ans",
+   "Cause : « une infection fulgurante », selon son frère Gilbert Mitterrand",
+   "Conseiller aux affaires africaines de François Mitterrand à l'Élysée",
+   "Condamné dans l'affaire de l'Angolagate"
+  ],
+  "contexte": "Figure de la « Françafrique » sous les mandats de son père, il était devenu consultant.",
+  "acteurs": [
+   "Jean-Christophe Mitterrand",
+   "Gilbert Mitterrand",
+   "François Mitterrand"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Jean-Christophe Mitterrand, fils aîné de l’ex-président François Mitterrand, est mort à 79 ans",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4269636-20261213-jean-christophe-mitterrand-fils-aine-ex-president-francois-mitterrand-mort-79-ans?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mor",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html"
+   },
+   {
+    "nom": "BFMTV : Jean-Christophe Mitterrand, le fils aîné de François Mitterrand, est mort à l'âge de 79 ans",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/societe/video-jean-christophe-mitterrand-le-fils-aine-de-francois-mitterrand-est-mort-a-l-age-de-79-ans_VN-202612130064.html"
+   },
+   {
+    "nom": "TF1 Info : Jean-Christophe Mitterrand, fils aîné de l'ancien président de la République, meurt à l'âge de 79 ans",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/deces-jean-christophe-mitterrand-fils-aine-de-l-ancien-president-de-la-republique-meurt-a-l-age-de-79-ans-2481604.html"
+   },
+   {
+    "nom": "RFI : Fils aîné et ancien conseiller aux affaires africaines de François Mitterrand, Jean-Christophe Mitterrand est ",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20261213-fils-a%C3%AEn%C3%A9-et-ancien-conseiller-aux-affaires-africaines-de-fran%C3%A7ois-mitterrand-jean-christophe-mitterrand-est-mort"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle affaire judiciaire Jean-Christophe Mitterrand, mort le 12 décembre 2026, avait-il été condamné ?",
+    "choix": [
+     "L'affaire Elf",
+     "L'Angolagate",
+     "L'affaire Clearstream",
+     "L'affaire Karachi"
+    ],
+    "bonne": 1,
+    "explication": "Il avait été condamné dans l'affaire de l'Angolagate, des ventes d'armes à l'Angola. Il avait été conseiller de son père pour les affaires africaines.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "À quel âge Jean-Christophe Mitterrand est-il mort le 12 décembre 2026 ?",
+    "choix": [
+     "77 ans",
+     "78 ans",
+     "79 ans",
+     "81 ans"
+    ],
+    "bonne": 2,
+    "explication": "Il est mort samedi 12 décembre 2026 vers 11h, à Paris, des suites d'une infection fulgurante, selon son frère Gilbert Mitterrand. Il avait 79 ans.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-japon-missiles-longue-portee-coree-du-nord",
+  "titre": "Le Japon déploie des missiles à longue portée, Pyongyang proteste",
+  "rubrique": "international",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Le Japon a déployé vendredi 11 décembre 2026 des missiles à longue portée. La Russie, la Corée du Nord et la Chine désapprouvent.",
+  "retenir": [
+   "Déploiement vendredi 11 décembre 2026 de missiles à longue portée par le Japon",
+   "Réaction hostile de la Russie, de la Corée du Nord et de la Chine",
+   "La Première ministre invoque les menaces russe, chinoise et nord-coréenne"
+  ],
+  "contexte": "À Kure, ville marquée par la guerre, l'industrie d'armement doit s'implanter.",
+  "acteurs": [
+   "Japon",
+   "Corée du Nord",
+   "Chine",
+   "Russie"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : La Corée du Nord met un gros coup de pression militaire sur le Japon",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/coree_du_nord/4269644-20261213-coree-nord-met-gros-coup-pression-militaire-japon?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Libération : A Kure, les ambitions militaires du Japon suscitent des critiques",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/asie-pacifique/a-kure-les-ambitions-militaires-du-japon-suscitent-des-critiques-20261212_WZDOBFMQLVDOVHS2KGSSGYEB74/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel pays a déployé le 11 décembre 2026 des missiles à longue portée, critiqués par la Russie, la Chine et la Corée du Nord ?",
+    "choix": [
+     "Corée du Sud",
+     "Japon",
+     "Taïwan",
+     "Australie"
+    ],
+    "bonne": 1,
+    "explication": "Le Japon a déployé ces missiles le vendredi 11 décembre 2026. Tokyo invoque les menaces russe, chinoise et nord-coréenne.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-israel-manifestations-rivales-eisenkot-netanyahou",
+  "titre": "Israël : manifestations rivales à Tel-Aviv, Eisenkot contre Netanyahou",
+  "rubrique": "international",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Le 12 décembre 2026 au soir, des milliers de partisans de Netanyahou et d'Eisenkot ont manifesté séparément à Tel-Aviv, quelques jours après l'investiture du gouvernement Eisenkot.",
+  "retenir": [
+   "Partisans d'Eisenkot sur la place des Otages, partisans de Netanyahou rue Kaplan",
+   "Netanyahou appelle à « se lever » contre le nouveau gouvernement",
+   "Gadi Eisenkot est le nouveau Premier ministre"
+  ],
+  "contexte": "Le rassemblement pro-Netanyahou était organisé à son appel.",
+  "acteurs": [
+   "Gadi Eisenkot",
+   "Benyamin Netanyahou"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot et de Benyamin Nétanyahou",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html"
+   },
+   {
+    "nom": "Europe 1 : Israël : 24 heures après son investiture, des premières manifestations contre Gadi Eisenkot",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/israel-24-heures-apres-son-investiture-des-premieres-manifestations-contre-gadi-eisenkot-1256660?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "RFI : Israël: des milliers de partisans de Netanyahu manifestent contre le nouveau gouvernement à Tel-Aviv",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261212-isra%C3%ABl-des-milliers-de-partisans-de-netanyahu-manifestent-contre-le-nouveau-gouvernement-%C3%A0-tel-aviv"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Où les partisans de Gadi Eisenkot se sont-ils rassemblés à Tel-Aviv le 12 décembre 2026 ?",
+    "choix": [
+     "Place des Otages",
+     "Rue Kaplan",
+     "Place Rabin",
+     "Rue Rothschild"
+    ],
+    "bonne": 0,
+    "explication": "Elle a réuni des milliers de personnes le 12 décembre 2026 au soir. Les partisans de Netanyahou se sont rassemblés rue Kaplan, à quelques pâtés de maisons.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-g20-miami-ukraine-treves",
+  "titre": "G20 près de Miami : l'Ukraine au menu, Poutine en visioconférence",
+  "rubrique": "international",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
+  "croise": true,
+  "resume": "Le G20 s'ouvre lundi 14 décembre 2026 sur le golf privé de Donald Trump près de Miami. Poutine y participera en visioconférence.",
+  "retenir": [
+   "G20 les lundi 14 et mardi 15 décembre 2026, golf privé de Trump près de Miami (Floride)",
+   "Poutine attendu en visioconférence ; Zelensky absent",
+   "Macron, Merz et Lula attendus",
+   "Trump annonce deux trêves : du 31 décembre au 2 janvier et du 6 au 8 janvier"
+  ],
+  "contexte": "Le sommet a lieu sur fond de guerre commerciale et de tensions internationales.",
+  "acteurs": [
+   "Donald Trump",
+   "Vladimir Poutine",
+   "Emmanuel Macron",
+   "Friedrich Merz",
+   "Lula"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-14",
+    "label": "Ouverture du G20 en Floride"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Guerre en Ukraine : L’Ukraine sans doute au menu du G20, la possible trêve de Noël saluée",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/ukraine/4269604-20261212-guerre-ukraine-ukraine-doute-menu-g20-possible-treve-noel-saluee?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html"
+   },
+   {
+    "nom": "BFMTV : G20 à Miami: Donald Trump réunit les grandes puissances sur fond de tensions internationales, Vladimir Poutine",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/g20-a-miami-donald-trump-reunit-les-grandes-puissances-sur-fond-de-tensions-internationales-vladimir-poutine-attendu-en-visioconference_AD-202612130066.html"
+   },
+   {
+    "nom": "TF1 Info : EN DIRECT - Ukraine : Zelensky soutient le projet de cessez-le-feu à Noël et appelle la Russie à le \"pérennise",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/en-direct-guerre-ukraine-russie-au-moins-huit-morts-et-77-blesses-dans-une-attaque-massive-ukrainienne-en-russie-les-dernieres-informations-de-ce-mercredi-9-decembre-2026-2480952.html"
+   },
+   {
+    "nom": "Europe 1 : Absence de Zelensky, guerre commerciale… Quels invités et quel programme pour le G20 en Floride ?",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/absence-de-zelensky-guerre-commerciale-quels-invites-et-quel-programme-pour-le-g20-en-floride-1256885?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Où se tient le G20 des 14 et 15 décembre 2026, organisé par Donald Trump ?",
+    "choix": [
+     "Washington (Maison-Blanche)",
+     "Près de Miami, en Floride",
+     "New York (siège de l'ONU)",
+     "Camp David (Maryland)"
+    ],
+    "bonne": 1,
+    "explication": "Le sommet a lieu sur le golf privé de Donald Trump, près de Miami, en Floride. L'Ukraine devrait y être au cœur des discussions.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quelle période couvre la première trêve de fin d'année annoncée par Donald Trump en Ukraine ?",
+    "choix": [
+     "Du 24 au 26 décembre",
+     "Du 31 décembre au 2 janvier",
+     "Du 25 décembre au 1er janvier",
+     "Du 6 au 8 janvier"
+    ],
+    "bonne": 1,
+    "explication": "Trump a annoncé deux trêves : du 31 décembre au 2 janvier, puis du 6 au 8 janvier. Il affirme que Poutine les a acceptées.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-13-cedeao-abuja-70e-session-birame-diop",
+  "titre": "Cédéao : 70e session à Abuja, Birame Diop prête serment",
+  "rubrique": "international",
+  "date": "2026-12-13",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Le dimanche 13 décembre 2026, la Cédéao tient à Abuja sa 70e session. Le général sénégalais Birame Diop prête serment.",
+  "retenir": [
+   "70e session ordinaire à Abuja le 13 décembre 2026",
+   "Serment de Birame Diop à la présidence de la Commission",
+   "Guinée-Bissau, monnaie unique à l'ordre du jour"
+  ],
+  "contexte": "Source RFI uniquement.",
+  "acteurs": [
+   "Birame Diop",
+   "Cédéao"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "RFI : Les dirigeants de la Cédéao se retrouvent à Abuja pour la 70e session ordinaire de l'organisation",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/afrique/20261213-nigeriant"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel général sénégalais prête serment à la tête de la Commission de la Cédéao le 13 décembre 2026 ?",
+    "choix": [
+     "Birame Diop",
+     "Mamadou Diop",
+     "Moussa Fall",
+     "Cheikh Sarr"
+    ],
+    "bonne": 0,
+    "explication": "Le sommet du 13 décembre 2026 se tient à Abuja. La Guinée-Bissau, la monnaie unique régionale et une force d'attente figurent à l'ordre du jour.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-vinci-peages-hausse-61-8-pourcent",
+  "titre": "Péages : Vinci demanderait jusqu'à 61,8 % de hausse en 2027",
+  "rubrique": "economie",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Selon Le Parisien, Vinci demande jusqu'à 61,8 % d'augmentation dès le 1er février 2027, en raison d'un conflit fiscal avec l'État.",
+  "retenir": [
+   "Hausse demandée : jusqu'à 61,8 % dès le 1er février 2027",
+   "Information du Parisien",
+   "Conflit fiscal avec le gouvernement"
+  ],
+  "contexte": "Demande non confirmée par l'État : à recouper.",
+  "acteurs": [
+   "Vinci",
+   "Le Parisien"
+  ],
+  "echeances": [
+   {
+    "date": "2027-02-01",
+    "label": "Date visée pour la hausse"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Tarifs des autoroutes : Les prix au péage vont-ils exploser en 2027 avec les demandes de Vinci ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4269607-20261212-tarifs-autoroutes-prix-peage-vont-exploser-2027-demandes-vinci?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Jusqu'à 61,8% d'augmentation : le tarif des péages risque d'exploser pour les automobilistes en 2027",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/jusqua-618-daugmentation-le-tarif-des-peages-risque-dexploser-pour-les-automobilistes-en-2027-1256822?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Jusqu'à quel pourcentage Vinci demande-t-il d'augmenter ses péages dès le 1er février 2027, selon Le Parisien ?",
+    "choix": [
+     "41,8 %",
+     "51,8 %",
+     "61,8 %",
+     "71,8 %"
+    ],
+    "bonne": 2,
+    "explication": "La demande, révélée par Le Parisien, viserait une hausse dès le 1er février 2027. Elle découle d'un conflit fiscal entre Vinci et le gouvernement.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-serbie-explosion-usine-prva-iskra",
+  "titre": "Serbie : explosion de l'usine Prva Iskra près de Belgrade",
+  "rubrique": "international",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": true,
+  "resume": "Dans la nuit du 11 au 12 décembre 2026, une série d'explosions a ravagé l'usine Prva Iskra à Baric, près de Belgrade : au moins 11 morts. Trois jours de deuil national sont décrétés.",
+  "retenir": [
+   "Explosions dans la nuit de vendredi 11 à samedi 12 décembre 2026 dans l'usine d'explosifs Prva Iskra, à Baric",
+   "Au moins 11 morts ; plus de 1 600 blessés selon 20 Minutes, 1 800 selon Europe 1",
+   "Le gouvernement serbe décrète trois jours de deuil national",
+   "Les autorités n'excluent pas la piste du sabotage (BFMTV)"
+  ],
+  "contexte": "Le nombre de blessés diverge entre médias (1 600 à 1 800) : bilan encore provisoire.",
+  "acteurs": [
+   "Prva Iskra",
+   "Gouvernement serbe",
+   "Baric"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Serbie : Les images de désolation après l’explosion monstre d’une usine près de Belgrade",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/diaporama/diaporama-4269616-serbie-images-desolation-apres-explosion-monstre-usine-pres-belgrade?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie,",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
+   },
+   {
+    "nom": "BFMTV : Explosions en Serbie: les autorités n'excluent pas la piste du sabotage",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/video-explosions-en-serbie-les-autorites-n-excluent-pas-la-piste-du-sabotage_VN-202612130065.html"
+   },
+   {
+    "nom": "France 24 : Explosions en Serbie : le pays décrète trois jours de deuil national",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-explosions-en-serbie-le-pays-d%C3%A9cr%C3%A8te-trois-jours-de-deuil-national"
+   },
+   {
+    "nom": "Europe 1 : Explosions dans une usine en Serbie : le bilan grimpe à 11 morts et plus de 1.800 blessés, trois jours de deui",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/explosions-dans-une-usine-en-serbie-le-bilan-grimpe-a-11-morts-et-plus-de-1800-blesses-trois-jours-de-deuil-national-decretes-1256603?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de jours de deuil national la Serbie a-t-elle décrétés après l'explosion de l'usine Prva Iskra, le 12 décembre 2026 ?",
+    "choix": [
+     "Un jour",
+     "Trois jours",
+     "Cinq jours",
+     "Sept jours"
+    ],
+    "bonne": 1,
+    "explication": "La Serbie a décrété trois jours de deuil national après les explosions de la nuit du 11 au 12 décembre 2026. L'usine d'explosifs de Baric se trouve près de Belgrade.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle usine a explosé dans la nuit du 11 au 12 décembre 2026 près de Belgrade (Serbie) ?",
+    "choix": [
+     "Zastava Arms",
+     "Prva Iskra",
+     "Krušik",
+     "Sloboda Čačak"
+    ],
+    "bonne": 1,
+    "explication": "C'est l'usine d'explosifs Prva Iskra, dans la commune de Baric, qui a explosé dans la nuit de vendredi à samedi. Au moins 11 personnes sont mortes.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-puigdemont-retour-catalogne",
+  "titre": "Puigdemont rentre en Catalogne après neuf ans d'exil",
+  "rubrique": "international",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": true,
+  "resume": "Le 12 décembre 2026, Carles Puigdemont est rentré à Barcelone après neuf ans d'exil et a appelé à relancer le mouvement indépendantiste devant le Parlement catalan.",
+  "retenir": [
+   "Retour samedi 12 décembre 2026 en Espagne, neuf ans après la tentative de sécession de 2017",
+   "Il vivait en Belgique pendant son exil",
+   "Premier discours devant le Parlement régional à Barcelone : relancer le mouvement séparatiste",
+   "Il retrouve une Catalogne avec un nouveau parti d'extrême droite"
+  ],
+  "contexte": "Retour à bord d'un Airbus affrété pour l'occasion (Le Figaro).",
+  "acteurs": [
+   "Carles Puigdemont",
+   "Parlement catalan"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Figaro : Dans les coulisses du retour de Carles Puigdemont dans une Catalogne qui a changé sans lui",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212"
+   },
+   {
+    "nom": "Le Monde : De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html"
+   },
+   {
+    "nom": "France 24 : De retour en Espagne, Puigdemont appelle à relancer le mouvement indépendantiste catalan",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261212-de-retour-en-espagne-puigdemont-appelle-%C3%A0-relancer-le-mouvement-ind%C3%A9pendantiste-catalan"
+   },
+   {
+    "nom": "TF1 Info : \"Le vol dure une heure ou deux, mais le voyage a duré neuf ans\" : l'indépendantiste Carles Puigdemont de retou",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/le-vol-dure-une-heure-ou-deux-mais-le-voyage-a-dure-neuf-ans-l-independantiste-carles-puigdemont-de-retour-en-catalogne-2481541.html"
+   },
+   {
+    "nom": "RFI : Espagne: le retour de Puigdemont en Catalogne ravive les espoirs du mouvement indépendantiste",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261212-espagne-le-retour-de-puigdemont-en-catalogne-ravive-les-espoirs-du-mouvement-ind%C3%A9pendantiste"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien d'années d'exil Carles Puigdemont a-t-il passées avant son retour en Catalogne le 12 décembre 2026 ?",
+    "choix": [
+     "Sept ans",
+     "Huit ans",
+     "Neuf ans",
+     "Dix ans"
+    ],
+    "bonne": 2,
+    "explication": "Il revient après neuf ans, depuis son départ précipité après la tentative de sécession de 2017. Il a appelé à relancer le mouvement indépendantiste.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quel pays Carles Puigdemont a-t-il passé son exil avant le 12 décembre 2026 ?",
+    "choix": [
+     "La Suisse",
+     "La France",
+     "La Belgique",
+     "L'Allemagne"
+    ],
+    "bonne": 2,
+    "explication": "Son retour a eu lieu samedi 12 décembre 2026 à Barcelone, où il a parlé devant le Parlement catalan. Il a appelé à relancer le mouvement indépendantiste.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Gendarmerie",
+   "Section de recherches de Lyon"
+  ],
+  "ajoute": "2026-12-12",
+  "contexte": "Outils ensuite utilisés pour des cambriolages de plus grande ampleur, notamment dans un entrepôt de téléphonie en Allemagne ; commanditaire non identifié.",
+  "croise": true,
+  "date": "2026-12-12",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Cinq",
+     "Huit",
+     "Douze",
+     "Quinze"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans combien de casernes de pompiers du matériel de désincarcération aurait-il été volé, selon l'enquête révélée le 11 décembre 2026 ?",
+    "explication": "Deux hommes du bassin lyonnais sont soupçonnés d'avoir volé du matériel dans huit casernes. Des outils ont été retrouvés sur des casses en Allemagne et en Suisse."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Celle de Marseille",
+     "Celle de Lyon",
+     "Celle de Paris",
+     "Celle de Bordeaux"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle section de recherches enquête sur les vols de matériel dans des casernes de pompiers, avec des interpellations le 11 décembre 2026 ?",
+    "explication": "Les gendarmes de la section de recherches de Lyon suivaient cette vague de vols d'outillage. Deux hommes ont été interpellés, près de Lyon et en Allemagne."
+   }
+  ],
   "resume": "Deux hommes sont interpellés près de Lyon et en Allemagne dans l'enquête sur des vols de matériel de désincarcération dans huit casernes de pompiers.",
   "retenir": [
    "Deux hommes interpellés, l'un près de Lyon, l'autre en Allemagne (annonce du 11 décembre 2026)",
@@ -13,12 +743,7 @@
    "Outils retrouvés sur des casses en Allemagne et en Suisse",
    "Enquête de la section de recherches de Lyon ; piste d'un commanditaire"
   ],
-  "contexte": "Outils ensuite utilisés pour des cambriolages de plus grande ampleur, notamment dans un entrepôt de téléphonie en Allemagne ; commanditaire non identifié.",
-  "acteurs": [
-   "Gendarmerie",
-   "Section de recherches de Lyon"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Cambriolages de casernes de pompiers : Deux suspects identifiés, les gendarmes sur la piste d’un commandita",
@@ -36,40 +761,222 @@
     "url": "https://www.europe1.fr/police-justice/vol-de-materiel-de-pompiers-deux-hommes-interpelles-pres-de-lyon-et-en-allemagne-1256057?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
    }
   ],
-  "questions": [
+  "titre": "Vols dans des casernes de pompiers : deux hommes interpellés près de Lyon et en Allemagne",
+  "id": "2026-12-12-pompiers-casernes-vols-materiel-interpellations"
+ },
+ {
+  "id": "2026-12-12-polony-premier-meeting-paris",
+  "titre": "Natacha Polony tient son premier meeting à Paris",
+  "rubrique": "politique",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Le 12 décembre 2026, Natacha Polony a réuni 1 500 personnes dans le 12e arrondissement de Paris. Elle revendique plus de 300 parrainages sur 500.",
+  "retenir": [
+   "Premier meeting samedi 12 décembre 2026 à Paris (12e arrondissement)",
+   "1 500 personnes selon TF1 Info",
+   "Plus de 300 parrainages revendiqués sur les 500 nécessaires",
+   "Créditée de 1 % dans les sondages ; candidate souverainiste"
+  ],
+  "contexte": "Ancienne journaliste, elle défend la réindustrialisation.",
+  "acteurs": [
+   "Natacha Polony"
+  ],
+  "echeances": [],
+  "sources": [
    {
-    "enonce": "Dans combien de casernes de pompiers du matériel de désincarcération aurait-il été volé, selon l'enquête révélée le 11 décembre 2026 ?",
-    "choix": [
-     "Cinq",
-     "Huit",
-     "Douze",
-     "Quinze"
-    ],
-    "bonne": 1,
-    "explication": "Deux hommes du bassin lyonnais sont soupçonnés d'avoir volé du matériel dans huit casernes. Des outils ont été retrouvés sur des casses en Allemagne et en Suisse.",
-    "difficulte": 3
+    "nom": "Le Figaro : Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
    },
    {
-    "enonce": "Quelle section de recherches enquête sur les vols de matériel dans des casernes de pompiers, avec des interpellations le 11 décembre 2026 ?",
+    "nom": "Libération : Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/"
+   },
+   {
+    "nom": "TF1 Info : L'arrivée de Natacha Polony à son premier meeting dans le 12e arrondissement de Paris",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/videos/video-l-arrivee-de-natacha-polony-a-son-premier-meeting-dans-le-12e-arrondissement-de-paris-96066-2481556.html"
+   },
+   {
+    "nom": "franceinfo : Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors d",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de parrainages sur 500 nécessaires Natacha Polony revendiquait-elle le 12 décembre 2026 ?",
     "choix": [
-     "Celle de Marseille",
-     "Celle de Lyon",
-     "Celle de Paris",
-     "Celle de Bordeaux"
+     "Plus de 100",
+     "Plus de 200",
+     "Plus de 300",
+     "Plus de 400"
     ],
-    "bonne": 1,
-    "explication": "Les gendarmes de la section de recherches de Lyon suivaient cette vague de vols d'outillage. Deux hommes ont été interpellés, près de Lyon et en Allemagne.",
+    "bonne": 2,
+    "explication": "La candidate souverainiste a tenu son premier meeting samedi 12 décembre 2026 dans le 12e arrondissement de Paris. Elle est créditée de 1 % dans les sondages.",
     "difficulte": 3
    }
   ]
  },
  {
-  "id": "2026-12-12-macron-antilles-tournee-bilan-martinique-guadeloupe",
-  "titre": "Macron en tournée-bilan aux Antilles, Mélenchon et Le Pen aussi en outre-mer",
-  "rubrique": "politique",
+  "id": "2026-12-12-miss-france-2027-shana-mendes",
+  "titre": "Miss France 2027 : Shana Mendes (Nord-Pas-de-Calais) couronnée",
+  "rubrique": "culture",
   "date": "2026-12-12",
-  "ajoute": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": true,
+  "resume": "Le 12 décembre 2026, Shana Mendes, 19 ans, Miss Nord-Pas-de-Calais, a été couronnée Miss France 2027 à la Futuroscope Arena, près de Poitiers.",
+  "retenir": [
+   "97e élection de Miss France, samedi 12 décembre 2026, sur TF1",
+   "Shana Mendes, 19 ans, Miss Nord-Pas-de-Calais, succède à Hinaupoko Devèze",
+   "Cérémonie à la Futuroscope Arena, près de Poitiers ; 31 candidates"
+  ],
+  "contexte": "Hinaupoko Devèze, Miss France sortante, annonce qu'elle représentera la France à Miss Monde 2027.",
+  "acteurs": [
+   "Shana Mendes",
+   "Hinaupoko Devèze",
+   "TF1"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Miss France 2027 : Miss Nord-Pas-de-Calais (encore), Shana Mendes, 19 ans, a été couronnée",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/television/miss_france/4269595-20261212-direct-miss-france-2027-miss-maman-grande-premiere-va-succeder-hinaupoko-deveze?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, est couronnée à 19 ans",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/culture/article/2026/12/13/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-est-couronnee-a-19-ans_6821335_3246.html"
+   },
+   {
+    "nom": "BFMTV : Miss France 2027: Shana Mendes, Miss Nord-Pas-de-Calais sacrée Miss France",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/people/direct-miss-france-2027-miss-nord-pas-de-calais-et-miss-ile-de-france-favorites-qui-succedera-a-hinaupoko-deveze_LN-202612120343.html"
+   },
+   {
+    "nom": "TF1 Info : EN DIRECT - La couronne rentre dans le Nord-Pas-de-Calais : Shana Mendes, 19 ans, sacrée Miss France 2027",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/direct-programme-tv-election-miss-france-2027-en-direct-sur-tf1-et-en-streaming-sur-tf1-plus-qui-succedera-a-hinaupoko-deveze-suivez-la-ceremonie-avec-nous-2481394.html"
+   },
+   {
+    "nom": "Europe 1 : Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, remporte la couronne",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-remporte-la-couronne-1256915?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "De quelle région est issue Shana Mendes, couronnée Miss France 2027 le 12 décembre 2026 ?",
+    "choix": [
+     "Île-de-France",
+     "Nord-Pas-de-Calais",
+     "Guadeloupe",
+     "Provence"
+    ],
+    "bonne": 1,
+    "explication": "Shana Mendes a 19 ans et a succédé à Hinaupoko Devèze, Miss France 2026. La 97e élection a eu lieu le samedi 12 décembre 2026 et a réuni 31 candidates.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Dans quel lieu s'est tenue la 97e élection de Miss France, le 12 décembre 2026 ?",
+    "choix": [
+     "Zénith de Lille",
+     "Accor Arena à Paris",
+     "Futuroscope Arena près de Poitiers",
+     "Palais des Festivals à Cannes"
+    ],
+    "bonne": 2,
+    "explication": "La 97e élection de Miss France a eu lieu à la Futuroscope Arena, près de Poitiers, le samedi 12 décembre 2026. Elle était diffusée sur TF1 devant 31 candidates.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-manifestations-debrancher-cnews",
+  "titre": "Manifestations pour « débrancher CNews »",
+  "rubrique": "medias",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
   "croise": false,
+  "resume": "Le 12 décembre 2026, des milliers de manifestants ont défilé contre CNews, chaîne de Vincent Bolloré, à l'appel d'associations de gauche.",
+  "retenir": [
+   "Slogan : « Pas de fréquence pour la haine »",
+   "Cortège vers le siège de CNews à Paris : 2 000 à 4 000 personnes attendues selon la police",
+   "CNews appartient au groupe de Vincent Bolloré"
+  ],
+  "contexte": "La chaîne rejette les accusations.",
+  "acteurs": [
+   "CNews",
+   "Vincent Bolloré"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : «Ils attisent la haine pour vendre» : des manifestations pour «débrancher CNews» ce samedi",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/medias/des-manifestations-pour-debrancher-cnews-ce-samedi-et-reinstaurer-le-respect-de-la-dignite-dautrui-20261212_I7V6BYMBYRDYJBX3OV7BPEN4F4/"
+   },
+   {
+    "nom": "Sud Radio : \"Pas de fréquence pour la haine\" : plusieurs milliers de manifestants contre CNews",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/appels-a-manifester-dans-plusieurs-villes-de-france-samedi-pour-debrancher-cnews"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle chaîne visaient les manifestations du 12 décembre 2026 « pour débrancher » ?",
+    "choix": [
+     "BFMTV",
+     "CNews",
+     "LCI",
+     "Europe 1"
+    ],
+    "bonne": 1,
+    "explication": "Les manifestants, à l'appel d'associations de gauche, scandaient « Pas de fréquence pour la haine ». À Paris, le cortège visait le siège de la chaîne de Vincent Bolloré.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Emmanuel Macron",
+   "Jean-Luc Mélenchon",
+   "Marine Le Pen"
+  ],
+  "ajoute": "2026-12-12",
+  "contexte": "Pas de presse écrite lue sur ce thème.",
+  "croise": false,
+  "date": "2026-12-12",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "La Guyane",
+     "Mayotte",
+     "La Réunion",
+     "La Nouvelle-Calédonie"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quel territoire d'outre-mer Marine Le Pen est-elle en campagne le week-end des 11 et 12 décembre 2026 ?",
+    "explication": "Marine Le Pen est à Mayotte pendant que Macron et Mélenchon sont aux Antilles. L'outre-mer est l'épicentre de la campagne ce week-end."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "La Guadeloupe",
+     "La Martinique",
+     "Saint-Martin",
+     "La Réunion"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quelle île Emmanuel Macron a-t-il entamé, le 11 décembre 2026, sa tournée-bilan aux Antilles ?",
+    "explication": "Macron a débuté sa tournée en Martinique le 11 décembre avant la Guadeloupe le 12. Il a reconnu ne pas avoir été « à la hauteur »."
+   }
+  ],
   "resume": "Emmanuel Macron fait un mea culpa en Martinique le 11 décembre 2026 puis poursuit en Guadeloupe ; Mélenchon est en Martinique et Marine Le Pen à Mayotte.",
   "retenir": [
    "Vendredi 11 décembre 2026 : Macron en Martinique, samedi 12 en Guadeloupe",
@@ -77,13 +984,7 @@
    "Jean-Luc Mélenchon en Martinique",
    "Marine Le Pen à Mayotte"
   ],
-  "contexte": "Pas de presse écrite lue sur ce thème.",
-  "acteurs": [
-   "Emmanuel Macron",
-   "Jean-Luc Mélenchon",
-   "Marine Le Pen"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "Sud Radio : Aux Antilles, Macron fait son mea culpa et annonce de nouvelles mesures",
@@ -106,40 +1007,208 @@
     "url": "https://www.tf1info.fr/politique/elections/presidentielle/direct-campagne-presidentielle-budget-2027-secu-etat-jean-luc-melenchon-et-marine-le-pen-tous-les-deux-en-campagne-dans-les-outre-mer-les-dernieres-informations-de-ce-samedi-12-decembre-2026-2481470.html"
    }
   ],
-  "questions": [
+  "titre": "Macron en tournée-bilan aux Antilles, Mélenchon et Le Pen aussi en outre-mer",
+  "id": "2026-12-12-macron-antilles-tournee-bilan-martinique-guadeloupe"
+ },
+ {
+  "id": "2026-12-12-loups-quota-releve-23-pourcent",
+  "titre": "Loups : le quota d'abattage relevé à 23 %",
+  "rubrique": "environnement",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "L'État relève de 21 % à 23 % de la population le quota de loups abattables en 2026. 227 loups ont déjà été abattus.",
+  "retenir": [
+   "Quota relevé de 21 % à 23 % de la population",
+   "227 loups abattus en 2026 jusqu'ici",
+   "Mesure saluée par la FNO"
+  ],
+  "contexte": "Annonce du préfet référent.",
+  "acteurs": [
+   "Préfet référent",
+   "Fédération nationale ovine"
+  ],
+  "echeances": [],
+  "sources": [
    {
-    "enonce": "Dans quel territoire d'outre-mer Marine Le Pen est-elle en campagne le week-end des 11 et 12 décembre 2026 ?",
-    "choix": [
-     "La Guyane",
-     "Mayotte",
-     "La Réunion",
-     "La Nouvelle-Calédonie"
-    ],
-    "bonne": 1,
-    "explication": "Marine Le Pen est à Mayotte pendant que Macron et Mélenchon sont aux Antilles. L'outre-mer est l'épicentre de la campagne ce week-end.",
-    "difficulte": 3
+    "nom": "TF1 Info : Le quota de loups qu'il est possible d'abattre va être relevé dans les prochains jours",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/environnement-ecologie/le-quota-de-loups-qu-il-est-possible-d-abattre-va-etre-releve-dans-les-prochains-jours-2481561.html"
    },
    {
-    "enonce": "Dans quelle île Emmanuel Macron a-t-il entamé, le 11 décembre 2026, sa tournée-bilan aux Antilles ?",
+    "nom": "franceinfo : L'Etat relève le quota de loups qu'il sera possible d'abattre en 2026",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/environnement/biodiversite/chasse-et-braconnage/l-etat-releve-le-quota-de-loups-qu-il-sera-possible-d-abattre-en-2026_8326962.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À quel pourcentage de la population de loups le quota d'abattage 2026 a-t-il été relevé ?",
     "choix": [
-     "La Guadeloupe",
-     "La Martinique",
-     "Saint-Martin",
-     "La Réunion"
+     "18 %",
+     "21 %",
+     "23 %",
+     "25 %"
     ],
-    "bonne": 1,
-    "explication": "Macron a débuté sa tournée en Martinique le 11 décembre avant la Guadeloupe le 12. Il a reconnu ne pas avoir été « à la hauteur ».",
+    "bonne": 2,
+    "explication": "L'annonce vient du préfet référent et est saluée par la Fédération nationale ovine. En 2026, 227 loups ont été abattus jusqu'ici.",
     "difficulte": 2
    }
   ]
  },
  {
-  "id": "2026-12-12-joshua-fury-cardiff-ceinture-wba",
-  "titre": "Boxe : Anthony Joshua bat Tyson Fury aux points à Cardiff",
+  "id": "2026-12-12-ligue-1-14e-journee-psg-paris-fc-lens-nice",
+  "titre": "Ligue 1, 14e journée : PSG 2-0 Paris FC, Lens gagne à Nice",
   "rubrique": "sport",
   "date": "2026-12-12",
-  "ajoute": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": true,
+  "resume": "Le 12 décembre 2026, le PSG bat le Paris FC 2-0 au Parc des Princes, sa 11e victoire de suite. Lens s'impose 2-1 à Nice.",
+  "retenir": [
+   "PSG 2-0 Paris FC au Parc des Princes (samedi 12 décembre 2026), 11e victoire consécutive en championnat",
+   "Le PSG de Luis Enrique creuse l'écart en tête",
+   "Nice 1-2 Lens, qui se relance",
+   "Scores du dimanche 13 décembre : à vérifier"
+  ],
+  "contexte": "Les médias numérotent la journée 13e ou 14e ; le PSG avait joué à Toulouse à la 13e journée.",
+  "acteurs": [
+   "PSG",
+   "Paris FC",
+   "Luis Enrique",
+   "Lens",
+   "Nice"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : PSG - Paris FC : Le PSG remporte le derby sans forcer, ça fait 11 victoires d'affilée en championnat... Revive",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/football/ligue-1/4269382-20261212-direct-psg-paris-fc-derby-parisien-haut-tableau-ligue-1-demande-peuple-suivez-match?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "franceinfo : Le PSG étouffe son voisin le Paris FC et assoit sa domination sur la Ligue 1",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "RFI : Ligue 1: le PSG remporte le derby parisien face au PFC",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/sports/20261212-ligue-1-le-psg-remporte-le-derby-parisien-face-au-pfc"
+   },
+   {
+    "nom": "Sud Radio : Le PSG s’impose 2-0 face au PFC et creuse l’écart en tête de la Ligue 1",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/ligue-1-le-psg-roi-du-derby-lens-se-relance-a-nice"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel score le PSG a-t-il réalisé face au Paris FC au Parc des Princes le 12 décembre 2026 ?",
+    "choix": [
+     "1-0",
+     "2-0",
+     "3-1",
+     "4-2"
+    ],
+    "bonne": 1,
+    "explication": "Le PSG de Luis Enrique l'a emporté au Parc des Princes samedi 12 décembre 2026 : c'est sa onzième victoire de suite en championnat. Le Paris FC était troisième.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quel club s'est imposé 2-1 à Nice le 12 décembre 2026 en Ligue 1 ?",
+    "choix": [
+     "Lille",
+     "Monaco",
+     "Lens",
+     "Rennes"
+    ],
+    "bonne": 2,
+    "explication": "Lens s'est relancé en s'imposant à Nice le samedi 12 décembre 2026. Dans le même temps, le PSG creusait l'écart en tête de la Ligue 1.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-la-bola-negra-film-cannes",
+  "titre": "Cinéma : « La bola negra » sort en salles",
+  "rubrique": "culture",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
   "croise": false,
+  "resume": "Le film « La bola negra », prix de la mise en scène au dernier Festival de Cannes, sort le 12 décembre 2026 : un amour impossible pendant la guerre d'Espagne.",
+  "retenir": [
+   "Prix de la mise en scène à Cannes",
+   "Histoire d'amour impossible pendant la guerre d'Espagne",
+   "Sortie en salles le 12 décembre 2026"
+  ],
+  "contexte": "Source unique (TF1 Info).",
+  "acteurs": [
+   "La bola negra"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "TF1 Info : \"La bola negra\" : un amour impossible pendant la guerre en Espagne",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/videos/video-la-bola-negra-un-amour-impossible-pendant-la-guerre-en-espagne-69581-2481538.html"
+   },
+   {
+    "nom": "franceinfo : \"La Bola Negra\" : les réalisateurs de \"La Mesias\" signent un film profond et spectaculaire sur la guerre d'Esp",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/la-bola-negra-les-realisateurs-de-la-mesias-signent-un-film-profond-et-spectaculaire-sur-la-guerre-d-espagne-et-la-condition-homosexuelle-a-travers-trois-generations_8314014.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel prix « La bola negra », sorti le 12 décembre 2026, a-t-il reçu au dernier Festival de Cannes : celui de quoi ?",
+    "choix": [
+     "La Palme d'or",
+     "Le Grand Prix",
+     "La mise en scène",
+     "Le prix du jury"
+    ],
+    "bonne": 2,
+    "explication": "Le film est sorti en salles le 12 décembre 2026. Il raconte un amour impossible pendant la guerre d'Espagne, selon TF1 Info.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Anthony Joshua",
+   "Tyson Fury"
+  ],
+  "ajoute": "2026-12-12",
+  "contexte": "Seules deux radios sont rattachées ; pas de presse ni de télé lues.",
+  "croise": false,
+  "date": "2026-12-12",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Oleksandr Usyk",
+     "Anthony Joshua",
+     "Deontay Wilder",
+     "Daniel Dubois"
+    ],
+    "difficulte": 2,
+    "enonce": "Qui a battu Tyson Fury aux points à Cardiff dans la nuit du 11 au 12 décembre 2026 ?",
+    "explication": "Anthony Joshua l'a emporté par décision majoritaire et a décroché la ceinture WBA. Le combat entre les deux Britanniques était attendu depuis une décennie."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Londres",
+     "Manchester",
+     "Cardiff",
+     "Liverpool"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quelle ville a eu lieu le combat Joshua-Fury de la nuit du 11 au 12 décembre 2026 ?",
+    "explication": "Le combat s'est tenu à Cardiff, au pays de Galles, dans la nuit du 11 au 12 décembre 2026. Anthony Joshua y a battu Tyson Fury aux points et décroché la ceinture WBA."
+   }
+  ],
   "resume": "Dans la nuit du 11 au 12 décembre 2026 à Cardiff, Anthony Joshua bat son compatriote Tyson Fury aux points, par décision majoritaire, et décroche la ceinture WBA.",
   "retenir": [
    "Nuit du vendredi 11 au samedi 12 décembre 2026, Cardiff",
@@ -147,12 +1216,7 @@
    "Ceinture WBA remportée",
    "Combat attendu depuis une dizaine d'années"
   ],
-  "contexte": "Seules deux radios sont rattachées ; pas de presse ni de télé lues.",
-  "acteurs": [
-   "Anthony Joshua",
-   "Tyson Fury"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "RFI : Boxe: Anthony Joshua bat son rival Tyson Fury aux points par décision majoritaire",
@@ -165,40 +1229,193 @@
     "url": "https://www.sudradio.fr/sport-rugby/sport/boxe-joshua-bat-fury-au-terme-dune-bataille-dangleterre-sans-etincelle"
    }
   ],
-  "questions": [
+  "titre": "Boxe : Anthony Joshua bat Tyson Fury aux points à Cardiff",
+  "id": "2026-12-12-joshua-fury-cardiff-ceinture-wba"
+ },
+ {
+  "id": "2026-12-12-iran-mojtaba-khamenei-refuse-marja",
+  "titre": "Iran : Mojtaba Khamenei refuse le titre de « marja »",
+  "rubrique": "international",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Le 12 décembre 2026, le guide suprême Mojtaba Khamenei a refusé le titre de « marja », plus haut rang du clergé chiite.",
+  "retenir": [
+   "Refus du titre de « marja »",
+   "Pas d'apparition publique depuis mars",
+   "Messages écrits lus à la télévision d'État"
+  ],
+  "contexte": "Personne ne sait qui décide vraiment, selon un expert.",
+  "acteurs": [
+   "Mojtaba Khamenei"
+  ],
+  "echeances": [],
+  "sources": [
    {
-    "enonce": "Qui a battu Tyson Fury aux points à Cardiff dans la nuit du 11 au 12 décembre 2026 ?",
-    "choix": [
-     "Oleksandr Usyk",
-     "Anthony Joshua",
-     "Deontay Wilder",
-     "Daniel Dubois"
-    ],
-    "bonne": 1,
-    "explication": "Anthony Joshua l'a emporté par décision majoritaire et a décroché la ceinture WBA. Le combat entre les deux Britanniques était attendu depuis une décennie.",
-    "difficulte": 2
+    "nom": "20 Minutes : Iran : « Personne ne sait qui décide véritablement »… Mais où est passé le guide suprême Mojtaba Khamenei ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4269399-20261212-iran-personne-sait-decide-veritablement-passe-guide-supreme-mojtaba-khamenei?at_medium=display&at_campaign=149"
    },
    {
-    "enonce": "Dans quelle ville a eu lieu le combat Joshua-Fury de la nuit du 11 au 12 décembre 2026 ?",
+    "nom": "France 24 : Iran : le guide suprême Mojtaba Khamenei refuse le titre de \"marja\", plus haut rang du clergé chiite",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/asie-pacifique/20261212-iran-le-guide-supr%C3%AAme-mojtaba-khamenei-refuse-le-titre-de-marja-plus-haut-rang-du-clerg%C3%A9-chiite"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel titre religieux Mojtaba Khamenei a-t-il refusé le 12 décembre 2026 ?",
     "choix": [
-     "Londres",
-     "Manchester",
-     "Cardiff",
-     "Liverpool"
+     "Marja",
+     "Hodjatoleslam",
+     "Mollah",
+     "Mufti"
     ],
-    "bonne": 2,
-    "explication": "Le combat s'est tenu à Cardiff, au pays de Galles, dans la nuit du 11 au 12 décembre 2026. Anthony Joshua y a battu Tyson Fury aux points et décroché la ceinture WBA.",
+    "bonne": 0,
+    "explication": "Mojtaba Khamenei n'est pas apparu en public depuis son accession au pouvoir en mars 2026. Il ne s'exprime que par des messages écrits diffusés à la télévision d'État.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-12-gerard-filoche-mort-80-ans",
+  "titre": "Mort de Gérard Filoche, figure de l'aile gauche du PS",
+  "rubrique": "politique",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": true,
+  "resume": "Gérard Filoche est mort samedi 12 décembre 2026 à 80 ans, d'un arrêt cardiaque selon sa fille. Inspecteur du travail, il avait été exclu du PS.",
+  "retenir": [
+   "Mort le 12 décembre 2026 à 80 ans, d'un « arrêt cardiaque »",
+   "Inspecteur du travail et syndicaliste",
+   "Longtemps figure de proue de l'aile gauche du Parti socialiste, dont il avait été exclu",
+   "Hommage de Jean-Luc Mélenchon"
+  ],
+  "contexte": "Annonce faite par un communiqué de sa fille.",
+  "acteurs": [
+   "Gérard Filoche",
+   "Jean-Luc Mélenchon",
+   "Parti socialiste"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html"
+   },
+   {
+    "nom": "TF1 Info : Ancienne figure du Parti socialiste, Gérard Filoche meurt à l'âge de 80 ans",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/deces-ancienne-figure-du-parti-socialiste-gerard-filoche-meurt-a-l-age-de-80-ans-2481585.html"
+   },
+   {
+    "nom": "franceinfo : Gérard Filoche, figure du PS puis de la gauche de la gauche, est mort à l'âge de 80 ans",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/politique/gerard-filoche-figure-du-ps-puis-de-la-gauche-de-la-gauche-est-mort-a-l-age-de-80-ans_8327067.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : L'ancienne figure du Parti socialiste Gérard Filoche est décédé à 80 ans",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/lancienne-figure-du-parti-socialiste-gerard-filoche-est-decede-a-80-ans-1256873?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel métier Gérard Filoche, mort le 12 décembre 2026, exerçait-il avant son engagement au PS ?",
+    "choix": [
+     "Avocat du travail",
+     "Inspecteur du travail",
+     "Professeur d'économie",
+     "Journaliste"
+    ],
+    "bonne": 1,
+    "explication": "Il est mort samedi 12 décembre 2026 à 80 ans, après un arrêt cardiaque selon sa fille. Il fut une figure de l'aile gauche du PS, dont il avait été exclu.",
     "difficulte": 2
    }
   ]
  },
  {
-  "id": "2026-12-12-creche-paris-13e-bebe-oublie",
-  "titre": "Paris 13e : un bébé de 7 mois oublié deux heures dans une crèche",
-  "rubrique": "societe",
+  "id": "2026-12-12-dpe-passoires-thermiques-1-15-million",
+  "titre": "DPE : 1,15 million de passoires thermiques en moins",
+  "rubrique": "environnement",
   "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Les réformes du DPE ont fait sortir 1,15 million de logements de la catégorie des passoires thermiques.",
+  "retenir": [
+   "1,15 million de passoires thermiques en moins",
+   "Surtout le parc locatif privé",
+   "Données de l'Observatoire national de la rénovation énergétique"
+  ],
+  "contexte": "Le gouvernement veut défendre un assouplissement des règles.",
+  "acteurs": [
+   "ONRE",
+   "Gouvernement"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "franceinfo : Les réformes du DPE auront permis de faire sortir 1,15 million de logements de la catégorie des passoires ther",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/immobilier/reforme-du-logement/les-reformes-du-dpe-auront-permis-de-faire-sortir-1-15-million-de-logements-de-la-categorie-passoires-thermiques-d-ici-2027_8326707.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : Logement : 1,15 million de passoires thermiques supprimées grâce aux réformes du DPE",
+    "type": "radio",
+    "url": "https://www.europe1.fr/immobilier/logement-115-million-de-passoires-thermiques-supprimees-grace-aux-reformes-du-dpe-1256765?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de logements sont sortis de la catégorie des passoires thermiques grâce aux réformes du DPE ?",
+    "choix": [
+     "0,85 million",
+     "1,15 million",
+     "1,5 million",
+     "2 millions"
+    ],
+    "bonne": 1,
+    "explication": "Les réformes du DPE ont fait sortir 1,15 million de logements des passoires thermiques. Ce sont surtout des logements locatifs.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Parquet de Paris"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "",
   "croise": true,
+  "date": "2026-12-12",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "11e",
+     "13e",
+     "15e",
+     "19e"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quel arrondissement de Paris un bébé de 7 mois a-t-il été oublié dans une crèche le 10 décembre 2026 ?",
+    "explication": "L'enfant a été oublié plus de deux heures dans une micro-crèche du 13e arrondissement de Paris, le jeudi 10 décembre 2026. Son père a trouvé la porte close et porté plainte."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Abandon de famille",
+     "Délaissement de mineurs",
+     "Mise en danger de la vie d'autrui",
+     "Non-assistance à personne en danger"
+    ],
+    "difficulte": 3,
+    "enonce": "Pour quel délit la section mineurs du parquet de Paris a-t-elle ouvert une enquête après l'oubli du bébé dans une crèche (décembre 2026) ?",
+    "explication": "L'enquête de la section mineurs du parquet de Paris vise un délaissement de mineurs. La petite fille a été retrouvée dans son lit vers 21 h, après l'alerte de son père."
+   }
+  ],
   "resume": "Un bébé de sept mois a été oublié jeudi 10 décembre 2026 dans une micro-crèche du 13e arrondissement de Paris ; une enquête pour « délaissement de mineurs » est ouverte.",
   "retenir": [
    "Jeudi 10 décembre 2026, vers 21 h, micro-crèche du 13e arrondissement de Paris",
@@ -206,11 +1423,7 @@
    "Enquête de la section mineurs du parquet de Paris",
    "Chef : délaissement de mineurs ; plainte du père"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Parquet de Paris"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "BFMTV : INFO BFM. Bébé de sept mois oublié dans une crèche: une enquête ouverte par la section mineurs du parquet de Par",
@@ -228,52 +1441,104 @@
     "url": "https://www.liberation.fr/societe/police-justice/a-paris-le-pere-dun-bebe-de-7-mois-oublie-plusieurs-heures-dans-une-creche-porte-plainte-pour-delaissement-de-mineur-20261211_BCVL7MZY3BHCHEOBTBHNFUAKC4/"
    }
   ],
+  "titre": "Paris 13e : un bébé de 7 mois oublié deux heures dans une crèche",
+  "id": "2026-12-12-creche-paris-13e-bebe-oublie"
+ },
+ {
+  "id": "2026-12-12-coupe-intercontinentale-sundowns-palmeiras-psg",
+  "titre": "Coupe intercontinentale : Mamelodi Sundowns en finale contre le PSG",
+  "rubrique": "sport",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "Le 12 décembre 2026, les Mamelodi Sundowns battent Palmeiras aux tirs au but (0-0, 5-4) et défieront le PSG en finale mercredi 16 décembre.",
+  "retenir": [
+   "Mamelodi Sundowns (Afrique du Sud) bat Palmeiras 0-0, 5 tirs au but à 4",
+   "Stade Jassim Bin Hamad",
+   "Finale contre le PSG mercredi 16 décembre 2026"
+  ],
+  "contexte": "Le PSG est déjà qualifié pour la finale.",
+  "acteurs": [
+   "Mamelodi Sundowns",
+   "Palmeiras",
+   "PSG"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-16",
+    "label": "Finale PSG - Mamelodi Sundowns"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "RFI : Football: le Mamelodi Sundowns affrontera le PSG en finale de la Coupe intercontinentale",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/afrique-foot/20261212-football-le-mamelodi-sundowns-affrontera-le-psg-en-finale-de-la-coupe-intercontinentale"
+   },
+   {
+    "nom": "Sud Radio : Les Mamelodi Sundowns éliminent Palmeiras aux tirs au but et défieront le PSG",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/coupe-intercontinentale-les-mamelodi-sundowns-battent-palmeiras-et-joueront-le-psg-en-finale"
+   }
+  ],
   "questions": [
    {
-    "enonce": "Dans quel arrondissement de Paris un bébé de 7 mois a-t-il été oublié dans une crèche le 10 décembre 2026 ?",
+    "enonce": "Quel club sud-africain affrontera le PSG en finale de la Coupe intercontinentale, le 16 décembre 2026 ?",
     "choix": [
-     "11e",
-     "13e",
-     "15e",
-     "19e"
+     "Orlando Pirates",
+     "Mamelodi Sundowns",
+     "Kaizer Chiefs",
+     "Al Ahly"
     ],
     "bonne": 1,
-    "explication": "L'enfant a été oublié plus de deux heures dans une micro-crèche du 13e arrondissement de Paris, le jeudi 10 décembre 2026. Son père a trouvé la porte close et porté plainte.",
+    "explication": "Les Mamelodi Sundowns ont battu Palmeiras aux tirs au but (0-0, 5-4) le 12 décembre 2026. Ils jouent la finale mercredi contre le PSG.",
     "difficulte": 2
    },
    {
-    "enonce": "Pour quel délit la section mineurs du parquet de Paris a-t-elle ouvert une enquête après l'oubli du bébé dans une crèche (décembre 2026) ?",
+    "enonce": "Quel club brésilien les Mamelodi Sundowns ont-ils éliminé aux tirs au but le 12 décembre 2026 ?",
     "choix": [
-     "Abandon de famille",
-     "Délaissement de mineurs",
-     "Mise en danger de la vie d'autrui",
-     "Non-assistance à personne en danger"
+     "Flamengo",
+     "Botafogo",
+     "Palmeiras",
+     "Fluminense"
     ],
-    "bonne": 1,
-    "explication": "L'enquête de la section mineurs du parquet de Paris vise un délaissement de mineurs. La petite fille a été retrouvée dans son lit vers 21 h, après l'alerte de son père.",
+    "bonne": 2,
+    "explication": "Le club brésilien a été battu après un nul 0-0, puis 5 tirs au but à 4, samedi 12 décembre 2026. Les Sundowns affronteront le PSG en finale mercredi 16 décembre.",
     "difficulte": 3
    }
   ]
  },
  {
-  "id": "2026-12-12-compte-courant-francais-6758-euros",
-  "titre": "Compte courant : les Français y détiennent en moyenne 6 758 euros",
-  "rubrique": "economie",
-  "date": "2026-12-12",
+  "acteurs": [
+   "Banque de France",
+   "Insee"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Une seule source (télé) lue.",
   "croise": false,
+  "date": "2026-12-12",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "4 758 euros",
+     "5 958 euros",
+     "6 758 euros",
+     "7 658 euros"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle somme moyenne les Français détiennent-ils sur leur compte courant, selon la Banque de France et l'Insee (chiffres relayés le 12 décembre 2026) ?",
+    "explication": "Selon la Banque de France et l'Insee, les Français conservent en moyenne 6 758 euros sur leur compte courant. Ce montant élevé s'explique avant tout par un effet de moyenne, avec de forts écarts."
+   }
+  ],
   "resume": "D'après la Banque de France et l'Insee, les Français détiennent en moyenne 6 758 euros sur leur compte courant, un chiffre qui cache de forts écarts.",
   "retenir": [
    "Chiffre relayé le 12 décembre 2026 : 6 758 euros en moyenne",
    "Sources : Banque de France et Insee",
    "Moyenne qui cache de forts écarts"
   ],
-  "contexte": "Une seule source (télé) lue.",
-  "acteurs": [
-   "Banque de France",
-   "Insee"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "BFMTV : Compte courant: les Français détiennent en moyenne 6.758 euros, un chiffre qui cache de forts écarts",
@@ -281,28 +1546,95 @@
     "url": "https://www.bfmtv.com/economie/video-compte-courant-les-francais-detiennent-en-moyenne-6-758-euros-un-chiffre-qui-cache-de-forts-ecarts_VN-202612120079.html"
    }
   ],
+  "titre": "Compte courant : les Français y détiennent en moyenne 6 758 euros",
+  "id": "2026-12-12-compte-courant-francais-6758-euros"
+ },
+ {
+  "id": "2026-12-12-budget-europeen-2000-milliards-frugaux",
+  "titre": "Budget de l'UE : 2 000 milliards proposés, les frugaux résistent",
+  "rubrique": "economie",
+  "date": "2026-12-12",
+  "ajoute": "2026-12-13",
+  "croise": false,
+  "resume": "La Commission propose un budget européen d'environ 2 000 milliards d'euros. Le camp des frugaux s'y oppose.",
+  "retenir": [
+   "Commission : environ 2 000 milliards d'euros",
+   "Les « frugaux » refusent cette forte hausse",
+   "Négociations bloquées entre les 27"
+  ],
+  "contexte": "Les pays favorables à une hausse s'opposent aux frugaux.",
+  "acteurs": [
+   "Commission européenne",
+   "Pays frugaux"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "LCP : Budget européen: pourquoi les 27 pays de l'Union européenne peinent à s'accorder",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/budget-europeen-pourquoi-les-27-pays-de-l-union-europeenne-peinent-a-s-accorder-446705"
+   },
+   {
+    "nom": "Public Sénat : Budget européen : pourquoi ça bloque ?",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/politique/budget-europeen-pourquoi-ca-bloque"
+   },
+   {
+    "nom": "RFI : Pourquoi Kaliningrad cristallise à nouveau les tensions entre la Russie et les Européens",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261213-pourquoi-kaliningrad-cristallise-%C3%A0-nouveau-les-tensions-entre-la-russie-et-les-europ%C3%A9ens"
+   }
+  ],
   "questions": [
    {
-    "enonce": "Quelle somme moyenne les Français détiennent-ils sur leur compte courant, selon la Banque de France et l'Insee (chiffres relayés le 12 décembre 2026) ?",
+    "enonce": "Quel montant la Commission européenne propose-t-elle pour le prochain budget de l'UE, selon LCP et Public Sénat (12 décembre 2026) ?",
     "choix": [
-     "4 758 euros",
-     "5 958 euros",
-     "6 758 euros",
-     "7 658 euros"
+     "1 200 milliards d'euros",
+     "1 500 milliards d'euros",
+     "2 000 milliards d'euros",
+     "2 500 milliards d'euros"
     ],
     "bonne": 2,
-    "explication": "Selon la Banque de France et l'Insee, les Français conservent en moyenne 6 758 euros sur leur compte courant. Ce montant élevé s'explique avant tout par un effet de moyenne, avec de forts écarts.",
-    "difficulte": 3
+    "explication": "La Commission propose environ 2 000 milliards d'euros, en nette hausse par rapport à la période précédente. Le camp des frugaux s'y oppose.",
+    "difficulte": 2
    }
   ]
  },
  {
-  "id": "2026-12-12-alcool-publicite-ligue-contre-cancer-avertissement",
-  "titre": "Alcool : la Ligue contre le cancer veut durcir l'avertissement sanitaire sur les publicités",
-  "rubrique": "medias",
-  "date": "2026-12-12",
+  "acteurs": [
+   "Ligue contre le cancer"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Une seule source (télé) lue.",
   "croise": false,
+  "date": "2026-12-12",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "La Ligue contre le cancer",
+     "Santé publique France",
+     "La Fédération française de cardiologie",
+     "L'Arcom"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle association demande en décembre 2026 de durcir l'avertissement sanitaire sur les publicités pour l'alcool ?",
+    "explication": "La Ligue contre le cancer veut supprimer le mot « abus » de la mention obligatoire. Elle réclame « l'alcool est dangereux pour la santé »."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Le Dry January",
+     "Octobre rose",
+     "Le Mois sans tabac",
+     "Movember"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle opération de sobriété lancée en janvier est citée à l'occasion de la demande de la Ligue contre le cancer sur la publicité pour l'alcool (décembre 2026) ?",
+    "explication": "Le Dry January consiste à ne pas boire d'alcool durant janvier. La demande de la Ligue intervient à quelques semaines de son lancement."
+   }
+  ],
   "resume": "À quelques semaines du Dry January, la Ligue contre le cancer demande de remplacer, dans les publicités, la mention « l'abus d'alcool est dangereux » par « l'alcool est dangereux pour la santé ».",
   "retenir": [
    "Demande de la Ligue contre le cancer, relayée le 12 décembre 2026",
@@ -310,11 +1642,7 @@
    "Mention demandée : « l'alcool est dangereux pour la santé »",
    "Contexte : lancement prochain du Dry January"
   ],
-  "contexte": "Une seule source (télé) lue.",
-  "acteurs": [
-   "Ligue contre le cancer"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "BFMTV : Alcool : la Ligue contre le cancer veut durcir l'avertissement sanitaire sur les publicités",
@@ -322,40 +1650,45 @@
     "url": "https://www.bfmtv.com/sante/video-alcool-la-ligue-contre-le-cancer-veut-durcir-l-avertissement-sanitaire-sur-les-publicites_VN-202612120073.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle association demande en décembre 2026 de durcir l'avertissement sanitaire sur les publicités pour l'alcool ?",
-    "choix": [
-     "La Ligue contre le cancer",
-     "Santé publique France",
-     "La Fédération française de cardiologie",
-     "L'Arcom"
-    ],
-    "bonne": 0,
-    "explication": "La Ligue contre le cancer veut supprimer le mot « abus » de la mention obligatoire. Elle réclame « l'alcool est dangereux pour la santé ».",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quelle opération de sobriété lancée en janvier est citée à l'occasion de la demande de la Ligue contre le cancer sur la publicité pour l'alcool (décembre 2026) ?",
-    "choix": [
-     "Le Dry January",
-     "Octobre rose",
-     "Le Mois sans tabac",
-     "Movember"
-    ],
-    "bonne": 0,
-    "explication": "Le Dry January consiste à ne pas boire d'alcool durant janvier. La demande de la Ligue intervient à quelques semaines de son lancement.",
-    "difficulte": 1
-   }
-  ]
+  "titre": "Alcool : la Ligue contre le cancer veut durcir l'avertissement sanitaire sur les publicités",
+  "id": "2026-12-12-alcool-publicite-ligue-contre-cancer-avertissement"
  },
  {
-  "id": "2026-12-11-xv-de-france-servat-ecarte",
-  "titre": "XV de France : William Servat écarté du staff par Fabien Galthié",
-  "rubrique": "sport",
-  "date": "2026-12-11",
+  "acteurs": [
+   "William Servat",
+   "Fabien Galthié"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "TF1 Info cite aussi le titre de « défense » pour Servat, les autres sources parlent des avants ; raisons non confirmées.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Laurent Labit",
+     "William Servat",
+     "Karim Ghezal",
+     "Jean-Baptiste Élissalde"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel entraîneur du XV de France a été écarté du staff par la FFR, annoncé le 11 décembre 2026 ?",
+    "explication": "William Servat, en poste depuis 2019, a été écarté du staff de Fabien Galthié. La décision a été annoncée par la FFR le 11 décembre 2026."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Le Tournoi des Six Nations",
+     "Le Championnat des Nations",
+     "La Coupe du monde",
+     "Le Rugby Championship"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle compétition le XV de France a-t-il remportée fin novembre 2026, deux semaines avant cette annonce ?",
+    "explication": "Le XV de France a remporté le Championnat des Nations, son premier trophée dans cette compétition. William Servat a été écarté deux semaines plus tard."
+   }
+  ],
   "resume": "La FFR annonce le 11 décembre 2026 que William Servat, entraîneur du XV de France depuis 2019, est écarté du staff, deux semaines après le sacre au Championnat des Nations.",
   "retenir": [
    "Annonce de la Fédération française de rugby le vendredi 11 décembre 2026",
@@ -363,12 +1696,7 @@
    "Décision de Fabien Galthié ; raisons non précisées",
    "Écarté deux semaines après le sacre en Championnat des Nations"
   ],
-  "contexte": "TF1 Info cite aussi le titre de « défense » pour Servat, les autres sources parlent des avants ; raisons non confirmées.",
-  "acteurs": [
-   "William Servat",
-   "Fabien Galthié"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "TF1 Info : William Servat, l'entraîneur de la défense du XV de France, \"écarté\" par Fabien Galthié",
@@ -386,39 +1714,46 @@
     "url": "https://www.sudradio.fr/sport-rugby/rugby/les-raisons-de-la-mise-a-lecart-de-william-servat-par-le-staff-du-xv-de-france"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel entraîneur du XV de France a été écarté du staff par la FFR, annoncé le 11 décembre 2026 ?",
-    "choix": [
-     "Laurent Labit",
-     "William Servat",
-     "Karim Ghezal",
-     "Jean-Baptiste Élissalde"
-    ],
-    "bonne": 1,
-    "explication": "William Servat, en poste depuis 2019, a été écarté du staff de Fabien Galthié. La décision a été annoncée par la FFR le 11 décembre 2026.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quelle compétition le XV de France a-t-il remportée fin novembre 2026, deux semaines avant cette annonce ?",
-    "choix": [
-     "Le Tournoi des Six Nations",
-     "Le Championnat des Nations",
-     "La Coupe du monde",
-     "Le Rugby Championship"
-    ],
-    "bonne": 1,
-    "explication": "Le XV de France a remporté le Championnat des Nations, son premier trophée dans cette compétition. William Servat a été écarté deux semaines plus tard.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "XV de France : William Servat écarté du staff par Fabien Galthié",
+  "id": "2026-12-11-xv-de-france-servat-ecarte"
  },
  {
-  "titre": "Ukraine : 16 missiles sur Kiev et Dnipro, le patron de la banque centrale démissionne",
-  "rubrique": "international",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Volodymyr Zelensky",
+   "Andriy Pyshnyy",
+   "Jean-Noël Barrot"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Chiffre de 16 missiles donné par Zelensky ; aucun média radio rattaché.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "6",
+     "12",
+     "16",
+     "26"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de missiles balistiques ont frappé Kiev et Dnipro dans la nuit du 10 au 11 décembre 2026, selon Volodymyr Zelensky ?",
+    "explication": "Zelensky a évoqué 16 missiles balistiques sur Kiev et Dnipro, quelques heures après la conférence de presse de Poutine. Le patron de la banque centrale a aussi démissionné."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "La Banque nationale d'Ukraine",
+     "Le groupe Naftogaz",
+     "L'agence anticorruption NABU",
+     "La Rada, le Parlement ukrainien"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle institution Andriy Pyshnyy dirigeait-il avant de démissionner le 10 décembre 2026 ?",
+    "explication": "Andriy Pyshnyy dirigeait la Banque nationale d'Ukraine depuis octobre 2022. Sa lettre de démission évoque des divergences avec Zelensky."
+   }
+  ],
   "resume": "Dans la nuit du 10 au 11 décembre 2026, Zelensky dit que Kiev et Dnipro ont été visées par 16 missiles balistiques. Le gouverneur de la banque centrale, Andriy Pyshnyy, démissionne.",
   "retenir": [
    "16 missiles balistiques sur Kiev et Dnipro après la conférence de presse de Poutine",
@@ -426,13 +1761,7 @@
    "Il invoque des divergences avec le président Zelensky",
    "Vendredi 11 décembre, Jean-Noël Barrot demande à Pékin d'aider à éviter une « escalade »"
   ],
-  "contexte": "Chiffre de 16 missiles donné par Zelensky ; aucun média radio rattaché.",
-  "acteurs": [
-   "Volodymyr Zelensky",
-   "Andriy Pyshnyy",
-   "Jean-Noël Barrot"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Ouest-France : Guerre en Ukraine : Kiev et Dnipro frappées, démission du patron de la banque centrale… Le point sur la nuit",
@@ -460,41 +1789,44 @@
     "url": "https://www.bfmtv.com/international/asie/russie/video-guerre-en-ukraine-l-opera-national-a-kiev-rouvre-apres-avoir-ete-touche-par-une-frappe-russe_VN-202612110090.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de missiles balistiques ont frappé Kiev et Dnipro dans la nuit du 10 au 11 décembre 2026, selon Volodymyr Zelensky ?",
-    "choix": [
-     "6",
-     "12",
-     "16",
-     "26"
-    ],
-    "bonne": 2,
-    "explication": "Zelensky a évoqué 16 missiles balistiques sur Kiev et Dnipro, quelques heures après la conférence de presse de Poutine. Le patron de la banque centrale a aussi démissionné.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle institution Andriy Pyshnyy dirigeait-il avant de démissionner le 10 décembre 2026 ?",
-    "choix": [
-     "La Banque nationale d'Ukraine",
-     "Le groupe Naftogaz",
-     "L'agence anticorruption NABU",
-     "La Rada, le Parlement ukrainien"
-    ],
-    "bonne": 0,
-    "explication": "Andriy Pyshnyy dirigeait la Banque nationale d'Ukraine depuis octobre 2022. Sa lettre de démission évoque des divergences avec Zelensky.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Ukraine : 16 missiles sur Kiev et Dnipro, le patron de la banque centrale démissionne",
   "id": "2026-12-11-ukraine-frappes-kiev-dnipro-banque-centrale"
  },
  {
-  "id": "2026-12-11-ue-taxes-tabac-vapotage-sachets-nicotine",
-  "titre": "L'UE relève les taxes sur le tabac et les étend au vapotage et aux sachets de nicotine",
-  "rubrique": "economie",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Union européenne"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "",
   "croise": true,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "100",
+     "200",
+     "400",
+     "600"
+    ],
+    "difficulte": 3,
+    "enonce": "À combien de cigarettes la limite pour celles ramenées d'un autre pays de l'UE est-elle abaissée, depuis la décision du 11 décembre 2026 ?",
+    "explication": "La limite passe de 800 à 200 cigarettes par personne pour celles ramenées d'un autre pays de l'UE. Les 27 États ont aussi étendu les taxes minimales au vapotage, le 11 décembre 2026."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Les cigares artisanaux",
+     "Les sachets de nicotine",
+     "Les chewing-gums à la nicotine",
+     "Le tabac à pipe à l'eau"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel produit, en plus du vapotage, l'UE soumet-elle à une taxe minimale selon la décision du 11 décembre 2026 ?",
+    "explication": "Les sachets de nicotine rejoignent le vapotage dans le champ de la fiscalité européenne du tabac. Les taxes minimales sur le tabac sont aussi relevées."
+   }
+  ],
   "resume": "Le 11 décembre 2026, les 27 pays de l'UE relèvent les taxes minimales sur le tabac et les étendent au vapotage et aux sachets de nicotine.",
   "retenir": [
    "Vendredi 11 décembre 2026 : décision des 27 États de l'UE",
@@ -502,11 +1834,7 @@
    "Cigarettes ramenées d'un autre pays de l'UE : limite abaissée de 800 à 200",
    "Nouveaux taux appliqués après une période de transition"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Union européenne"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Europe 1 : L'UE relève les taxes minimales sur le tabac et les étend au vapotage et aux sachets de nicotine",
@@ -529,40 +1857,46 @@
     "url": "https://www.franceinfo.fr/sante/drogue-addictions/cigarette-electronique/la-taxe-sur-les-produits-de-vapotage-dans-l-ue-jugee-decevante-par-une-association-de-lutte-contre-le-tabagisme_8325945.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À combien de cigarettes la limite pour celles ramenées d'un autre pays de l'UE est-elle abaissée, depuis la décision du 11 décembre 2026 ?",
-    "choix": [
-     "100",
-     "200",
-     "400",
-     "600"
-    ],
-    "bonne": 1,
-    "explication": "La limite passe de 800 à 200 cigarettes par personne pour celles ramenées d'un autre pays de l'UE. Les 27 États ont aussi étendu les taxes minimales au vapotage, le 11 décembre 2026.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quel produit, en plus du vapotage, l'UE soumet-elle à une taxe minimale selon la décision du 11 décembre 2026 ?",
-    "choix": [
-     "Les cigares artisanaux",
-     "Les sachets de nicotine",
-     "Les chewing-gums à la nicotine",
-     "Le tabac à pipe à l'eau"
-    ],
-    "bonne": 1,
-    "explication": "Les sachets de nicotine rejoignent le vapotage dans le champ de la fiscalité européenne du tabac. Les taxes minimales sur le tabac sont aussi relevées.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "L'UE relève les taxes sur le tabac et les étend au vapotage et aux sachets de nicotine",
+  "id": "2026-12-11-ue-taxes-tabac-vapotage-sachets-nicotine"
  },
  {
-  "id": "2026-12-11-trump-poutine-deux-treves-ukraine",
-  "titre": "Ukraine : Trump annonce deux trêves de courte durée accordées par Poutine",
-  "rubrique": "international",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Donald Trump",
+   "Vladimir Poutine",
+   "Volodymyr Zelensky"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Les médias divergent sur les dates exactes (31 décembre au 1er ou 2 janvier ; 6 au 7 ou 8 janvier) : à recouper avant tout usage.",
   "croise": true,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "2 404",
+     "3 044",
+     "3 404",
+     "4 304"
+    ],
+    "difficulte": 3,
+    "enonce": "Combien de prisonniers Kiev et Moscou vont-ils échanger, selon Donald Trump après son appel avec Vladimir Poutine le 11 décembre 2026 ?",
+    "explication": "Donald Trump a annoncé un échange de 3 404 prisonniers entre l'Ukraine et la Russie le 11 décembre 2026. Il l'a présenté avec deux courtes trêves pour les fêtes de fin d'année."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "L'Épiphanie",
+     "Le Noël orthodoxe",
+     "Pâques orthodoxe",
+     "Le Nouvel An chinois"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle fête est liée à la seconde trêve en Ukraine annoncée par Donald Trump le 11 décembre 2026 ?",
+    "explication": "La seconde trêve, début janvier, correspond au Noël orthodoxe, selon Donald Trump après son appel avec Vladimir Poutine. La première est prévue autour du Nouvel An, avec un échange de prisonniers."
+   }
+  ],
   "resume": "Après un appel avec Vladimir Poutine, Donald Trump annonce le 11 décembre 2026 deux courtes trêves en Ukraine pour les fêtes et un échange de 3 404 prisonniers.",
   "retenir": [
    "Vendredi 11 décembre 2026 : Donald Trump annonce que Vladimir Poutine a accepté deux trêves courtes en Ukraine",
@@ -570,13 +1904,7 @@
    "Échange de 3 404 prisonniers entre Kiev et Moscou annoncé",
    "Volodymyr Zelensky soutient le projet de cessez-le-feu"
   ],
-  "contexte": "Les médias divergent sur les dates exactes (31 décembre au 1er ou 2 janvier ; 6 au 7 ou 8 janvier) : à recouper avant tout usage.",
-  "acteurs": [
-   "Donald Trump",
-   "Vladimir Poutine",
-   "Volodymyr Zelensky"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Europe 1 : Guerre en Ukraine : Donald Trump annonce deux trêves de courte durée",
@@ -599,52 +1927,41 @@
     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-russie-propose-deux-periodes-de-cessez-le-feu-en-ukraine-pour-les-fetes-de-fin-d-annee-et-un-important-echange-de-prisonniers-sous-l-egide-des-etats-unis_8325753.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de prisonniers Kiev et Moscou vont-ils échanger, selon Donald Trump après son appel avec Vladimir Poutine le 11 décembre 2026 ?",
-    "choix": [
-     "2 404",
-     "3 044",
-     "3 404",
-     "4 304"
-    ],
-    "bonne": 2,
-    "explication": "Donald Trump a annoncé un échange de 3 404 prisonniers entre l'Ukraine et la Russie le 11 décembre 2026. Il l'a présenté avec deux courtes trêves pour les fêtes de fin d'année.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quelle fête est liée à la seconde trêve en Ukraine annoncée par Donald Trump le 11 décembre 2026 ?",
-    "choix": [
-     "L'Épiphanie",
-     "Le Noël orthodoxe",
-     "Pâques orthodoxe",
-     "Le Nouvel An chinois"
-    ],
-    "bonne": 1,
-    "explication": "La seconde trêve, début janvier, correspond au Noël orthodoxe, selon Donald Trump après son appel avec Vladimir Poutine. La première est prévue autour du Nouvel An, avec un échange de prisonniers.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Ukraine : Trump annonce deux trêves de courte durée accordées par Poutine",
+  "id": "2026-12-11-trump-poutine-deux-treves-ukraine"
  },
  {
-  "titre": "TF1-M6 : le pari sur l'Autorité de la concurrence",
-  "rubrique": "medias",
-  "date": "2026-12-11",
+  "acteurs": [
+   "TF1",
+   "M6",
+   "Autorité de la concurrence"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Issue incertaine : l'Autorité doit encore se prononcer.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "L'Autorité de la concurrence",
+     "L'Autorité de régulation (Arcom)",
+     "La Commission européenne",
+     "Le Conseil d'État"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle autorité avait refusé la fusion entre TF1 et M6, il y a quatre ans, et doit à nouveau examiner le projet relancé en décembre 2026 ?",
+    "explication": "C'est l'Autorité de la concurrence qui avait retoqué le projet en 2022. TF1 et M6 estiment que le marché pertinent est désormais l'ensemble de la vidéo."
+   }
+  ],
   "resume": "Le 11 décembre 2026, Le Monde explique que TF1 et M6 parient sur l'Autorité de la concurrence, qui avait refusé leur fusion il y a quatre ans. Le marché pertinent serait désormais toute la vidéo.",
   "retenir": [
    "Projet de rachat de M6 par TF1 relancé mercredi 9 décembre 2026",
    "L'Autorité de la concurrence avait retoqué le projet il y a quatre ans (2022)",
    "Argument des deux groupes : le marché pertinent s'étend à l'ensemble de la vidéo (streaming compris)"
   ],
-  "contexte": "Issue incertaine : l'Autorité doit encore se prononcer.",
-  "acteurs": [
-   "TF1",
-   "M6",
-   "Autorité de la concurrence"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "Le Monde : Fusion TF1-M6 : pourquoi les deux groupes audiovisuels y croient de nouveau",
@@ -662,29 +1979,45 @@
     "url": "https://www.liberation.fr/international/moyen-orient/gouvernement-en-israel-macron-a-lecole-de-guerre-vers-un-rachat-de-m6-par-tf1-lactu-de-ce-jeudi-10-decembre-20261210_RBIWKPP5IZGATDCLY4RCN36DSE/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle autorité avait refusé la fusion entre TF1 et M6, il y a quatre ans, et doit à nouveau examiner le projet relancé en décembre 2026 ?",
-    "choix": [
-     "L'Autorité de la concurrence",
-     "L'Autorité de régulation (Arcom)",
-     "La Commission européenne",
-     "Le Conseil d'État"
-    ],
-    "bonne": 0,
-    "explication": "C'est l'Autorité de la concurrence qui avait retoqué le projet en 2022. TF1 et M6 estiment que le marché pertinent est désormais l'ensemble de la vidéo.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "TF1-M6 : le pari sur l'Autorité de la concurrence",
   "id": "2026-12-11-tf1-m6-autorite-concurrence-marche-video"
  },
  {
-  "id": "2026-12-11-rivesaltes-directrice-menacee-aldebert",
-  "titre": "Rivesaltes : une directrice d'école menacée de mort après une chanson de Noël d'Aldebert",
-  "rubrique": "societe",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Aldebert",
+   "Académie de Montpellier"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Presse et radio seulement ; pas de télé lue.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Bénabar",
+     "Aldebert",
+     "Vianney",
+     "Cali"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel artiste est l'auteur de la chanson humoristique de Noël au cœur de la polémique de Rivesaltes, en décembre 2026 ?",
+    "explication": "La chanson d'Aldebert avait été choisie pour un spectacle d'école. Le maire RN avait écrit à la directrice, qui a ensuite reçu des menaces de mort."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Perpignan",
+     "Rivesaltes",
+     "Argelès-sur-Mer",
+     "Canet-en-Roussillon"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quelle commune des Pyrénées-Orientales une directrice d'école a-t-elle été menacée de mort après une chanson de Noël (décembre 2026) ?",
+    "explication": "Les menaces visent une directrice d'école de Rivesaltes, dans les Pyrénées-Orientales. L'Académie de Montpellier a porté plainte le 11 décembre 2026, après le courrier du maire RN sur la chanson."
+   }
+  ],
   "resume": "Une directrice d'école de Rivesaltes (Pyrénées-Orientales) reçoit des menaces de mort après la lettre du maire RN sur une chanson de Noël d'Aldebert ; l'Académie de Montpellier porte plainte le 11 décembre 2026.",
   "retenir": [
    "Rivesaltes (Pyrénées-Orientales)",
@@ -692,12 +2025,7 @@
    "Le maire RN avait demandé à la directrice de justifier son choix",
    "Plainte de l'Académie de Montpellier le vendredi 11 décembre 2026"
   ],
-  "contexte": "Presse et radio seulement ; pas de télé lue.",
-  "acteurs": [
-   "Aldebert",
-   "Académie de Montpellier"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "France Inter : Pyrénées-Orientales : une chanson de Noël d'Aldebert déclenche des menaces de mort envers une directrice ",
@@ -710,40 +2038,45 @@
     "url": "https://www.liberation.fr/societe/police-justice/on-en-a-marre-de-noel-une-directrice-decole-menacee-de-mort-a-rivesaltes-pour-une-chanson-humoristique-20261211_LNRYOIDN35AH5MSE2ECBZQ3Z6I/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel artiste est l'auteur de la chanson humoristique de Noël au cœur de la polémique de Rivesaltes, en décembre 2026 ?",
-    "choix": [
-     "Bénabar",
-     "Aldebert",
-     "Vianney",
-     "Cali"
-    ],
-    "bonne": 1,
-    "explication": "La chanson d'Aldebert avait été choisie pour un spectacle d'école. Le maire RN avait écrit à la directrice, qui a ensuite reçu des menaces de mort.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Dans quelle commune des Pyrénées-Orientales une directrice d'école a-t-elle été menacée de mort après une chanson de Noël (décembre 2026) ?",
-    "choix": [
-     "Perpignan",
-     "Rivesaltes",
-     "Argelès-sur-Mer",
-     "Canet-en-Roussillon"
-    ],
-    "bonne": 1,
-    "explication": "Les menaces visent une directrice d'école de Rivesaltes, dans les Pyrénées-Orientales. L'Académie de Montpellier a porté plainte le 11 décembre 2026, après le courrier du maire RN sur la chanson.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Rivesaltes : une directrice d'école menacée de mort après une chanson de Noël d'Aldebert",
+  "id": "2026-12-11-rivesaltes-directrice-menacee-aldebert"
  },
  {
-  "id": "2026-12-11-punch-macaque-peluche-mort",
-  "titre": "Japon : Punch, le petit macaque à la peluche devenu star du web, est mort",
-  "rubrique": "medias",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Punch",
+   "Zoo d'Ichikawa"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Radio et télé seulement ; pas de presse lue.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Un gorille",
+     "Un orang-outan",
+     "Un ours",
+     "Un chimpanzé"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel animal représentait la peluche à laquelle s'était attaché Punch, le macaque devenu viral, mort le 11 décembre 2026 ?",
+    "explication": "Punch serrait contre lui une peluche orang-outan, une image devenue virale sur les réseaux sociaux. Abandonné par sa mère à la naissance, il est mort le 11 décembre 2026 au zoo d'Ichikawa."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Ueno",
+     "Ichikawa",
+     "Tama",
+     "Asahiyama"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quel zoo vivait Punch, le macaque à la peluche mort le 11 décembre 2026 ?",
+    "explication": "Punch vivait au zoo d'Ichikawa, près de Tokyo, au Japon. Ce jeune macaque était devenu une star des réseaux sociaux grâce à sa peluche d'orang-outan, avant sa mort le 11 décembre 2026."
+   }
+  ],
   "resume": "Punch, jeune macaque du zoo d'Ichikawa devenu viral avec sa peluche d'orang-outan, est mort le 11 décembre 2026.",
   "retenir": [
    "Zoo d'Ichikawa, près de Tokyo (Japon)",
@@ -751,12 +2084,7 @@
    "S'était attaché à une peluche orang-outan",
    "Mort le vendredi 11 décembre 2026"
   ],
-  "contexte": "Radio et télé seulement ; pas de presse lue.",
-  "acteurs": [
-   "Punch",
-   "Zoo d'Ichikawa"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "Europe 1 : Japon : Punch, le petit macaque qui avait ému le monde entier avec sa peluche, est mort",
@@ -769,52 +2097,40 @@
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261211-punch-le-petit-singe-qui-avait-marqu%C3%A9-les-r%C3%A9seaux-sociaux-est-mort"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel animal représentait la peluche à laquelle s'était attaché Punch, le macaque devenu viral, mort le 11 décembre 2026 ?",
-    "choix": [
-     "Un gorille",
-     "Un orang-outan",
-     "Un ours",
-     "Un chimpanzé"
-    ],
-    "bonne": 1,
-    "explication": "Punch serrait contre lui une peluche orang-outan, une image devenue virale sur les réseaux sociaux. Abandonné par sa mère à la naissance, il est mort le 11 décembre 2026 au zoo d'Ichikawa.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Dans quel zoo vivait Punch, le macaque à la peluche mort le 11 décembre 2026 ?",
-    "choix": [
-     "Ueno",
-     "Ichikawa",
-     "Tama",
-     "Asahiyama"
-    ],
-    "bonne": 1,
-    "explication": "Punch vivait au zoo d'Ichikawa, près de Tokyo, au Japon. Ce jeune macaque était devenu une star des réseaux sociaux grâce à sa peluche d'orang-outan, avant sa mort le 11 décembre 2026.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Japon : Punch, le petit macaque à la peluche devenu star du web, est mort",
+  "id": "2026-12-11-punch-macaque-peluche-mort"
  },
  {
-  "id": "2026-12-11-psg-stade-luis-enrique-decisions-difficiles",
-  "titre": "PSG : Luis Enrique évoque l'avenir du stade, Parc des Princes, Poissy ou Massy",
-  "rubrique": "sport",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Luis Enrique",
+   "PSG"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Pas de presse écrite lue.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Poissy",
+     "Nanterre",
+     "Versailles",
+     "Saint-Denis"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle commune est évoquée, avec Massy, pour accueillir un nouveau stade du PSG (déclarations de Luis Enrique, 11 décembre 2026) ?",
+    "explication": "Le PSG hésite entre un Parc des Princes agrandi et un nouveau stade à Poissy ou Massy. Luis Enrique a parlé de « décisions difficiles »."
+   }
+  ],
   "resume": "Le 11 décembre 2026, Luis Enrique estime qu'il faut « prendre des décisions difficiles » sur l'avenir du stade du PSG : Parc des Princes agrandi, Poissy ou Massy.",
   "retenir": [
    "Conférence de presse de Luis Enrique, vendredi 11 décembre 2026",
    "Options : Parc des Princes agrandi, nouveau stade à Poissy ou à Massy",
    "« Il faut prendre des décisions difficiles dans l'avenir d'un club »"
   ],
-  "contexte": "Pas de presse écrite lue.",
-  "acteurs": [
-   "Luis Enrique",
-   "PSG"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Europe 1 : «Il faut prendre des décisions difficiles» : Luis Enrique s'exprime sur l'avenir du stade du PSG",
@@ -827,28 +2143,50 @@
     "url": "https://www.tf1info.fr/sport/le-psg-va-t-il-quitter-le-parc-des-princes-il-faut-prendre-des-decisions-difficiles-previent-luis-enrique-2481404.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle commune est évoquée, avec Massy, pour accueillir un nouveau stade du PSG (déclarations de Luis Enrique, 11 décembre 2026) ?",
-    "choix": [
-     "Poissy",
-     "Nanterre",
-     "Versailles",
-     "Saint-Denis"
-    ],
-    "bonne": 0,
-    "explication": "Le PSG hésite entre un Parc des Princes agrandi et un nouveau stade à Poissy ou Massy. Luis Enrique a parlé de « décisions difficiles ».",
-    "difficulte": 3
-   }
-  ]
+  "titre": "PSG : Luis Enrique évoque l'avenir du stade, Parc des Princes, Poissy ou Massy",
+  "id": "2026-12-11-psg-stade-luis-enrique-decisions-difficiles"
  },
  {
-  "id": "2026-12-11-mondial-feminin-2027-tirage-bleues",
-  "titre": "Mondial féminin 2027 : les Bleues dans le groupe F avec l'Islande, la Jamaïque et le Cameroun",
-  "rubrique": "sport",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Laurent Bonadei",
+   "Équipe de France féminine"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "",
   "croise": true,
+  "date": "2026-12-11",
+  "echeances": [
+   {
+    "date": "2027-06-24",
+    "label": "Début du Mondial féminin au Brésil"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "São Paulo",
+     "Rio de Janeiro",
+     "Brasília",
+     "Salvador"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quelle ville s'est déroulé, le 11 décembre 2026, le tirage au sort du Mondial féminin 2027 ?",
+    "explication": "Le tirage au sort a eu lieu à Rio de Janeiro, au Brésil. Les Bleues y ont hérité du groupe F, avec l'Islande, la Jamaïque et le Cameroun, pour un Mondial du 24 juin au 25 juillet 2027."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Norvège",
+     "Danemark",
+     "Islande",
+     "Suède"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle équipe d'Europe du Nord figure dans le groupe F des Bleues au Mondial féminin 2027, selon le tirage du 11 décembre 2026 ?",
+    "explication": "L'Islande est dans le groupe F avec la France, la Jamaïque et le Cameroun. Le Mondial se jouera au Brésil du 24 juin au 25 juillet 2027."
+   }
+  ],
   "resume": "Le tirage au sort du 11 décembre 2026 place les Bleues dans le groupe F du Mondial féminin 2027 (Brésil), avec l'Islande, la Jamaïque et le Cameroun.",
   "retenir": [
    "Tirage le vendredi 11 décembre 2026 à Rio de Janeiro",
@@ -856,17 +2194,7 @@
    "Coupe du monde au Brésil du 24 juin au 25 juillet 2027",
    "Sélectionneur : Laurent Bonadei ; tirage jugé « abordable »"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Laurent Bonadei",
-   "Équipe de France féminine"
-  ],
-  "echeances": [
-   {
-    "date": "2027-06-24",
-    "label": "Début du Mondial féminin au Brésil"
-   }
-  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Mondial féminin 2027 : Les Bleues affronteront la Jamaïque, l’Islande et le Cameroun lors du premier tour a",
@@ -894,40 +2222,45 @@
     "url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle ville s'est déroulé, le 11 décembre 2026, le tirage au sort du Mondial féminin 2027 ?",
-    "choix": [
-     "São Paulo",
-     "Rio de Janeiro",
-     "Brasília",
-     "Salvador"
-    ],
-    "bonne": 1,
-    "explication": "Le tirage au sort a eu lieu à Rio de Janeiro, au Brésil. Les Bleues y ont hérité du groupe F, avec l'Islande, la Jamaïque et le Cameroun, pour un Mondial du 24 juin au 25 juillet 2027.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle équipe d'Europe du Nord figure dans le groupe F des Bleues au Mondial féminin 2027, selon le tirage du 11 décembre 2026 ?",
-    "choix": [
-     "Norvège",
-     "Danemark",
-     "Islande",
-     "Suède"
-    ],
-    "bonne": 2,
-    "explication": "L'Islande est dans le groupe F avec la France, la Jamaïque et le Cameroun. Le Mondial se jouera au Brésil du 24 juin au 25 juillet 2027.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Mondial féminin 2027 : les Bleues dans le groupe F avec l'Islande, la Jamaïque et le Cameroun",
+  "id": "2026-12-11-mondial-feminin-2027-tirage-bleues"
  },
  {
-  "id": "2026-12-11-milwaukee-fusillade-centre-islamique",
-  "titre": "Milwaukee : un tireur de 19 ans à la croix gammée attaque un centre islamique",
-  "rubrique": "international",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Police de Milwaukee",
+   "FBI"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Les médias divergent sur qui a abattu le tireur (agent de sécurité, témoin ou individu armé) ; le bilan peut compter le tireur (2 morts selon France 24).",
   "croise": true,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "17 ans",
+     "19 ans",
+     "23 ans",
+     "28 ans"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel âge avait le tireur de l'attaque contre le centre islamique de Milwaukee, le 11 décembre 2026 ?",
+    "explication": "Le tireur avait 19 ans et portait une croix gammée sur son gilet pare-balles. Il a tué une personne et en a blessé une autre avant d'être abattu."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Michigan",
+     "Wisconsin",
+     "Illinois",
+     "Minnesota"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quel État américain se situe le centre islamique Dawa visé par une fusillade le 11 décembre 2026 ?",
+    "explication": "Le centre islamique Dawa visé le 11 décembre 2026 se trouve à Milwaukee, dans le Wisconsin. Un tireur de 19 ans a tué une personne et en a blessé une autre, avant d'être abattu."
+   }
+  ],
   "resume": "Le 11 décembre 2026, un tireur de 19 ans portant une croix gammée tue une personne et en blesse une autre devant le centre islamique Dawa de Milwaukee (Wisconsin).",
   "retenir": [
    "Vendredi 11 décembre 2026, centre islamique Dawa, Milwaukee (Wisconsin)",
@@ -935,12 +2268,7 @@
    "1 mort et 1 blessé, tireur abattu",
    "Police et FBI sur place"
   ],
-  "contexte": "Les médias divergent sur qui a abattu le tireur (agent de sécurité, témoin ou individu armé) ; le bilan peut compter le tireur (2 morts selon France 24).",
-  "acteurs": [
-   "Police de Milwaukee",
-   "FBI"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Le Monde : Etats-Unis : un tireur a fait un mort et un blessé dans une fusillade au centre islamique de Milwaukee",
@@ -968,40 +2296,32 @@
     "url": "https://www.france24.com/fr/am%C3%A9riques/20261211-aux-%C3%A9tats-unis-une-fusillade-fait-plusieurs-victimes-dans-un-centre-islamique-de-milwaukee"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel âge avait le tireur de l'attaque contre le centre islamique de Milwaukee, le 11 décembre 2026 ?",
-    "choix": [
-     "17 ans",
-     "19 ans",
-     "23 ans",
-     "28 ans"
-    ],
-    "bonne": 1,
-    "explication": "Le tireur avait 19 ans et portait une croix gammée sur son gilet pare-balles. Il a tué une personne et en a blessé une autre avant d'être abattu.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Dans quel État américain se situe le centre islamique Dawa visé par une fusillade le 11 décembre 2026 ?",
-    "choix": [
-     "Michigan",
-     "Wisconsin",
-     "Illinois",
-     "Minnesota"
-    ],
-    "bonne": 1,
-    "explication": "Le centre islamique Dawa visé le 11 décembre 2026 se trouve à Milwaukee, dans le Wisconsin. Un tireur de 19 ans a tué une personne et en a blessé une autre, avant d'être abattu.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Milwaukee : un tireur de 19 ans à la croix gammée attaque un centre islamique",
+  "id": "2026-12-11-milwaukee-fusillade-centre-islamique"
  },
  {
-  "id": "2026-12-11-lille-annoeullin-incendie-surveillants",
-  "titre": "Nord : le domicile de deux surveillants de Lille-Annœullin incendié",
-  "rubrique": "societe",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Syndicats pénitentiaires"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Piste des représailles non confirmée par l'enquête.",
   "croise": true,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Lille-Annœullin",
+     "Vendin-le-Vieil",
+     "Maubeuge",
+     "Béthune"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quelle prison travaillent les deux surveillants dont le domicile a été incendié le 9 décembre 2026 dans le Nord ?",
+    "explication": "Le couple travaille à la prison de Lille-Annœullin. Les syndicats évoquent des représailles et réclament l'anonymisation des agents."
+   }
+  ],
   "resume": "Le domicile d'un couple de surveillants de la prison de Lille-Annœullin a été volontairement incendié mercredi 9 décembre 2026 ; les syndicats réclament l'anonymisation des agents.",
   "retenir": [
    "Mercredi 9 décembre 2026 : incendie volontaire du domicile de deux surveillants",
@@ -1009,11 +2329,7 @@
    "Deux individus cagoulés aperçus ; piste de représailles évoquée",
    "Les syndicats demandent une identification par simple matricule"
   ],
-  "contexte": "Piste des représailles non confirmée par l'enquête.",
-  "acteurs": [
-   "Syndicats pénitentiaires"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Nord : Après l’incendie criminel du domicile de deux agents pénitentiaires, les syndicats réclament leur an",
@@ -1036,28 +2352,32 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-surveillants-penitentiaires-attaques-comment-les-proteger-13793-2481435.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle prison travaillent les deux surveillants dont le domicile a été incendié le 9 décembre 2026 dans le Nord ?",
-    "choix": [
-     "Lille-Annœullin",
-     "Vendin-le-Vieil",
-     "Maubeuge",
-     "Béthune"
-    ],
-    "bonne": 0,
-    "explication": "Le couple travaille à la prison de Lille-Annœullin. Les syndicats évoquent des représailles et réclament l'anonymisation des agents.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Nord : le domicile de deux surveillants de Lille-Annœullin incendié",
+  "id": "2026-12-11-lille-annoeullin-incendie-surveillants"
  },
  {
-  "id": "2026-12-11-juan-branco-non-lieu-viols",
-  "titre": "L'avocat Juan Branco obtient un non-lieu dans l'affaire de viols",
-  "rubrique": "societe",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Juan Branco"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Décision non définitive : appel interjeté.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Une relaxe",
+     "Un acquittement",
+     "Un non-lieu",
+     "Un classement sans suite"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle décision judiciaire a obtenu l'avocat Juan Branco le 11 décembre 2026, dans l'enquête pour viols le visant ?",
+    "explication": "Le non-lieu a été rendu le 11 décembre 2026, contre les réquisitions du parquet. Les trois plaignantes ont aussitôt fait appel."
+   }
+  ],
   "resume": "Poursuivi pour viols sur deux femmes et agressions sexuelles sur une troisième, Juan Branco bénéficie d'un non-lieu le 11 décembre 2026 ; les plaignantes font appel.",
   "retenir": [
    "Décision rendue le vendredi 11 décembre 2026",
@@ -1065,11 +2385,7 @@
    "Les réquisitions du parquet n'ont pas été suivies",
    "Les trois plaignantes ont fait appel"
   ],
-  "contexte": "Décision non définitive : appel interjeté.",
-  "acteurs": [
-   "Juan Branco"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "Libération : Poursuivi pour viols et agressions sexuelles sur trois femmes, l’avocat Juan Branco obtient un non-lieu",
@@ -1082,27 +2398,33 @@
     "url": "https://www.sudradio.fr/societe/lavocat-juan-branco-accuse-de-viols-obtient-un-non-lieu"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle décision judiciaire a obtenu l'avocat Juan Branco le 11 décembre 2026, dans l'enquête pour viols le visant ?",
-    "choix": [
-     "Une relaxe",
-     "Un acquittement",
-     "Un non-lieu",
-     "Un classement sans suite"
-    ],
-    "bonne": 2,
-    "explication": "Le non-lieu a été rendu le 11 décembre 2026, contre les réquisitions du parquet. Les trois plaignantes ont aussitôt fait appel.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "L'avocat Juan Branco obtient un non-lieu dans l'affaire de viols",
+  "id": "2026-12-11-juan-branco-non-lieu-viols"
  },
  {
-  "titre": "Intermarché : le loup de Noël génère des centaines de milliers de produits dérivés",
-  "rubrique": "medias",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Intermarché",
+   "Romance"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Chiffre précis des ventes non lu ; une seule source récente (franceinfo).",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Un louveteau",
+     "Un renard",
+     "Un agneau",
+     "Un petit chaperon rouge"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel personnage rejoint le loup dans « Le Mal-Aimé 2 », deuxième spot de Noël d'Intermarché diffusé le 5 décembre 2026 ?",
+    "explication": "Dans « Le Mal-Aimé 2 », le loup est rejoint par un louveteau qu'il tente de convertir aux légumes. Intermarché a déjà vendu plusieurs centaines de milliers de produits dérivés."
+   }
+  ],
   "resume": "Une semaine après « Le Mal-Aimé 2 », son deuxième spot de Noël avec le loup, Intermarché a déjà commercialisé plusieurs centaines de milliers de produits dérivés, selon franceinfo le 11 décembre 2026.",
   "retenir": [
    "Enseigne : Intermarché ; mascotte : le loup de la pub de Noël",
@@ -1110,12 +2432,7 @@
    "Agence : Romance",
    "Plusieurs centaines de milliers de produits dérivés déjà vendus (peluches, porte-clés)"
   ],
-  "contexte": "Chiffre précis des ventes non lu ; une seule source récente (franceinfo).",
-  "acteurs": [
-   "Intermarché",
-   "Romance"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "franceinfo : Derrière le succès de la publicité du loup d'Intermarché, l'appétit commercial dévorant de l'enseigne de grande distribution",
@@ -1123,29 +2440,45 @@
     "url": "https://www.franceinfo.fr/economie/derriere-le-succes-de-la-publicite-du-loup-d-intermarche-l-appetit-commercial-devorant-de-l-enseigne-de-grande-distribution_8319762.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel personnage rejoint le loup dans « Le Mal-Aimé 2 », deuxième spot de Noël d'Intermarché diffusé le 5 décembre 2026 ?",
-    "choix": [
-     "Un louveteau",
-     "Un renard",
-     "Un agneau",
-     "Un petit chaperon rouge"
-    ],
-    "bonne": 0,
-    "explication": "Dans « Le Mal-Aimé 2 », le loup est rejoint par un louveteau qu'il tente de convertir aux légumes. Intermarché a déjà vendu plusieurs centaines de milliers de produits dérivés.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Intermarché : le loup de Noël génère des centaines de milliers de produits dérivés",
   "id": "2026-12-11-intermarche-loup-produits-derives"
  },
  {
-  "id": "2026-12-11-hugo-lloris-retraite",
-  "titre": "Hugo Lloris prend sa retraite à 39 ans",
-  "rubrique": "sport",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Hugo Lloris",
+   "Los Angeles FC"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "",
   "croise": true,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Inter Miami",
+     "Los Angeles FC",
+     "LA Galaxy",
+     "New York City FC"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quel club Hugo Lloris a-t-il terminé sa carrière, annoncée le 11 décembre 2026 ?",
+    "explication": "Hugo Lloris a passé ses trois dernières saisons au Los Angeles FC, en MLS, avant d'annoncer sa retraite le 11 décembre 2026. Il avait 39 ans et était champion du monde 2018."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "122",
+     "135",
+     "145",
+     "158"
+    ],
+    "difficulte": 3,
+    "enonce": "Combien de sélections en équipe de France Hugo Lloris comptait-il à sa retraite, le 11 décembre 2026 ?",
+    "explication": "Hugo Lloris est le recordman de sélections chez les Bleus avec 145 capes. Il avait été champion du monde en 2018 comme capitaine."
+   }
+  ],
   "resume": "L'ancien capitaine des Bleus Hugo Lloris, champion du monde 2018, annonce le 11 décembre 2026 sa retraite à 39 ans, après trois saisons au Los Angeles FC.",
   "retenir": [
    "Annonce le vendredi 11 décembre 2026, à 39 ans",
@@ -1153,12 +2486,7 @@
    "Recordman des sélections en Bleus : 145",
    "Trois dernières saisons au Los Angeles FC (MLS)"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Hugo Lloris",
-   "Los Angeles FC"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Football : L’ancien capitaine des Bleus Hugo Lloris raccroche les crampons",
@@ -1186,39 +2514,45 @@
     "url": "https://www.sudradio.fr/sport-rugby/sport/foot-hugo-lloris-capitaine-des-bleus-lors-du-deuxieme-titre-mondial-prend-sa-retraite-2"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quel club Hugo Lloris a-t-il terminé sa carrière, annoncée le 11 décembre 2026 ?",
-    "choix": [
-     "Inter Miami",
-     "Los Angeles FC",
-     "LA Galaxy",
-     "New York City FC"
-    ],
-    "bonne": 1,
-    "explication": "Hugo Lloris a passé ses trois dernières saisons au Los Angeles FC, en MLS, avant d'annoncer sa retraite le 11 décembre 2026. Il avait 39 ans et était champion du monde 2018.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Combien de sélections en équipe de France Hugo Lloris comptait-il à sa retraite, le 11 décembre 2026 ?",
-    "choix": [
-     "122",
-     "135",
-     "145",
-     "158"
-    ],
-    "bonne": 2,
-    "explication": "Hugo Lloris est le recordman de sélections chez les Bleus avec 145 capes. Il avait été champion du monde en 2018 comme capitaine.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Hugo Lloris prend sa retraite à 39 ans",
+  "id": "2026-12-11-hugo-lloris-retraite"
  },
  {
-  "titre": "« GTA VI » sacré jeu de l'année aux Game Awards",
-  "rubrique": "culture",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Rockstar Games",
+   "Game Awards"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Seuls la télé et la radio sont rattachées ; pas d'article de presse lu.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Hades II",
+     "Ghost of Yōtei",
+     "Clair Obscur: Expedition 33",
+     "Hollow Knight: Silksong"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel jeu a remporté le prix du jeu de l'année aux Game Awards de 2025, avant « GTA VI » en 2026 ?",
+    "explication": "Le jeu français « Clair Obscur: Expedition 33 » avait été sacré en 2025. En 2026, c'est « GTA VI » de Rockstar Games qui lui succède."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Cinq",
+     "Sept",
+     "Neuf",
+     "Onze"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de nominations « GTA VI » avait-il aux Game Awards, dans la nuit du 10 au 11 décembre 2026 ?",
+    "explication": "« GTA VI » était le grand favori avec neuf nominations. Il a remporté le prix du jeu de l'année dans la nuit du 10 au 11 décembre 2026, à Los Angeles."
+   }
+  ],
   "resume": "« Grand Theft Auto VI », de Rockstar Games, est sacré jeu de l'année aux Game Awards, à Los Angeles, dans la nuit du 10 au 11 décembre 2026. Il avait neuf nominations.",
   "retenir": [
    "Nuit de jeudi 10 à vendredi 11 décembre 2026, Los Angeles",
@@ -1226,12 +2560,7 @@
    "Grand favori avec neuf nominations",
    "En 2025, le prix était revenu au jeu français « Clair Obscur: Expedition 33 »"
   ],
-  "contexte": "Seuls la télé et la radio sont rattachées ; pas d'article de presse lu.",
-  "acteurs": [
-   "Rockstar Games",
-   "Game Awards"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "BFMTV : \"Vous nous motivez, et vous nous terrifiez un peu, chaque jour\": \"GTA VI\" sacré jeu de l'année aux Game Awards",
@@ -1249,41 +2578,32 @@
     "url": "https://www.franceinfo.fr/culture/jeux-video/gta-vi/gta-vi-sacre-jeu-video-de-l-annee-aux-game-awards-la-ceremonie-la-plus-prestigieuse-du-secteur_8324457.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel jeu a remporté le prix du jeu de l'année aux Game Awards de 2025, avant « GTA VI » en 2026 ?",
-    "choix": [
-     "Hades II",
-     "Ghost of Yōtei",
-     "Clair Obscur: Expedition 33",
-     "Hollow Knight: Silksong"
-    ],
-    "bonne": 2,
-    "explication": "Le jeu français « Clair Obscur: Expedition 33 » avait été sacré en 2025. En 2026, c'est « GTA VI » de Rockstar Games qui lui succède.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Combien de nominations « GTA VI » avait-il aux Game Awards, dans la nuit du 10 au 11 décembre 2026 ?",
-    "choix": [
-     "Cinq",
-     "Sept",
-     "Neuf",
-     "Onze"
-    ],
-    "bonne": 2,
-    "explication": "« GTA VI » était le grand favori avec neuf nominations. Il a remporté le prix du jeu de l'année dans la nuit du 10 au 11 décembre 2026, à Los Angeles.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "« GTA VI » sacré jeu de l'année aux Game Awards",
   "id": "2026-12-11-game-awards-gta-vi-jeu-de-l-annee"
  },
  {
-  "id": "2026-12-11-euromillions-157-millions-france",
-  "titre": "EuroMillions : un jackpot de plus de 157 millions d'euros gagné en France",
-  "rubrique": "societe",
-  "date": "2026-12-11",
+  "acteurs": [
+   "FDJ United"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Pas d'article de presse écrite lu.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Plus de 130 millions d'euros",
+     "Plus de 157 millions d'euros",
+     "Plus de 175 millions d'euros",
+     "Plus de 215 millions d'euros"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel est le montant du jackpot EuroMillions remporté en France le 11 décembre 2026 ?",
+    "explication": "Un joueur a remporté plus de 157 millions d'euros avec la combinaison 22-25-32-37-39 et les étoiles 3 et 4. Le record français est de 250 millions d'euros, en 2025."
+   }
+  ],
   "resume": "Le jackpot EuroMillions de plus de 157 millions d'euros a été remporté en France le vendredi 11 décembre 2026, annonce FDJ United.",
   "retenir": [
    "Tirage du vendredi 11 décembre 2026",
@@ -1291,11 +2611,7 @@
    "Combinaison : 22-25-32-37-39, étoiles 3 et 4",
    "Record français de 250 millions d'euros en 2025"
   ],
-  "contexte": "Pas d'article de presse écrite lu.",
-  "acteurs": [
-   "FDJ United"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "BFMTV : EuroMillions: le jackpot de plus de 157 millions d'euros remporté en France",
@@ -1318,28 +2634,44 @@
     "url": "https://www.franceinfo.fr/culture/euromillions-le-jackpot-de-157-millions-d-euros-remporte-en-france_8325975.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel est le montant du jackpot EuroMillions remporté en France le 11 décembre 2026 ?",
-    "choix": [
-     "Plus de 130 millions d'euros",
-     "Plus de 157 millions d'euros",
-     "Plus de 175 millions d'euros",
-     "Plus de 215 millions d'euros"
-    ],
-    "bonne": 1,
-    "explication": "Un joueur a remporté plus de 157 millions d'euros avec la combinaison 22-25-32-37-39 et les étoiles 3 et 4. Le record français est de 250 millions d'euros, en 2025.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "EuroMillions : un jackpot de plus de 157 millions d'euros gagné en France",
+  "id": "2026-12-11-euromillions-157-millions-france"
  },
  {
-  "id": "2026-12-11-ethel-caterham-doyenne-humanite-morte",
-  "titre": "Ethel Caterham, doyenne de l'humanité, est morte à 117 ans",
-  "rubrique": "societe",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Ethel Caterham"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "",
   "croise": true,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "114 ans",
+     "115 ans",
+     "117 ans",
+     "119 ans"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel âge avait Ethel Caterham, doyenne de l'humanité, à sa mort le 10 décembre 2026 ?",
+    "explication": "Née en 1909, Ethel Caterham est morte à 117 ans et 111 jours, le jeudi 10 décembre 2026. Doyenne de l'humanité, elle est partie paisiblement dans son sommeil, en Angleterre."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "George V",
+     "Édouard VII",
+     "Édouard VIII",
+     "George VI"
+    ],
+    "difficulte": 3,
+    "enonce": "De quel roi Ethel Caterham était-elle la dernière sujet encore en vie ?",
+    "explication": "Née en 1909, Ethel Caterham était la dernière personne encore en vie à avoir été sujet du roi Édouard VII, qui régna de 1901 à 1910. Elle est morte le 10 décembre 2026."
+   }
+  ],
   "resume": "La Britannique Ethel Caterham, doyenne de l'humanité, est morte jeudi 10 décembre 2026 à 117 ans et 111 jours, annoncent deux organisations spécialisées le 11 décembre.",
   "retenir": [
    "Décès jeudi 10 décembre 2026, « paisiblement dans son sommeil »",
@@ -1347,11 +2679,7 @@
    "Dernière personne en vie à avoir été sujet du roi Édouard VII",
    "Annonce par deux organisations de longévité, dont le Gerontology Research Group"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Ethel Caterham"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Royaume-Uni : Doyenne de l’humanité, la Britannique Ethel Caterham est décédée à 117 ans",
@@ -1374,39 +2702,44 @@
     "url": "https://www.franceinfo.fr/monde/royaume-uni/la-doyenne-de-l-humanite-la-britannique-ethel-caterham-est-morte-a-l-age-de-117-ans-et-111-jours_8325963.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel âge avait Ethel Caterham, doyenne de l'humanité, à sa mort le 10 décembre 2026 ?",
-    "choix": [
-     "114 ans",
-     "115 ans",
-     "117 ans",
-     "119 ans"
-    ],
-    "bonne": 2,
-    "explication": "Née en 1909, Ethel Caterham est morte à 117 ans et 111 jours, le jeudi 10 décembre 2026. Doyenne de l'humanité, elle est partie paisiblement dans son sommeil, en Angleterre.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "De quel roi Ethel Caterham était-elle la dernière sujet encore en vie ?",
-    "choix": [
-     "George V",
-     "Édouard VII",
-     "Édouard VIII",
-     "George VI"
-    ],
-    "bonne": 1,
-    "explication": "Née en 1909, Ethel Caterham était la dernière personne encore en vie à avoir été sujet du roi Édouard VII, qui régna de 1901 à 1910. Elle est morte le 10 décembre 2026.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Ethel Caterham, doyenne de l'humanité, est morte à 117 ans",
+  "id": "2026-12-11-ethel-caterham-doyenne-humanite-morte"
  },
  {
-  "titre": "Don McLean, l'auteur d'« American Pie », est mort à 81 ans",
-  "rubrique": "culture",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Don McLean"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "American Pie",
+     "Hotel California",
+     "Sweet Caroline",
+     "Imagine"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle chanson culte a rendu célèbre Don McLean, mort à 81 ans en décembre 2026 ?",
+    "explication": "Don McLean est l'auteur d'« American Pie », chanson de près de neuf minutes. Elle évoque « le jour où la musique est morte », en référence à un accident d'avion en 1959."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "76 ans",
+     "79 ans",
+     "81 ans",
+     "84 ans"
+    ],
+    "difficulte": 2,
+    "enonce": "À quel âge Don McLean est-il mort, selon l'annonce de ses proches le 10 décembre 2026 ?",
+    "explication": "Don McLean est mort à 81 ans en Californie. Ses proches ont annoncé la nouvelle sur son compte Instagram, le 10 décembre 2026."
+   }
+  ],
   "resume": "Le chanteur américain Don McLean, auteur d'« American Pie », est mort à 81 ans en Californie, annoncent ses proches le 10 décembre 2026.",
   "retenir": [
    "Mort annoncée par ses proches sur Instagram, le 10 décembre 2026",
@@ -1414,11 +2747,7 @@
    "« American Pie » : chanson culte de près de neuf minutes",
    "Évoque « le jour où la musique est morte », l'accident d'avion de 1959"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Don McLean"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "BFMTV : Don McLean, le chanteur du tube \"American Pie\", est mort à l'âge de 81 ans",
@@ -1431,51 +2760,39 @@
     "url": "https://www.lemonde.fr/disparitions/article/2026/12/11/don-mclean-chanteur-folk-americain-auteur-de-l-emblematique-american-pie-est-mort-a-81-ans_6820510_3382.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle chanson culte a rendu célèbre Don McLean, mort à 81 ans en décembre 2026 ?",
-    "choix": [
-     "American Pie",
-     "Hotel California",
-     "Sweet Caroline",
-     "Imagine"
-    ],
-    "bonne": 0,
-    "explication": "Don McLean est l'auteur d'« American Pie », chanson de près de neuf minutes. Elle évoque « le jour où la musique est morte », en référence à un accident d'avion en 1959.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "À quel âge Don McLean est-il mort, selon l'annonce de ses proches le 10 décembre 2026 ?",
-    "choix": [
-     "76 ans",
-     "79 ans",
-     "81 ans",
-     "84 ans"
-    ],
-    "bonne": 2,
-    "explication": "Don McLean est mort à 81 ans en Californie. Ses proches ont annoncé la nouvelle sur son compte Instagram, le 10 décembre 2026.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Don McLean, l'auteur d'« American Pie », est mort à 81 ans",
   "id": "2026-12-11-don-mclean-mort-american-pie"
  },
  {
-  "titre": "Covid : les passages aux urgences augmentent de 25 %",
-  "rubrique": "sciences",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Santé publique France"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Une seule source lue (BFMTV) ; le nom du variant n'est pas confirmé dans les extraits lus.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "5 %",
+     "15 %",
+     "25 %",
+     "35 %"
+    ],
+    "difficulte": 2,
+    "enonce": "De combien ont progressé les passages aux urgences pour suspicion de Covid-19 en France la semaine du 30 novembre au 6 décembre 2026 ?",
+    "explication": "Santé publique France relève +25 % de passages aux urgences pour suspicion de Covid-19 cette semaine-là. Un nouveau variant circule."
+   }
+  ],
   "resume": "Selon Santé publique France, les passages aux urgences pour suspicion de Covid-19 ont progressé de 25 % la semaine du 30 novembre au 6 décembre 2026. Un nouveau variant circule.",
   "retenir": [
    "Bulletin de Santé publique France : +25 % de passages aux urgences pour suspicion de Covid-19",
    "Semaine du 30 novembre au 6 décembre 2026",
    "Un nouveau variant du Covid est en circulation"
   ],
-  "contexte": "Une seule source lue (BFMTV) ; le nom du variant n'est pas confirmé dans les extraits lus.",
-  "acteurs": [
-   "Santé publique France"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "BFMTV : Dangerosité, circulation mondiale, vaccin… Ce que l'on sait du nouveau variant du Covid",
@@ -1483,29 +2800,45 @@
     "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-dangerosite-circulation-mondiale-vaccin-ce-que-l-on-sait-du-nouveau-variant-du-covid_VN-202612110101.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "De combien ont progressé les passages aux urgences pour suspicion de Covid-19 en France la semaine du 30 novembre au 6 décembre 2026 ?",
-    "choix": [
-     "5 %",
-     "15 %",
-     "25 %",
-     "35 %"
-    ],
-    "bonne": 2,
-    "explication": "Santé publique France relève +25 % de passages aux urgences pour suspicion de Covid-19 cette semaine-là. Un nouveau variant circule.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Covid : les passages aux urgences augmentent de 25 %",
   "id": "2026-12-11-covid-nouveau-variant-urgences-hausse"
  },
  {
-  "id": "2026-12-11-budget-2027-49-3-recettes-rn-abstention",
-  "titre": "Budget 2027 : Lecornu engage le 49.3 sur les recettes, le RN ne censurera pas",
-  "rubrique": "politique",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Rassemblement national"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Seules la presse et la télé sont rattachées ; aucun article de radio lu sur ce point précis.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Gabriel Attal",
+     "Sébastien Lecornu",
+     "Michel Barnier",
+     "François Bayrou"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel Premier ministre a engagé, le 11 décembre 2026, la responsabilité du gouvernement par le 49.3 sur la partie recettes du budget 2027 ?",
+    "explication": "Sébastien Lecornu a engagé le 49.3 sur la partie recettes du budget le 11 décembre 2026. Il a estimé que la perspective d'une crise financière était écartée."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Le Parti socialiste",
+     "Les Républicains",
+     "Le Rassemblement national",
+     "Les Écologistes"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel parti a jugé, le 11 décembre 2026, qu'un compromis sur l'abattement fiscal des retraités suffisait à ne pas censurer le gouvernement Lecornu ?",
+    "explication": "Le Rassemblement national a estimé que le compromis proposé sur l'abattement fiscal des retraités pouvait suffire à ne pas censurer. Le risque de motion de censure s'éloigne donc sur le budget 2027."
+   }
+  ],
   "resume": "Sébastien Lecornu engage le 11 décembre 2026 le 49.3 sur la partie recettes du budget 2027. Le RN juge le compromis sur les retraités suffisant pour ne pas censurer.",
   "retenir": [
    "Vendredi 11 décembre 2026 : Sébastien Lecornu engage la responsabilité du gouvernement (article 49.3) sur la partie recettes du budget 2027",
@@ -1513,12 +2846,7 @@
    "Lecornu : « la perspective d'une crise financière est, à cette heure, écartée »",
    "Le gouvernement veut aussi faire davantage contribuer les grandes entreprises (surtaxe d'impôt sur les sociétés réduite moins que prévu)"
   ],
-  "contexte": "Seules la presse et la télé sont rattachées ; aucun article de radio lu sur ce point précis.",
-  "acteurs": [
-   "Sébastien Lecornu",
-   "Rassemblement national"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "Libération : Budget : le risque de censure s’éloigne, Sébastien Lecornu estime que la «crise financière» aussi",
@@ -1541,40 +2869,32 @@
     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-gouvernement-veut-mettre-les-grandes-entreprises-davantage-a-contribution"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel Premier ministre a engagé, le 11 décembre 2026, la responsabilité du gouvernement par le 49.3 sur la partie recettes du budget 2027 ?",
-    "choix": [
-     "Gabriel Attal",
-     "Sébastien Lecornu",
-     "Michel Barnier",
-     "François Bayrou"
-    ],
-    "bonne": 1,
-    "explication": "Sébastien Lecornu a engagé le 49.3 sur la partie recettes du budget le 11 décembre 2026. Il a estimé que la perspective d'une crise financière était écartée.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Quel parti a jugé, le 11 décembre 2026, qu'un compromis sur l'abattement fiscal des retraités suffisait à ne pas censurer le gouvernement Lecornu ?",
-    "choix": [
-     "Le Parti socialiste",
-     "Les Républicains",
-     "Le Rassemblement national",
-     "Les Écologistes"
-    ],
-    "bonne": 2,
-    "explication": "Le Rassemblement national a estimé que le compromis proposé sur l'abattement fiscal des retraités pouvait suffire à ne pas censurer. Le risque de motion de censure s'éloigne donc sur le budget 2027.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Budget 2027 : Lecornu engage le 49.3 sur les recettes, le RN ne censurera pas",
+  "id": "2026-12-11-budget-2027-49-3-recettes-rn-abstention"
  },
  {
-  "id": "2026-12-11-anthropic-etude-ia-depasser-humains-2028",
-  "titre": "IA : des économistes d'Anthropic jugent possible un dépassement des meilleurs humains d'ici fin 2028",
-  "rubrique": "sciences",
-  "date": "2026-12-11",
+  "acteurs": [
+   "Anthropic"
+  ],
   "ajoute": "2026-12-12",
+  "contexte": "Estimation prospective, non un fait établi.",
   "croise": false,
+  "date": "2026-12-11",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Fin 2026",
+     "Fin 2028",
+     "Fin 2030",
+     "Fin 2035"
+    ],
+    "difficulte": 3,
+    "enonce": "Selon des économistes d'Anthropic (étude relayée le 11 décembre 2026), d'ici quelle année l'IA pourrait dépasser les meilleurs humains dans la plupart des domaines du savoir ?",
+    "explication": "Ces économistes estiment à plus de 50 % la probabilité d'un dépassement d'ici fin 2028. Il s'agit d'une projection et non d'un fait établi."
+   }
+  ],
   "resume": "Selon des économistes d'Anthropic, l'IA aurait plus de 50 % de chances de dépasser les meilleurs humains dans la plupart des domaines du savoir d'ici fin 2028.",
   "retenir": [
    "Étude relayée le 11 décembre 2026",
@@ -1582,11 +2902,7 @@
    "Horizon : d'ici fin 2028",
    "Estimation d'économistes d'Anthropic"
   ],
-  "contexte": "Estimation prospective, non un fait établi.",
-  "acteurs": [
-   "Anthropic"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "Europe 1 : «Plus de 50 % de chances» : l'intelligence artificielle pourrait dépasser les meilleurs humains dès 2028, sel",
@@ -1599,27 +2915,32 @@
     "url": "https://rmc.bfmtv.com/actualites/tech/video-l-ia-pourrait-depasser-les-humains-d-ici-a-2028_VN-202612110287.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Selon des économistes d'Anthropic (étude relayée le 11 décembre 2026), d'ici quelle année l'IA pourrait dépasser les meilleurs humains dans la plupart des domaines du savoir ?",
-    "choix": [
-     "Fin 2026",
-     "Fin 2028",
-     "Fin 2030",
-     "Fin 2035"
-    ],
-    "bonne": 1,
-    "explication": "Ces économistes estiment à plus de 50 % la probabilité d'un dépassement d'ici fin 2028. Il s'agit d'une projection et non d'un fait établi.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "IA : des économistes d'Anthropic jugent possible un dépassement des meilleurs humains d'ici fin 2028",
+  "id": "2026-12-11-anthropic-etude-ia-depasser-humains-2028"
  },
  {
-  "titre": "L'UE veut interdire l'élevage des poules en cage dans 12 ans",
-  "rubrique": "environnement",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Commission européenne"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Proposition à adopter par les États et le Parlement européen.",
   "croise": false,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Cinq ans",
+     "Huit ans",
+     "Douze ans",
+     "Quinze ans"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans combien d'années la Commission européenne propose-t-elle d'interdire les cages pour les poules pondeuses (annonce du 9 décembre 2026) ?",
+    "explication": "La Commission propose d'interdire les cages d'ici douze ans. Un tiers des poules pondeuses de l'UE y sont encore élevées."
+   }
+  ],
   "resume": "La Commission européenne propose le 9 décembre 2026 d'interdire d'ici douze ans l'élevage de poules pondeuses en cage. En France, plus d'une poule sur cinq est encore en cage.",
   "retenir": [
    "Proposition de la Commission européenne, mercredi 9 décembre 2026",
@@ -1627,11 +2948,7 @@
    "Un tiers des poules pondeuses de l'UE sont encore élevées en cage",
    "En France, plus d'une poule pondeuse sur cinq"
   ],
-  "contexte": "Proposition à adopter par les États et le Parlement européen.",
-  "acteurs": [
-   "Commission européenne"
-  ],
-  "echeances": [],
+  "rubrique": "environnement",
   "sources": [
    {
     "nom": "France 24 : L'Union Européenne va légiférer pour mettre fin à l'élevage des poules en cage",
@@ -1644,28 +2961,45 @@
     "url": "https://www.tf1info.fr/societe/reportage-vers-la-fin-des-oeufs-de-poules-en-cage-un-eleveur-breton-de-landehen-dans-les-cotes-d-armor-explique-combien-la-transformation-radicale-de-son-exploitation-va-couter-2480980.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans combien d'années la Commission européenne propose-t-elle d'interdire les cages pour les poules pondeuses (annonce du 9 décembre 2026) ?",
-    "choix": [
-     "Cinq ans",
-     "Huit ans",
-     "Douze ans",
-     "Quinze ans"
-    ],
-    "bonne": 2,
-    "explication": "La Commission propose d'interdire les cages d'ici douze ans. Un tiers des poules pondeuses de l'UE y sont encore élevées.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "L'UE veut interdire l'élevage des poules en cage dans 12 ans",
   "id": "2026-12-10-ue-poules-en-cage-interdiction"
  },
  {
-  "titre": "Sept tonnes de cocaïne saisies par la Marine nationale",
-  "rubrique": "societe",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Marine nationale",
+   "Emmanuel Macron"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "",
   "croise": false,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "3 tonnes",
+     "5 tonnes",
+     "7 tonnes",
+     "9 tonnes"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de tonnes de cocaïne la Marine nationale a-t-elle saisies dans l'Atlantique, selon l'annonce du 10 décembre 2026 ?",
+    "explication": "La Marine nationale a saisi sept tonnes de cocaïne en haute mer, la plus importante saisie de 2026. Il s'agit de la dixième opération de l'année."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Le 28 novembre",
+     "Le 1er décembre",
+     "Le 3 décembre",
+     "Le 6 décembre"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel jour a eu lieu l'opération de saisie de sept tonnes de cocaïne menée par la Marine nationale en décembre 2026 ?",
+    "explication": "L'opération en haute mer a eu lieu le 3 décembre 2026, avant l'annonce de Macron le 10. Elle était dirigée par les forces armées aux Antilles."
+   }
+  ],
   "resume": "La Marine nationale a saisi sept tonnes de cocaïne en haute mer, dans l'Atlantique, lors d'une opération le 3 décembre 2026. Macron l'annonce le 10 décembre.",
   "retenir": [
    "Saisie de 7 tonnes de cocaïne dans l'Atlantique, opération du 3 décembre 2026",
@@ -1673,12 +3007,7 @@
    "Opération conduite par les forces armées aux Antilles",
    "Annonce d'Emmanuel Macron jeudi 10 décembre : « coup majeur » aux narcotrafiquants"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Marine nationale",
-   "Emmanuel Macron"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "Sud Radio : La Marine nationale saisit sept tonnes de cocaïne dans l’Atlantique",
@@ -1696,40 +3025,44 @@
     "url": "https://www.franceinfo.fr/societe/drogue/sept-tonnes-de-cocaine-saisies-lors-d-une-operation-de-la-marine-nationale-dans-l-ocean-atlantique-un-record_8324106.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de tonnes de cocaïne la Marine nationale a-t-elle saisies dans l'Atlantique, selon l'annonce du 10 décembre 2026 ?",
-    "choix": [
-     "3 tonnes",
-     "5 tonnes",
-     "7 tonnes",
-     "9 tonnes"
-    ],
-    "bonne": 2,
-    "explication": "La Marine nationale a saisi sept tonnes de cocaïne en haute mer, la plus importante saisie de 2026. Il s'agit de la dixième opération de l'année.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel jour a eu lieu l'opération de saisie de sept tonnes de cocaïne menée par la Marine nationale en décembre 2026 ?",
-    "choix": [
-     "Le 28 novembre",
-     "Le 1er décembre",
-     "Le 3 décembre",
-     "Le 6 décembre"
-    ],
-    "bonne": 2,
-    "explication": "L'opération en haute mer a eu lieu le 3 décembre 2026, avant l'annonce de Macron le 10. Elle était dirigée par les forces armées aux Antilles.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Sept tonnes de cocaïne saisies par la Marine nationale",
   "id": "2026-12-10-sept-tonnes-cocaine-atlantique"
  },
  {
-  "titre": "Insee : 343 000 personnes sans domicile en France en 2025",
-  "rubrique": "societe",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Insee"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "20 Minutes arrondit à « près de 350 000 » ; les autres médias donnent 343 000.",
   "croise": true,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "243 000",
+     "293 000",
+     "343 000",
+     "393 000"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de personnes étaient sans domicile en France métropolitaine en 2025, selon l'étude de l'Insee publiée le 10 décembre 2026 ?",
+    "explication": "L'Insee en compte 343 000 en 2025, dont un tiers de mineurs. Près de 40 000 vivent à la rue, le reste est hébergé ou logé en urgence."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "2002",
+     "2007",
+     "2012",
+     "2017"
+    ],
+    "difficulte": 3,
+    "enonce": "Depuis quelle année le nombre de personnes sans domicile a-t-il doublé en France, selon l'Insee (étude du 10 décembre 2026) ?",
+    "explication": "À périmètre comparable, le nombre de sans-domicile a doublé depuis 2012, selon l'Insee. C'est la première enquête de terrain de ce type en quinze ans."
+   }
+  ],
   "resume": "Selon une étude de l'Insee publiée le 10 décembre 2026, 343 000 personnes étaient sans domicile en 2025, soit deux fois plus qu'en 2012. Un tiers sont mineures.",
   "retenir": [
    "Étude Insee publiée jeudi 10 décembre 2026, la première depuis 15 ans",
@@ -1737,11 +3070,7 @@
    "Chiffre doublé depuis 2012 à périmètre comparable",
    "Près de 40 000 personnes vivent à la rue"
   ],
-  "contexte": "20 Minutes arrondit à « près de 350 000 » ; les autres médias donnent 343 000.",
-  "acteurs": [
-   "Insee"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Davantage d’enfants, de familles et d’immigrés… Le nombre de personnes sans domicile a doublé en France",
@@ -1774,40 +3103,45 @@
     "url": "https://www.rfi.fr/fr/france/20261210-france-343000-personnes-sans-domicile-en-2025-dont-pr%C3%A8s-d-un-tiers-de-mineurs-selon-l-insee"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de personnes étaient sans domicile en France métropolitaine en 2025, selon l'étude de l'Insee publiée le 10 décembre 2026 ?",
-    "choix": [
-     "243 000",
-     "293 000",
-     "343 000",
-     "393 000"
-    ],
-    "bonne": 2,
-    "explication": "L'Insee en compte 343 000 en 2025, dont un tiers de mineurs. Près de 40 000 vivent à la rue, le reste est hébergé ou logé en urgence.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Depuis quelle année le nombre de personnes sans domicile a-t-il doublé en France, selon l'Insee (étude du 10 décembre 2026) ?",
-    "choix": [
-     "2002",
-     "2007",
-     "2012",
-     "2017"
-    ],
-    "bonne": 2,
-    "explication": "À périmètre comparable, le nombre de sans-domicile a doublé depuis 2012, selon l'Insee. C'est la première enquête de terrain de ce type en quinze ans.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Insee : 343 000 personnes sans domicile en France en 2025",
   "id": "2026-12-10-sans-domicile-insee-343000"
  },
  {
-  "titre": "Le sabre de Napoléon à Marengo vendu 3,2 millions d'euros",
-  "rubrique": "culture",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Napoléon Bonaparte",
+   "Sotheby's"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "",
   "croise": false,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "1,2 million d'euros",
+     "2,2 millions d'euros",
+     "3,2 millions d'euros",
+     "4,2 millions d'euros"
+    ],
+    "difficulte": 2,
+    "enonce": "À quel prix le sabre de Napoléon porté à Marengo a-t-il été adjugé le 10 décembre 2026 à Paris ?",
+    "explication": "Le sabre a été vendu 3,2 millions d'euros par Sotheby's. Il est classé monument historique et était resté plus de deux siècles dans la famille de l'empereur."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Hohenlinden",
+     "Arcole",
+     "Marengo",
+     "Rivoli"
+    ],
+    "difficulte": 3,
+    "enonce": "Le sabre de Napoléon vendu en décembre 2026 avait été porté lors de quelle bataille, livrée le 14 juin 1800 ?",
+    "explication": "Napoléon portait ce sabre le 14 juin 1800 à Marengo. Il a été adjugé 3,2 millions d'euros le 10 décembre 2026 à Paris, selon Sotheby's."
+   }
+  ],
   "resume": "Le sabre porté par Napoléon à la bataille de Marengo est adjugé 3,2 millions d'euros jeudi 10 décembre 2026 à Paris, selon Sotheby's.",
   "retenir": [
    "Vente aux enchères jeudi 10 décembre 2026 à Paris, maison Sotheby's",
@@ -1815,12 +3149,7 @@
    "Sabre porté par Napoléon le 14 juin 1800 à Marengo",
    "Classé monument historique, conservé plus de deux siècles dans la famille de l'empereur"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Napoléon Bonaparte",
-   "Sotheby's"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "Europe 1 : Le sabre de Napoléon porté à la bataille de Marengo vendu aux enchères pour 3,2 millions d'euros",
@@ -1833,32 +3162,7 @@
     "url": "https://www.tf1info.fr/traditions-et-patrimoine/un-objet-historique-le-sabre-de-napoleon-a-la-bataille-de-marengo-vendu-aux-encheres-pour-3-2-millions-d-euros-2481221.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quel prix le sabre de Napoléon porté à Marengo a-t-il été adjugé le 10 décembre 2026 à Paris ?",
-    "choix": [
-     "1,2 million d'euros",
-     "2,2 millions d'euros",
-     "3,2 millions d'euros",
-     "4,2 millions d'euros"
-    ],
-    "bonne": 2,
-    "explication": "Le sabre a été vendu 3,2 millions d'euros par Sotheby's. Il est classé monument historique et était resté plus de deux siècles dans la famille de l'empereur.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Le sabre de Napoléon vendu en décembre 2026 avait été porté lors de quelle bataille, livrée le 14 juin 1800 ?",
-    "choix": [
-     "Hohenlinden",
-     "Arcole",
-     "Marengo",
-     "Rivoli"
-    ],
-    "bonne": 2,
-    "explication": "Napoléon portait ce sabre le 14 juin 1800 à Marengo. Il a été adjugé 3,2 millions d'euros le 10 décembre 2026 à Paris, selon Sotheby's.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Le sabre de Napoléon à Marengo vendu 3,2 millions d'euros",
   "id": "2026-12-10-sabre-napoleon-marengo-vendu"
  },
  {
@@ -1915,11 +3219,41 @@
   "id": "2026-12-10-rubio-zelensky-ingrat-macron-rencontre-reportee"
  },
  {
-  "titre": "Poutine : conférence de fin d'année, invitation à Zelensky à Moscou",
-  "rubrique": "international",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Vladimir Poutine",
+   "Volodymyr Zelensky"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "",
   "croise": true,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Moscou",
+     "Istanbul",
+     "Minsk",
+     "Riyad"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle ville Vladimir Poutine a-t-il proposée à Volodymyr Zelensky pour une rencontre lors de sa conférence du 10 décembre 2026 ?",
+    "explication": "Poutine a invité Zelensky à Moscou lors de sa conférence annuelle, plutôt sobre. La France s'est montrée franchement sceptique."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Donetsk",
+     "Kharkiv",
+     "Zaporijjia",
+     "Odessa"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle ville le ministère russe de la Défense présente-t-il comme une priorité avant la conférence de Poutine du 10 décembre 2026 ?",
+    "explication": "Le ministère russe fait de « la libération de Donetsk » une priorité, selon Le Monde. La conférence est un marathon médiatique instauré depuis 2001."
+   }
+  ],
   "resume": "Le 10 décembre 2026, Poutine tient sa conférence annuelle, plutôt sobre. Il affirme que l'arsenal nucléaire russe est « supérieur » à celui de l'Otan et invite Zelensky à Moscou.",
   "retenir": [
    "Conférence annuelle jeudi 10 décembre 2026 à Moscou, la cinquième en guerre",
@@ -1927,12 +3261,7 @@
    "Invite Volodymyr Zelensky à Moscou ; la France est sceptique",
    "Le ministère russe de la Défense fait de « la libération de Donetsk » une priorité"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Vladimir Poutine",
-   "Volodymyr Zelensky"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Guerre en Ukraine : Un Poutine sobre invite Zelensky à Moscou, la France franchement sceptique",
@@ -1960,40 +3289,32 @@
     "url": "https://www.tf1info.fr/international/videos/video-russie-les-coulisses-de-la-conference-de-presse-annuelle-de-vladimir-poutine-8375-2481183.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle ville Vladimir Poutine a-t-il proposée à Volodymyr Zelensky pour une rencontre lors de sa conférence du 10 décembre 2026 ?",
-    "choix": [
-     "Moscou",
-     "Istanbul",
-     "Minsk",
-     "Riyad"
-    ],
-    "bonne": 0,
-    "explication": "Poutine a invité Zelensky à Moscou lors de sa conférence annuelle, plutôt sobre. La France s'est montrée franchement sceptique.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Quelle ville le ministère russe de la Défense présente-t-il comme une priorité avant la conférence de Poutine du 10 décembre 2026 ?",
-    "choix": [
-     "Donetsk",
-     "Kharkiv",
-     "Zaporijjia",
-     "Odessa"
-    ],
-    "bonne": 0,
-    "explication": "Le ministère russe fait de « la libération de Donetsk » une priorité, selon Le Monde. La conférence est un marathon médiatique instauré depuis 2001.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Poutine : conférence de fin d'année, invitation à Zelensky à Moscou",
   "id": "2026-12-10-poutine-conference-fin-annee"
  },
  {
-  "titre": "Jean-Vincent Placé condamné à huit mois sous bracelet électronique",
-  "rubrique": "societe",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Jean-Vincent Placé"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Deux médias seulement rapportent la décision.",
   "croise": false,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Six mois de prison avec sursis",
+     "Huit mois sous bracelet électronique",
+     "Un an de prison ferme",
+     "Dix-huit mois avec sursis"
+    ],
+    "difficulte": 2,
+    "enonce": "À quelle peine Jean-Vincent Placé a-t-il été condamné le 10 décembre 2026 pour agressions sexuelles sur deux femmes ?",
+    "explication": "L'ex-secrétaire d'État est condamné à huit mois sous bracelet électronique. Il va faire appel de cette décision rendue jeudi 10 décembre 2026."
+   }
+  ],
   "resume": "L'ex-secrétaire d'État Jean-Vincent Placé est condamné le 10 décembre 2026 à huit mois sous bracelet électronique pour agressions sexuelles sur deux femmes. Il va faire appel.",
   "retenir": [
    "Jugement jeudi 10 décembre 2026",
@@ -2001,11 +3322,7 @@
    "Agressions sexuelles sur deux femmes, dont une ancienne collaboratrice",
    "Jean-Vincent Placé va faire appel"
   ],
-  "contexte": "Deux médias seulement rapportent la décision.",
-  "acteurs": [
-   "Jean-Vincent Placé"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "Libération : L’ex-secrétaire d’Etat Jean-Vincent Placé condamné à huit mois sous bracelet pour agressions sexuelles sur deux femmes",
@@ -2018,20 +3335,7 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/l-ancien-senateur-ecologiste-jean-vincent-place-condamne-a-huit-mois-sous-bracelet-pour-agressions-sexuelles-2481168.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quelle peine Jean-Vincent Placé a-t-il été condamné le 10 décembre 2026 pour agressions sexuelles sur deux femmes ?",
-    "choix": [
-     "Six mois de prison avec sursis",
-     "Huit mois sous bracelet électronique",
-     "Un an de prison ferme",
-     "Dix-huit mois avec sursis"
-    ],
-    "bonne": 1,
-    "explication": "L'ex-secrétaire d'État est condamné à huit mois sous bracelet électronique. Il va faire appel de cette décision rendue jeudi 10 décembre 2026.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Jean-Vincent Placé condamné à huit mois sous bracelet électronique",
   "id": "2026-12-10-place-condamne-bracelet"
  },
  {
@@ -2103,11 +3407,42 @@
   "id": "2026-12-10-nvidia-huang-salaire-un-dollar"
  },
  {
-  "titre": "Navi Pillay reçoit le prix Nobel de la paix à Oslo",
-  "rubrique": "international",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Navi Pillay",
+   "Cour pénale internationale",
+   "Donald Trump"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "",
   "croise": false,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Navi Pillay",
+     "Amal Clooney",
+     "Fatou Bensouda",
+     "Louise Arbour"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle juriste a reçu le prix Nobel de la paix à Oslo le 10 décembre 2026 ?",
+    "explication": "Navi Pillay, juriste sud-africaine, a reçu le prix à Oslo. Elle y a dénoncé les attaques « honteuses » des grandes puissances contre la justice internationale."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "La Cour pénale internationale",
+     "La Cour internationale de justice",
+     "La Cour européenne des droits de l'homme",
+     "Le Tribunal pénal pour l'ex-Yougoslavie"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle institution Navi Pillay a-t-elle défendue en recevant son Nobel de la paix le 10 décembre 2026 ?",
+    "explication": "Elle a critiqué les sanctions américaines et les mandats d'arrêt russes visant des responsables de la CPI. Elle a jugé « irresponsables » les critiques de Donald Trump."
+   }
+  ],
   "resume": "La juriste sud-africaine Navi Pillay reçoit son prix Nobel de la paix à Oslo, le 10 décembre 2026. Elle dénonce les attaques « honteuses » contre la CPI.",
   "retenir": [
    "Remise jeudi 10 décembre 2026 à Oslo",
@@ -2115,13 +3450,7 @@
    "Dénonce les sanctions américaines et les mandats d'arrêt russes visant des responsables de la CPI",
    "Qualifie d'« irresponsables » les critiques de Donald Trump"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Navi Pillay",
-   "Cour pénale internationale",
-   "Donald Trump"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Libération : En recevant le prix Nobel de la Paix, Navi Pillay fustige les attaques «honteuses» contre la justice internationale",
@@ -2134,51 +3463,51 @@
     "url": "https://www.rfi.fr/fr/monde/20261210-nobel-de-la-paix-navi-pillay-d%C3%A9nonce-les-attaques-honteuses-des-grandes-puissances-contre-la-cpi"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle juriste a reçu le prix Nobel de la paix à Oslo le 10 décembre 2026 ?",
-    "choix": [
-     "Navi Pillay",
-     "Amal Clooney",
-     "Fatou Bensouda",
-     "Louise Arbour"
-    ],
-    "bonne": 0,
-    "explication": "Navi Pillay, juriste sud-africaine, a reçu le prix à Oslo. Elle y a dénoncé les attaques « honteuses » des grandes puissances contre la justice internationale.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quelle institution Navi Pillay a-t-elle défendue en recevant son Nobel de la paix le 10 décembre 2026 ?",
-    "choix": [
-     "La Cour pénale internationale",
-     "La Cour internationale de justice",
-     "La Cour européenne des droits de l'homme",
-     "Le Tribunal pénal pour l'ex-Yougoslavie"
-    ],
-    "bonne": 0,
-    "explication": "Elle a critiqué les sanctions américaines et les mandats d'arrêt russes visant des responsables de la CPI. Elle a jugé « irresponsables » les critiques de Donald Trump.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Navi Pillay reçoit le prix Nobel de la paix à Oslo",
   "id": "2026-12-10-nobel-paix-navi-pillay-oslo"
  },
  {
-  "titre": "Met Office : 2027 sera « très probablement » l'année la plus chaude",
-  "rubrique": "environnement",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Met Office"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "",
   "croise": false,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le Met Office (Royaume-Uni)",
+     "La NOAA (États-Unis)",
+     "Météo-France (France)",
+     "Copernicus (Union européenne)"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel service météorologique a prévu, le 10 décembre 2026, que 2027 serait « très probablement » l'année la plus chaude ?",
+    "explication": "Le Met Office a publié ces prévisions jeudi 10 décembre 2026. Il table sur +1,7 °C au-dessus des niveaux préindustriels."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "+1,3 °C",
+     "+1,5 °C",
+     "+1,7 °C",
+     "+1,9 °C"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel écart de température mondiale le Met Office prévoit-il pour 2027 par rapport à l'ère préindustrielle ?",
+    "explication": "Le Met Office prévoit +1,7 °C en 2027, un record de chaleur. Il estime cette année « très probablement » la plus chaude jamais enregistrée."
+   }
+  ],
   "resume": "Le Met Office britannique prévoit le 10 décembre 2026 que 2027 sera « très probablement » l'année la plus chaude, à +1,7 °C au-dessus de l'ère préindustrielle.",
   "retenir": [
    "Prévisions publiées jeudi 10 décembre 2026 par le Met Office britannique",
    "2027 : « très probablement » l'année la plus chaude jamais enregistrée",
    "Température moyenne mondiale : +1,7 °C par rapport au niveau préindustriel"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Met Office"
-  ],
-  "echeances": [],
+  "rubrique": "environnement",
   "sources": [
    {
     "nom": "Europe 1 : 2027 sera «très probablement» l'année la plus chaude sur la planète, selon la météo britannique",
@@ -2191,32 +3520,7 @@
     "url": "https://www.tf1info.fr/environnement-ecologie/climat-2027-sera-tres-probablement-l-annee-la-plus-chaude-jamais-enregistree-dans-le-monde-2481118.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel service météorologique a prévu, le 10 décembre 2026, que 2027 serait « très probablement » l'année la plus chaude ?",
-    "choix": [
-     "Le Met Office (Royaume-Uni)",
-     "La NOAA (États-Unis)",
-     "Météo-France (France)",
-     "Copernicus (Union européenne)"
-    ],
-    "bonne": 0,
-    "explication": "Le Met Office a publié ces prévisions jeudi 10 décembre 2026. Il table sur +1,7 °C au-dessus des niveaux préindustriels.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel écart de température mondiale le Met Office prévoit-il pour 2027 par rapport à l'ère préindustrielle ?",
-    "choix": [
-     "+1,3 °C",
-     "+1,5 °C",
-     "+1,7 °C",
-     "+1,9 °C"
-    ],
-    "bonne": 2,
-    "explication": "Le Met Office prévoit +1,7 °C en 2027, un record de chaleur. Il estime cette année « très probablement » la plus chaude jamais enregistrée.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Met Office : 2027 sera « très probablement » l'année la plus chaude",
   "id": "2026-12-10-met-office-2027-annee-la-plus-chaude"
  },
  {
@@ -2326,11 +3630,41 @@
   "id": "2026-12-10-maprimerenov-enveloppe-rabotee-2027"
  },
  {
-  "titre": "Macron : l'IA ouvre le « cinquième âge de la guerre »",
-  "rubrique": "politique",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Emmanuel Macron",
+   "École de guerre"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Les médias rapportent les mêmes citations du président.",
   "croise": true,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "« Le quatrième âge de la guerre »",
+     "« Le cinquième âge de la guerre »",
+     "« La troisième révolution militaire »",
+     "« Le nouvel âge atomique »"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle expression Emmanuel Macron a-t-il employée le 10 décembre 2026, à l'École de guerre, pour décrire l'effet de l'IA sur la guerre ?",
+    "explication": "Macron a déclaré « nous entrons dans le cinquième âge de la guerre ». Il a aussi évoqué une « rupture anthropologique » liée à l'IA et à la robotisation."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Un effort historique",
+     "Un effort existentiel",
+     "Un effort exceptionnel",
+     "Un effort de guerre"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel type d'effort Emmanuel Macron a-t-il demandé aux armées le 10 décembre 2026 face à l'IA ?",
+    "explication": "Il a appelé à accentuer « l'effort existentiel » de transformation des armées. Il a plaidé pour augmenter le budget de la défense face à la révolution technologique."
+   }
+  ],
   "resume": "Le 10 décembre 2026, Emmanuel Macron appelle à l'École de guerre à un « effort existentiel » de transformation des armées face à l'IA. Il parle d'un « cinquième âge de la guerre ».",
   "retenir": [
    "Discours jeudi 10 décembre 2026 devant l'École de guerre, à Paris",
@@ -2338,12 +3672,7 @@
    "Appel à un « effort existentiel de transformation des armées »",
    "Parle d'une « rupture anthropologique » et appelle à augmenter le budget de la défense"
   ],
-  "contexte": "Les médias rapportent les mêmes citations du président.",
-  "acteurs": [
-   "Emmanuel Macron",
-   "École de guerre"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Avec l’IA, « nous entrons dans le cinquième âge de la guerre », annonce Emmanuel Macron",
@@ -2366,40 +3695,51 @@
     "url": "https://www.rfi.fr/fr/europe/20261210-france-emmanuel-macron-appelle-%C3%A0-un-effort-existentiel-pour-les-arm%C3%A9es-face-%C3%A0-l-intelligence-artificielle"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle expression Emmanuel Macron a-t-il employée le 10 décembre 2026, à l'École de guerre, pour décrire l'effet de l'IA sur la guerre ?",
-    "choix": [
-     "« Le quatrième âge de la guerre »",
-     "« Le cinquième âge de la guerre »",
-     "« La troisième révolution militaire »",
-     "« Le nouvel âge atomique »"
-    ],
-    "bonne": 1,
-    "explication": "Macron a déclaré « nous entrons dans le cinquième âge de la guerre ». Il a aussi évoqué une « rupture anthropologique » liée à l'IA et à la robotisation.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quel type d'effort Emmanuel Macron a-t-il demandé aux armées le 10 décembre 2026 face à l'IA ?",
-    "choix": [
-     "Un effort historique",
-     "Un effort existentiel",
-     "Un effort exceptionnel",
-     "Un effort de guerre"
-    ],
-    "bonne": 1,
-    "explication": "Il a appelé à accentuer « l'effort existentiel » de transformation des armées. Il a plaidé pour augmenter le budget de la défense face à la révolution technologique.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Macron : l'IA ouvre le « cinquième âge de la guerre »",
   "id": "2026-12-10-macron-ia-ecole-de-guerre"
  },
  {
-  "titre": "Lisnard face aux Français dans « L'Heure de vérité » sur France 2",
-  "rubrique": "politique",
-  "date": "2026-12-10",
+  "acteurs": [
+   "David Lisnard",
+   "Marine Le Pen",
+   "Jean-Luc Mélenchon"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Premier grand oral télévisé de Lisnard pour la présidentielle de 2027, avec un programme très libéral.",
   "croise": true,
+  "date": "2026-12-10",
+  "echeances": [
+   {
+    "date": "2027-04-01",
+    "label": "Présidentielle 2027 (premier tour au printemps)"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "« Le seul rempart républicain »",
+     "« Le meilleur antidote à tous les extrêmes »",
+     "« L'alternative au chaos »",
+     "« Le candidat de la rupture tranquille »"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle formule David Lisnard a-t-il employée sur France 2, le 10 décembre 2026, pour se présenter face aux extrêmes ?",
+    "explication": "David Lisnard s'est dit « le meilleur antidote à tous les extrêmes » dans « L'Heure de vérité » du 10 décembre 2026. Il est au coude-à-coude avec Mélenchon derrière Marine Le Pen dans les sondages."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Une primaire",
+     "Un congrès des Républicains",
+     "Un sondage décisif",
+     "Un accord avec Bruno Retailleau"
+    ],
+    "difficulte": 2,
+    "enonce": "Que défend David Lisnard, dans « L'Heure de vérité » du 10 décembre 2026, pour désigner le candidat de la droite et du centre ?",
+    "explication": "Lisnard reste favorable à une primaire pour départager le candidat de la droite et du centre. Il l'a redit lors de sa soirée sur France 2, jeudi 10 décembre 2026."
+   }
+  ],
   "resume": "Le 10 décembre 2026, David Lisnard, maire de Cannes, est l'invité de « L'Heure de vérité » sur France 2. Il se présente comme « le meilleur antidote à tous les extrêmes ».",
   "retenir": [
    "Jeudi 10 décembre 2026, France 2 : « L'Heure de vérité » avec David Lisnard, maire de Cannes",
@@ -2408,18 +3748,7 @@
    "Reste favorable à une primaire pour désigner le candidat de la droite et du centre",
    "Juge que le Code du travail « protège surtout le chômage »"
   ],
-  "contexte": "Premier grand oral télévisé de Lisnard pour la présidentielle de 2027, avec un programme très libéral.",
-  "acteurs": [
-   "David Lisnard",
-   "Marine Le Pen",
-   "Jean-Luc Mélenchon"
-  ],
-  "echeances": [
-   {
-    "date": "2027-04-01",
-    "label": "Présidentielle 2027 (premier tour au printemps)"
-   }
-  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Présidentielle 2027 : Ce qu’il faut retenir de « L’heure de vérité » de David Lisnard",
@@ -2452,40 +3781,46 @@
     "url": "https://www.rfi.fr/fr/france/20261211-pr%C3%A9sidentielle-en-france-sur-france-2-david-lisnard-se-pr%C3%A9sente-comme-un-antidote-aux-extr%C3%AAmes"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle formule David Lisnard a-t-il employée sur France 2, le 10 décembre 2026, pour se présenter face aux extrêmes ?",
-    "choix": [
-     "« Le seul rempart républicain »",
-     "« Le meilleur antidote à tous les extrêmes »",
-     "« L'alternative au chaos »",
-     "« Le candidat de la rupture tranquille »"
-    ],
-    "bonne": 1,
-    "explication": "David Lisnard s'est dit « le meilleur antidote à tous les extrêmes » dans « L'Heure de vérité » du 10 décembre 2026. Il est au coude-à-coude avec Mélenchon derrière Marine Le Pen dans les sondages.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Que défend David Lisnard, dans « L'Heure de vérité » du 10 décembre 2026, pour désigner le candidat de la droite et du centre ?",
-    "choix": [
-     "Une primaire",
-     "Un congrès des Républicains",
-     "Un sondage décisif",
-     "Un accord avec Bruno Retailleau"
-    ],
-    "bonne": 0,
-    "explication": "Lisnard reste favorable à une primaire pour départager le candidat de la droite et du centre. Il l'a redit lors de sa soirée sur France 2, jeudi 10 décembre 2026.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Lisnard face aux Français dans « L'Heure de vérité » sur France 2",
   "id": "2026-12-10-lisnard-heure-de-verite-france-2"
  },
  {
-  "titre": "Ligue Europa, 6e journée : l'OM et l'OL font match nul, Rennes gagne",
-  "rubrique": "sport",
-  "date": "2026-12-10",
+  "acteurs": [
+   "OM",
+   "OL",
+   "Stade Rennais"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Score de Rennes non confirmé par un 2e média (franceinfo parle d'un « succès renversant »).",
   "croise": false,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le Celta Vigo",
+     "Le Betis Séville",
+     "Le Sporting Braga",
+     "Le Panathinaïkos"
+    ],
+    "difficulte": 2,
+    "enonce": "Contre quelle équipe l'OM a-t-il fait match nul 1-1, jeudi 10 décembre 2026, en Ligue Europa ?",
+    "explication": "L'OM a été tenu en échec par le Celta Vigo (1-1) et n'a pas enchaîné une 3e victoire consécutive. Le match avait lieu lors de la 6e journée."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Le Club Bruges",
+     "L'Union Saint-Gilloise",
+     "Le RSC Anderlecht",
+     "Le KRC Genk"
+    ],
+    "difficulte": 3,
+    "enonce": "Contre quelle équipe belge l'OL a-t-il fait 2-2 le 10 décembre 2026 en Ligue Europa ?",
+    "explication": "Lyon, privé de huit joueurs blessés, a tenu en échec le leader du championnat belge. L'Union Saint-Gilloise était invaincue depuis quatre mois."
+   }
+  ],
   "resume": "Jeudi 10 décembre 2026, l'OM fait 1-1 contre le Celta Vigo et l'OL 2-2 contre l'Union Saint-Gilloise. Rennes s'impose 2-1 contre le Dinamo Zagreb (score lu sur Flashscore).",
   "retenir": [
    "OM - Celta Vigo : 1-1",
@@ -2493,13 +3828,7 @@
    "Rennes - Dinamo Zagreb : 2-1",
    "L'OL joue l'Olympico trois jours plus tard"
   ],
-  "contexte": "Score de Rennes non confirmé par un 2e média (franceinfo parle d'un « succès renversant »).",
-  "acteurs": [
-   "OM",
-   "OL",
-   "Stade Rennais"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : OL - Union Saint-Gilloise : Lyon doit se contenter d’un spectaculaire nul et reste dans le coup pour la qualif' en Ligue Europa… Revivez ",
@@ -2517,40 +3846,51 @@
     "url": "https://www.franceinfo.fr/sports/foot/ligue-europa/rennes-retrouve-la-victoire-en-ligue-europa-l-om-plafonne_8324160.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Contre quelle équipe l'OM a-t-il fait match nul 1-1, jeudi 10 décembre 2026, en Ligue Europa ?",
-    "choix": [
-     "Le Celta Vigo",
-     "Le Betis Séville",
-     "Le Sporting Braga",
-     "Le Panathinaïkos"
-    ],
-    "bonne": 0,
-    "explication": "L'OM a été tenu en échec par le Celta Vigo (1-1) et n'a pas enchaîné une 3e victoire consécutive. Le match avait lieu lors de la 6e journée.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Contre quelle équipe belge l'OL a-t-il fait 2-2 le 10 décembre 2026 en Ligue Europa ?",
-    "choix": [
-     "Le Club Bruges",
-     "L'Union Saint-Gilloise",
-     "Le RSC Anderlecht",
-     "Le KRC Genk"
-    ],
-    "bonne": 1,
-    "explication": "Lyon, privé de huit joueurs blessés, a tenu en échec le leader du championnat belge. L'Union Saint-Gilloise était invaincue depuis quatre mois.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Ligue Europa, 6e journée : l'OM et l'OL font match nul, Rennes gagne",
   "id": "2026-12-10-ligue-europa-6e-journee"
  },
  {
-  "titre": "Le Pen : examen du pourvoi en cassation prévu le 4 mars 2027",
-  "rubrique": "politique",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Marine Le Pen",
+   "Cour de cassation",
+   "Rassemblement national"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "La date reste conditionnelle (« devrait se tenir »).",
   "croise": true,
+  "date": "2026-12-10",
+  "echeances": [
+   {
+    "date": "2027-03-04",
+    "label": "Examen du pourvoi de Marine Le Pen en cassation"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "4 février 2027",
+     "18 février 2027",
+     "4 mars 2027",
+     "18 mars 2027"
+    ],
+    "difficulte": 2,
+    "enonce": "À quelle date la Cour de cassation a-t-elle annoncé, le 10 décembre 2026, que l'examen du pourvoi de Marine Le Pen devrait se tenir ?",
+    "explication": "Le pourvoi de Marine Le Pen devrait être examiné le 4 mars 2027, a annoncé la Cour de cassation. C'est quelques semaines avant le premier tour de la présidentielle."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Les assistants parlementaires du FN au Parlement européen",
+     "Le financement libyen de la campagne de 2007",
+     "Les emplois fictifs de la mairie de Paris",
+     "Les sondages de l'Élysée sous Sarkozy"
+    ],
+    "difficulte": 1,
+    "enonce": "Dans quelle affaire le pourvoi en cassation de Marine Le Pen sera-t-il examiné en mars 2027 ?",
+    "explication": "Marine Le Pen a été condamnée dans l'affaire des assistants parlementaires du Front national. Son pourvoi sera examiné par la Cour de cassation à la date annoncée le 10 décembre 2026."
+   }
+  ],
   "resume": "La Cour de cassation annonce le 10 décembre 2026 que l'examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027. C'est quelques semaines avant le premier tour de la présidentielle.",
   "retenir": [
    "Annonce de la Cour de cassation jeudi 10 décembre 2026",
@@ -2558,18 +3898,7 @@
    "Affaire des assistants parlementaires du Front national au Parlement européen",
    "Quelques semaines avant le premier tour de l'élection présidentielle de 2027"
   ],
-  "contexte": "La date reste conditionnelle (« devrait se tenir »).",
-  "acteurs": [
-   "Marine Le Pen",
-   "Cour de cassation",
-   "Rassemblement national"
-  ],
-  "echeances": [
-   {
-    "date": "2027-03-04",
-    "label": "Examen du pourvoi de Marine Le Pen en cassation"
-   }
-  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Marine Le Pen : L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin",
@@ -2597,32 +3926,7 @@
     "url": "https://www.europe1.fr/politique/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-1255568?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quelle date la Cour de cassation a-t-elle annoncé, le 10 décembre 2026, que l'examen du pourvoi de Marine Le Pen devrait se tenir ?",
-    "choix": [
-     "4 février 2027",
-     "18 février 2027",
-     "4 mars 2027",
-     "18 mars 2027"
-    ],
-    "bonne": 2,
-    "explication": "Le pourvoi de Marine Le Pen devrait être examiné le 4 mars 2027, a annoncé la Cour de cassation. C'est quelques semaines avant le premier tour de la présidentielle.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Dans quelle affaire le pourvoi en cassation de Marine Le Pen sera-t-il examiné en mars 2027 ?",
-    "choix": [
-     "Les assistants parlementaires du FN au Parlement européen",
-     "Le financement libyen de la campagne de 2007",
-     "Les emplois fictifs de la mairie de Paris",
-     "Les sondages de l'Élysée sous Sarkozy"
-    ],
-    "bonne": 0,
-    "explication": "Marine Le Pen a été condamnée dans l'affaire des assistants parlementaires du Front national. Son pourvoi sera examiné par la Cour de cassation à la date annoncée le 10 décembre 2026.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Le Pen : examen du pourvoi en cassation prévu le 4 mars 2027",
   "id": "2026-12-10-le-pen-cassation-4-mars-2027"
  },
  {
@@ -2806,23 +4110,36 @@
   "id": "2026-12-10-ginette-kolinka-morte-101-ans"
  },
  {
-  "titre": "Le patron du FBI, Kash Patel, s'est rendu à Moscou",
-  "rubrique": "international",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Kash Patel",
+   "FBI"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Les raisons du voyage restent inconnues.",
   "croise": false,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le patron du FBI, Kash Patel",
+     "Le secrétaire d'État Marco Rubio",
+     "Le secrétaire à la Défense Pete Hegseth",
+     "L'émissaire Steve Witkoff"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel responsable américain s'est rendu à Moscou début décembre 2026, selon la confirmation du 10 décembre ?",
+    "explication": "Washington a confirmé la visite de Kash Patel, patron du FBI, à Moscou. Les États-Unis n'ont pas précisé les raisons de ce déplacement rarissime."
+   }
+  ],
   "resume": "Les États-Unis confirment le 10 décembre 2026 que Kash Patel, patron du FBI, s'est rendu à Moscou la semaine précédente. Les raisons ne sont pas précisées.",
   "retenir": [
    "Confirmation américaine jeudi 10 décembre 2026",
    "Kash Patel, directeur du FBI, à Moscou la semaine précédente",
    "Visite rarissime ; motifs non précisés"
   ],
-  "contexte": "Les raisons du voyage restent inconnues.",
-  "acteurs": [
-   "Kash Patel",
-   "FBI"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "RFI : Les États-Unis confirment une visite du patron du FBI à Moscou sans en préciser les raisons",
@@ -2835,20 +4152,7 @@
     "url": "https://www.tf1info.fr/international/video-tout-le-monde-se-demandait-qui-etait-dans-cet-avion-pourquoi-la-visite-a-moscou-du-patron-du-fbi-fait-tant-parler-2481177.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel responsable américain s'est rendu à Moscou début décembre 2026, selon la confirmation du 10 décembre ?",
-    "choix": [
-     "Le patron du FBI, Kash Patel",
-     "Le secrétaire d'État Marco Rubio",
-     "Le secrétaire à la Défense Pete Hegseth",
-     "L'émissaire Steve Witkoff"
-    ],
-    "bonne": 0,
-    "explication": "Washington a confirmé la visite de Kash Patel, patron du FBI, à Moscou. Les États-Unis n'ont pas précisé les raisons de ce déplacement rarissime.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Le patron du FBI, Kash Patel, s'est rendu à Moscou",
   "id": "2026-12-10-fbi-patel-visite-moscou"
  },
  {
@@ -3019,11 +4323,30 @@
   "id": "2026-12-10-budget-2027-cmp-echec-senat-adopte"
  },
  {
-  "titre": "Dario Amodei, personnalité de l'année du magazine Time",
-  "rubrique": "medias",
-  "date": "2026-12-10",
+  "acteurs": [
+   "Dario Amodei",
+   "Anthropic",
+   "Time"
+  ],
   "ajoute": "2026-12-11",
+  "contexte": "Les médias citent la même distinction.",
   "croise": true,
+  "date": "2026-12-10",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Sam Altman (OpenAI)",
+     "Dario Amodei (Anthropic)",
+     "Jensen Huang (Nvidia)",
+     "Demis Hassabis (Google DeepMind)"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel dirigeant le magazine Time a-t-il désigné « personnalité de l'année » le 10 décembre 2026 ?",
+    "explication": "Le Time a désigné Dario Amodei, PDG d'Anthropic. Il avait déjà été distingué l'an dernier parmi « les architectes de l'IA »."
+   }
+  ],
   "resume": "Le magazine Time désigne le 10 décembre 2026 Dario Amodei, PDG d'Anthropic, « personnalité de l'année ». Il plaide pour une pause mondiale et vérifiable dans la course à l'IA.",
   "retenir": [
    "Annonce jeudi 10 décembre 2026 par le magazine américain Time",
@@ -3031,13 +4354,7 @@
    "Déjà distingué l'an dernier parmi « les architectes de l'IA »",
    "Défend « une pause véritablement mondiale, vérifiable » de la course à l'IA"
   ],
-  "contexte": "Les médias citent la même distinction.",
-  "acteurs": [
-   "Dario Amodei",
-   "Anthropic",
-   "Time"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "Europe 1 : Le patron d'Anthropic Dario Amodei désigné «personnalité de l'année» par le magazine Time",
@@ -3055,20 +4372,7 @@
     "url": "https://www.tf1info.fr/high-tech/l-artisan-de-ce-moment-vertigineux-le-patron-de-l-ia-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time-2481167.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel dirigeant le magazine Time a-t-il désigné « personnalité de l'année » le 10 décembre 2026 ?",
-    "choix": [
-     "Sam Altman (OpenAI)",
-     "Dario Amodei (Anthropic)",
-     "Jensen Huang (Nvidia)",
-     "Demis Hassabis (Google DeepMind)"
-    ],
-    "bonne": 1,
-    "explication": "Le Time a désigné Dario Amodei, PDG d'Anthropic. Il avait déjà été distingué l'an dernier parmi « les architectes de l'IA ».",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Dario Amodei, personnalité de l'année du magazine Time",
   "id": "2026-12-10-amodei-anthropic-personnalite-time"
  },
  {
@@ -3089,16 +4393,16 @@
   ],
   "questions": [
    {
-    "enonce": "Qui Gadi Eisenkot a-t-il remplacé comme Premier ministre d'Israël, après le vote de confiance de la Knesset du 10 décembre 2026 ?",
+    "bonne": 2,
     "choix": [
      "Benny Gantz",
      "Naftali Bennett",
      "Benyamin Netanyahou",
      "Yaïr Lapid"
     ],
-    "bonne": 2,
-    "explication": "La Knesset a investi Gadi Eisenkot le 10 décembre 2026, qui succède à Benyamin Netanyahou. Ce dernier dénonce une « fraude électorale ».",
-    "difficulte": 1
+    "difficulte": 1,
+    "enonce": "Qui Gadi Eisenkot a-t-il remplacé comme Premier ministre d'Israël, après le vote de confiance de la Knesset du 10 décembre 2026 ?",
+    "explication": "La Knesset a investi Gadi Eisenkot le 10 décembre 2026, qui succède à Benyamin Netanyahou. Ce dernier dénonce une « fraude électorale »."
    },
    {
     "bonne": 2,
@@ -3173,28 +4477,28 @@
   ],
   "questions": [
    {
-    "enonce": "De quelle durée la cour a-t-elle assorti la peine de Gilles Delignac en période de sûreté, le 10 décembre 2026 ?",
+    "bonne": 2,
     "choix": [
      "Un tiers de la peine",
      "La moitié de la peine",
      "Les deux tiers de la peine",
      "Les trois quarts de la peine"
     ],
-    "bonne": 2,
-    "explication": "La période de sûreté est des deux tiers, comme l'avait requis l'avocate générale. Cela repousse les possibilités d'aménagement de peine.",
-    "difficulte": 3
+    "difficulte": 3,
+    "enonce": "De quelle durée la cour a-t-elle assorti la peine de Gilles Delignac en période de sûreté, le 10 décembre 2026 ?",
+    "explication": "La période de sûreté est des deux tiers, comme l'avait requis l'avocate générale. Cela repousse les possibilités d'aménagement de peine."
    },
    {
-    "enonce": "À quelle peine la cour criminelle de la Gironde a-t-elle condamné Gilles Delignac le 10 décembre 2026 ?",
+    "bonne": 2,
     "choix": [
      "Quinze ans de réclusion",
      "Dix-huit ans de réclusion",
      "Vingt ans de réclusion",
      "Vingt-cinq ans de réclusion"
     ],
-    "bonne": 2,
-    "explication": "La cour criminelle a prononcé vingt ans de réclusion, la peine maximale encourue. L'ex-instituteur de Saint-Genès a été reconnu coupable de viols aggravés.",
-    "difficulte": 2
+    "difficulte": 2,
+    "enonce": "À quelle peine la cour criminelle de la Gironde a-t-elle condamné Gilles Delignac le 10 décembre 2026 ?",
+    "explication": "La cour criminelle a prononcé vingt ans de réclusion, la peine maximale encourue. L'ex-instituteur de Saint-Genès a été reconnu coupable de viols aggravés."
    }
   ],
   "resume": "Le 10 décembre 2026, la cour criminelle de la Gironde condamne Gilles Delignac à vingt ans de réclusion, la peine maximale. L'ex-instituteur de Saint-Genès était jugé pour des viols sur des élèves.",
