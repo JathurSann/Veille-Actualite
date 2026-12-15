@@ -1,20 +1,675 @@
 [
  {
-  "id": "2026-12-14-pubs-tv-2026-classement-petit-journal",
-  "titre": "Les 10 meilleures pubs TV françaises de 2026 selon Le Petit Journal",
+  "id": "2026-12-15-venezuela-delcy-rodriguez-gracie-1200",
+  "titre": "Venezuela : Delcy Rodriguez gracie 1 200 personnes",
+  "rubrique": "international",
+  "date": "2026-12-15",
+  "ajoute": "2026-12-15",
+  "croise": false,
+  "resume": "La présidente par intérim du Venezuela, Delcy Rodriguez, gracie 1 200 personnes, dont des prisonniers politiques, près d'un an après la capture de Maduro.",
+  "retenir": [
+   "Annonce faite le lundi 14 décembre 2026",
+   "1 200 personnes graciées, poursuivies ou condamnées pour violences et déstabilisation",
+   "Environ 300 sont en prison, les autres en liberté surveillée",
+   "Des militaires figurent parmi les graciés (Le Monde)"
+  ],
+  "contexte": "La liste des graciés n'a pas été communiquée. Faits tirés de deux médias.",
+  "acteurs": [
+   "Delcy Rodriguez",
+   "Nicolas Maduro"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez"
+   },
+   {
+    "nom": "Le Monde : Venezuela : la présidente par intérim Delcy Rodriguez gracie 1 200 personnes, dont des prisonniers politiques",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui a annoncé le 14 décembre 2026 la grâce de 1 200 personnes au Venezuela ?",
+    "choix": [
+     "Delcy Rodriguez",
+     "Maria Corina Machado",
+     "Diosdado Cabello",
+     "Edmundo González"
+    ],
+    "bonne": 0,
+    "explication": "La présidente par intérim Delcy Rodriguez a gracié 1 200 personnes, dont des prisonniers politiques. Environ 300 étaient en prison, les autres sous liberté surveillée.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-reseau-2g-extinction-bouygues-sfr",
+  "titre": "Le réseau 2G s'éteint en France le 15 décembre",
+  "rubrique": "sciences",
+  "date": "2026-12-15",
+  "ajoute": "2026-12-15",
+  "croise": false,
+  "resume": "Bouygues Telecom et SFR éteignent leur réseau 2G le 15 décembre 2026, après Orange en octobre. Certains ascenseurs en dépendent encore.",
+  "retenir": [
+   "Extinction de la 2G le mardi 15 décembre 2026",
+   "Bouygues Telecom et SFR s'y mettent après Orange (octobre 2026)",
+   "Des systèmes d'alarme d'ascenseurs fonctionnent encore en 2G"
+  ],
+  "contexte": "Seuls deux médias (presse) vus sur le sujet.",
+  "acteurs": [
+   "Bouygues Telecom",
+   "SFR",
+   "Orange"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Extinction de la 2G chez Bouygues Telecom et SFR"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Même si des ascenseurs en dépendent encore, le réseau 2G s’éteint ce mardi",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4270103-20261215-si-ascenseurs-dependent-encore-reseau-2g-eteint-mardi?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Le réseau 2G disparaît définitivement en France, mardi",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quels opérateurs ont éteint leur réseau 2G le 15 décembre 2026, après Orange en octobre ?",
+    "choix": [
+     "Bouygues Telecom et SFR",
+     "Free et SFR",
+     "Free et Bouygues Telecom",
+     "Orange et Free"
+    ],
+    "bonne": 0,
+    "explication": "Bouygues Telecom et SFR ont éteint la 2G le 15 décembre 2026. Des alarmes d'ascenseurs, qui appellent un centre d'assistance, en dépendaient encore.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-prime-de-noel-2026-23-millions-foyers",
+  "titre": "Prime de Noël 2026 : 2,3 millions de foyers concernés",
+  "rubrique": "societe",
+  "date": "2026-12-15",
+  "ajoute": "2026-12-15",
+  "croise": false,
+  "resume": "La prime de Noël est versée à partir du 15 décembre 2026 à 2,3 millions de foyers, entre 152 et 500 euros, sans démarche.",
+  "retenir": [
+   "Versements dès le mardi 15 décembre 2026",
+   "2,3 millions de foyers concernés",
+   "Montant : de 152 à 500 euros",
+   "Réservée aux bénéficiaires de certains minima sociaux",
+   "Versée par la CAF et France Travail, sans démarche"
+  ],
+  "contexte": "Faits tirés de TF1 Info et franceinfo.",
+  "acteurs": [
+   "CAF",
+   "France Travail"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Début des versements"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "TF1 Info : Prime de Noël 2026 : montants, critères... tout savoir sur cette aide versée par la CAF et France Travail à partir de ce",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/conso-argent/prime-de-noel-2026-montants-date-criteres-tout-savoir-sur-cette-aide-versee-par-la-caf-msa-et-france-travail-a-partir-de-ce-mardi-15-decembre-2026-2481910.html"
+   },
+   {
+    "nom": "franceinfo : Faites-vous partie des 2,3 millions de foyers qui toucheront la prime de Noël à partir de mardi ?",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de foyers toucheront la prime de Noël à partir du 15 décembre 2026 ?",
+    "choix": [
+     "2,3 millions",
+     "1,8 million",
+     "2,9 millions",
+     "3,4 millions"
+    ],
+    "bonne": 0,
+    "explication": "2,3 millions de foyers touchent la prime de Noël, entre 152 et 500 euros. Elle est versée par la CAF et France Travail sans démarche.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-presidentielle-dates-consultation-nunez",
+  "titre": "Présidentielle 2027 : consultation sur les dates du scrutin",
+  "rubrique": "politique",
+  "date": "2026-12-15",
+  "ajoute": "2026-12-15",
+  "croise": false,
+  "resume": "Laurent Nuñez consulte les partis le 15 décembre 2026 sur les dates de la présidentielle 2027, prévue les 18 avril et 2 mai.",
+  "retenir": [
+   "Dates actuelles : 1er tour le 18 avril 2027, 2nd tour le 2 mai 2027",
+   "Le 2 mai tombe au lendemain des défilés du 1er-Mai",
+   "Plusieurs partis, candidats et Gérard Larcher demandent d'avancer d'une semaine : 11 et 25 avril",
+   "Macron a demandé de nouvelles consultations en conseil des ministres le 9 décembre 2026",
+   "Le ministre de l'Intérieur Laurent Nuñez reçoit les formations politiques le mardi 15 décembre"
+  ],
+  "contexte": "L'option du 25 avril tomberait en vacances scolaires, ce qui pourrait peser sur la participation.",
+  "acteurs": [
+   "Laurent Nuñez",
+   "Emmanuel Macron",
+   "Gérard Larcher"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Consultation des partis place Beauvau"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "LCP : Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les"
+   },
+   {
+    "nom": "Le Monde : EN DIRECT, présidentielle 2027 : Laurent Nuñez reçoit, mardi, les formations politiques pour une « consultation » sur le",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/live/2026/12/15/en-direct-presidentielle-2027-laurent-nunez-recoit-mardi-les-formations-politiques-pour-une-consultation-sur-les-dates-du-scrutin-presidentiel_6821351_823448.html"
+   },
+   {
+    "nom": "Libération : Présidentielle 2027 : conserver le 2 mai ou changer les dates, c’est quand qu’on vote ?",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-conserver-le-2-mai-ou-changer-les-dates-cest-quand-quon-vote-20261214_5IYCGQH6CBCEVMW4A72VO5CRPM/"
+   },
+   {
+    "nom": "TF1 Info : Présidentielle les 18 avril et 2 mai 2027 : pourquoi les dates sont contestées et pourraient être modifiées",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-pour-quelles-raisons-les-dates-des-18-avril-et-2-mai-sont-contestees-et-pourraient-etre-modifiees-2481846.html"
+   },
+   {
+    "nom": "franceinfo : Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez,",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel ministre a reçu les partis le 15 décembre 2026 pour une consultation sur les dates de la présidentielle de 2027 ?",
+    "choix": [
+     "Laurent Nuñez",
+     "Gérald Darmanin",
+     "Bruno Retailleau",
+     "Sébastien Lecornu"
+    ],
+    "bonne": 0,
+    "explication": "Le ministre de l'Intérieur Laurent Nuñez a mené cette consultation à la demande d'Emmanuel Macron. Les dates actuelles sont les 18 avril et 2 mai 2027.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quelles dates alternatives de vote sont réclamées par plusieurs partis pour la présidentielle de 2027, au lieu des 18 avril et 2 mai ?",
+    "choix": [
+     "11 et 25 avril",
+     "4 et 18 avril",
+     "25 avril et 9 mai",
+     "10 et 24 avril"
+    ],
+    "bonne": 0,
+    "explication": "Plusieurs partis et Gérard Larcher demandent d'avancer le scrutin d'une semaine, aux 11 et 25 avril 2027. Le 2 mai tombe au lendemain des défilés du 1er-Mai.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-marion-wagon-decret-adn-fnaeg",
+  "titre": "Affaire Marion Wagon : un décret pour intégrer son ADN au fichier national",
+  "rubrique": "societe",
+  "date": "2026-12-15",
+  "ajoute": "2026-12-15",
+  "croise": false,
+  "resume": "Trente ans après sa disparition, l'ADN de Marion Wagon pourra être intégré au FNAEG grâce à un décret, après l'appel de son père à Macron.",
+  "retenir": [
+   "Marion Wagon, 10 ans, disparaît en 1996 en rentrant de l'école",
+   "Son père, Michel Wagon, a appelé Emmanuel Macron à agir",
+   "Un décret doit permettre d'intégrer son ADN au FNAEG (fichier national automatisé des empreintes génétiques)",
+   "Le Monde annonce la publication du décret le 15 décembre 2026",
+   "Il vise l'ADN des victimes de crimes non élucidés"
+  ],
+  "contexte": "Macron avait demandé un « point » aux ministères le 13 décembre 2026. Faits tirés des titres et résumés.",
+  "acteurs": [
+   "Marion Wagon",
+   "Michel Wagon",
+   "Emmanuel Macron"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Affaire Marion Wagon : Pourquoi la famille de la fillette en appelle à Emmanuel Macron ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/justice/4270012-20261214-affaire-marion-wagon-pourquoi-famille-fillette-appelle-emmanuel-macron?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "TF1 Info : Marion Wagon : le décret ouvrant la possibilité de comparer l'ADN de la fillette au fichier des empreintes génétiques va",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/marion-wagon-le-decret-ouvrant-la-possibilite-de-comparer-l-adn-de-la-fillette-au-fichier-des-empreintes-genetiques-va-etre-publie-2481942.html"
+   },
+   {
+    "nom": "Le Monde : Affaire Marion Wagon : publication du décret permettant d’intégrer l’ADN de l’enfant disparue à une base de données nati",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/15/affaire-marion-wagon-publication-du-decret-permettant-d-integrer-l-adn-de-l-enfant-disparue-a-une-base-de-donnees-nationale-des-empreintes-genetiques_6821772_3224.html"
+   },
+   {
+    "nom": "Libération : Disparition de Marion Wagon : un décret publié «dans les prochains jours» pour intégrer son ADN au fichier des empreinte",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/disparition-de-marion-wagon-un-decret-publie-dans-les-prochains-jours-pour-integrer-son-adn-au-fichier-des-empreintes-genetiques-20261214_26CRA7HNWJEFBPIEHLIPXW2QFM/"
+   },
+   {
+    "nom": "franceinfo : Trente ans après la disparition de Marion Wagon, le gouvernement va prendre un décret \"dans les prochains jours\" pour fa",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/trente-ans-apres-la-disparition-de-marion-wagon-le-gouvernement-va-prendre-un-decret-dans-les-prochains-jours-pour-faire-avancer-l-enquete_8329200.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel fichier le décret de décembre 2026 permet-il d'intégrer l'ADN de Marion Wagon, disparue en 1996 ?",
+    "choix": [
+     "Le FNAEG",
+     "Le FIJAIS",
+     "Le fichier des personnes recherchées",
+     "Le TAJ"
+    ],
+    "bonne": 0,
+    "explication": "Le décret permet d'intégrer l'ADN de Marion Wagon au FNAEG, fichier national des empreintes génétiques. Son père avait interpellé Emmanuel Macron pour obtenir cette mesure.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-ginette-kolinka-hommage-national-rn",
+  "titre": "Hommage national à Ginette Kolinka : le RN sera présent malgré la famille",
+  "rubrique": "politique",
+  "date": "2026-12-15",
+  "ajoute": "2026-12-15",
+  "croise": true,
+  "resume": "Le RN sera représenté à l'hommage national à Ginette Kolinka, malgré l'opposition de sa famille. La cérémonie a lieu le 17 décembre aux Invalides.",
+  "retenir": [
+   "Ginette Kolinka, rescapée d'Auschwitz, est morte le 9 décembre 2026",
+   "Hommage national jeudi 17 décembre 2026 aux Invalides, présidé par Emmanuel Macron",
+   "La famille s'oppose à la présence du RN et envisage de ne pas venir",
+   "Le RN confirme sa présence (entourage de Jordan Bardella, selon RMC)",
+   "Elle avait été arrêtée à 19 ans et déportée à Auschwitz"
+  ],
+  "contexte": "Kolinka avait toujours dit son rejet de l'extrême droite. Faits tirés des titres et résumés.",
+  "acteurs": [
+   "Ginette Kolinka",
+   "Emmanuel Macron",
+   "Jordan Bardella",
+   "Sébastien Chenu"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-17",
+    "label": "Hommage national aux Invalides"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Hommage national à Ginette Kolinka : Malgré le refus de la famille, le RN sera bien présent, affirme Chenu",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4270083-20261214-hommage-national-ginette-kolinka-malgre-refus-famille-rn-bien-present-affirme-chenu?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "BFMTV : La famille de Ginette Kolinka s'oppose à la présence du RN à l'hommage national, le parti annonce qu'il sera quand même ",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/societe/video-la-famille-de-ginette-kolinka-s-oppose-a-la-presence-du-rn-a-l-hommage-national-le-parti-annonce-qu-il-sera-quand-meme-represente_VN-202612150070.html"
+   },
+   {
+    "nom": "RMC : Hommage national à Ginette Kolinka: le Rassemblement national confirme sa présence, malgré le souhait exprimé par la fam",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/politique/hommage-national-a-ginette-kolinka-le-rassemblement-national-confirme-sa-presence-malgre-le-souhait-exprime-par-la-famille_AN-202612140751.html"
+   },
+   {
+    "nom": "Libération : Hommage national à Ginette Kolinka : le RN s’impose, les proches de la survivante d’Auschwitz envisagent de ne pas venir",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/les-proches-de-ginette-kolinka-sopposent-a-la-venue-du-rn-a-lhommage-national-20261214_HOJDL5QZSJBONAPFJB2M2N6BEQ/"
+   },
+   {
+    "nom": "Public Sénat : Disparition de Ginette Kolinka, son témoignage dans « Un monde, un regard »",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/societe/disparition-de-ginette-kolinka-son-temoignage-dans-un-monde-un-regard"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À quel âge Ginette Kolinka, morte le 9 décembre 2026, a-t-elle été arrêtée avant d'être déportée à Auschwitz ?",
+    "choix": [
+     "19 ans",
+     "17 ans",
+     "21 ans",
+     "23 ans"
+    ],
+    "bonne": 0,
+    "explication": "Ginette Kolinka a été arrêtée à 19 ans puis déportée à Auschwitz-Birkenau. Elle a témoigné de la Shoah auprès des jeunes jusqu'à plus de 100 ans.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Dans quel lieu se tient l'hommage national à Ginette Kolinka le 17 décembre 2026 ?",
+    "choix": [
+     "Les Invalides",
+     "Le Panthéon",
+     "Le Mémorial de la Shoah",
+     "Notre-Dame de Paris"
+    ],
+    "bonne": 0,
+    "explication": "L'hommage national, présidé par Emmanuel Macron, a lieu aux Invalides le jeudi 17 décembre. La famille s'oppose à la présence du RN.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-g20-miami-poutine-visio-europeens",
+  "titre": "G20 de Miami : Poutine en visio, front européen et accords commerciaux",
+  "rubrique": "international",
+  "date": "2026-12-15",
+  "ajoute": "2026-12-15",
+  "croise": true,
+  "resume": "Au G20 de Miami (14-15 décembre 2026), Poutine nie toute « invasion » en visio et les Européens répliquent. Trump annonce deux accords commerciaux.",
+  "retenir": [
+   "G20 les 14 et 15 décembre 2026 à Doral, près de Miami, sous la présidence de Donald Trump",
+   "Poutine s'exprime en visioconférence depuis Moscou et récuse toute « invasion » de l'Ukraine",
+   "Macron : la levée des sanctions passe par la fin de la guerre déclarée à l'Ukraine",
+   "Trump signe deux accords commerciaux, avec le Vietnam et avec l'Inde",
+   "Accord États-Unis-Inde : objectif de 500 milliards de dollars d'échanges d'ici 2030 (BFMTV)"
+  ],
+  "contexte": "Premier G20 présidé par Trump, dans un climat de tensions commerciales. Faits tirés des titres et résumés des flux ; articles complets non ouverts.",
+  "acteurs": [
+   "Donald Trump",
+   "Vladimir Poutine",
+   "Emmanuel Macron",
+   "Ursula von der Leyen",
+   "Narendra Modi"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Deuxième jour du G20 à Miami"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : EN DIRECT Guerre en Ukraine : Trump riposte aux critiques des Européens vis-à-vis de Poutine…",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/ukraine/4270105-20261215-direct-guerre-ukraine-trump-riposte-critiques-europeens-vis-vis-poutine?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "BFMTV : Objectif: doubler le montant de leurs échanges bilatéraux en les portant à 500 milliards de dollars d'ici 2030, les État",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/entreprises/objectif-doubler-le-montant-de-leurs-echanges-bilateraux-en-les-portant-a-500-milliards-de-dollars-d-ici-2030-les-etats-unis-et-l-inde-signent-un-accord-commercial-au-g20_AD-202612150077.html"
+   },
+   {
+    "nom": "Europe 1 : Donald Trump annonce qu'il va signer un accord commercial avec l'Inde au G20",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/donald-trump-annonce-quil-va-signer-un-accord-commercial-avec-linde-au-g20-1258067?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "France 24 : G20 : Donald Trump peut-il changer les règles du jeu ?",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261214-g20-donald-trump-peut-il-changer-les-r%C3%A8gles-du-jeu"
+   },
+   {
+    "nom": "Le Figaro : Mar-a-Lago, le temple kitsch de la diplomatie trumpienne",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/international/mar-a-lago-le-temple-kitsch-de-la-diplomatie-trumpienne-20261214"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelles proposition Macron a-t-il faite à Poutine au G20 de Miami le 14 décembre 2026 pour obtenir la levée des sanctions ?",
+    "choix": [
+     "Mettre fin à la guerre qu'il a déclarée à l'Ukraine",
+     "Accepter une trêve de Noël de deux semaines",
+     "Retirer ses troupes de Crimée avant 2027",
+     "Rencontrer Zelensky à Miami"
+    ],
+    "bonne": 0,
+    "explication": "Macron a dit à Poutine que la levée des sanctions passait par la fin de la guerre qu'il a déclarée à l'Ukraine. Poutine intervenait en visioconférence depuis Moscou.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Avec quels pays Donald Trump a-t-il annoncé signer deux accords commerciaux à l'issue de la première session du G20 de Miami, le 14 décembre 2026 ?",
+    "choix": [
+     "Le Vietnam et l'Inde",
+     "Le Japon et la Corée du Sud",
+     "L'Inde et l'Indonésie",
+     "Le Vietnam et le Brésil"
+    ],
+    "bonne": 0,
+    "explication": "Trump a annoncé signer un accord avec le Vietnam et un avec l'Inde. Celui avec l'Inde vise 500 milliards de dollars d'échanges bilatéraux d'ici 2030.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-titres-restaurant-supermarche-perennise",
+  "titre": "Titres-restaurant : le Parlement pérennise leur usage au supermarché",
+  "rubrique": "economie",
+  "date": "2026-12-14",
+  "ajoute": "2026-12-15",
+  "croise": true,
+  "resume": "Le Parlement adopte définitivement, à l'unanimité, la réforme pérennisant l'usage des titres-restaurant pour les courses au supermarché.",
+  "retenir": [
+   "Adoption définitive le lundi 14 décembre 2026, à l'unanimité",
+   "Environ six millions de salariés utilisent les titres-restaurant",
+   "Plafond différent selon courses en magasin ou restaurant",
+   "Utilisation facilitée le week-end (Europe 1 : dimanches et jours fériés)",
+   "Proposition de loi de Christophe Naegelen, président du groupe Liot ; accord députés-sénateurs le 8 décembre (LCP)"
+  ],
+  "contexte": "Europe 1 évoque une application « à partir de 2028 » pour les courses ; à recouper.",
+  "acteurs": [
+   "Christophe Naegelen"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : L’utilisation des tickets-restaurant au supermarché est bel et bien prolongée, tranche le Parlement",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/economie/4270075-20261214-utilisation-tickets-restaurant-supermarche-bel-bien-prolongee-tranche-parlement?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Titres-restaurant : le Parlement pérennise leur utilisation au supermarché",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/titres-restaurant-le-parlement-perennise-leur-utilisation-au-supermarche-1258025?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "LCP : Courses alimentaires avec les tickets-resto: députés et sénateurs actent la pérennisation du dispositif",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/courses-alimentaires-avec-les-tickets-resto-deputes-et-senateurs-actent-la-perennisation"
+   },
+   {
+    "nom": "Public Sénat : Titres-restaurant : le Sénat vote à l’unanimité l’accord passé avec les députés pour continuer à régler ses achats alime",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/parlementaire/titres-restaurant-le-senat-vote-a-lunanimite-laccord-passe-avec-les-deputes-pour-continuer-a-regler-ses-achats-alimentaires-avec-un-cheque-dejeuner"
+   },
+   {
+    "nom": "Sud Radio : L'utilisation des \"tickets-resto\" au supermarché pérennisée au Parlement",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/lutilisation-des-tickets-resto-au-supermarche-en-passe-detre-perennisee"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel groupe parlementaire est présidé par Christophe Naegelen, auteur de la proposition de loi sur les titres-restaurant adoptée le 14 décembre 2026 ?",
+    "choix": [
+     "Liot",
+     "Horizons",
+     "Les Démocrates",
+     "UDR"
+    ],
+    "bonne": 0,
+    "explication": "Christophe Naegelen préside le groupe Liot, qui a porté la proposition de loi. Députés et sénateurs s'étaient accordés sur un texte commun le 8 décembre 2026.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Environ combien de salariés utilisent les titres-restaurant concernés par la réforme adoptée le 14 décembre 2026 ?",
+    "choix": [
+     "Six millions",
+     "Deux millions",
+     "Quatre millions",
+     "Huit millions"
+    ],
+    "bonne": 0,
+    "explication": "Environ six millions de salariés utilisent des titres-restaurant. Le Parlement a pérennisé à l'unanimité leur usage pour les courses alimentaires.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-reseaux-sociaux-moins-15-ans-feu-vert-bruxelles",
+  "titre": "Réseaux sociaux : Bruxelles autorise la France à les interdire aux moins de 15 ans",
   "rubrique": "medias",
   "date": "2026-12-14",
-  "ajoute": "2026-12-14",
-  "croise": false,
-  "resume": "Le Petit Journal a publié le 5 novembre 2026 un classement des 10 meilleures pubs TV françaises de l'année (article partenaire).",
+  "ajoute": "2026-12-15",
+  "croise": true,
+  "resume": "Le 14 décembre 2026, la Commission européenne donne son feu vert au projet français d'interdiction des réseaux sociaux aux moins de 15 ans.",
   "retenir": [
-   "Nespresso « Vertuo World » avec Dua Lipa et George Clooney",
-   "Intermarché « Unloved »",
-   "Lidl « Ça vaut le coup », IKEA « Top Chef », Auchan « Colorfood »",
-   "Burger King x Carglass « Drive Roulette », Alpine « 70 Ans »",
-   "AXA « Nothing Stops Women's Rugby », Puget « Puget. Sel. Poivre. », Zeendoc « Jean-Marc, le chevalier des temps modernes »"
+   "Feu vert de la Commission européenne le lundi 14 décembre 2026",
+   "En octobre, Bruxelles avait gelé au moins un an les mesures nationales",
+   "Macron veut l'appliquer « le plus vite possible »",
+   "Une première version avait été retoquée par le Conseil (TF1 Info)"
   ],
-  "contexte": "Article partenaire : classement non indépendant. Les agences et dates des campagnes ne sont pas détaillées.",
+  "contexte": "TF1 Info précise que l'UE prépare son propre dispositif pour les jeunes.",
+  "acteurs": [
+   "Emmanuel Macron",
+   "Commission européenne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Réseaux sociaux interdits aux moins de 15 ans : Bruxelles donne son feu vert au projet français",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/reseaux-sociaux-interdits-aux-moins-de-15-ans-bruxelles-donne-son-feu-vert-au-projet-francais-1257749?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Libération : Bruxelles laisse la voie libre à la France pour interdire les réseaux sociaux aux moins de 15 ans",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/familles/bruxelles-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-20261214_Z2AT4EUDGBGC7P2PHOW7ND2VAE/"
+   },
+   {
+    "nom": "TF1 Info : Réseaux sociaux : Bruxelles donne le feu vert à Paris pour son projet de loi sur l'interdiction aux moins de 15 ans",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/high-tech/reseaux-sociaux-bruxelles-donne-le-feu-vert-a-paris-pour-son-projet-de-loi-sur-l-interdiction-aux-moins-de-15-ans-2481988.html"
+   },
+   {
+    "nom": "Sud Radio : Bruxelles laisse la France interdire les réseaux sociaux aux moins de 15 ans",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/bruxelles-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-2"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle décision la Commission européenne avait-elle annoncée en octobre 2026 avant d'autoriser le projet français sur les réseaux sociaux ?",
+    "choix": [
+     "Un gel d'au moins un an des mesures nationales",
+     "Une interdiction à 13 ans dans toute l'UE",
+     "Une amende de 6 % du chiffre d'affaires des plateformes",
+     "La création d'une majorité numérique à 16 ans"
+    ],
+    "bonne": 0,
+    "explication": "En octobre, Bruxelles avait gelé pendant au moins un an les mesures nationales similaires. Le 14 décembre, elle a pourtant laissé la France avancer sur les moins de 15 ans.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-raoni-mort-94-ans",
+  "titre": "Mort de Raoni, défenseur de l'Amazonie, à 94 ans",
+  "rubrique": "environnement",
+  "date": "2026-12-14",
+  "ajoute": "2026-12-15",
+  "croise": true,
+  "resume": "Le chef kayapo Raoni Metuktire est mort le 14 décembre 2026 à 94 ans, un mois après la reconnaissance par Lula des droits de son peuple sur ses terres.",
+  "retenir": [
+   "Raoni Metuktire, chef du peuple kayapo, mort le 14 décembre 2026 à 94 ans",
+   "Mort à Peixoto de Azevedo (Mato Grosso, Brésil), annoncée par son petit-fils Roiti Metuktire",
+   "Révélé en 1978 par un documentaire ; Sting l'avait rencontré en 1987",
+   "Lula et Macron saluent un « géant » et un « ami »",
+   "Mort un mois après la reconnaissance par Lula des droits des Kayapos sur leurs terres"
+  ],
+  "contexte": "Icône mondiale de la lutte contre la déforestation.",
+  "acteurs": [
+   "Raoni Metuktire",
+   "Lula",
+   "Emmanuel Macron",
+   "Sting"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Le cacique Raoni, emblématique défenseur de la forêt amazonienne, est décédé à l’âge de 94 ans",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/planete/4245616-20261214-cacique-raoni-emblematique-defenseur-foret-amazonienne-decede-age-94-ans?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Le chef indigène Raoni, défenseur emblématique de l'Amazonie, est mort",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/le-chef-indigene-raoni-defenseur-emblematique-de-lamazonie-est-mort-1257998?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "France 24 : Raoni: la mort du gardien de l'Amazonie",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9missions/%C3%A9l%C3%A9ment-terre-la-quotidienne/20261214-raoni-la-mort-du-gardien-de-l-amazonie"
+   },
+   {
+    "nom": "Le Monde : Raoni, figure de proue de la lutte pour la préservation de l’Amazonie et de ses communautés indigènes, est mort",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/14/raoni-figure-de-proue-de-la-lutte-pour-la-preservation-de-l-amazonie-et-de-ses-communautes-indigenes-est-mort_6821618_3382.html"
+   },
+   {
+    "nom": "Libération : Après la mort de Raoni, Lula et Macron pleurent la mort d’un «géant» de la lutte pour l’environnement et d’un «ami»",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/amerique/apres-la-mort-de-raoni-lula-et-macron-pleurent-la-mort-dun-geant-de-la-lutte-pour-lenvironnement-et-dun-ami-20261214_2AIF4U6JH5HWVFE5UIVUJ5ZQLY/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel âge avait le chef indigène Raoni à sa mort, le 14 décembre 2026 ?",
+    "choix": [
+     "94 ans",
+     "89 ans",
+     "91 ans",
+     "97 ans"
+    ],
+    "bonne": 0,
+    "explication": "Raoni est mort à 94 ans le lundi 14 décembre 2026 dans le Mato Grosso, selon son petit-fils Roiti Metuktire. Il avait été révélé au grand public par un documentaire en 1978.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "De quel peuple indigène du Brésil Raoni était-il le chef ?",
+    "choix": [
+     "Les Kayapos",
+     "Les Yanomami",
+     "Les Guaranis",
+     "Les Tikunas"
+    ],
+    "bonne": 0,
+    "explication": "Raoni dirigeait le peuple kayapo, dans le Mato Grosso. Lula avait reconnu leurs droits sur leurs terres un mois avant sa mort.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
   "acteurs": [
    "Nespresso",
    "Intermarché",
@@ -24,7 +679,47 @@
    "Alpine",
    "AXA"
   ],
+  "ajoute": "2026-12-14",
+  "contexte": "Article partenaire : classement non indépendant. Les agences et dates des campagnes ne sont pas détaillées.",
+  "croise": false,
+  "date": "2026-12-14",
   "echeances": [],
+  "id": "2026-12-14-pubs-tv-2026-classement-petit-journal",
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Colorfood",
+     "Unloved",
+     "Vertuo World",
+     "Drive Roulette"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel est le titre de la campagne Intermarché citée dans le classement des meilleures pubs TV françaises de 2026 publié le 5 novembre 2026 ?",
+    "explication": "La campagne Intermarché citée est « Unloved ». Le classement du Petit Journal est un article partenaire publié le 5 novembre 2026."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Zendaya et George Clooney",
+     "Dua Lipa et Brad Pitt",
+     "Dua Lipa et George Clooney",
+     "Rihanna et Jean Dujardin"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelles personnalités apparaissent dans la campagne Nespresso « Vertuo World » citée dans le classement 2026 du Petit Journal ?",
+    "explication": "La campagne « Vertuo World » associe Dua Lipa et George Clooney. Elle figure parmi les dix pubs TV françaises retenues pour 2026."
+   }
+  ],
+  "resume": "Le Petit Journal a publié le 5 novembre 2026 un classement des 10 meilleures pubs TV françaises de l'année (article partenaire).",
+  "retenir": [
+   "Nespresso « Vertuo World » avec Dua Lipa et George Clooney",
+   "Intermarché « Unloved »",
+   "Lidl « Ça vaut le coup », IKEA « Top Chef », Auchan « Colorfood »",
+   "Burger King x Carglass « Drive Roulette », Alpine « 70 Ans »",
+   "AXA « Nothing Stops Women's Rugby », Puget « Puget. Sel. Poivre. », Zeendoc « Jean-Marc, le chevalier des temps modernes »"
+  ],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "Le Petit Journal : Les 10 meilleures pub TV françaises en 2026",
@@ -32,57 +727,45 @@
     "url": "https://lepetitjournal.com/expat-pratique/les-10-meilleures-pub-tv-francaises-en-2026-458095"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel est le titre de la campagne Intermarché citée dans le classement des meilleures pubs TV françaises de 2026 publié le 5 novembre 2026 ?",
-    "choix": [
-     "Colorfood",
-     "Unloved",
-     "Vertuo World",
-     "Drive Roulette"
-    ],
-    "bonne": 1,
-    "explication": "La campagne Intermarché citée est « Unloved ». Le classement du Petit Journal est un article partenaire publié le 5 novembre 2026.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quelles personnalités apparaissent dans la campagne Nespresso « Vertuo World » citée dans le classement 2026 du Petit Journal ?",
-    "choix": [
-     "Zendaya et George Clooney",
-     "Dua Lipa et Brad Pitt",
-     "Dua Lipa et George Clooney",
-     "Rihanna et Jean Dujardin"
-    ],
-    "bonne": 2,
-    "explication": "La campagne « Vertuo World » associe Dua Lipa et George Clooney. Elle figure parmi les dix pubs TV françaises retenues pour 2026.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Les 10 meilleures pubs TV françaises de 2026 selon Le Petit Journal"
  },
  {
-  "id": "2026-12-14-greve-rer-a-lignes-j-l-concurrence",
-  "titre": "Grève contre la concurrence : RER A et lignes J et L perturbés",
-  "rubrique": "societe",
-  "date": "2026-12-14",
-  "ajoute": "2026-12-14",
-  "croise": false,
-  "resume": "Le lundi 14 décembre 2026, une grève contre l'ouverture à la concurrence perturbe le RER A et les lignes J et L du Transilien.",
-  "retenir": [
-   "Grève le lundi 14 décembre 2026 contre la concurrence",
-   "Lignes touchées : RER A (Nanterre Préfecture – Cergy-le-Haut et Poissy), Transilien J et L",
-   "Les salariés veulent défendre « le maintien de leurs droits sociaux »"
-  ],
-  "contexte": "Source : presse uniquement (20 Minutes, Le Monde).",
   "acteurs": [
    "Salariés du RER A",
    "Transilien"
   ],
+  "ajoute": "2026-12-14",
+  "contexte": "Source : presse uniquement (20 Minutes, Le Monde).",
+  "croise": false,
+  "date": "2026-12-14",
   "echeances": [
    {
     "date": "2026-12-14",
     "label": "Jour de grève"
    }
   ],
+  "id": "2026-12-14-greve-rer-a-lignes-j-l-concurrence",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "RER A et lignes J et L",
+     "RER B et lignes N et U",
+     "RER C et lignes H et K",
+     "RER D et lignes P et R"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelles lignes ont été perturbées par la grève contre la concurrence du lundi 14 décembre 2026 en Île-de-France ?",
+    "explication": "La grève du 14 décembre 2026 touche le RER A (branches Cergy et Poissy) et les lignes J et L du Transilien. Les salariés s'opposent à l'arrivée de la concurrence."
+   }
+  ],
+  "resume": "Le lundi 14 décembre 2026, une grève contre l'ouverture à la concurrence perturbe le RER A et les lignes J et L du Transilien.",
+  "retenir": [
+   "Grève le lundi 14 décembre 2026 contre la concurrence",
+   "Lignes touchées : RER A (Nanterre Préfecture – Cergy-le-Haut et Poissy), Transilien J et L",
+   "Les salariés veulent défendre « le maintien de leurs droits sociaux »"
+  ],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Lundi galère dans les transports avec des lignes RER et trains fortement perturbées par une grève",
@@ -95,39 +778,39 @@
     "url": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelles lignes ont été perturbées par la grève contre la concurrence du lundi 14 décembre 2026 en Île-de-France ?",
-    "choix": [
-     "RER A et lignes J et L",
-     "RER B et lignes N et U",
-     "RER C et lignes H et K",
-     "RER D et lignes P et R"
-    ],
-    "bonne": 0,
-    "explication": "La grève du 14 décembre 2026 touche le RER A (branches Cergy et Poissy) et les lignes J et L du Transilien. Les salariés s'opposent à l'arrivée de la concurrence.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Grève contre la concurrence : RER A et lignes J et L perturbés"
  },
  {
-  "id": "2026-12-14-gazole-sous-2-euros-decembre",
-  "titre": "Carburants : le gazole repasse sous la barre des 2 euros le litre",
-  "rubrique": "economie",
-  "date": "2026-12-14",
+  "acteurs": [
+   "Automobilistes"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Source unique (BFMTV) ; le prix exact n'est pas précisé.",
   "croise": false,
+  "date": "2026-12-14",
+  "echeances": [],
+  "id": "2026-12-14-gazole-sous-2-euros-decembre",
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "1,80 euro",
+     "1,90 euro",
+     "2 euros",
+     "2,10 euros"
+    ],
+    "difficulte": 2,
+    "enonce": "Sous quel seuil le prix moyen du litre de gazole est-il repassé en décembre 2026 selon BFMTV ?",
+    "explication": "Le prix moyen du litre de gazole est repassé sous la barre des 2 euros en décembre 2026. Il baisse nettement depuis le début du mois de novembre, avant les départs de Noël."
+   }
+  ],
   "resume": "Le prix moyen du litre de gazole est repassé sous 2 euros en décembre 2026, après une nette baisse depuis début novembre.",
   "retenir": [
    "Gazole : prix moyen repassé sous la barre des 2 euros le litre en décembre 2026",
    "Baisse nette depuis début novembre 2026",
    "Constat établi avant Noël (BFMTV)"
   ],
-  "contexte": "Source unique (BFMTV) ; le prix exact n'est pas précisé.",
-  "acteurs": [
-   "Automobilistes"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "BFMTV : Le prix moyen du litre de gazole est repassé sous la barre des 2 euros en décembre",
@@ -135,40 +818,40 @@
     "url": "https://www.bfmtv.com/economie/video-le-prix-moyen-du-litre-de-gazole-est-repasse-sous-la-barre-des-2-euros-en-decembre_VN-202612140050.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Sous quel seuil le prix moyen du litre de gazole est-il repassé en décembre 2026 selon BFMTV ?",
-    "choix": [
-     "1,80 euro",
-     "1,90 euro",
-     "2 euros",
-     "2,10 euros"
-    ],
-    "bonne": 2,
-    "explication": "Le prix moyen du litre de gazole est repassé sous la barre des 2 euros en décembre 2026. Il baisse nettement depuis le début du mois de novembre, avant les départs de Noël.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Carburants : le gazole repasse sous la barre des 2 euros le litre"
  },
  {
-  "id": "2026-12-14-colombie-francais-arrete-medellin-cocaine",
-  "titre": "Colombie : un Français soupçonné de trafic de cocaïne arrêté à Medellín",
-  "rubrique": "international",
-  "date": "2026-12-14",
+  "acteurs": [
+   "Bamady Diaby",
+   "Interpol"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Faits rapportés par le président colombien ; la procédure judiciaire reste à suivre.",
   "croise": true,
+  "date": "2026-12-14",
+  "echeances": [],
+  "id": "2026-12-14-colombie-francais-arrete-medellin-cocaine",
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Trois tonnes",
+     "Quatre tonnes",
+     "Cinq tonnes",
+     "Six tonnes"
+    ],
+    "difficulte": 3,
+    "enonce": "Jusqu'à combien de tonnes de cocaïne par mois le réseau du Français arrêté à Medellín expédiait-il vers la Martinique, Saint-Martin et l'Europe, selon le président colombien le 13 décembre 2026 ?",
+    "explication": "Selon le président colombien, le réseau expédiait jusqu'à cinq tonnes de cocaïne par mois. Le suspect, Bamady Diaby, visait une notice rouge d'Interpol émise la veille de son arrestation."
+   }
+  ],
   "resume": "Le président colombien a annoncé le 13 décembre 2026 l'arrestation à Medellín du Français Bamady Diaby, soupçonné de diriger un réseau de cocaïne.",
   "retenir": [
    "Bamady Diaby arrêté à Medellín, annoncé le dimanche 13 décembre 2026",
    "Réseau transnational expédiant jusqu'à cinq tonnes de cocaïne par mois vers la Martinique, Saint-Martin et l'Europe (selon le président colombien)",
    "Notice rouge d'Interpol émise la veille de l'arrestation"
   ],
-  "contexte": "Faits rapportés par le président colombien ; la procédure judiciaire reste à suivre.",
-  "acteurs": [
-   "Bamady Diaby",
-   "Interpol"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Colombie : Soupçonné d’être un gros trafiquant de cocaïne, un Français arrêté",
@@ -191,28 +874,116 @@
     "url": "https://www.franceinfo.fr/sante/drogue-addictions/cocaine/un-francais-arrete-en-colombie-soupconne-de-coordonner-des-expeditions-de-cocaine-vers-la-martinique-et-l-europe_8327850.html#xtor=RSS-3-[lestitres]"
    }
   ],
+  "titre": "Colombie : un Français soupçonné de trafic de cocaïne arrêté à Medellín"
+ },
+ {
+  "id": "2026-12-14-cnews-arcom-amendes-650000",
+  "titre": "CNews : l'Arcom inflige deux amendes records, 650 000 euros",
+  "rubrique": "medias",
+  "date": "2026-12-14",
+  "ajoute": "2026-12-15",
+  "croise": true,
+  "resume": "Le 14 décembre 2026, l'Arcom inflige à CNews deux amendes records (650 000 euros au total) et lui impose la lecture d'un communiqué à l'antenne.",
+  "retenir": [
+   "Décision du lundi 14 décembre 2026 : deux amendes, 650 000 euros au total",
+   "Griefs : incitation à la haine (séquences sur Gaza) et manque d'honnêteté",
+   "Émissions avec la chroniqueuse pro-russe Xenia Fedorova en cause",
+   "Lecture d'un communiqué à l'antenne, sanction rare",
+   "Séquences de 2025 et 2026 ; trois décisions publiées (Libération)"
+  ],
+  "contexte": "Chaîne de Vincent Bolloré, régulateur : Arcom.",
+  "acteurs": [
+   "Arcom",
+   "CNews",
+   "Xenia Fedorova",
+   "Vincent Bolloré"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : CNews : Un total de 650.000 euros… L’Arcom inflige deux amendes records à la chaîne",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/medias/4270013-20261214-cnews-total-650-000-euros-arcom-inflige-deux-amendes-records-chaine?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "France 24 : L'Arcom inflige deux amendes record à CNews pour incitation \"à la haine\" et manque \"d'honnêteté\"",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/france/20261214-l-arcom-inflige-deux-amendes-record-%C3%A0-cnews-pour-incitation-%C3%A0-la-haine-et-manque-d-honn%C3%AAtet%C3%A9"
+   },
+   {
+    "nom": "France Inter : L'Arcom inflige à CNews deux amendes record pour 650 000 euros au total",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/amende-record-pour-cnews-650-000-euros-8102521"
+   },
+   {
+    "nom": "Libération : Bagayoko, Fedorova, Gaza : l’Arcom inflige à CNews trois sanctions pour 650 000 euros d’amendes cumulées",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/medias/bagayoko-fedorova-gaza-larcom-inflige-a-cnews-trois-sanctions-pour-650-000-euros-damendes-cumulees-20261214_KABDF44ZMFGGVJBUF47N373DW4/"
+   },
+   {
+    "nom": "RFI : France: l'Arcom inflige à la chaîne CNews deux amendes record d'un montant total de 650 000 euros",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20261214-france-l-arcom-inflige-%C3%A0-la-cha%C3%AEne-cnews-deux-amendes-record-d-un-montant-total-de-650-000-euros"
+   }
+  ],
   "questions": [
    {
-    "enonce": "Jusqu'à combien de tonnes de cocaïne par mois le réseau du Français arrêté à Medellín expédiait-il vers la Martinique, Saint-Martin et l'Europe, selon le président colombien le 13 décembre 2026 ?",
+    "enonce": "Quel montant total d'amendes l'Arcom a-t-elle infligé à CNews le 14 décembre 2026 ?",
     "choix": [
-     "Trois tonnes",
-     "Quatre tonnes",
-     "Cinq tonnes",
-     "Six tonnes"
+     "650 000 euros",
+     "350 000 euros",
+     "500 000 euros",
+     "1 million d'euros"
     ],
-    "bonne": 2,
-    "explication": "Selon le président colombien, le réseau expédiait jusqu'à cinq tonnes de cocaïne par mois. Le suspect, Bamady Diaby, visait une notice rouge d'Interpol émise la veille de son arrestation.",
+    "bonne": 0,
+    "explication": "L'Arcom a infligé deux amendes records, soit 650 000 euros. Elle a aussi imposé la lecture d'un communiqué à l'antenne, une sanction rare.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle sanction rare l'Arcom a-t-elle ajoutée aux amendes infligées à CNews le 14 décembre 2026 ?",
+    "choix": [
+     "La lecture d'un communiqué à l'antenne",
+     "La suspension d'une émission un mois",
+     "Le retrait temporaire de la fréquence",
+     "L'interdiction de diffuser de la publicité"
+    ],
+    "bonne": 0,
+    "explication": "CNews devra lire un communiqué à l'antenne. Les manquements concernent des séquences de 2025 et 2026, dont des émissions avec Xenia Fedorova.",
     "difficulte": 3
    }
   ]
  },
  {
-  "id": "2026-12-14-chine-seisme-gansu-61-morts",
-  "titre": "Chine : un séisme de magnitude 5,8 fait au moins 61 morts dans le Gansu",
-  "rubrique": "international",
-  "date": "2026-12-14",
+  "acteurs": [
+   "Xi Jinping",
+   "Gansu",
+   "Ningxia"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Les médias divergent sur le bilan en début de journée (37 morts au Gansu selon France 24, 61 selon Le Monde et BFMTV) : le chiffre est provisoire.",
   "croise": false,
+  "date": "2026-12-14",
+  "echeances": [
+   {
+    "date": "2026-12-14",
+    "label": "Séisme dans le Gansu"
+   }
+  ],
+  "id": "2026-12-14-chine-seisme-gansu-61-morts",
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Qinghai",
+     "Xinjiang",
+     "Gansu",
+     "Shaanxi"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle province du nord-ouest de la Chine a été frappée par le séisme de magnitude 5,8 du 14 décembre 2026 ?",
+    "explication": "Le séisme de magnitude 5,8 a touché le Gansu tôt le lundi 14 décembre 2026. Le Ningxia voisin a aussi déploré des morts et Xi Jinping a ordonné de tout mettre en œuvre pour les secours."
+   }
+  ],
   "resume": "Un séisme de magnitude 5,8 a frappé le Gansu, dans le nord-ouest de la Chine, tôt le lundi 14 décembre 2026. Le bilan provisoire est d'au moins 61 morts.",
   "retenir": [
    "Séisme de magnitude 5,8 le lundi 14 décembre 2026 dans la province du Gansu (nord-ouest de la Chine)",
@@ -220,18 +991,7 @@
    "Deux morts aussi dans la région voisine du Ningxia (France 24)",
    "Xi Jinping ordonne que « tout soit mis en œuvre » pour les secours, alors qu'il est aux États-Unis pour le G20"
   ],
-  "contexte": "Les médias divergent sur le bilan en début de journée (37 morts au Gansu selon France 24, 61 selon Le Monde et BFMTV) : le chiffre est provisoire.",
-  "acteurs": [
-   "Xi Jinping",
-   "Gansu",
-   "Ningxia"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-14",
-    "label": "Séisme dans le Gansu"
-   }
-  ],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Bâtiments effondrés, magnitude 5,8… Un séisme fait au moins 61 morts en Chine",
@@ -259,28 +1019,114 @@
     "url": "https://www.tf1info.fr/international/chine-un-seisme-fait-au-moins-61-morts-dans-le-nord-ouest-du-pays-2481751.html"
    }
   ],
+  "titre": "Chine : un séisme de magnitude 5,8 fait au moins 61 morts dans le Gansu"
+ },
+ {
+  "id": "2026-12-14-bce-futurs-billets-euros-fleuves-oiseaux",
+  "titre": "BCE : les futurs billets en euros dévoilés (fleuves et oiseaux)",
+  "rubrique": "economie",
+  "date": "2026-12-14",
+  "ajoute": "2026-12-15",
+  "croise": true,
+  "resume": "Le 14 décembre 2026, la BCE dévoile le design des futurs billets en euros, « Fleuves et oiseaux », attendus au début des années 2030.",
+  "retenir": [
+   "Dévoilement le 14 décembre 2026 par la Banque centrale européenne",
+   "Thème : « Fleuves et oiseaux : force et diversité »",
+   "La BCE rejette l'idée de personnalités sur les billets",
+   "Première refonte graphique depuis le lancement de la monnaie unique",
+   "En circulation au début des années 2030"
+  ],
+  "contexte": "Cinq années de comités et de consultations.",
+  "acteurs": [
+   "Banque centrale européenne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Euros : Les nouveaux billets dévoilés, voici à quoi ils ressemblent",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/economie/4270047-20261214-euros-nouveaux-billets-devoiles-voici-quoi-ressemblent?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Découvrez à quoi ressembleront les futurs billets en euros, attendus au début des années 2030",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/decouvrez-a-quoi-ressembleront-les-futurs-billets-en-euros-attendus-au-debut-des-annees-2030-1257941?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "TF1 Info : Les futurs billets en euros dévoilés !",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/economie/videos/video-les-futurs-billets-en-euros-devoiles-33962-2481991.html"
+   },
+   {
+    "nom": "Le Monde : Les futurs billets en euros dévoilés : des oiseaux, des rivières et des institutions européennes",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/14/les-futurs-billets-en-euros-devoiles-des-oiseaux-des-rivieres-et-des-institutions-europeennes_6821625_3234.html"
+   },
+   {
+    "nom": "Libération : Oiseaux et institutions : les nouveaux billets en euros ont été révélés par la BCE",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/illustres-par-des-personnalites-ou-par-des-paysages-les-futurs-billets-en-euros-ce-lundi-par-la-banque-centrale-europeenne-20261214_M5YQKOBAZBET3NOKN7TO6OD6LU/"
+   }
+  ],
   "questions": [
    {
-    "enonce": "Quelle province du nord-ouest de la Chine a été frappée par le séisme de magnitude 5,8 du 14 décembre 2026 ?",
+    "enonce": "Quel thème graphique la BCE a-t-elle retenu pour les futurs billets en euros dévoilés le 14 décembre 2026 ?",
     "choix": [
-     "Qinghai",
-     "Xinjiang",
-     "Gansu",
-     "Shaanxi"
+     "Fleuves et oiseaux : force et diversité",
+     "Monuments et architecture européenne",
+     "Personnalités de l'histoire européenne",
+     "Ponts et portes d'Europe"
     ],
-    "bonne": 2,
-    "explication": "Le séisme de magnitude 5,8 a touché le Gansu tôt le lundi 14 décembre 2026. Le Ningxia voisin a aussi déploré des morts et Xi Jinping a ordonné de tout mettre en œuvre pour les secours.",
-    "difficulte": 2
+    "bonne": 0,
+    "explication": "La BCE a choisi « Fleuves et oiseaux : force et diversité » et écarté les personnalités. Les billets circuleront au début des années 2030.",
+    "difficulte": 3
    }
   ]
  },
  {
-  "id": "2026-12-14-asterix-42e-album-28-octobre-2027",
-  "titre": "Astérix : le 42e album paraîtra le 28 octobre 2027",
-  "rubrique": "culture",
-  "date": "2026-12-14",
+  "acteurs": [
+   "Astérix",
+   "Obélix",
+   "Fabcaro",
+   "Didier Conrad"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Le titre de l'album n'est pas confirmé dans les sources lues.",
   "croise": false,
+  "date": "2026-12-14",
+  "echeances": [
+   {
+    "date": "2027-10-28",
+    "label": "Sortie du 42e album d'Astérix"
+   }
+  ],
+  "id": "2026-12-14-asterix-42e-album-28-octobre-2027",
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "14 octobre 2027",
+     "21 octobre 2027",
+     "28 octobre 2027",
+     "4 novembre 2027"
+    ],
+    "difficulte": 3,
+    "enonce": "À quelle date doit paraître le 42e album d'Astérix, annoncé le 14 décembre 2026 ?",
+    "explication": "Le 42e album paraîtra le 28 octobre 2027. L'album ramène Astérix et Obélix au village gaulois après leur voyage au Portugal. BFMTV en a dévoilé les premières images le 14 décembre 2026."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Jean-Yves Ferri et Didier Conrad",
+     "Fabcaro et Didier Conrad",
+     "Fabcaro et Jul",
+     "Jean-Yves Ferri et Fabcaro"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel duo signe le 42e album d'Astérix annoncé en décembre 2026 ?",
+    "explication": "Le scénariste Fabcaro et le dessinateur Didier Conrad signent à nouveau l'album. Ils ont dévoilé de premiers indices sur l'intrigue."
+   }
+  ],
   "resume": "Le 42e album d'Astérix, signé Fabcaro et Didier Conrad, paraîtra le 28 octobre 2027. L'histoire se déroule au village gaulois, après le voyage au Portugal.",
   "retenir": [
    "Parution du 42e album : 28 octobre 2027",
@@ -288,19 +1134,7 @@
    "Retour au village gaulois après l'aventure au Portugal (Lusitanie)",
    "Premières images dévoilées en exclusivité par BFMTV le 14 décembre 2026"
   ],
-  "contexte": "Le titre de l'album n'est pas confirmé dans les sources lues.",
-  "acteurs": [
-   "Astérix",
-   "Obélix",
-   "Fabcaro",
-   "Didier Conrad"
-  ],
-  "echeances": [
-   {
-    "date": "2027-10-28",
-    "label": "Sortie du 42e album d'Astérix"
-   }
-  ],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "BFMTV : EXCLU BFMTV - Les premières images du prochain album d'Astérix",
@@ -313,40 +1147,51 @@
     "url": "https://www.ouest-france.fr/culture/asterix/asterix-le-42e-album-par-fabcaro-et-didier-conrad-paraitra-le-28-octobre-2027-et-se-passera-au-village-voici-tout-ce-quon-en-sait-deja-f6a92634-f616-11f1-a42a-9e0dd52ecb90"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quelle date doit paraître le 42e album d'Astérix, annoncé le 14 décembre 2026 ?",
-    "choix": [
-     "14 octobre 2027",
-     "21 octobre 2027",
-     "28 octobre 2027",
-     "4 novembre 2027"
-    ],
-    "bonne": 2,
-    "explication": "Le 42e album paraîtra le 28 octobre 2027. L'album ramène Astérix et Obélix au village gaulois après leur voyage au Portugal. BFMTV en a dévoilé les premières images le 14 décembre 2026.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quel duo signe le 42e album d'Astérix annoncé en décembre 2026 ?",
-    "choix": [
-     "Jean-Yves Ferri et Didier Conrad",
-     "Fabcaro et Didier Conrad",
-     "Fabcaro et Jul",
-     "Jean-Yves Ferri et Fabcaro"
-    ],
-    "bonne": 1,
-    "explication": "Le scénariste Fabcaro et le dessinateur Didier Conrad signent à nouveau l'album. Ils ont dévoilé de premiers indices sur l'intrigue.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Astérix : le 42e album paraîtra le 28 octobre 2027"
  },
  {
-  "id": "2026-12-14-lisnard-premier-meeting-lyon-15000",
-  "titre": "Présidentielle : Lisnard réunit 15 000 personnes à Lyon",
-  "rubrique": "politique",
-  "date": "2026-12-13",
+  "acteurs": [
+   "David Lisnard",
+   "Jean-Luc Mélenchon",
+   "Laurent Nuñez"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Le chiffre de 15 000 participants vient des soutiens de Lisnard.",
   "croise": true,
+  "date": "2026-12-13",
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Nuñez consulte les équipes de campagne sur les dates"
+   }
+  ],
+  "id": "2026-12-14-lisnard-premier-meeting-lyon-15000",
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Marseille",
+     "Lyon",
+     "Toulouse",
+     "Bordeaux"
+    ],
+    "difficulte": 1,
+    "enonce": "Dans quelle ville David Lisnard a-t-il tenu son premier grand meeting de campagne le 13 décembre 2026 ?",
+    "explication": "Lisnard a tenu son premier grand meeting à Eurexpo Lyon le dimanche 13 décembre 2026. Il y a réuni 15 000 personnes selon ses soutiens. Mélenchon a répondu par un « 0/20 »."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "8 000",
+     "10 000",
+     "15 000",
+     "20 000"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de personnes David Lisnard dit-il avoir réunies à son meeting de Lyon du 13 décembre 2026 ?",
+    "explication": "Le meeting de Lyon a rassemblé 15 000 personnes selon ses soutiens. Mélenchon a répondu depuis la Martinique par un « 0/20 » adressé à Lisnard."
+   }
+  ],
   "resume": "David Lisnard, candidat Nouvelle Énergie et maire de Cannes, a tenu son premier grand meeting à Lyon le dimanche 13 décembre 2026, devant 15 000 personnes selon ses soutiens.",
   "retenir": [
    "Premier grand meeting de campagne de David Lisnard, dimanche 13 décembre 2026, à Eurexpo Lyon",
@@ -355,18 +1200,7 @@
    "Mélenchon lui adresse un « 0/20 » depuis la Martinique le 13 décembre",
    "Dates du scrutin évoquées : 18 avril (1er tour) et 2 mai (2nd tour) ; Laurent Nuñez consulte les équipes de campagne mardi"
   ],
-  "contexte": "Le chiffre de 15 000 participants vient des soutiens de Lisnard.",
-  "acteurs": [
-   "David Lisnard",
-   "Jean-Luc Mélenchon",
-   "Laurent Nuñez"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-15",
-    "label": "Nuñez consulte les équipes de campagne sur les dates"
-   }
-  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Présidentielle 2027 : « Il rallume la flamme… » A Lyon, David Lisnard a-t-il réussi sa « démonstration de forc",
@@ -394,32 +1228,7 @@
     "url": "https://www.radiofrance.fr/franceinter/podcasts/conversation/la-conversation-du-dimanche-13-decembre-2026-2109160"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle ville David Lisnard a-t-il tenu son premier grand meeting de campagne le 13 décembre 2026 ?",
-    "choix": [
-     "Marseille",
-     "Lyon",
-     "Toulouse",
-     "Bordeaux"
-    ],
-    "bonne": 1,
-    "explication": "Lisnard a tenu son premier grand meeting à Eurexpo Lyon le dimanche 13 décembre 2026. Il y a réuni 15 000 personnes selon ses soutiens. Mélenchon a répondu par un « 0/20 ».",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Combien de personnes David Lisnard dit-il avoir réunies à son meeting de Lyon du 13 décembre 2026 ?",
-    "choix": [
-     "8 000",
-     "10 000",
-     "15 000",
-     "20 000"
-    ],
-    "bonne": 2,
-    "explication": "Le meeting de Lyon a rassemblé 15 000 personnes selon ses soutiens. Mélenchon a répondu depuis la Martinique par un « 0/20 » adressé à Lisnard.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Présidentielle : Lisnard réunit 15 000 personnes à Lyon"
  },
  {
   "acteurs": [
@@ -587,20 +1396,6 @@
   "titre": "Présidentielle 2027 : sondage Elabe, Lisnard seul face à Le Pen au second tour"
  },
  {
-  "id": "2026-12-13-ligue-1-14e-journee-om-lyon-rennes-monaco",
-  "titre": "Ligue 1, 14e journée : l'OM gagne à Lyon (2-1), Rennes bat Monaco (4-2)",
-  "rubrique": "sport",
-  "date": "2026-12-13",
-  "ajoute": "2026-12-14",
-  "croise": true,
-  "resume": "Dimanche 13 décembre 2026, l'OM s'impose 2-1 à Lyon et devient seul dauphin du PSG. Rennes bat Monaco 4-2.",
-  "retenir": [
-   "OM 2-1 Lyon, dimanche 13 décembre 2026 : le « choc des Olympiques » revient à Marseille",
-   "L'OM devient seul dauphin du PSG (franceinfo)",
-   "Rennes 4-2 Monaco au Roazhon Park : Rennes remonte à la 6e place (Ouest-France)",
-   "Sébastien Tambouret, entraîneur par intérim de Rennes : trois victoires en une semaine"
-  ],
-  "contexte": "Le PSG avait battu le Paris FC 2-0 le 12 décembre. Scores relevés dans les titres de franceinfo, Ouest-France et Sud Radio.",
   "acteurs": [
    "OM",
    "Olympique lyonnais",
@@ -608,7 +1403,46 @@
    "AS Monaco",
    "Sébastien Tambouret"
   ],
+  "ajoute": "2026-12-14",
+  "contexte": "Le PSG avait battu le Paris FC 2-0 le 12 décembre. Scores relevés dans les titres de franceinfo, Ouest-France et Sud Radio.",
+  "croise": true,
+  "date": "2026-12-13",
   "echeances": [],
+  "id": "2026-12-13-ligue-1-14e-journee-om-lyon-rennes-monaco",
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "1-0",
+     "2-1",
+     "2-0",
+     "3-2"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel score l'OM a-t-il réalisé sur la pelouse de Lyon le dimanche 13 décembre 2026 en Ligue 1 ?",
+    "explication": "L'OM s'est imposé 2-1 à Lyon le 13 décembre 2026, lors du choc des Olympiques. Le club phocéen devient ainsi seul dauphin du PSG, leader du championnat. Le score est confirmé par franceinfo."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "3-1",
+     "4-2",
+     "3-2",
+     "2-0"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel score le Stade Rennais a-t-il infligé à l'AS Monaco le dimanche 13 décembre 2026 ?",
+    "explication": "Rennes a battu Monaco 4-2 au Roazhon Park lors de la 14e journée. Le club breton remonte à la 6e place après l'intérim de Sébastien Tambouret."
+   }
+  ],
+  "resume": "Dimanche 13 décembre 2026, l'OM s'impose 2-1 à Lyon et devient seul dauphin du PSG. Rennes bat Monaco 4-2.",
+  "retenir": [
+   "OM 2-1 Lyon, dimanche 13 décembre 2026 : le « choc des Olympiques » revient à Marseille",
+   "L'OM devient seul dauphin du PSG (franceinfo)",
+   "Rennes 4-2 Monaco au Roazhon Park : Rennes remonte à la 6e place (Ouest-France)",
+   "Sébastien Tambouret, entraîneur par intérim de Rennes : trois victoires en une semaine"
+  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Ouest-France : Stade Rennais - AS Monaco. Un succès signé Sébastien Tambouret, Rennes est de retour dans le jeu",
@@ -626,40 +1460,50 @@
     "url": "https://www.franceinfo.fr/sports/foot/ligue-1/l-om-frappe-un-grand-coup-en-s-imposant-a-lyon-en-ligue-1-et-devient-seul-dauphin-du-psg_8328081.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel score l'OM a-t-il réalisé sur la pelouse de Lyon le dimanche 13 décembre 2026 en Ligue 1 ?",
-    "choix": [
-     "1-0",
-     "2-1",
-     "2-0",
-     "3-2"
-    ],
-    "bonne": 1,
-    "explication": "L'OM s'est imposé 2-1 à Lyon le 13 décembre 2026, lors du choc des Olympiques. Le club phocéen devient ainsi seul dauphin du PSG, leader du championnat. Le score est confirmé par franceinfo.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel score le Stade Rennais a-t-il infligé à l'AS Monaco le dimanche 13 décembre 2026 ?",
-    "choix": [
-     "3-1",
-     "4-2",
-     "3-2",
-     "2-0"
-    ],
-    "bonne": 1,
-    "explication": "Rennes a battu Monaco 4-2 au Roazhon Park lors de la 14e journée. Le club breton remonte à la 6e place après l'intérim de Sébastien Tambouret.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Ligue 1, 14e journée : l'OM gagne à Lyon (2-1), Rennes bat Monaco (4-2)"
  },
  {
-  "id": "2026-12-13-leon-xiv-sept-nouveaux-cardinaux",
-  "titre": "Léon XIV annonce sept nouveaux cardinaux, dont l'archevêque de Paris",
-  "rubrique": "societe",
-  "date": "2026-12-13",
+  "acteurs": [
+   "Léon XIV",
+   "Laurent Ulrich"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Ulrich avait atteint la limite d'âge théorique pour l'épiscopat (Libération).",
   "croise": true,
+  "date": "2026-12-13",
+  "echeances": [
+   {
+    "date": "2027-02-22",
+    "label": "Consistoire (22 au 25 février 2027)"
+   }
+  ],
+  "id": "2026-12-13-leon-xiv-sept-nouveaux-cardinaux",
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Cinq",
+     "Sept",
+     "Neuf",
+     "Douze"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de nouveaux cardinaux Léon XIV a-t-il annoncés le 13 décembre 2026 ?",
+    "explication": "Léon XIV a annoncé sept nouveaux cardinaux le 13 décembre 2026, les premiers de son pontificat. Le consistoire se tiendra du 22 au 25 février 2027."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Olivier de Germay (Lyon)",
+     "Éric de Moulins-Beaufort (Reims)",
+     "Laurent Ulrich (Paris)",
+     "Jean-Marc Aveline (Marseille)"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel archevêque français figure parmi les nouveaux cardinaux annoncés par Léon XIV le 13 décembre 2026 ?",
+    "explication": "Laurent Ulrich, archevêque de Paris, a été nommé cardinal, avec « surprise et reconnaissance ». Il avait atteint la limite d'âge théorique pour l'épiscopat. Le consistoire aura lieu du 22 au 25 février 2027."
+   }
+  ],
   "resume": "Le dimanche 13 décembre 2026, Léon XIV a annoncé sept nouveaux cardinaux, les premiers de son pontificat. Parmi eux, Mgr Laurent Ulrich, archevêque de Paris.",
   "retenir": [
    "Annonce lors de la prière dominicale du 13 décembre 2026 : sept nouveaux cardinaux",
@@ -667,17 +1511,7 @@
    "Consistoire du 22 au 25 février 2027 au Vatican",
    "Parmi eux : Laurent Ulrich, archevêque de Paris, « surpris » ; deux archevêques africains (dont celui de Saurimo, Angola)"
   ],
-  "contexte": "Ulrich avait atteint la limite d'âge théorique pour l'épiscopat (Libération).",
-  "acteurs": [
-   "Léon XIV",
-   "Laurent Ulrich"
-  ],
-  "echeances": [
-   {
-    "date": "2027-02-22",
-    "label": "Consistoire (22 au 25 février 2027)"
-   }
-  ],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Léon XIV annonce la création de sept nouveaux cardinaux, dont l’archevêque de Paris",
@@ -705,52 +1539,52 @@
     "url": "https://www.rfi.fr/fr/monde/20261213-le-pape-l%C3%A9on-xiv-annonce-la-nomination-de-sept-nouveaux-cardinaux-dont-deux-archev%C3%AAques-africains"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de nouveaux cardinaux Léon XIV a-t-il annoncés le 13 décembre 2026 ?",
-    "choix": [
-     "Cinq",
-     "Sept",
-     "Neuf",
-     "Douze"
-    ],
-    "bonne": 1,
-    "explication": "Léon XIV a annoncé sept nouveaux cardinaux le 13 décembre 2026, les premiers de son pontificat. Le consistoire se tiendra du 22 au 25 février 2027.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel archevêque français figure parmi les nouveaux cardinaux annoncés par Léon XIV le 13 décembre 2026 ?",
-    "choix": [
-     "Olivier de Germay (Lyon)",
-     "Éric de Moulins-Beaufort (Reims)",
-     "Laurent Ulrich (Paris)",
-     "Jean-Marc Aveline (Marseille)"
-    ],
-    "bonne": 2,
-    "explication": "Laurent Ulrich, archevêque de Paris, a été nommé cardinal, avec « surprise et reconnaissance ». Il avait atteint la limite d'âge théorique pour l'épiscopat. Le consistoire aura lieu du 22 au 25 février 2027.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Léon XIV annonce sept nouveaux cardinaux, dont l'archevêque de Paris"
  },
  {
-  "id": "2026-12-13-lee-majors-mort-87-ans",
-  "titre": "Mort de Lee Majors, héros de « L'Homme qui valait 3 milliards », à 87 ans",
-  "rubrique": "culture",
-  "date": "2026-12-13",
+  "acteurs": [
+   "Lee Majors",
+   "Steve Austin"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Décès annoncé par son épouse via People ; repris par les médias français.",
   "croise": true,
+  "date": "2026-12-13",
+  "echeances": [],
+  "id": "2026-12-13-lee-majors-mort-87-ans",
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "83 ans",
+     "85 ans",
+     "87 ans",
+     "90 ans"
+    ],
+    "difficulte": 2,
+    "enonce": "À quel âge l'acteur Lee Majors est-il mort le 12 décembre 2026 ?",
+    "explication": "Lee Majors est mort « paisiblement » à 87 ans, a annoncé son épouse à People. Il avait incarné Steve Austin dans « L'Homme qui valait 3 milliards »."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Les Mystères de l'Ouest",
+     "L'Homme qui valait 3 milliards",
+     "Les Rues de San Francisco",
+     "L'Homme de l'Atlantide"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle série des années 1970 a fait la célébrité de Lee Majors, mort en décembre 2026 ?",
+    "explication": "Il y jouait Steve Austin, le héros bionique, de 1973 à 1978. Il a ensuite connu un autre succès avec « L'Homme qui tombe à pic ». Le dernier, adapté au cinéma en 2024."
+   }
+  ],
   "resume": "L'acteur américain Lee Majors est mort le samedi 12 décembre 2026 à 87 ans. Il était la star de « L'Homme qui valait 3 milliards » et de « L'Homme qui tombe à pic ».",
   "retenir": [
    "Décès « paisiblement » le samedi 12 décembre 2026, à 87 ans, annoncé par son épouse au magazine People",
    "Rôle de Steve Austin dans « L'Homme qui valait 3 milliards » (1973-1978, environ cent épisodes)",
    "Autre succès : « L'Homme qui tombe à pic », adapté au cinéma en 2024 avec Ryan Gosling"
   ],
-  "contexte": "Décès annoncé par son épouse via People ; repris par les médias français.",
-  "acteurs": [
-   "Lee Majors",
-   "Steve Austin"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "20 Minutes : Lee Majors, acteur star de « L’Homme qui valait 3 milliards » et de « L’Homme qui tombe à pic », est mort à 87",
@@ -778,32 +1612,7 @@
     "url": "https://www.liberation.fr/culture/series/lee-majors-lhomme-qui-valait-trois-milliards-est-mort-a-87-ans-20261213_DFHLZECW4NEFHLBLOWHBEBTVU4/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quel âge l'acteur Lee Majors est-il mort le 12 décembre 2026 ?",
-    "choix": [
-     "83 ans",
-     "85 ans",
-     "87 ans",
-     "90 ans"
-    ],
-    "bonne": 2,
-    "explication": "Lee Majors est mort « paisiblement » à 87 ans, a annoncé son épouse à People. Il avait incarné Steve Austin dans « L'Homme qui valait 3 milliards ».",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle série des années 1970 a fait la célébrité de Lee Majors, mort en décembre 2026 ?",
-    "choix": [
-     "Les Mystères de l'Ouest",
-     "L'Homme qui valait 3 milliards",
-     "Les Rues de San Francisco",
-     "L'Homme de l'Atlantide"
-    ],
-    "bonne": 1,
-    "explication": "Il y jouait Steve Austin, le héros bionique, de 1973 à 1978. Il a ensuite connu un autre succès avec « L'Homme qui tombe à pic ». Le dernier, adapté au cinéma en 2024.",
-    "difficulte": 1
-   }
-  ]
+  "titre": "Mort de Lee Majors, héros de « L'Homme qui valait 3 milliards », à 87 ans"
  },
  {
   "acteurs": [
@@ -1019,12 +1828,44 @@
   "titre": "Israël : manifestations rivales à Tel-Aviv, Eisenkot contre Netanyahou"
  },
  {
-  "id": "2026-12-13-israel-lapid-affaires-etrangeres-gaza-tragedie",
-  "titre": "Israël : Yaïr Lapid parle d'une « tragédie humaine » à Gaza, l'UE veut relancer le dialogue",
-  "rubrique": "international",
-  "date": "2026-12-13",
+  "acteurs": [
+   "Yaïr Lapid",
+   "Gideon Sa'ar",
+   "Gadi Eisenkot",
+   "Ursula von der Leyen"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Gouvernement Eisenkot récemment formé ; frappes israéliennes toujours signalées à Gaza (sept morts dans la nuit du 13 au 14 selon Ouest-France).",
   "croise": true,
+  "date": "2026-12-13",
+  "echeances": [],
+  "id": "2026-12-13-israel-lapid-affaires-etrangeres-gaza-tragedie",
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Gideon Sa'ar",
+     "Benny Gantz",
+     "Yaïr Lapid",
+     "Avigdor Liberman"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel nouveau ministre israélien des Affaires étrangères a parlé de « tragédie humaine » à Gaza lors de sa prise de fonctions le 13 décembre 2026 ?",
+    "explication": "Yaïr Lapid a pris ses fonctions le 13 décembre 2026 et succède à Gideon Sa'ar. Il promet de corriger la gestion « catastrophique » de la diplomatie israélienne."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Kaja Kallas",
+     "Ursula von der Leyen",
+     "Roberta Metsola",
+     "António Costa"
+    ],
+    "difficulte": 2,
+    "enonce": "Qui a affirmé le 13 décembre 2026 que l'Union européenne était « prête à relancer » ses relations avec Israël ?",
+    "explication": "Ursula von der Leyen s'est entretenue avec le Premier ministre israélien Gadi Eisenkot et a parlé d'« un nouveau chapitre ». L'UE réagit à l'arrivée du nouveau gouvernement."
+   }
+  ],
   "resume": "Nouveau ministre israélien des Affaires étrangères, Yaïr Lapid a qualifié le 13 décembre 2026 le sort des Gazaouis de « tragédie humaine ». Ursula von der Leyen se dit prête à relancer les relations avec Israël.",
   "retenir": [
    "Yaïr Lapid succède à Gideon Sa'ar aux Affaires étrangères (passation le 13 décembre 2026)",
@@ -1032,14 +1873,7 @@
    "Ursula von der Leyen : l'UE est « prête à relancer » les relations avec Israël après l'arrivée du Premier ministre Gadi Eisenkot",
    "Gadi Eisenkot ira voir Trump d'ici la fin du mois (Ouest-France)"
   ],
-  "contexte": "Gouvernement Eisenkot récemment formé ; frappes israéliennes toujours signalées à Gaza (sept morts dans la nuit du 13 au 14 selon Ouest-France).",
-  "acteurs": [
-   "Yaïr Lapid",
-   "Gideon Sa'ar",
-   "Gadi Eisenkot",
-   "Ursula von der Leyen"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "Le Monde : « Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvern",
@@ -1067,32 +1901,7 @@
     "url": "https://www.ouest-france.fr/monde/proche-orient/guerre-au-moyen-orient-sept-morts-a-gaza-le-nouveau-gouvernement-israelien-reconnait-la-tragedie-humaine-a-gaza-le-point-sur-la-nuit-bdd54574-f73b-11f1-b219-3f5f3696a494"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel nouveau ministre israélien des Affaires étrangères a parlé de « tragédie humaine » à Gaza lors de sa prise de fonctions le 13 décembre 2026 ?",
-    "choix": [
-     "Gideon Sa'ar",
-     "Benny Gantz",
-     "Yaïr Lapid",
-     "Avigdor Liberman"
-    ],
-    "bonne": 2,
-    "explication": "Yaïr Lapid a pris ses fonctions le 13 décembre 2026 et succède à Gideon Sa'ar. Il promet de corriger la gestion « catastrophique » de la diplomatie israélienne.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Qui a affirmé le 13 décembre 2026 que l'Union européenne était « prête à relancer » ses relations avec Israël ?",
-    "choix": [
-     "Kaja Kallas",
-     "Ursula von der Leyen",
-     "Roberta Metsola",
-     "António Costa"
-    ],
-    "bonne": 1,
-    "explication": "Ursula von der Leyen s'est entretenue avec le Premier ministre israélien Gadi Eisenkot et a parlé d'« un nouveau chapitre ». L'UE réagit à l'arrivée du nouveau gouvernement.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Israël : Yaïr Lapid parle d'une « tragédie humaine » à Gaza, l'UE veut relancer le dialogue"
  },
  {
   "acteurs": [
@@ -1177,24 +1986,37 @@
   "titre": "G20 près de Miami : l'Ukraine au menu, Poutine en visioconférence"
  },
  {
-  "id": "2026-12-13-ecologistes-rallient-lfi-tondelier-retire",
-  "titre": "Présidentielle : les Écologistes se rallient à Mélenchon, Tondelier se retire",
-  "rubrique": "politique",
-  "date": "2026-12-13",
+  "acteurs": [
+   "Marine Tondelier",
+   "Jean-Luc Mélenchon"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Source unique (20 Minutes) ; modalités du ralliement à recouper.",
   "croise": true,
+  "date": "2026-12-13",
+  "echeances": [],
+  "id": "2026-12-13-ecologistes-rallient-lfi-tondelier-retire",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Marine Tondelier",
+     "Sandrine Rousseau",
+     "Clémentine Autain",
+     "Marine Le Pen"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle candidate a retiré sa candidature à la présidentielle le 13 décembre 2026 après le ralliement des Écologistes à LFI ?",
+    "explication": "Marine Tondelier s'est désistée le 13 décembre 2026 après le vote des militants Écologistes. Ceux-ci ont choisi de se rallier à la France insoumise de Jean-Luc Mélenchon."
+   }
+  ],
   "resume": "Le dimanche 13 décembre 2026, les militants Écologistes ont choisi de se rallier à la France insoumise. Marine Tondelier retire sa candidature à la présidentielle.",
   "retenir": [
    "Dimanche 13 décembre 2026 : ralliement des Écologistes à Jean-Luc Mélenchon (LFI)",
    "Marine Tondelier se désiste : « Je quitte la course »",
    "Le même jour, Lisnard réunit 15 000 personnes à Lyon"
   ],
-  "contexte": "Source unique (20 Minutes) ; modalités du ralliement à recouper.",
-  "acteurs": [
-   "Marine Tondelier",
-   "Jean-Luc Mélenchon"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Présidentielle 2027 : La promesse de Marine Le Pen et Marine Tondelier range sa veste verte",
@@ -1222,28 +2044,46 @@
     "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle candidate a retiré sa candidature à la présidentielle le 13 décembre 2026 après le ralliement des Écologistes à LFI ?",
-    "choix": [
-     "Marine Tondelier",
-     "Sandrine Rousseau",
-     "Clémentine Autain",
-     "Marine Le Pen"
-    ],
-    "bonne": 0,
-    "explication": "Marine Tondelier s'est désistée le 13 décembre 2026 après le vote des militants Écologistes. Ceux-ci ont choisi de se rallier à la France insoumise de Jean-Luc Mélenchon.",
-    "difficulte": 1
-   }
-  ]
+  "titre": "Présidentielle : les Écologistes se rallient à Mélenchon, Tondelier se retire"
  },
  {
-  "id": "2026-12-13-duralex-pret-etat-4-millions",
-  "titre": "Duralex : l'État accorde un prêt de 4 millions d'euros",
-  "rubrique": "economie",
-  "date": "2026-12-13",
+  "acteurs": [
+   "Cédric Meston",
+   "Duralex",
+   "Tupperware"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "TF1 Info évoque aussi la Région et présente Tupperware comme repreneur ; les médias n'emploient pas les mêmes formulations.",
   "croise": false,
+  "date": "2026-12-13",
+  "echeances": [],
+  "id": "2026-12-13-duralex-pret-etat-4-millions",
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "2 millions d'euros",
+     "4 millions d'euros",
+     "8 millions d'euros",
+     "16 millions d'euros"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel montant l'État va-t-il prêter à Duralex selon l'annonce du 13 décembre 2026 ?",
+    "explication": "L'État accorde un prêt de 4 millions d'euros, inclus dans un plan de 16 millions d'euros. Il concerne 155 emplois de la verrerie."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Jacques-Antoine Granjon (Veepee)",
+     "Cédric Meston (Tupperware France)",
+     "Guillaume Gibault (Le Slip Français)",
+     "Xavier Niel (Free)"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel entrepreneur a repris Duralex en octobre 2026 après un nouveau redressement judiciaire ?",
+    "explication": "Cédric Meston a repris la verrerie en octobre 2026. L'État le soutient désormais par un prêt de 4 millions d'euros, dans un plan de relance de 16 millions d'euros."
+   }
+  ],
   "resume": "L'État va accorder un prêt de 4 millions d'euros à Duralex, dans un plan de 16 millions d'euros pour relancer la verrerie.",
   "retenir": [
    "Prêt de l'État de 4 millions d'euros à Duralex",
@@ -1251,13 +2091,7 @@
    "155 emplois concernés",
    "Reprise en octobre 2026 par Cédric Meston après un nouveau redressement judiciaire"
   ],
-  "contexte": "TF1 Info évoque aussi la Région et présente Tupperware comme repreneur ; les médias n'emploient pas les mêmes formulations.",
-  "acteurs": [
-   "Cédric Meston",
-   "Duralex",
-   "Tupperware"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Europe 1 : L'État va accorder un prêt de quatre millions d'euros à Duralex",
@@ -1270,32 +2104,7 @@
     "url": "https://www.tf1info.fr/economie/videos/video-l-etat-et-la-region-a-nouveau-au-secours-de-duralex-34968-2481729.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel montant l'État va-t-il prêter à Duralex selon l'annonce du 13 décembre 2026 ?",
-    "choix": [
-     "2 millions d'euros",
-     "4 millions d'euros",
-     "8 millions d'euros",
-     "16 millions d'euros"
-    ],
-    "bonne": 1,
-    "explication": "L'État accorde un prêt de 4 millions d'euros, inclus dans un plan de 16 millions d'euros. Il concerne 155 emplois de la verrerie.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel entrepreneur a repris Duralex en octobre 2026 après un nouveau redressement judiciaire ?",
-    "choix": [
-     "Jacques-Antoine Granjon (Veepee)",
-     "Cédric Meston (Tupperware France)",
-     "Guillaume Gibault (Le Slip Français)",
-     "Xavier Niel (Free)"
-    ],
-    "bonne": 1,
-    "explication": "Cédric Meston a repris la verrerie en octobre 2026. L'État le soutient désormais par un prêt de 4 millions d'euros, dans un plan de relance de 16 millions d'euros.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Duralex : l'État accorde un prêt de 4 millions d'euros"
  },
  {
   "acteurs": [
@@ -2439,12 +3248,30 @@
   "titre": "Budget de l'UE : 2 000 milliards proposés, les frugaux résistent"
  },
  {
-  "id": "2026-12-12-bercy-cyberattaque-direction-generale-tresor",
-  "titre": "Bercy : nouvelle cyberattaque visant la direction générale du Trésor",
-  "rubrique": "sciences",
-  "date": "2026-12-12",
+  "acteurs": [
+   "Ministère de l'Économie",
+   "Direction générale du Trésor"
+  ],
   "ajoute": "2026-12-14",
+  "contexte": "Les sources lues ne disent pas si des données ont été volées.",
   "croise": false,
+  "date": "2026-12-12",
+  "echeances": [],
+  "id": "2026-12-12-bercy-cyberattaque-direction-generale-tresor",
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Direction générale des Finances publiques",
+     "Direction générale du Trésor",
+     "Direction générale des Douanes",
+     "Direction générale de la Concurrence"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle direction du ministère de l'Économie a été visée par la cyberattaque annoncée le 12 décembre 2026 ?",
+    "explication": "La direction générale du Trésor a été visée dans la nuit du 9 au 10 décembre 2026. Plusieurs services ont été mis hors ligne par précaution."
+   }
+  ],
   "resume": "Le ministère de l'Économie a annoncé le 12 décembre 2026 une nouvelle cyberattaque visant la direction générale du Trésor. Des services ont été mis hors ligne par précaution.",
   "retenir": [
    "Cyberattaque dans la nuit du 9 au 10 décembre 2026 contre la direction générale du Trésor",
@@ -2452,12 +3279,7 @@
    "Vol de données massif déjà subi par Bercy cet été",
    "Pas de précision sur d'éventuels vols de données"
   ],
-  "contexte": "Les sources lues ne disent pas si des données ont été volées.",
-  "acteurs": [
-   "Ministère de l'Économie",
-   "Direction générale du Trésor"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "Europe 1 : Le ministère de l'Économie victime d'une nouvelle cyberattaque visant la direction générale du Trésor",
@@ -2470,20 +3292,7 @@
     "url": "https://www.liberation.fr/economie/economie-numerique/bercy-de-nouveau-victime-dune-cyberattaque-apres-un-vol-de-donnees-massif-cet-ete-20261212_5WH2IPLJXRBQ5EM2EMGK4FDIWE/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle direction du ministère de l'Économie a été visée par la cyberattaque annoncée le 12 décembre 2026 ?",
-    "choix": [
-     "Direction générale des Finances publiques",
-     "Direction générale du Trésor",
-     "Direction générale des Douanes",
-     "Direction générale de la Concurrence"
-    ],
-    "bonne": 1,
-    "explication": "La direction générale du Trésor a été visée dans la nuit du 9 au 10 décembre 2026. Plusieurs services ont été mis hors ligne par précaution.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Bercy : nouvelle cyberattaque visant la direction générale du Trésor"
  },
  {
   "acteurs": [
@@ -5340,90 +6149,6 @@
   ],
   "titre": "Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahou",
   "id": "2026-12-07-israel-eisenkot-gouvernement-urgence"
- },
- {
-  "acteurs": [
-   "Gilles Delignac",
-   "Saint-Genès"
-  ],
-  "ajoute": "2026-11-30",
-  "contexte": "Le nombre de victimes varie selon les médias : 36 ou « près d'une quarantaine ».",
-  "croise": true,
-  "date": "2026-12-10",
-  "echeances": [
-   {
-    "date": "2026-11-30",
-    "label": "Ouverture du procès"
-   },
-   {
-    "date": "2026-12-10",
-    "label": "Verdict : vingt ans de réclusion"
-   }
-  ],
-  "questions": [
-   {
-    "bonne": 2,
-    "choix": [
-     "Un tiers de la peine",
-     "La moitié de la peine",
-     "Les deux tiers de la peine",
-     "Les trois quarts de la peine"
-    ],
-    "difficulte": 3,
-    "enonce": "De quelle durée la cour a-t-elle assorti la peine de Gilles Delignac en période de sûreté, le 10 décembre 2026 ?",
-    "explication": "La période de sûreté est des deux tiers, comme l'avait requis l'avocate générale. Cela repousse les possibilités d'aménagement de peine."
-   },
-   {
-    "bonne": 2,
-    "choix": [
-     "Quinze ans de réclusion",
-     "Dix-huit ans de réclusion",
-     "Vingt ans de réclusion",
-     "Vingt-cinq ans de réclusion"
-    ],
-    "difficulte": 2,
-    "enonce": "À quelle peine la cour criminelle de la Gironde a-t-elle condamné Gilles Delignac le 10 décembre 2026 ?",
-    "explication": "La cour criminelle a prononcé vingt ans de réclusion, la peine maximale encourue. L'ex-instituteur de Saint-Genès a été reconnu coupable de viols aggravés."
-   }
-  ],
-  "resume": "Le 10 décembre 2026, la cour criminelle de la Gironde condamne Gilles Delignac à vingt ans de réclusion, la peine maximale. L'ex-instituteur de Saint-Genès était jugé pour des viols sur des élèves.",
-  "retenir": [
-   "Verdict jeudi 10 décembre 2026 : vingt ans de réclusion criminelle, peine maximale",
-   "Période de sûreté des deux tiers",
-   "Gilles Delignac, 55 ans, ex-instituteur de l'école privée catholique Saint-Genès (Bordeaux)",
-   "Viols et agressions sexuelles sur des fillettes entre 2008 et 2023, une quarantaine de victimes selon les médias",
-   "Procès ouvert le 30 novembre 2026"
-  ],
-  "rubrique": "societe",
-  "sources": [
-   {
-    "nom": "20 Minutes : Bordeaux : Vingt ans de prison pour l’ex-instituteur jugé pour des abus sexuels sur ses élèves",
-    "type": "presse",
-    "url": "https://www.20minutes.fr/justice/4269225-20261210-bordeaux-vingt-ans-prison-ex-instituteur-juge-abus-sexuels-eleves?at_medium=display&at_campaign=149"
-   },
-   {
-    "nom": "Le Monde : Affaire Saint-Genès : pourquoi l’ex-instituteur a été condamné à vingt ans de prison",
-    "type": "presse",
-    "url": "https://www.lemonde.fr/societe/article/2026/12/10/affaire-saint-genes-pourquoi-l-ex-instituteur-a-ete-condamne-a-vingt-ans-de-prison_6820393_3224.html"
-   },
-   {
-    "nom": "RMC : \"C'est le début du reste de ma vie\": le soulagement des victimes de l'instituteur Delignac après sa condamnation",
-    "type": "radio",
-    "url": "https://rmc.bfmtv.com/actualites/police-justice/c-est-le-debut-du-reste-de-ma-vie-le-soulagement-des-victimes-de-l-instituteur-delignac-apres-sa-condamnation_AV-202612110102.html"
-   },
-   {
-    "nom": "Sud Radio : Viols dans une école catholique : l'ex-instituteur condamné à 20 ans de réclusion",
-    "type": "radio",
-    "url": "https://www.sudradio.fr/societe/viols-dans-une-ecole-catholique-lex-instituteur-condamne-a-20-ans-de-reclusion"
-   },
-   {
-    "nom": "TF1 Info : Viols dans une école catholique de Bordeaux : l'ex-instituteur condamné à 20 ans de réclusion, la peine maximale",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/justice-faits-divers/viols-dans-une-ecole-catholique-de-bordeaux-l-ex-instituteur-condamne-a-20-ans-de-reclusion-la-peine-maximale-2481189.html"
-   }
-  ],
-  "titre": "Bordeaux : procès de l'ex-instituteur Gilles Delignac pour viols sur mineures",
-  "id": "2026-11-30-proces-delignac-saint-genes-bordeaux"
  },
  {
   "acteurs": [
