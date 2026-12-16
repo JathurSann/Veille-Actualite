@@ -1,11 +1,793 @@
 [
  {
-  "id": "2026-12-15-venezuela-delcy-rodriguez-gracie-1200",
-  "titre": "Venezuela : Delcy Rodriguez gracie 1 200 personnes",
+  "id": "2026-12-16-zelensky-paris-freyja-intercepteur",
+  "titre": "Zelensky à Paris pour le projet Freyja d'intercepteur antibalistique",
   "rubrique": "international",
-  "date": "2026-12-15",
-  "ajoute": "2026-12-15",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
   "croise": false,
+  "resume": "Volodymyr Zelensky est reçu à Paris le 16 décembre pour une réunion sur « Freyja », un projet d'intercepteur de missiles balistiques développé avec les Européens.",
+  "retenir": [
+   "Réunion à Paris le mercredi 16 décembre 2026, annoncée par l'Élysée",
+   "Projet « Freyja » : intercepteur contre missiles et drones russes, initié par l'Ukraine",
+   "Coalition antibalistique avec les Européens, en pleine intensification des frappes russes"
+  ],
+  "contexte": "Chiffrage du projet à recouper : seuls des extraits des articles ont été lus.",
+  "acteurs": [
+   "Volodymyr Zelensky",
+   "Emmanuel Macron"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : L'ÉDITO INTERNATIONAL - Guerre en Ukraine: qu’est-ce que Freyja, le système de défense antibalistiques?",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-l-edito-international-guerre-en-ukraine-qu-est-ce-que-freyja-le-systeme-de-defense-antibalistiques_VN-202612160088.html"
+   },
+   {
+    "nom": "TF1 Info : \"Freyja\" : Volodymyr Zelensky attendu mercredi à Paris pour discuter d'un projet d'intercepteur de missiles",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/freyja-volodymyr-zelensky-attendu-mercredi-a-paris-pour-discuter-d-un-projet-d-intercepteur-de-missiles-2482307.html"
+   },
+   {
+    "nom": "franceinfo : Le président ukrainien, Volodymyr Zelensky, reçu à Paris mercredi pour une réunion sur la défense anti-aérienne",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel est le nom du projet d'intercepteur antibalistique discuté à Paris le 16 décembre 2026 avec Volodymyr Zelensky ?",
+    "choix": [
+     "Freyja",
+     "Aegis",
+     "Skyshield",
+     "Thor"
+    ],
+    "bonne": 0,
+    "explication": "Le projet Freyja, initié par l'Ukraine et développé avec les Européens, vise un système de défense contre les missiles balistiques. La réunion a lieu à Paris le 16 décembre.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-tours-gendarme-20-ans-viols-torture",
+  "titre": "Tours : un gendarme condamné à 20 ans pour viols avec torture",
+  "rubrique": "societe",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "Un ex-gendarme de 56 ans est condamné le 15 décembre à Tours à 20 ans de réclusion pour viols avec torture ou actes de barbarie sur deux anciennes compagnes.",
+  "retenir": [
+   "Condamné le mardi 15 décembre 2026 à Tours : 20 ans de réclusion criminelle",
+   "Âge : 56 ans, retraité anticipé après son interpellation fin 2022",
+   "Faits commis entre 2014 et 2022 sur deux femmes sous emprise",
+   "Il a toujours contesté les faits"
+  ],
+  "contexte": "Faits relayés par trois médias (presse, télé).",
+  "acteurs": [
+   "Gendarme de Tours"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Tours : Un ex-gendarme prend 20 ans de prison pour viols avec torture et actes de barbarie",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/justice/4270329-20261216-tours-ex-gendarme-prend-20-ans-prison-viols-torture-actes-barbarie?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Un gendarme condamné à vingt ans de prison pour viols avec torture ou actes de barbarie sur deux femmes",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/16/un-gendarme-condamne-a-vingt-ans-de-prison-pour-viols-avec-torture-ou-actes-de-barbarie-sur-deux-femmes_6822029_3224.html"
+   },
+   {
+    "nom": "TF1 Info : Tours : un gendarme condamné à 20 ans de prison pour viols avec torture sur deux anciennes compagnes",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/tours-un-gendarme-condamne-a-20-ans-de-prison-pour-viols-avec-torture-sur-deux-anciennes-compagnes-2482854.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À quelle peine un ex-gendarme a-t-il été condamné le 15 décembre 2026 à Tours pour viols avec torture sur deux anciennes compagnes ?",
+    "choix": [
+     "10 ans de réclusion",
+     "15 ans de réclusion",
+     "20 ans de réclusion",
+     "30 ans de réclusion"
+    ],
+    "bonne": 2,
+    "explication": "La cour l'a condamné à 20 ans de réclusion criminelle. Les faits, commis entre 2014 et 2022, ont toujours été contestés par l'accusé.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-tesla-conduite-assistee-feu-vert-ue",
+  "titre": "Conduite assistée : feu vert des Vingt-Sept à Tesla",
+  "rubrique": "economie",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": true,
+  "resume": "Le 15 décembre, les Vingt-Sept votent pour autoriser le système de conduite assistée de niveau 2 de Tesla ; la Commission doit confirmer en janvier.",
+  "retenir": [
+   "Vote des États de l'UE le 15 décembre 2026",
+   "Système de conduite autonome de niveau 2 de Tesla",
+   "La Commission européenne doit encore l'approuver en janvier 2027",
+   "La France, comme 12 autres États, s'était dite favorable"
+  ],
+  "contexte": "Des questions de sécurité subsistent, même avec des garde-fous.",
+  "acteurs": [
+   "Tesla",
+   "Commission européenne"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Approbation attendue de la Commission (janvier)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Libération : Conduite assistée : l’UE ouvre la voie à Tesla pour déployer sa technologie en France et dans le reste de l’Europe",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/transports/conduite-assistee-les-vingt-sept-ouvrent-la-voie-a-tesla-pour-deployer-sa-technologie-en-france-et-dans-le-reste-de-leurope-20261215_SY4J5GJUP5HUZKZ6JXRU7AC2E4/"
+   },
+   {
+    "nom": "RMC : Pour ou contre le système d'aide à la conduite du géant américain Tesla ?",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-pour-ou-contre-le-systeme-d-aide-a-la-conduite-du-geant-americain-tesla_VN-202612150413.html"
+   },
+   {
+    "nom": "TF1 Info : Tesla obtient un feu vert pour son système de conduite autonome de niveau 2 : quels véhicules utilisent cette technologie ?",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/high-tech/tesla-obtient-un-feu-vert-pour-son-systeme-de-conduite-autonome-de-niveau-2-quels-vehicules-utilisent-cette-technologie-2482132.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle entreprise a obtenu le 15 décembre 2026 un feu vert des Vingt-Sept pour son système de conduite assistée de niveau 2 ?",
+    "choix": [
+     "Tesla",
+     "Volkswagen",
+     "Mercedes-Benz",
+     "Waymo"
+    ],
+    "bonne": 0,
+    "explication": "Les Vingt-Sept ont voté pour Tesla le 15 décembre ; la Commission doit encore approuver en janvier. La France faisait partie des États favorables.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-senat-racisme-antisemitisme-unanimite",
+  "titre": "Le Sénat adopte à l'unanimité le projet de loi contre le racisme et l'antisémitisme",
+  "rubrique": "politique",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": true,
+  "resume": "Le Sénat adopte à l'unanimité le projet de loi du gouvernement contre le racisme et l'antisémitisme, malgré des réserves sur sa portée.",
+  "retenir": [
+   "Vote à l'unanimité du Sénat, article du 16 décembre 2026",
+   "Texte initié par l'exécutif, présenté comme réponse à la hausse des actes de haine",
+   "Examen à l'Assemblée nationale prévu à la mi-janvier 2027, plus houleux"
+  ],
+  "contexte": "Une précédente initiative sur ce thème avait fait polémique.",
+  "acteurs": [
+   "Sénat",
+   "Assemblée nationale"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-15",
+    "label": "Examen à l'Assemblée (mi-janvier)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Monde : Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/16/le-senat-adopte-a-l-unanimite-le-projet-de-loi-contre-le-racisme-et-l-antisemitisme-malgre-des-reserves-sur-sa-portee_6821929_823448.html"
+   },
+   {
+    "nom": "Public Sénat : Projet de loi contre le racisme et l’antisémitisme : ce que contient le texte du gouvernement qui arrive au Sénat",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/parlementaire/projet-de-loi-contre-le-racisme-et-lantisemitisme-ce-que-contient-le-texte-du-gouvernement-qui-arrive-au-senat"
+   },
+   {
+    "nom": "Sud Radio : Le Sénat adopte le projet de loi contre le racisme et l’antisémitisme",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/projet-de-loi-racisme-et-antisemitisme-vote-unanime-au-senat-malgre-des-reserves"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quand le projet de loi contre le racisme et l'antisémitisme, adopté par le Sénat en décembre 2026, doit-il être examiné à l'Assemblée nationale ?",
+    "choix": [
+     "Fin décembre 2026",
+     "Mi-janvier 2027",
+     "Début mars 2027",
+     "Fin avril 2027"
+    ],
+    "bonne": 1,
+    "explication": "Après l'adoption unanime au Sénat, l'examen à l'Assemblée est attendu à la mi-janvier 2027. Il s'annonce plus mouvementé.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-papillomavirus-academie-medecine-obligatoire",
+  "titre": "HPV : l'Académie de médecine réclame la vaccination obligatoire",
+  "rubrique": "sciences",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "L'Académie nationale de médecine demande le 15 décembre la vaccination obligatoire contre les papillomavirus pour les 11-14 ans, filles et garçons.",
+  "retenir": [
+   "Demande du mardi 15 décembre 2026 : vaccination HPV obligatoire à 11-14 ans",
+   "Seuls 55 % des jeunes de 15 ans sont vaccinés",
+   "Objectif national : 80 % en 2030"
+  ],
+  "contexte": "Une proposition de loi sur le sujet est évoquée.",
+  "acteurs": [
+   "Académie nationale de médecine"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Papillomavirus : L’Académie de médecine réclame de rendre la vaccination obligatoire",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sante/4270326-20261215-papillomavirus-academie-medecine-reclame-rendre-vaccination-obligatoire?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Papillomavirus humains : l’Académie de médecine plaide pour la vaccination obligatoire chez les jeunes de 11 à 14 ans",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/sante/article/2026/12/16/papillomavirus-humains-l-academie-de-medecine-plaide-pour-la-vaccination-obligatoire-chez-les-jeunes-de-11-a-14-ans_6821995_1651302.html"
+   },
+   {
+    "nom": "TF1 Info : Papillomavirus : l'Académie de médecine exhorte à rendre la vaccination obligatoire",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/papillomavirus-l-academie-de-medecine-exhorte-a-rendre-la-vaccination-obligatoire-pour-les-jeunes-de-11-a-14-ans-2482833.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel objectif de couverture vaccinale contre les papillomavirus la France s'est-elle fixé pour 2030, selon l'Académie de médecine en décembre 2026 ?",
+    "choix": [
+     "60 %",
+     "70 %",
+     "80 %",
+     "95 %"
+    ],
+    "bonne": 2,
+    "explication": "L'objectif national est de 80 % en 2030, alors que seuls 55 % des jeunes de 15 ans sont vaccinés. L'Académie veut rendre le vaccin obligatoire à 11-14 ans.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-lycees-paris-interdiction-rassemblement-suspendue",
+  "titre": "Lycées : la justice suspend l'interdiction de rassemblement à Paris",
+  "rubrique": "societe",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": true,
+  "resume": "Le tribunal administratif de Paris suspend le 15 décembre l'arrêté de la préfecture de police interdisant les rassemblements devant des lycées parisiens.",
+  "retenir": [
+   "Décision du mardi 15 décembre 2026 du tribunal administratif de Paris",
+   "Motif : « atteinte grave » aux libertés, mesure jugée « disproportionnée »",
+   "Saisine par des syndicats ; la préfecture n'a pas démontré les risques de troubles"
+  ],
+  "contexte": "Le nombre de lycées concernés diverge selon les médias (16 ou une quinzaine).",
+  "acteurs": [
+   "Préfecture de police de Paris",
+   "Tribunal administratif de Paris"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : «Atteinte grave» aux libertés : la justice suspend l’interdiction de se rassembler devant les lycées à Paris",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/education/atteinte-grave-aux-libertes-la-justice-suspend-linterdiction-de-se-rassembler-devant-les-lycees-a-paris-20261215_FO3E7GTPOZE5LLINB7JTHIFQ4I/"
+   },
+   {
+    "nom": "Sud Radio : La justice suspend l'interdiction de se rassembler devant les lycées à Paris",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/la-justice-suspend-linterdiction-de-se-rassembler-devant-les-lycees-a-paris"
+   },
+   {
+    "nom": "TF1 Info : \"Une atteinte grave aux libertés\" : la justice suspend l'interdiction de se rassembler devant les lycées à Paris",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/une-atteinte-grave-aux-libertes-la-justice-suspend-l-interdiction-de-se-rassembler-devant-les-lycees-a-paris-2482425.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle juridiction a suspendu le 15 décembre 2026 l'interdiction de se rassembler devant des lycées parisiens ?",
+    "choix": [
+     "Conseil d'État",
+     "Tribunal administratif de Paris",
+     "Conseil constitutionnel",
+     "Tribunal judiciaire de Paris"
+    ],
+    "bonne": 1,
+    "explication": "Le tribunal administratif de Paris a jugé la mesure de la préfecture une « atteinte grave » aux libertés. Il a statué en urgence après saisine de syndicats.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-lisnard-grand-prix-humour-politique",
+  "titre": "David Lisnard remporte le Grand Prix 2026 de l'Humour politique",
+  "rubrique": "medias",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "Le candidat à la présidentielle David Lisnard remporte le Grand Prix 2026 de l'Humour politique pour sa phrase sur son vote.",
+  "retenir": [
+   "Prix décerné le 15 décembre 2026 (articles du 16)",
+   "Phrase primée : « Ne perdez plus de temps à essayer de me convaincre, je vais voter pour moi »",
+   "Lauréat : David Lisnard, candidat à la présidentielle 2027"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "David Lisnard"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : EN DIRECT Présidentielle 2027 : Lisnard remporte le prix de l’Humour politique 2026…",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4270355-20261216-direct-presidentielle-2027-lisnard-remporte-prix-humour-politique-2026?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "BFMTV : \"Ne perdez plus de temps à essayer de me convaincre, je vais voter pour moi\": David Lisnard remporte le prix de l'Humour politique 2026",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-prix-de-l-humour-politique-2026_AD-202612150959.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel candidat à la présidentielle 2027 a remporté le Grand Prix 2026 de l'Humour politique en décembre ?",
+    "choix": [
+     "Édouard Philippe",
+     "David Lisnard",
+     "Bruno Retailleau",
+     "Raphaël Glucksmann"
+    ],
+    "bonne": 1,
+    "explication": "David Lisnard a été primé pour sa phrase « Ne perdez plus de temps à essayer de me convaincre, je vais voter pour moi ». Il est candidat à la présidentielle 2027.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-lana-nusseibeh-succession-guterres",
+  "titre": "ONU : l'Émiratie Lana Nusseibeh favorite pour succéder à Guterres",
+  "rubrique": "international",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "Lana Nusseibeh, des Émirats arabes unis, est l'une des favorites pour succéder à Antonio Guterres, mais le rôle des Émirats au Soudan la dessert.",
+  "retenir": [
+   "Soutenue par Moscou et Washington selon RFI",
+   "Le mandat de Guterres prend fin le 31 décembre",
+   "Le Conseil de sécurité n'a pas encore choisi le nom du prochain secrétaire général"
+  ],
+  "contexte": "Informations de deux médias (radio, télé).",
+  "acteurs": [
+   "Lana Nusseibeh",
+   "Antonio Guterres"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-31",
+    "label": "Fin du mandat de Guterres"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "RFI : Lana Nusseibeh, la candidate qui divise l'ONU",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/podcasts/la-fabrique-du-monde/20261215-lana-nusseibeh-la-candidate-qui-divise-l-onu"
+   },
+   {
+    "nom": "franceinfo : Pourquoi l'Emiratie Lana Nusseibeh, l'une des favorites pour succéder à Antonio Guterres au secrétariat général de l'ONU, est-elle décriée ?",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/onu/pourquoi-l-emiratie-lana-nusseibeh-l-une-des-favorites-pour-succeder-a-antonio-guterres-au-secretariat-general-de-l-onu-est-elle-decriee_8328504.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "De quel pays est originaire Lana Nusseibeh, candidate à la succession d'Antonio Guterres à l'ONU en décembre 2026 ?",
+    "choix": [
+     "Émirat du Qatar",
+     "Émirats arabes unis",
+     "Royaume d'Arabie saoudite",
+     "Royaume de Jordanie"
+    ],
+    "bonne": 1,
+    "explication": "Lana Nusseibeh est émiratie et fait partie des favorites pour succéder à Antonio Guterres. Le rôle des Émirats arabes unis au Soudan suscite la controverse et pénalise sa candidature.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-imane-khelif-debuts-professionnels",
+  "titre": "Boxe : Imane Khelif gagne ses débuts professionnels à Paris",
+  "rubrique": "sport",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "Imane Khelif bat la Française Elsa Hemat par arrêt de l'arbitre le 15 décembre à Paris pour ses débuts pros, deux ans après son titre olympique.",
+  "retenir": [
+   "Combat du mardi 15 décembre 2026, soirée « She's Back », Maison de la Mutualité à Paris",
+   "Victoire par arrêt de l'arbitre contre Elsa Hemat, à moins d'une minute de la fin du 6e et dernier round",
+   "Championne olympique des moins de 66 kg à Paris 2024",
+   "Décision dénoncée par son adversaire"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Imane Khelif",
+   "Elsa Hemat"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Boxe : Imane Khelif réussit son retour sur les rings deux ans après la polémique",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261216-boxe-imane-khelif-r%C3%A9ussit-son-retour-sur-les-rings-deux-ans-apr%C3%A8s-la-pol%C3%A9mique"
+   },
+   {
+    "nom": "RFI : Boxe: l'Algérienne Imane Khe­lif réussit son entrée dans le monde professionnel",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/sports/20261215-boxe-l-alg%C3%A9rienne-imane-khe%C2%ADlif-r%C3%A9ussit-son-entr%C3%A9e-dans-le-monde-professionnel"
+   },
+   {
+    "nom": "Sud Radio : Imane Khelif s'impose par arrêt de l'arbitre pour ses débuts pros à Paris",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/boxe-deux-ans-apres-imane-khelif-simpose-pour-ses-debuts-professionnels"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle boxeuse française Imane Khelif a-t-elle battue pour ses débuts professionnels le 15 décembre 2026 ?",
+    "choix": [
+     "Elsa Hemat",
+     "Estelle Mossely",
+     "Sarah Ourahmoune",
+     "Maïva Hamadouche"
+    ],
+    "bonne": 0,
+    "explication": "Imane Khelif a battu Elsa Hemat par arrêt de l'arbitre à Paris. L'Algérienne n'avait plus combattu depuis son titre olympique de 2024.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-grenoble-fin-jumelage-rehovot",
+  "titre": "Grenoble met fin à son jumelage avec Rehovot (Israël)",
+  "rubrique": "politique",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "Le conseil municipal de Grenoble vote le 15 décembre la fin de son jumelage avec la ville israélienne de Rehovot, en raison de son « silence » sur Gaza.",
+  "retenir": [
+   "Vote le mardi 15 décembre 2026, motion de la majorité écologiste",
+   "Jumelage vieux de 42 ans",
+   "Soutenu par LFI ; critiqué par la droite et le Crif régional"
+  ],
+  "contexte": "Maire citée : Laurence Ruffin selon Le Monde.",
+  "acteurs": [
+   "Laurence Ruffin",
+   "Crif"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Grenoble : La municipalité vote la fin du jumelage avec la ville israélienne de Rehovot",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4270348-20261216-grenoble-municipalite-vote-fin-jumelage-ville-israelienne-rehovot?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Grenoble met fin à son jumelage avec la ville israélienne de Rehovot en raison de son « silence » sur Gaza",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/16/grenoble-met-fin-a-son-jumelage-avec-la-ville-israelienne-de-rehovot-en-raison-de-son-silence-sur-gaza_6822132_823448.html"
+   },
+   {
+    "nom": "Ouest-France : Grenoble vote la fin de son jumelage avec la ville israélienne de Rehovot",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/auvergne-rhone-alpes/grenoble-38000/grenoble-vote-la-fin-de-son-jumelage-avec-la-ville-israelienne-de-rehovot-5246773e-f8e3-11f1-8d3c-6c4c1e8f88a2"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Avec quelle ville israélienne Grenoble a-t-elle mis fin à son jumelage le 15 décembre 2026 ?",
+    "choix": [
+     "Rehovot",
+     "Haïfa",
+     "Netanya",
+     "Beer-Sheva"
+    ],
+    "bonne": 0,
+    "explication": "Grenoble a voté la rupture de son jumelage de 42 ans avec Rehovot à cause de son « silence » sur Gaza. LFI a voté la motion, le Crif l'a dénoncée.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-fleury-merogis-surveillante-feminicide",
+  "titre": "Fleury-Mérogis : une surveillante pénitentiaire tuée, son compagnon arrêté",
+  "rubrique": "societe",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "Une surveillante de 25 ans est tuée à coups de couteau dans son logement de fonction à Fleury-Mérogis ; son compagnon est arrêté.",
+  "retenir": [
+   "Faits dans la nuit du lundi 14 au mardi 15 décembre 2026",
+   "Victime : surveillante de 25 ans, tuée au couteau, deux enfants présents",
+   "Le compagnon a été arrêté et placé en garde à vue",
+   "Minute de silence à 13 h dans les prisons d'Île-de-France"
+  ],
+  "contexte": "Enquête pour féminicide en cours.",
+  "acteurs": [
+   "Fleury-Mérogis"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Une surveillante pénitentiaire de Fleury-Mérogis tuée de plusieurs coups de couteau à son domicile",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/une-surveillante-penitentiaire-de-fleury-merogis-tuee-de-plusieurs-coups-de-couteau-a-son-domicile-1258289?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "RMC : Féminicide à Fleury-Mérogis : le compagnon a été arrêté",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-feminicide-a-fleury-merogis-le-compagnon-a-ete-arrete_VN-202612160084.html"
+   },
+   {
+    "nom": "TF1 Info : Fleury-Mérogis : une surveillante pénitentiaire tuée à son domicile où étaient deux enfants, son compagnon placé en garde à vue",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/fleury-merogis-une-surveillante-penitentiaire-tuee-a-son-domicile-ou-etaient-deux-enfants-son-compagnon-place-en-garde-a-vue-2482157.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel âge avait la surveillante pénitentiaire tuée à Fleury-Mérogis en décembre 2026 ?",
+    "choix": [
+     "21 ans",
+     "25 ans",
+     "29 ans",
+     "34 ans"
+    ],
+    "bonne": 1,
+    "explication": "La jeune femme de 25 ans a été tuée à coups de couteau dans son logement de fonction, sur le site de la prison. Son compagnon a été arrêté et une minute de silence a eu lieu dans les prisons d'Île-de-France.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-avengers-doomsday-sortie-salles",
+  "titre": "Avengers: Doomsday sort en salles",
+  "rubrique": "culture",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "Le nouvel opus de la saga Marvel, réalisé par Anthony et Joe Russo, sort en salles le mercredi 16 décembre, avec Robert Downey Jr. en Docteur Doom.",
+  "retenir": [
+   "Sortie en salles en France : mercredi 16 décembre 2026",
+   "Réalisation : Anthony et Joe Russo",
+   "Robert Downey Jr. incarne le Docteur Doom",
+   "Initialement attendu pour avril 2026",
+   "Critiques partagées : « crépusculaire » (Le Figaro), « grosse soupe » (Libération)"
+  ],
+  "contexte": "Film Marvel réunissant X-Men, Quatre Fantastiques et Avengers.",
+  "acteurs": [
+   "Anthony Russo",
+   "Joe Russo",
+   "Robert Downey Jr.",
+   "Marvel"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Figaro : Avengers Doomsday : un déluge de super-héros pour magnifier le Docteur Doom",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/cinema/avengers-doomsday-un-deluge-de-super-heros-pour-magnifier-le-docteur-doom-20261215"
+   },
+   {
+    "nom": "Le Monde : Les films à l’affiche : « Dune », « Route algéricaine », « Carmen, l’oiseau rebelle », « La Bola Negra », « Avengers : Doomsday »…",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/culture/article/2026/12/16/les-films-a-l-affiche-dune-route-algericaine-carmen-l-oiseau-rebelle-la-bola-negra-avengers-doomsday_6822094_3246.html"
+   },
+   {
+    "nom": "Libération : «Avengers : Doomsday», par ici la grosse soupe",
+    "type": "presse",
+    "url": "https://www.liberation.fr/culture/cinema/avengers-doomsday-par-ici-la-grosse-soupe-20261216_FQHQU3MGORGL3GGHEE5GJJ4URQ/"
+   },
+   {
+    "nom": "franceinfo : \"Avengers: Doomsday\" : réunion XXL de super-héros pour le film le plus attendu de cette fin d'année",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/culture/cinema/avengers-doomsday-reunion-xxl-de-super-heros-pour-le-film-le-plus-attendu-de-cette-fin-d-annee_8330436.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel acteur incarne le Docteur Doom dans « Avengers: Doomsday », sorti en salles en France le 16 décembre 2026 ?",
+    "choix": [
+     "Robert Downey Jr.",
+     "Chris Hemsworth",
+     "Tom Hiddleston",
+     "Benedict Cumberbatch"
+    ],
+    "bonne": 0,
+    "explication": "Robert Downey Jr. joue le Docteur Doom dans le film des frères Russo. Le film était initialement attendu pour avril 2026.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quels réalisateurs signent « Avengers: Doomsday », sorti le 16 décembre 2026 ?",
+    "choix": [
+     "Les frères Russo",
+     "Les frères Duffer",
+     "James Gunn",
+     "Les frères Safdie"
+    ],
+    "bonne": 0,
+    "explication": "Anthony et Joe Russo réalisent le film, qui réunit X-Men, Quatre Fantastiques et Avengers. Le Figaro le décrit comme un blockbuster crépusculaire.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-arbitrage-ligue-1-responsables-mis-a-pied",
+  "titre": "Arbitrage : Benoît Bastien et Philippe Jeanne mis à pied",
+  "rubrique": "sport",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": false,
+  "resume": "Les deux managers de l'arbitrage français, Benoît Bastien et Philippe Jeanne, sont suspendus à titre conservatoire après leurs critiques sur Clément Turpin.",
+  "retenir": [
+   "Mise à pied le mardi 15 décembre 2026",
+   "Benoît Bastien et Philippe Jeanne, managers de l'arbitrage",
+   "Dans une vidéo, ils accusaient Clément Turpin d'« acheter certains » de ses confrères",
+   "Réunions avec les acteurs de l'arbitrage début 2027, annonce la FFF"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Benoît Bastien",
+   "Philippe Jeanne",
+   "Clément Turpin",
+   "FFF"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "RMC : Les responsables de l'arbitrage de la Ligue 1 évincés",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-les-responsables-de-l-arbitrage-de-la-ligue-1-evinces_VN-202612160089.html"
+   },
+   {
+    "nom": "TF1 Info : \"Une mauvaise affaire\" : deux responsables de l'arbitrage français mis à pied après des critiques sur Clément Turpin",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/football-une-mauvaise-affaire-deux-responsables-de-l-arbitrage-francais-mis-a-pied-apres-des-critiques-sur-clement-turpin-2482820.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel arbitre a été critiqué dans une vidéo par Benoît Bastien et Philippe Jeanne, mis à pied le 15 décembre 2026 ?",
+    "choix": [
+     "Clément Turpin",
+     "François Letexier",
+     "Jérémie Pignard",
+     "Benoît Millot"
+    ],
+    "bonne": 0,
+    "explication": "Les deux responsables de l'arbitrage ont accusé Clément Turpin d'« acheter certains » de ses confrères. La FFF les a suspendus à titre conservatoire.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-16-alex-pretti-agent-ice-inculpe",
+  "titre": "Meurtre d'Alex Pretti : un agent de l'ICE inculpé",
+  "rubrique": "international",
+  "date": "2026-12-16",
+  "ajoute": "2026-12-16",
+  "croise": true,
+  "resume": "Un agent de la police de l'immigration, Jesus Ochoa, est inculpé le 15 décembre pour le meurtre de l'infirmier Alex Pretti, tué à Minneapolis en janvier.",
+  "retenir": [
+   "Inculpé le mardi 15 décembre 2026 : Jesus Ochoa, agent de l'ICE vivant au Texas",
+   "Victime : Alex Pretti, infirmier de 37 ans, tué le 24 janvier 2026 à Minneapolis",
+   "Il manifestait contre les opérations anti-migrants de l'administration Trump",
+   "Un second agent fédéral impliqué n'est pas poursuivi",
+   "Renee Good, autre Américaine morte peu avant, avait aussi indigné le pays"
+  ],
+  "contexte": "L'affaire avait déclenché des manifestations quotidiennes à Minneapolis. Les médias désignent l'agent comme agent de l'ICE ou de la police aux frontières.",
+  "acteurs": [
+   "Alex Pretti",
+   "Jesus Ochoa",
+   "Renee Good",
+   "Donald Trump"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : États-Unis : Un agent fédéral inculpé pour le meurtre d’Alex Pretti",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4270347-20261216-etats-unis-agent-federal-inculpe-meurtre-alex-pretti?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Monde : Etats-Unis : un agent de la police aux frontières inculpé pour le meurtre d’Alex Pretti, en janvier, à Minneapolis",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/16/etats-unis-un-agent-de-la-police-aux-frontieres-inculpe-pour-le-meurtre-d-alex-pretti-en-janvier-a-minneapolis_6822028_3210.html"
+   },
+   {
+    "nom": "Libération : Un agent fédéral américain inculpé pour le meurtre d’Alex Pretti à Minneapolis en janvier",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/amerique/un-agent-federal-americain-inculpe-pour-le-meurtre-dalex-pretti-a-minneapolis-en-janvier-20261215_BDQINKZLFNDTTHMKBR24JVMIBE/"
+   },
+   {
+    "nom": "RFI : États-Unis: un agent de l'ICE inculpé pour le meurtre d'Alex Pretti à Minneapolis en janvier dernier",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261216-%C3%A9tats-unis-un-agent-de-l-ice-inculp%C3%A9-pour-le-meurtre-d-alex-pretti-%C3%A0-minneapolis-en-janvier-dernier"
+   },
+   {
+    "nom": "TF1 Info : Mort d'Alex Pretti : un agent de l'ICE inculpé pour le meurtre de l'infirmier à Minneapolis en janvier",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/mort-d-alex-pretti-un-agent-de-l-ice-inculpe-pour-le-meurtre-de-l-infirmier-a-minneapolis-en-janvier-2482851.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville américaine Alex Pretti a-t-il été tué le 24 janvier 2026 lors d'une manifestation contre les opérations anti-migrants ?",
+    "choix": [
+     "Chicago",
+     "Minneapolis",
+     "Portland",
+     "Los Angeles"
+    ],
+    "bonne": 1,
+    "explication": "Alex Pretti, infirmier de 37 ans, a été tué à Minneapolis le 24 janvier 2026. Son meurtre a provoqué des manifestations quotidiennes dans la ville.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel agent a été inculpé le 15 décembre 2026 pour le meurtre d'Alex Pretti ?",
+    "choix": [
+     "Un agent de l'ICE, Jesus Ochoa",
+     "Un policier municipal de Minneapolis",
+     "Un agent du FBI",
+     "Un garde national du Minnesota"
+    ],
+    "bonne": 0,
+    "explication": "Le procureur du Minnesota a inculpé Jesus Ochoa, agent de l'immigration vivant au Texas. Un second agent fédéral impliqué n'est pas poursuivi.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Delcy Rodriguez",
+   "Nicolas Maduro"
+  ],
+  "ajoute": "2026-12-15",
+  "contexte": "La liste des graciés n'a pas été communiquée. Faits tirés de deux médias.",
+  "croise": false,
+  "date": "2026-12-15",
+  "echeances": [],
+  "id": "2026-12-15-venezuela-delcy-rodriguez-gracie-1200",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Delcy Rodriguez",
+     "Maria Corina Machado",
+     "Diosdado Cabello",
+     "Edmundo González"
+    ],
+    "difficulte": 3,
+    "enonce": "Qui a annoncé le 14 décembre 2026 la grâce de 1 200 personnes au Venezuela ?",
+    "explication": "La présidente par intérim Delcy Rodriguez a gracié 1 200 personnes, dont des prisonniers politiques. Environ 300 étaient en prison, les autres sous liberté surveillée."
+   }
+  ],
   "resume": "La présidente par intérim du Venezuela, Delcy Rodriguez, gracie 1 200 personnes, dont des prisonniers politiques, près d'un an après la capture de Maduro.",
   "retenir": [
    "Annonce faite le lundi 14 décembre 2026",
@@ -13,12 +795,7 @@
    "Environ 300 sont en prison, les autres en liberté surveillée",
    "Des militaires figurent parmi les graciés (Le Monde)"
   ],
-  "contexte": "La liste des graciés n'a pas été communiquée. Faits tirés de deux médias.",
-  "acteurs": [
-   "Delcy Rodriguez",
-   "Nicolas Maduro"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "France 24 : Le Venezuela gracie 1 200 personnes, dont des prisonniers politiques",
@@ -31,46 +808,46 @@
     "url": "https://www.lemonde.fr/international/article/2026/12/15/venezuela-la-presidente-par-interim-delcy-rodriguez-gracie-1-200-personnes-dont-des-prisonniers-politiques_6821698_3210.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Qui a annoncé le 14 décembre 2026 la grâce de 1 200 personnes au Venezuela ?",
-    "choix": [
-     "Delcy Rodriguez",
-     "Maria Corina Machado",
-     "Diosdado Cabello",
-     "Edmundo González"
-    ],
-    "bonne": 0,
-    "explication": "La présidente par intérim Delcy Rodriguez a gracié 1 200 personnes, dont des prisonniers politiques. Environ 300 étaient en prison, les autres sous liberté surveillée.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Venezuela : Delcy Rodriguez gracie 1 200 personnes"
  },
  {
-  "id": "2026-12-15-reseau-2g-extinction-bouygues-sfr",
-  "titre": "Le réseau 2G s'éteint en France le 15 décembre",
-  "rubrique": "sciences",
-  "date": "2026-12-15",
-  "ajoute": "2026-12-15",
-  "croise": false,
-  "resume": "Bouygues Telecom et SFR éteignent leur réseau 2G le 15 décembre 2026, après Orange en octobre. Certains ascenseurs en dépendent encore.",
-  "retenir": [
-   "Extinction de la 2G le mardi 15 décembre 2026",
-   "Bouygues Telecom et SFR s'y mettent après Orange (octobre 2026)",
-   "Des systèmes d'alarme d'ascenseurs fonctionnent encore en 2G"
-  ],
-  "contexte": "Seuls deux médias (presse) vus sur le sujet.",
   "acteurs": [
    "Bouygues Telecom",
    "SFR",
    "Orange"
   ],
+  "ajoute": "2026-12-15",
+  "contexte": "Seuls deux médias (presse) vus sur le sujet.",
+  "croise": false,
+  "date": "2026-12-15",
   "echeances": [
    {
     "date": "2026-12-15",
     "label": "Extinction de la 2G chez Bouygues Telecom et SFR"
    }
   ],
+  "id": "2026-12-15-reseau-2g-extinction-bouygues-sfr",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Bouygues Telecom et SFR",
+     "Free et SFR",
+     "Free et Bouygues Telecom",
+     "Orange et Free"
+    ],
+    "difficulte": 2,
+    "enonce": "Quels opérateurs ont éteint leur réseau 2G le 15 décembre 2026, après Orange en octobre ?",
+    "explication": "Bouygues Telecom et SFR ont éteint la 2G le 15 décembre 2026. Des alarmes d'ascenseurs, qui appellent un centre d'assistance, en dépendaient encore."
+   }
+  ],
+  "resume": "Bouygues Telecom et SFR éteignent leur réseau 2G le 15 décembre 2026, après Orange en octobre. Certains ascenseurs en dépendent encore.",
+  "retenir": [
+   "Extinction de la 2G le mardi 15 décembre 2026",
+   "Bouygues Telecom et SFR s'y mettent après Orange (octobre 2026)",
+   "Des systèmes d'alarme d'ascenseurs fonctionnent encore en 2G"
+  ],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "20 Minutes : Même si des ascenseurs en dépendent encore, le réseau 2G s’éteint ce mardi",
@@ -83,28 +860,38 @@
     "url": "https://www.lemonde.fr/economie/article/2026/12/15/le-reseau-2g-disparait-definitivement-en-france-mardi_6821731_3234.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quels opérateurs ont éteint leur réseau 2G le 15 décembre 2026, après Orange en octobre ?",
-    "choix": [
-     "Bouygues Telecom et SFR",
-     "Free et SFR",
-     "Free et Bouygues Telecom",
-     "Orange et Free"
-    ],
-    "bonne": 0,
-    "explication": "Bouygues Telecom et SFR ont éteint la 2G le 15 décembre 2026. Des alarmes d'ascenseurs, qui appellent un centre d'assistance, en dépendaient encore.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Le réseau 2G s'éteint en France le 15 décembre"
  },
  {
-  "id": "2026-12-15-prime-de-noel-2026-23-millions-foyers",
-  "titre": "Prime de Noël 2026 : 2,3 millions de foyers concernés",
-  "rubrique": "societe",
-  "date": "2026-12-15",
+  "acteurs": [
+   "CAF",
+   "France Travail"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "Faits tirés de TF1 Info et franceinfo.",
   "croise": false,
+  "date": "2026-12-15",
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Début des versements"
+   }
+  ],
+  "id": "2026-12-15-prime-de-noel-2026-23-millions-foyers",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "2,3 millions",
+     "1,8 million",
+     "2,9 millions",
+     "3,4 millions"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de foyers toucheront la prime de Noël à partir du 15 décembre 2026 ?",
+    "explication": "2,3 millions de foyers touchent la prime de Noël, entre 152 et 500 euros. Elle est versée par la CAF et France Travail sans démarche."
+   }
+  ],
   "resume": "La prime de Noël est versée à partir du 15 décembre 2026 à 2,3 millions de foyers, entre 152 et 500 euros, sans démarche.",
   "retenir": [
    "Versements dès le mardi 15 décembre 2026",
@@ -113,17 +900,7 @@
    "Réservée aux bénéficiaires de certains minima sociaux",
    "Versée par la CAF et France Travail, sans démarche"
   ],
-  "contexte": "Faits tirés de TF1 Info et franceinfo.",
-  "acteurs": [
-   "CAF",
-   "France Travail"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-15",
-    "label": "Début des versements"
-   }
-  ],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "TF1 Info : Prime de Noël 2026 : montants, critères... tout savoir sur cette aide versée par la CAF et France Travail à partir de ce",
@@ -136,28 +913,51 @@
     "url": "https://www.franceinfo.fr/economie/faites-vous-partie-des-2-3-millions-de-foyers-qui-toucheront-la-prime-de-noel-a-partir-de-mardi_8324871.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de foyers toucheront la prime de Noël à partir du 15 décembre 2026 ?",
-    "choix": [
-     "2,3 millions",
-     "1,8 million",
-     "2,9 millions",
-     "3,4 millions"
-    ],
-    "bonne": 0,
-    "explication": "2,3 millions de foyers touchent la prime de Noël, entre 152 et 500 euros. Elle est versée par la CAF et France Travail sans démarche.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Prime de Noël 2026 : 2,3 millions de foyers concernés"
  },
  {
-  "id": "2026-12-15-presidentielle-dates-consultation-nunez",
-  "titre": "Présidentielle 2027 : consultation sur les dates du scrutin",
-  "rubrique": "politique",
-  "date": "2026-12-15",
+  "acteurs": [
+   "Laurent Nuñez",
+   "Emmanuel Macron",
+   "Gérard Larcher"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "L'option du 25 avril tomberait en vacances scolaires, ce qui pourrait peser sur la participation.",
   "croise": false,
+  "date": "2026-12-15",
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Consultation des partis place Beauvau"
+   }
+  ],
+  "id": "2026-12-15-presidentielle-dates-consultation-nunez",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Laurent Nuñez",
+     "Gérald Darmanin",
+     "Bruno Retailleau",
+     "Sébastien Lecornu"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel ministre a reçu les partis le 15 décembre 2026 pour une consultation sur les dates de la présidentielle de 2027 ?",
+    "explication": "Le ministre de l'Intérieur Laurent Nuñez a mené cette consultation à la demande d'Emmanuel Macron. Les dates actuelles sont les 18 avril et 2 mai 2027."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "11 et 25 avril",
+     "4 et 18 avril",
+     "25 avril et 9 mai",
+     "10 et 24 avril"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelles dates alternatives de vote sont réclamées par plusieurs partis pour la présidentielle de 2027, au lieu des 18 avril et 2 mai ?",
+    "explication": "Plusieurs partis et Gérard Larcher demandent d'avancer le scrutin d'une semaine, aux 11 et 25 avril 2027. Le 2 mai tombe au lendemain des défilés du 1er-Mai."
+   }
+  ],
   "resume": "Laurent Nuñez consulte les partis le 15 décembre 2026 sur les dates de la présidentielle 2027, prévue les 18 avril et 2 mai.",
   "retenir": [
    "Dates actuelles : 1er tour le 18 avril 2027, 2nd tour le 2 mai 2027",
@@ -166,18 +966,7 @@
    "Macron a demandé de nouvelles consultations en conseil des ministres le 9 décembre 2026",
    "Le ministre de l'Intérieur Laurent Nuñez reçoit les formations politiques le mardi 15 décembre"
   ],
-  "contexte": "L'option du 25 avril tomberait en vacances scolaires, ce qui pourrait peser sur la participation.",
-  "acteurs": [
-   "Laurent Nuñez",
-   "Emmanuel Macron",
-   "Gérard Larcher"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-15",
-    "label": "Consultation des partis place Beauvau"
-   }
-  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "LCP : Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
@@ -205,40 +994,34 @@
     "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel ministre a reçu les partis le 15 décembre 2026 pour une consultation sur les dates de la présidentielle de 2027 ?",
-    "choix": [
-     "Laurent Nuñez",
-     "Gérald Darmanin",
-     "Bruno Retailleau",
-     "Sébastien Lecornu"
-    ],
-    "bonne": 0,
-    "explication": "Le ministre de l'Intérieur Laurent Nuñez a mené cette consultation à la demande d'Emmanuel Macron. Les dates actuelles sont les 18 avril et 2 mai 2027.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Quelles dates alternatives de vote sont réclamées par plusieurs partis pour la présidentielle de 2027, au lieu des 18 avril et 2 mai ?",
-    "choix": [
-     "11 et 25 avril",
-     "4 et 18 avril",
-     "25 avril et 9 mai",
-     "10 et 24 avril"
-    ],
-    "bonne": 0,
-    "explication": "Plusieurs partis et Gérard Larcher demandent d'avancer le scrutin d'une semaine, aux 11 et 25 avril 2027. Le 2 mai tombe au lendemain des défilés du 1er-Mai.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Présidentielle 2027 : consultation sur les dates du scrutin"
  },
  {
-  "id": "2026-12-15-marion-wagon-decret-adn-fnaeg",
-  "titre": "Affaire Marion Wagon : un décret pour intégrer son ADN au fichier national",
-  "rubrique": "societe",
-  "date": "2026-12-15",
+  "acteurs": [
+   "Marion Wagon",
+   "Michel Wagon",
+   "Emmanuel Macron"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "Macron avait demandé un « point » aux ministères le 13 décembre 2026. Faits tirés des titres et résumés.",
   "croise": false,
+  "date": "2026-12-15",
+  "echeances": [],
+  "id": "2026-12-15-marion-wagon-decret-adn-fnaeg",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le FNAEG",
+     "Le FIJAIS",
+     "Le fichier des personnes recherchées",
+     "Le TAJ"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quel fichier le décret de décembre 2026 permet-il d'intégrer l'ADN de Marion Wagon, disparue en 1996 ?",
+    "explication": "Le décret permet d'intégrer l'ADN de Marion Wagon au FNAEG, fichier national des empreintes génétiques. Son père avait interpellé Emmanuel Macron pour obtenir cette mesure."
+   }
+  ],
   "resume": "Trente ans après sa disparition, l'ADN de Marion Wagon pourra être intégré au FNAEG grâce à un décret, après l'appel de son père à Macron.",
   "retenir": [
    "Marion Wagon, 10 ans, disparaît en 1996 en rentrant de l'école",
@@ -247,13 +1030,7 @@
    "Le Monde annonce la publication du décret le 15 décembre 2026",
    "Il vise l'ADN des victimes de crimes non élucidés"
   ],
-  "contexte": "Macron avait demandé un « point » aux ministères le 13 décembre 2026. Faits tirés des titres et résumés.",
-  "acteurs": [
-   "Marion Wagon",
-   "Michel Wagon",
-   "Emmanuel Macron"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Affaire Marion Wagon : Pourquoi la famille de la fillette en appelle à Emmanuel Macron ?",
@@ -281,28 +1058,52 @@
     "url": "https://www.franceinfo.fr/faits-divers/trente-ans-apres-la-disparition-de-marion-wagon-le-gouvernement-va-prendre-un-decret-dans-les-prochains-jours-pour-faire-avancer-l-enquete_8329200.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quel fichier le décret de décembre 2026 permet-il d'intégrer l'ADN de Marion Wagon, disparue en 1996 ?",
-    "choix": [
-     "Le FNAEG",
-     "Le FIJAIS",
-     "Le fichier des personnes recherchées",
-     "Le TAJ"
-    ],
-    "bonne": 0,
-    "explication": "Le décret permet d'intégrer l'ADN de Marion Wagon au FNAEG, fichier national des empreintes génétiques. Son père avait interpellé Emmanuel Macron pour obtenir cette mesure.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Affaire Marion Wagon : un décret pour intégrer son ADN au fichier national"
  },
  {
-  "id": "2026-12-15-ginette-kolinka-hommage-national-rn",
-  "titre": "Hommage national à Ginette Kolinka : le RN sera présent malgré la famille",
-  "rubrique": "politique",
-  "date": "2026-12-15",
+  "acteurs": [
+   "Ginette Kolinka",
+   "Emmanuel Macron",
+   "Jordan Bardella",
+   "Sébastien Chenu"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "Kolinka avait toujours dit son rejet de l'extrême droite. Faits tirés des titres et résumés.",
   "croise": true,
+  "date": "2026-12-15",
+  "echeances": [
+   {
+    "date": "2026-12-17",
+    "label": "Hommage national aux Invalides"
+   }
+  ],
+  "id": "2026-12-15-ginette-kolinka-hommage-national-rn",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "19 ans",
+     "17 ans",
+     "21 ans",
+     "23 ans"
+    ],
+    "difficulte": 3,
+    "enonce": "À quel âge Ginette Kolinka, morte le 9 décembre 2026, a-t-elle été arrêtée avant d'être déportée à Auschwitz ?",
+    "explication": "Ginette Kolinka a été arrêtée à 19 ans puis déportée à Auschwitz-Birkenau. Elle a témoigné de la Shoah auprès des jeunes jusqu'à plus de 100 ans."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Les Invalides",
+     "Le Panthéon",
+     "Le Mémorial de la Shoah",
+     "Notre-Dame de Paris"
+    ],
+    "difficulte": 1,
+    "enonce": "Dans quel lieu se tient l'hommage national à Ginette Kolinka le 17 décembre 2026 ?",
+    "explication": "L'hommage national, présidé par Emmanuel Macron, a lieu aux Invalides le jeudi 17 décembre. La famille s'oppose à la présence du RN."
+   }
+  ],
   "resume": "Le RN sera représenté à l'hommage national à Ginette Kolinka, malgré l'opposition de sa famille. La cérémonie a lieu le 17 décembre aux Invalides.",
   "retenir": [
    "Ginette Kolinka, rescapée d'Auschwitz, est morte le 9 décembre 2026",
@@ -311,19 +1112,7 @@
    "Le RN confirme sa présence (entourage de Jordan Bardella, selon RMC)",
    "Elle avait été arrêtée à 19 ans et déportée à Auschwitz"
   ],
-  "contexte": "Kolinka avait toujours dit son rejet de l'extrême droite. Faits tirés des titres et résumés.",
-  "acteurs": [
-   "Ginette Kolinka",
-   "Emmanuel Macron",
-   "Jordan Bardella",
-   "Sébastien Chenu"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-17",
-    "label": "Hommage national aux Invalides"
-   }
-  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Hommage national à Ginette Kolinka : Malgré le refus de la famille, le RN sera bien présent, affirme Chenu",
@@ -351,40 +1140,53 @@
     "url": "https://www.publicsenat.fr/actualites/societe/disparition-de-ginette-kolinka-son-temoignage-dans-un-monde-un-regard"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quel âge Ginette Kolinka, morte le 9 décembre 2026, a-t-elle été arrêtée avant d'être déportée à Auschwitz ?",
-    "choix": [
-     "19 ans",
-     "17 ans",
-     "21 ans",
-     "23 ans"
-    ],
-    "bonne": 0,
-    "explication": "Ginette Kolinka a été arrêtée à 19 ans puis déportée à Auschwitz-Birkenau. Elle a témoigné de la Shoah auprès des jeunes jusqu'à plus de 100 ans.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Dans quel lieu se tient l'hommage national à Ginette Kolinka le 17 décembre 2026 ?",
-    "choix": [
-     "Les Invalides",
-     "Le Panthéon",
-     "Le Mémorial de la Shoah",
-     "Notre-Dame de Paris"
-    ],
-    "bonne": 0,
-    "explication": "L'hommage national, présidé par Emmanuel Macron, a lieu aux Invalides le jeudi 17 décembre. La famille s'oppose à la présence du RN.",
-    "difficulte": 1
-   }
-  ]
+  "titre": "Hommage national à Ginette Kolinka : le RN sera présent malgré la famille"
  },
  {
-  "id": "2026-12-15-g20-miami-poutine-visio-europeens",
-  "titre": "G20 de Miami : Poutine en visio, front européen et accords commerciaux",
-  "rubrique": "international",
-  "date": "2026-12-15",
+  "acteurs": [
+   "Donald Trump",
+   "Vladimir Poutine",
+   "Emmanuel Macron",
+   "Ursula von der Leyen",
+   "Narendra Modi"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "Premier G20 présidé par Trump, dans un climat de tensions commerciales. Faits tirés des titres et résumés des flux ; articles complets non ouverts.",
   "croise": true,
+  "date": "2026-12-15",
+  "echeances": [
+   {
+    "date": "2026-12-15",
+    "label": "Deuxième jour du G20 à Miami"
+   }
+  ],
+  "id": "2026-12-15-g20-miami-poutine-visio-europeens",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Mettre fin à la guerre qu'il a déclarée à l'Ukraine",
+     "Accepter une trêve de Noël de deux semaines",
+     "Retirer ses troupes de Crimée avant 2027",
+     "Rencontrer Zelensky à Miami"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelles proposition Macron a-t-il faite à Poutine au G20 de Miami le 14 décembre 2026 pour obtenir la levée des sanctions ?",
+    "explication": "Macron a dit à Poutine que la levée des sanctions passait par la fin de la guerre qu'il a déclarée à l'Ukraine. Poutine intervenait en visioconférence depuis Moscou."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Le Vietnam et l'Inde",
+     "Le Japon et la Corée du Sud",
+     "L'Inde et l'Indonésie",
+     "Le Vietnam et le Brésil"
+    ],
+    "difficulte": 2,
+    "enonce": "Avec quels pays Donald Trump a-t-il annoncé signer deux accords commerciaux à l'issue de la première session du G20 de Miami, le 14 décembre 2026 ?",
+    "explication": "Trump a annoncé signer un accord avec le Vietnam et un avec l'Inde. Celui avec l'Inde vise 500 milliards de dollars d'échanges bilatéraux d'ici 2030."
+   }
+  ],
   "resume": "Au G20 de Miami (14-15 décembre 2026), Poutine nie toute « invasion » en visio et les Européens répliquent. Trump annonce deux accords commerciaux.",
   "retenir": [
    "G20 les 14 et 15 décembre 2026 à Doral, près de Miami, sous la présidence de Donald Trump",
@@ -393,20 +1195,7 @@
    "Trump signe deux accords commerciaux, avec le Vietnam et avec l'Inde",
    "Accord États-Unis-Inde : objectif de 500 milliards de dollars d'échanges d'ici 2030 (BFMTV)"
   ],
-  "contexte": "Premier G20 présidé par Trump, dans un climat de tensions commerciales. Faits tirés des titres et résumés des flux ; articles complets non ouverts.",
-  "acteurs": [
-   "Donald Trump",
-   "Vladimir Poutine",
-   "Emmanuel Macron",
-   "Ursula von der Leyen",
-   "Narendra Modi"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-15",
-    "label": "Deuxième jour du G20 à Miami"
-   }
-  ],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : EN DIRECT Guerre en Ukraine : Trump riposte aux critiques des Européens vis-à-vis de Poutine…",
@@ -434,40 +1223,125 @@
     "url": "https://www.lefigaro.fr/international/mar-a-lago-le-temple-kitsch-de-la-diplomatie-trumpienne-20261214"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelles proposition Macron a-t-il faite à Poutine au G20 de Miami le 14 décembre 2026 pour obtenir la levée des sanctions ?",
-    "choix": [
-     "Mettre fin à la guerre qu'il a déclarée à l'Ukraine",
-     "Accepter une trêve de Noël de deux semaines",
-     "Retirer ses troupes de Crimée avant 2027",
-     "Rencontrer Zelensky à Miami"
-    ],
-    "bonne": 0,
-    "explication": "Macron a dit à Poutine que la levée des sanctions passait par la fin de la guerre qu'il a déclarée à l'Ukraine. Poutine intervenait en visioconférence depuis Moscou.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Avec quels pays Donald Trump a-t-il annoncé signer deux accords commerciaux à l'issue de la première session du G20 de Miami, le 14 décembre 2026 ?",
-    "choix": [
-     "Le Vietnam et l'Inde",
-     "Le Japon et la Corée du Sud",
-     "L'Inde et l'Indonésie",
-     "Le Vietnam et le Brésil"
-    ],
-    "bonne": 0,
-    "explication": "Trump a annoncé signer un accord avec le Vietnam et un avec l'Inde. Celui avec l'Inde vise 500 milliards de dollars d'échanges bilatéraux d'ici 2030.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "G20 de Miami : Poutine en visio, front européen et accords commerciaux"
  },
  {
-  "id": "2026-12-14-titres-restaurant-supermarche-perennise",
-  "titre": "Titres-restaurant : le Parlement pérennise leur usage au supermarché",
-  "rubrique": "economie",
-  "date": "2026-12-14",
-  "ajoute": "2026-12-15",
+  "acteurs": [
+   "Vinci",
+   "Philippe Tabarot",
+   "Mathieu Lefèvre",
+   "Le Parisien"
+  ],
+  "ajoute": "2026-12-13",
+  "contexte": "Vinci menace aussi de recours en justice. Chiffres non confirmés par l'État.",
   "croise": true,
+  "date": "2026-12-15",
+  "echeances": [
+   {
+    "date": "2027-02-01",
+    "label": "Date visée pour la hausse"
+   }
+  ],
+  "id": "2026-12-12-vinci-peages-hausse-61-8-pourcent",
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "41,8 %",
+     "51,8 %",
+     "61,8 %",
+     "71,8 %"
+    ],
+    "difficulte": 3,
+    "enonce": "Jusqu'à quel pourcentage Vinci demande-t-il d'augmenter ses péages dès le 1er février 2027, selon Le Parisien ?",
+    "explication": "La demande, révélée par Le Parisien, viserait une hausse dès le 1er février 2027. Elle découle d'un conflit fiscal entre Vinci et le gouvernement."
+   },
+   {
+    "enonce": "Quelle hausse moyenne des péages le gouvernement a-t-il confirmée le 15 décembre 2026 pour le 1er février 2027 ?",
+    "choix": [
+     "1,5 %",
+     "2,5 %",
+     "3,5 %",
+     "4,5 %"
+    ],
+    "bonne": 1,
+    "explication": "Le ministre Philippe Tabarot maintient une hausse moyenne de 2,5 % au 1er février 2027. Il rejette les hausses de 30 à 60 % réclamées par Vinci.",
+    "difficulte": 3
+   }
+  ],
+  "resume": "Vinci réclamait jusqu'à 61,8 % de hausse des péages ; le 15 décembre, le ministre Philippe Tabarot dénonce des chiffres « délirants » et maintient +2,5 % au 1er février 2027.",
+  "retenir": [
+   "Vinci : hausses de 30 à 61,8 % évoquées, en réponse au quasi-triplement de la taxe sur les concessionnaires (budget 2027)",
+   "Le 15 décembre 2026, Philippe Tabarot (Transports) dénonce une méthode « profondément indécente »",
+   "Gouvernement : hausse moyenne limitée à 2,5 % au 1er février 2027",
+   "Le ministre des Comptes publics parle d'« indécence invraisemblable »"
+  ],
+  "rubrique": "economie",
+  "sources": [
+   {
+    "nom": "Europe 1 : Péages : Philippe Tabarot dénonce les hausses de tarifs réclamées par Vinci et maintient une augmentation de 2,5%",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/peages-philippe-tabarot-denonce-les-hausses-de-tarifs-reclamees-par-vinci-et-maintient-une-augmentation-de-25-1258691?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Libération : Autoroutes : le ministre des Transports dénonce la méthode «profondément indécente» et les péages «délirants» voulus par Vinci",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/transports/autoroutes-le-ministre-des-transports-denonce-la-methode-profondement-indecente-et-les-peages-delirants-voulus-par-vinci-20261215_ZIRJFL7L5VCJJBV3FDBXONA3VQ/"
+   },
+   {
+    "nom": "Sud Radio : Autoroutes : le gouvernement ferme face aux \"menaces\" de Vinci, agacé par la fiscalité",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/autoroutes-vinci-veut-que-letat-prolonge-dun-an-ses-concessions"
+   },
+   {
+    "nom": "TF1 Info : \"Les chiffres sont délirants\" : le ministre des Transports dénonce les nouveaux prix des péages voulus par Vinci",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/transports/les-chiffres-sont-delirants-le-ministre-des-transports-denonce-les-nouveaux-prix-des-peages-voulus-par-vinci-2482792.html"
+   },
+   {
+    "nom": "franceinfo : \"De fausses menaces délirantes\" : on vous explique la passe d'armes entre Vinci et le gouvernement autour de la hausse des tarifs des péages",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/budget/de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-armes-entre-vinci-et-le-gouvernement-autour-de-la-hausse-des-tarifs-des-peages_8330163.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "titre": "Péages : Vinci demanderait jusqu'à 61,8 % de hausse en 2027"
+ },
+ {
+  "acteurs": [
+   "Christophe Naegelen"
+  ],
+  "ajoute": "2026-12-15",
+  "contexte": "Europe 1 évoque une application « à partir de 2028 » pour les courses ; à recouper.",
+  "croise": true,
+  "date": "2026-12-14",
+  "echeances": [],
+  "id": "2026-12-14-titres-restaurant-supermarche-perennise",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Liot",
+     "Horizons",
+     "Les Démocrates",
+     "UDR"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel groupe parlementaire est présidé par Christophe Naegelen, auteur de la proposition de loi sur les titres-restaurant adoptée le 14 décembre 2026 ?",
+    "explication": "Christophe Naegelen préside le groupe Liot, qui a porté la proposition de loi. Députés et sénateurs s'étaient accordés sur un texte commun le 8 décembre 2026."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Six millions",
+     "Deux millions",
+     "Quatre millions",
+     "Huit millions"
+    ],
+    "difficulte": 2,
+    "enonce": "Environ combien de salariés utilisent les titres-restaurant concernés par la réforme adoptée le 14 décembre 2026 ?",
+    "explication": "Environ six millions de salariés utilisent des titres-restaurant. Le Parlement a pérennisé à l'unanimité leur usage pour les courses alimentaires."
+   }
+  ],
   "resume": "Le Parlement adopte définitivement, à l'unanimité, la réforme pérennisant l'usage des titres-restaurant pour les courses au supermarché.",
   "retenir": [
    "Adoption définitive le lundi 14 décembre 2026, à l'unanimité",
@@ -476,11 +1350,7 @@
    "Utilisation facilitée le week-end (Europe 1 : dimanches et jours fériés)",
    "Proposition de loi de Christophe Naegelen, président du groupe Liot ; accord députés-sénateurs le 8 décembre (LCP)"
   ],
-  "contexte": "Europe 1 évoque une application « à partir de 2028 » pour les courses ; à recouper.",
-  "acteurs": [
-   "Christophe Naegelen"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "20 Minutes : L’utilisation des tickets-restaurant au supermarché est bel et bien prolongée, tranche le Parlement",
@@ -508,40 +1378,33 @@
     "url": "https://www.sudradio.fr/societe/lutilisation-des-tickets-resto-au-supermarche-en-passe-detre-perennisee"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel groupe parlementaire est présidé par Christophe Naegelen, auteur de la proposition de loi sur les titres-restaurant adoptée le 14 décembre 2026 ?",
-    "choix": [
-     "Liot",
-     "Horizons",
-     "Les Démocrates",
-     "UDR"
-    ],
-    "bonne": 0,
-    "explication": "Christophe Naegelen préside le groupe Liot, qui a porté la proposition de loi. Députés et sénateurs s'étaient accordés sur un texte commun le 8 décembre 2026.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Environ combien de salariés utilisent les titres-restaurant concernés par la réforme adoptée le 14 décembre 2026 ?",
-    "choix": [
-     "Six millions",
-     "Deux millions",
-     "Quatre millions",
-     "Huit millions"
-    ],
-    "bonne": 0,
-    "explication": "Environ six millions de salariés utilisent des titres-restaurant. Le Parlement a pérennisé à l'unanimité leur usage pour les courses alimentaires.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Titres-restaurant : le Parlement pérennise leur usage au supermarché"
  },
  {
-  "id": "2026-12-14-reseaux-sociaux-moins-15-ans-feu-vert-bruxelles",
-  "titre": "Réseaux sociaux : Bruxelles autorise la France à les interdire aux moins de 15 ans",
-  "rubrique": "medias",
-  "date": "2026-12-14",
+  "acteurs": [
+   "Emmanuel Macron",
+   "Commission européenne"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "TF1 Info précise que l'UE prépare son propre dispositif pour les jeunes.",
   "croise": true,
+  "date": "2026-12-14",
+  "echeances": [],
+  "id": "2026-12-14-reseaux-sociaux-moins-15-ans-feu-vert-bruxelles",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Un gel d'au moins un an des mesures nationales",
+     "Une interdiction à 13 ans dans toute l'UE",
+     "Une amende de 6 % du chiffre d'affaires des plateformes",
+     "La création d'une majorité numérique à 16 ans"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle décision la Commission européenne avait-elle annoncée en octobre 2026 avant d'autoriser le projet français sur les réseaux sociaux ?",
+    "explication": "En octobre, Bruxelles avait gelé pendant au moins un an les mesures nationales similaires. Le 14 décembre, elle a pourtant laissé la France avancer sur les moins de 15 ans."
+   }
+  ],
   "resume": "Le 14 décembre 2026, la Commission européenne donne son feu vert au projet français d'interdiction des réseaux sociaux aux moins de 15 ans.",
   "retenir": [
    "Feu vert de la Commission européenne le lundi 14 décembre 2026",
@@ -549,12 +1412,7 @@
    "Macron veut l'appliquer « le plus vite possible »",
    "Une première version avait été retoquée par le Conseil (TF1 Info)"
   ],
-  "contexte": "TF1 Info précise que l'UE prépare son propre dispositif pour les jeunes.",
-  "acteurs": [
-   "Emmanuel Macron",
-   "Commission européenne"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "Europe 1 : Réseaux sociaux interdits aux moins de 15 ans : Bruxelles donne son feu vert au projet français",
@@ -577,28 +1435,47 @@
     "url": "https://www.sudradio.fr/societe/bruxelles-laisse-la-voie-libre-a-la-france-pour-interdire-les-reseaux-sociaux-aux-moins-de-15-ans-2"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle décision la Commission européenne avait-elle annoncée en octobre 2026 avant d'autoriser le projet français sur les réseaux sociaux ?",
-    "choix": [
-     "Un gel d'au moins un an des mesures nationales",
-     "Une interdiction à 13 ans dans toute l'UE",
-     "Une amende de 6 % du chiffre d'affaires des plateformes",
-     "La création d'une majorité numérique à 16 ans"
-    ],
-    "bonne": 0,
-    "explication": "En octobre, Bruxelles avait gelé pendant au moins un an les mesures nationales similaires. Le 14 décembre, elle a pourtant laissé la France avancer sur les moins de 15 ans.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Réseaux sociaux : Bruxelles autorise la France à les interdire aux moins de 15 ans"
  },
  {
-  "id": "2026-12-14-raoni-mort-94-ans",
-  "titre": "Mort de Raoni, défenseur de l'Amazonie, à 94 ans",
-  "rubrique": "environnement",
-  "date": "2026-12-14",
+  "acteurs": [
+   "Raoni Metuktire",
+   "Lula",
+   "Emmanuel Macron",
+   "Sting"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "Icône mondiale de la lutte contre la déforestation.",
   "croise": true,
+  "date": "2026-12-14",
+  "echeances": [],
+  "id": "2026-12-14-raoni-mort-94-ans",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "94 ans",
+     "89 ans",
+     "91 ans",
+     "97 ans"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel âge avait le chef indigène Raoni à sa mort, le 14 décembre 2026 ?",
+    "explication": "Raoni est mort à 94 ans le lundi 14 décembre 2026 dans le Mato Grosso, selon son petit-fils Roiti Metuktire. Il avait été révélé au grand public par un documentaire en 1978."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Les Kayapos",
+     "Les Yanomami",
+     "Les Guaranis",
+     "Les Tikunas"
+    ],
+    "difficulte": 2,
+    "enonce": "De quel peuple indigène du Brésil Raoni était-il le chef ?",
+    "explication": "Raoni dirigeait le peuple kayapo, dans le Mato Grosso. Lula avait reconnu leurs droits sur leurs terres un mois avant sa mort."
+   }
+  ],
   "resume": "Le chef kayapo Raoni Metuktire est mort le 14 décembre 2026 à 94 ans, un mois après la reconnaissance par Lula des droits de son peuple sur ses terres.",
   "retenir": [
    "Raoni Metuktire, chef du peuple kayapo, mort le 14 décembre 2026 à 94 ans",
@@ -607,14 +1484,7 @@
    "Lula et Macron saluent un « géant » et un « ami »",
    "Mort un mois après la reconnaissance par Lula des droits des Kayapos sur leurs terres"
   ],
-  "contexte": "Icône mondiale de la lutte contre la déforestation.",
-  "acteurs": [
-   "Raoni Metuktire",
-   "Lula",
-   "Emmanuel Macron",
-   "Sting"
-  ],
-  "echeances": [],
+  "rubrique": "environnement",
   "sources": [
    {
     "nom": "20 Minutes : Le cacique Raoni, emblématique défenseur de la forêt amazonienne, est décédé à l’âge de 94 ans",
@@ -642,32 +1512,7 @@
     "url": "https://www.liberation.fr/international/amerique/apres-la-mort-de-raoni-lula-et-macron-pleurent-la-mort-dun-geant-de-la-lutte-pour-lenvironnement-et-dun-ami-20261214_2AIF4U6JH5HWVFE5UIVUJ5ZQLY/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel âge avait le chef indigène Raoni à sa mort, le 14 décembre 2026 ?",
-    "choix": [
-     "94 ans",
-     "89 ans",
-     "91 ans",
-     "97 ans"
-    ],
-    "bonne": 0,
-    "explication": "Raoni est mort à 94 ans le lundi 14 décembre 2026 dans le Mato Grosso, selon son petit-fils Roiti Metuktire. Il avait été révélé au grand public par un documentaire en 1978.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "De quel peuple indigène du Brésil Raoni était-il le chef ?",
-    "choix": [
-     "Les Kayapos",
-     "Les Yanomami",
-     "Les Guaranis",
-     "Les Tikunas"
-    ],
-    "bonne": 0,
-    "explication": "Raoni dirigeait le peuple kayapo, dans le Mato Grosso. Lula avait reconnu leurs droits sur leurs terres un mois avant sa mort.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Mort de Raoni, défenseur de l'Amazonie, à 94 ans"
  },
  {
   "acteurs": [
@@ -877,12 +1722,44 @@
   "titre": "Colombie : un Français soupçonné de trafic de cocaïne arrêté à Medellín"
  },
  {
-  "id": "2026-12-14-cnews-arcom-amendes-650000",
-  "titre": "CNews : l'Arcom inflige deux amendes records, 650 000 euros",
-  "rubrique": "medias",
-  "date": "2026-12-14",
+  "acteurs": [
+   "Arcom",
+   "CNews",
+   "Xenia Fedorova",
+   "Vincent Bolloré"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "Chaîne de Vincent Bolloré, régulateur : Arcom.",
   "croise": true,
+  "date": "2026-12-14",
+  "echeances": [],
+  "id": "2026-12-14-cnews-arcom-amendes-650000",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "650 000 euros",
+     "350 000 euros",
+     "500 000 euros",
+     "1 million d'euros"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel montant total d'amendes l'Arcom a-t-elle infligé à CNews le 14 décembre 2026 ?",
+    "explication": "L'Arcom a infligé deux amendes records, soit 650 000 euros. Elle a aussi imposé la lecture d'un communiqué à l'antenne, une sanction rare."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "La lecture d'un communiqué à l'antenne",
+     "La suspension d'une émission un mois",
+     "Le retrait temporaire de la fréquence",
+     "L'interdiction de diffuser de la publicité"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle sanction rare l'Arcom a-t-elle ajoutée aux amendes infligées à CNews le 14 décembre 2026 ?",
+    "explication": "CNews devra lire un communiqué à l'antenne. Les manquements concernent des séquences de 2025 et 2026, dont des émissions avec Xenia Fedorova."
+   }
+  ],
   "resume": "Le 14 décembre 2026, l'Arcom inflige à CNews deux amendes records (650 000 euros au total) et lui impose la lecture d'un communiqué à l'antenne.",
   "retenir": [
    "Décision du lundi 14 décembre 2026 : deux amendes, 650 000 euros au total",
@@ -891,14 +1768,7 @@
    "Lecture d'un communiqué à l'antenne, sanction rare",
    "Séquences de 2025 et 2026 ; trois décisions publiées (Libération)"
   ],
-  "contexte": "Chaîne de Vincent Bolloré, régulateur : Arcom.",
-  "acteurs": [
-   "Arcom",
-   "CNews",
-   "Xenia Fedorova",
-   "Vincent Bolloré"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "20 Minutes : CNews : Un total de 650.000 euros… L’Arcom inflige deux amendes records à la chaîne",
@@ -926,32 +1796,7 @@
     "url": "https://www.rfi.fr/fr/france/20261214-france-l-arcom-inflige-%C3%A0-la-cha%C3%AEne-cnews-deux-amendes-record-d-un-montant-total-de-650-000-euros"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel montant total d'amendes l'Arcom a-t-elle infligé à CNews le 14 décembre 2026 ?",
-    "choix": [
-     "650 000 euros",
-     "350 000 euros",
-     "500 000 euros",
-     "1 million d'euros"
-    ],
-    "bonne": 0,
-    "explication": "L'Arcom a infligé deux amendes records, soit 650 000 euros. Elle a aussi imposé la lecture d'un communiqué à l'antenne, une sanction rare.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle sanction rare l'Arcom a-t-elle ajoutée aux amendes infligées à CNews le 14 décembre 2026 ?",
-    "choix": [
-     "La lecture d'un communiqué à l'antenne",
-     "La suspension d'une émission un mois",
-     "Le retrait temporaire de la fréquence",
-     "L'interdiction de diffuser de la publicité"
-    ],
-    "bonne": 0,
-    "explication": "CNews devra lire un communiqué à l'antenne. Les manquements concernent des séquences de 2025 et 2026, dont des émissions avec Xenia Fedorova.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "CNews : l'Arcom inflige deux amendes records, 650 000 euros"
  },
  {
   "acteurs": [
@@ -1022,12 +1867,29 @@
   "titre": "Chine : un séisme de magnitude 5,8 fait au moins 61 morts dans le Gansu"
  },
  {
-  "id": "2026-12-14-bce-futurs-billets-euros-fleuves-oiseaux",
-  "titre": "BCE : les futurs billets en euros dévoilés (fleuves et oiseaux)",
-  "rubrique": "economie",
-  "date": "2026-12-14",
+  "acteurs": [
+   "Banque centrale européenne"
+  ],
   "ajoute": "2026-12-15",
+  "contexte": "Cinq années de comités et de consultations.",
   "croise": true,
+  "date": "2026-12-14",
+  "echeances": [],
+  "id": "2026-12-14-bce-futurs-billets-euros-fleuves-oiseaux",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Fleuves et oiseaux : force et diversité",
+     "Monuments et architecture européenne",
+     "Personnalités de l'histoire européenne",
+     "Ponts et portes d'Europe"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel thème graphique la BCE a-t-elle retenu pour les futurs billets en euros dévoilés le 14 décembre 2026 ?",
+    "explication": "La BCE a choisi « Fleuves et oiseaux : force et diversité » et écarté les personnalités. Les billets circuleront au début des années 2030."
+   }
+  ],
   "resume": "Le 14 décembre 2026, la BCE dévoile le design des futurs billets en euros, « Fleuves et oiseaux », attendus au début des années 2030.",
   "retenir": [
    "Dévoilement le 14 décembre 2026 par la Banque centrale européenne",
@@ -1036,11 +1898,7 @@
    "Première refonte graphique depuis le lancement de la monnaie unique",
    "En circulation au début des années 2030"
   ],
-  "contexte": "Cinq années de comités et de consultations.",
-  "acteurs": [
-   "Banque centrale européenne"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "20 Minutes : Euros : Les nouveaux billets dévoilés, voici à quoi ils ressemblent",
@@ -1068,20 +1926,7 @@
     "url": "https://www.liberation.fr/economie/illustres-par-des-personnalites-ou-par-des-paysages-les-futurs-billets-en-euros-ce-lundi-par-la-banque-centrale-europeenne-20261214_M5YQKOBAZBET3NOKN7TO6OD6LU/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel thème graphique la BCE a-t-elle retenu pour les futurs billets en euros dévoilés le 14 décembre 2026 ?",
-    "choix": [
-     "Fleuves et oiseaux : force et diversité",
-     "Monuments et architecture européenne",
-     "Personnalités de l'histoire européenne",
-     "Ponts et portes d'Europe"
-    ],
-    "bonne": 0,
-    "explication": "La BCE a choisi « Fleuves et oiseaux : force et diversité » et écarté les personnalités. Les billets circuleront au début des années 2030.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "BCE : les futurs billets en euros dévoilés (fleuves et oiseaux)"
  },
  {
   "acteurs": [
@@ -2146,57 +2991,6 @@
    }
   ],
   "titre": "Cédéao : 70e session à Abuja, Birame Diop prête serment"
- },
- {
-  "acteurs": [
-   "Vinci",
-   "Le Parisien"
-  ],
-  "ajoute": "2026-12-13",
-  "contexte": "Demande non confirmée par l'État : à recouper.",
-  "croise": false,
-  "date": "2026-12-12",
-  "echeances": [
-   {
-    "date": "2027-02-01",
-    "label": "Date visée pour la hausse"
-   }
-  ],
-  "id": "2026-12-12-vinci-peages-hausse-61-8-pourcent",
-  "questions": [
-   {
-    "bonne": 2,
-    "choix": [
-     "41,8 %",
-     "51,8 %",
-     "61,8 %",
-     "71,8 %"
-    ],
-    "difficulte": 3,
-    "enonce": "Jusqu'à quel pourcentage Vinci demande-t-il d'augmenter ses péages dès le 1er février 2027, selon Le Parisien ?",
-    "explication": "La demande, révélée par Le Parisien, viserait une hausse dès le 1er février 2027. Elle découle d'un conflit fiscal entre Vinci et le gouvernement."
-   }
-  ],
-  "resume": "Selon Le Parisien, Vinci demande jusqu'à 61,8 % d'augmentation dès le 1er février 2027, en raison d'un conflit fiscal avec l'État.",
-  "retenir": [
-   "Hausse demandée : jusqu'à 61,8 % dès le 1er février 2027",
-   "Information du Parisien",
-   "Conflit fiscal avec le gouvernement"
-  ],
-  "rubrique": "economie",
-  "sources": [
-   {
-    "nom": "20 Minutes : Tarifs des autoroutes : Les prix au péage vont-ils exploser en 2027 avec les demandes de Vinci ?",
-    "type": "presse",
-    "url": "https://www.20minutes.fr/societe/4269607-20261212-tarifs-autoroutes-prix-peage-vont-exploser-2027-demandes-vinci?at_medium=display&at_campaign=149"
-   },
-   {
-    "nom": "Europe 1 : Jusqu'à 61,8% d'augmentation : le tarif des péages risque d'exploser pour les automobilistes en 2027",
-    "type": "radio",
-    "url": "https://www.europe1.fr/economie/jusqua-618-daugmentation-le-tarif-des-peages-risque-dexploser-pour-les-automobilistes-en-2027-1256822?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
-   }
-  ],
-  "titre": "Péages : Vinci demanderait jusqu'à 61,8 % de hausse en 2027"
  },
  {
   "acteurs": [
