@@ -1,23 +1,1036 @@
 [
  {
-  "id": "2026-12-16-zelensky-paris-freyja-intercepteur",
-  "titre": "Zelensky à Paris pour le projet Freyja d'intercepteur antibalistique",
+  "id": "2026-12-17-syrie-casques-bleus-nepalais-frappe-israelienne",
+  "titre": "Syrie : des Casques bleus tués par un tir israélien « accidentel »",
   "rubrique": "international",
-  "date": "2026-12-16",
-  "ajoute": "2026-12-16",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": true,
+  "resume": "Le 16 décembre 2026, un tir de l'armée israélienne a touché une installation de l'ONU dans le sud de la Syrie. Des Casques bleus népalais sont morts.",
+  "retenir": [
+   "Mercredi 16 décembre 2026, sud de la Syrie",
+   "Tsahal parle d'un obus tiré « accidentellement » sur une installation de l'ONU",
+   "Victimes : des Casques bleus népalais, une dizaine de blessés selon 20 Minutes",
+   "Israël exprime ses « regrets »"
+  ],
+  "contexte": "Le bilan diffère selon les médias (deux ou quatre morts) : à recouper.",
+  "acteurs": [
+   "Tsahal",
+   "ONU",
+   "Antonio Guterres"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Israël : Casques bleus tués, frappe accidentelle, « regrets »… Que s’est-il passé dans le sud de la Syrie ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/syrie/4270514-20261216-israel-casques-bleus-tues-frappe-accidentelle-regrets-passe-sud-syrie"
+   },
+   {
+    "nom": "France 24 : 🔴 Syrie : quatre Casques bleus népalais tués dans une frappe \"accidentelle\" israélienne sur une position de l'ONU",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/moyen-orient/20261216-en-syrie-deux-casques-bleus-n%C3%A9palais-tu%C3%A9s-dans-une-frappe-accidentelle-isra%C3%A9lienne"
+   },
+   {
+    "nom": "Libération : Syrie : deux soldats de l’ONU tués dans une frappe israélienne, l’armée plaide «l’accident»",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/moyen-orient/syrie-deux-soldats-de-lonu-tues-dans-une-frappe-israelienne-larmee-plaide-laccident-20261216_VWO2E3SDJZDZBOPRE4WKYWWO2Q/"
+   },
+   {
+    "nom": "RFI : Syrie: au moins quatre Casques bleus de l'ONU tués dans une frappe accidentelle d'Israël",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261216-syrie-des-membres-de-l-onu-tu%C3%A9s-dans-une-frappe-accidentelle-d-isra%C3%ABl"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "De quelle nationalité étaient les Casques bleus tués par un tir israélien dans le sud de la Syrie le 16 décembre 2026 ?",
+    "choix": [
+     "Indienne",
+     "Ghanéenne",
+     "Indonésienne",
+     "Népalaise"
+    ],
+    "bonne": 3,
+    "explication": "Les Casques bleus tués le 16 décembre 2026 étaient népalais, touchés par un obus israélien « accidentel ». Israël a exprimé ses regrets et l'ONU a condamné le tir.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-pierre-palmade-demande-pardon-mireille-dumas",
+  "titre": "Pierre Palmade demande pardon publiquement aux victimes",
+  "rubrique": "societe",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": true,
+  "resume": "Dans un entretien avec Mireille Dumas diffusé le 16 décembre 2026 sur franceinfo, Pierre Palmade dit avoir un « énorme besoin de demander pardon publiquement ». C'est sa première prise de parole depuis son procès.",
+  "retenir": [
+   "Entretien avec la journaliste Mireille Dumas, diffusé mercredi 16 décembre 2026 sur franceinfo",
+   "Pierre Palmade, 58 ans : « Moi-même, je ne me pardonne pas »",
+   "Accident de la route en février 2023 sous l'emprise de stupéfiants",
+   "Condamné à 5 ans de prison dont 2 ferme (procès en novembre 2024)"
+  ],
+  "contexte": "Premier entretien de l'humoriste depuis son procès. Les médias donnent la même peine (5 ans dont 2 ferme).",
+  "acteurs": [
+   "Pierre Palmade",
+   "Mireille Dumas",
+   "franceinfo"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Pierre Palmade brise le silence et veut « demander pardon publiquement aux victimes »",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4270551-20261216-pierre-palmade-brise-silence-veut-demander-pardon-publiquement-victimes"
+   },
+   {
+    "nom": "BFMTV : Pierre Palmade sort du silence après l'accident de 2023",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-pierre-palmade-sort-du-silence-apres-l-accident-de-2023_VN-202612170053.html"
+   },
+   {
+    "nom": "franceinfo : Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans une interview accordée à Mireille Du",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/pierre-palmade/j-ai-un-enorme-besoin-de-demander-pardon-aux-victimes-pierre-palmade-sort-du-silence-deux-ans-apres-sa-condamnation-pour-un-accident-de-la-route_8332302.html"
+   },
+   {
+    "nom": "Europe 1 : «Moi-même, je ne me pardonne pas» : Pierre Palmade demande «pardon publiquement» aux victimes de son accident",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/moi-meme-je-ne-me-pardonne-pas-pierre-palmade-demande-pardon-publiquement-aux-victimes-de-son-accident-1259780"
+   },
+   {
+    "nom": "RMC : Première prise de parole de Pierre Palmade après son procès",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-premiere-prise-de-parole-de-pierre-palmade-apres-son-proces_VN-202612170060.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle journaliste a recueilli l'entretien dans lequel Pierre Palmade a demandé pardon aux victimes de son accident, diffusé le 16 décembre 2026 ?",
+    "choix": [
+     "Élise Lucet",
+     "Mireille Dumas",
+     "Karine Le Marchand",
+     "Anne-Sophie Lapix"
+    ],
+    "bonne": 1,
+    "explication": "Pierre Palmade s'est confié à Mireille Dumas, entretien diffusé sur franceinfo le 16 décembre 2026. Il y dit avoir « un énorme besoin de demander pardon publiquement aux victimes ».",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle peine Pierre Palmade avait-il reçue pour l'accident de la route de février 2023, avant son entretien du 16 décembre 2026 ?",
+    "choix": [
+     "5 ans de prison dont 3 ferme",
+     "3 ans de prison dont 2 ferme",
+     "5 ans de prison dont 2 ferme",
+     "4 ans de prison dont 1 ferme"
+    ],
+    "bonne": 2,
+    "explication": "Il a été condamné à 5 ans de prison dont 2 ferme pour l'accident causé sous l'emprise de stupéfiants. Le procès s'était tenu en novembre 2024.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-paul-seixas-tour-de-france-2027",
+  "titre": "Paul Seixas sera au départ du Tour de France 2027",
+  "rubrique": "sport",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": true,
+  "resume": "Le 16 décembre 2026, Paul Seixas, 20 ans, annonce sa participation au Tour de France 2027. Le départ sera donné le 2 juillet à Édimbourg.",
+  "retenir": [
+   "Annonce de Paul Seixas, mercredi 16 décembre 2026",
+   "Il a fini 4e du Tour de France pour sa première participation",
+   "Équipe Decathlon-CMA CGM, ambition : le podium",
+   "Départ du Tour le 2 juillet 2027 à Édimbourg"
+  ],
+  "contexte": "Il choisit le Tour plutôt que le Giro, malgré les Mondiaux en Haute-Savoie un mois plus tard.",
+  "acteurs": [
+   "Paul Seixas",
+   "Decathlon-CMA CGM"
+  ],
+  "echeances": [
+   {
+    "date": "2027-07-02",
+    "label": "Départ du Tour de France à Édimbourg"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cyclisme : Ouuuuf, Paul Seixas annonce qu’il sera bien au départ du Tour de France 2027",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/cyclisme/tour-de-france/4270484-20261216-cyclisme-ouuuuf-paul-seixas-annonce-bien-depart-tour-france-2027"
+   },
+   {
+    "nom": "Europe 1 : Paul Seixas annonce sa participation au Tour de France en 2027",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/paul-seixas-annonce-sa-participation-au-tour-de-france-en-2027-1259561"
+   },
+   {
+    "nom": "TF1 Info : \"Je veux monter sur le podium\" : Paul Seixas confirme sa participation au Tour de France 2027",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/cyclisme-je-veux-monter-sur-le-podium-paul-seixas-confirme-sa-participation-au-tour-de-france-2027-2483037.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville le Tour de France 2027, auquel Paul Seixas participera, doit-il partir le 2 juillet ?",
+    "choix": [
+     "Londres",
+     "Bruxelles",
+     "Édimbourg",
+     "Barcelone"
+    ],
+    "bonne": 2,
+    "explication": "Le départ du Tour de France 2027 sera donné le 2 juillet à Édimbourg. Paul Seixas a confirmé sa présence le 16 décembre 2026.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quelle équipe court Paul Seixas, qui a confirmé le 16 décembre 2026 sa participation au Tour de France 2027 ?",
+    "choix": [
+     "Groupama-FDJ",
+     "UAE Team Emirates",
+     "Decathlon-CMA CGM",
+     "Visma-Lease a Bike"
+    ],
+    "bonne": 2,
+    "explication": "Paul Seixas est le leader de l'équipe Decathlon-CMA CGM. Il a terminé quatrième du Tour de France lors de sa première participation.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-paris-fc-feminin-servette-ldc-barrages",
+  "titre": "LDC féminine : le Paris FC bat Servette et file en barrages",
+  "rubrique": "sport",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
   "croise": false,
+  "resume": "Le 16 décembre 2026, le Paris FC s'impose 1-0 à Servette en Ligue des champions féminine. Il est assuré des barrages, face à la Juventus et Arsenal.",
+  "retenir": [
+   "Servette 0, Paris FC 1, mercredi 16 décembre 2026",
+   "But d'Anaële Le Moguedec",
+   "Paris FC qualifié pour les barrages",
+   "Adversaires : Juventus et Arsenal"
+  ],
+  "contexte": "Source : Ouest-France uniquement (à recouper).",
+  "acteurs": [
+   "Paris FC",
+   "Servette FC",
+   "Anaële Le Moguedec"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Ouest-France : Ligue des champions féminine. Le Paris FC s’impose sur la pelouse du Servette et assure sa place en barrages",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/sport/football/paris-fc/ligue-des-champions-feminine-le-paris-fc-simpose-sur-la-pelouse-du-servette-et-assure-sa-place-en-barrages-d9980d44-f99a-11f1-bc35-f5b0b2963f67"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel club suisse le Paris FC a-t-il battu 1-0 en Ligue des champions féminine le 16 décembre 2026 ?",
+    "choix": [
+     "Young Boys",
+     "Servette",
+     "FC Zurich",
+     "FC Bâle"
+    ],
+    "bonne": 1,
+    "explication": "Le Paris FC s'est imposé 1-0 à Servette grâce à un but d'Anaële Le Moguedec, le 16 décembre 2026. Il est assuré de jouer les barrages face à la Juventus et Arsenal.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-parcoursup-carte-formations-2027",
+  "titre": "Parcoursup ouvre sa carte des formations 2027",
+  "rubrique": "societe",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": false,
+  "resume": "Le 17 décembre 2026, Parcoursup ouvre sa carte des formations pour la rentrée 2027, en consultation seulement. Les formations devront préciser leurs critères.",
+  "retenir": [
+   "Ouverture jeudi 17 décembre 2026, pour consulter les formations",
+   "Les formations devront préciser leurs critères",
+   "Plateforme contestée par le mouvement lycéen depuis près de trois mois"
+  ],
+  "contexte": "Faits tirés de BFMTV et Sud Radio.",
+  "acteurs": [
+   "Parcoursup"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-17",
+    "label": "Ouverture de la carte des formations"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "BFMTV : La plateforme parcoursup ouvre ce jeudi",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-la-plateforme-parcoursup-ouvre-ce-jeudi_VN-202612170056.html"
+   },
+   {
+    "nom": "Sud Radio : Parcoursup ouvre sa carte 2027, les formations devront préciser leurs critères",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/parcoursup-la-carte-des-formations-devoilee-jeudi-les-lyceens-et-etudiants-toujours-mobilises"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Que doivent désormais faire les formations sur la carte Parcoursup 2027 ouverte le 17 décembre 2026 ?",
+    "choix": [
+     "Publier leurs taux d'admission",
+     "Préciser leurs critères",
+     "Supprimer les lettres de motivation",
+     "Ouvrir plus de places"
+    ],
+    "bonne": 1,
+    "explication": "Les formations devront préciser leurs critères d'examen des dossiers. La carte ouvre le 17 décembre 2026 en consultation seulement, en pleine contestation lycéenne.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-mobilisation-19-decembre-nunez-17-octobre",
+  "titre": "Mobilisation du 19 décembre : Nuñez redoute un « nouveau 17 octobre »",
+  "rubrique": "societe",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": true,
+  "resume": "Le ministre de l'Intérieur Laurent Nuñez craint un samedi 19 décembre 2026 « à haut risque ». La CGT Paris a déclaré un parcours République–Nation.",
+  "retenir": [
+   "Télégramme de Laurent Nuñez aux préfets, envoyé mardi 15 décembre 2026",
+   "Il redoute des cortèges non autorisés, pillages et dégradations : un « nouveau 17 octobre »",
+   "CGT Paris : parcours déclaré entre les places de la République et de la Nation",
+   "Journée de mobilisation prévue le samedi 19 décembre 2026"
+  ],
+  "contexte": "La CGT Paris n'avait pas encore décidé d'appeler à manifester.",
+  "acteurs": [
+   "Laurent Nuñez",
+   "CGT"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-19",
+    "label": "Journée de mobilisation"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Mobilisation du 19 décembre : la CGT de Paris a déclaré un parcours de manifestation",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/mobilisation-du-19-decembre-la-cgt-de-paris-a-declare-un-parcours-de-manifestation-1259474"
+   },
+   {
+    "nom": "Libération : Mobilisation du 19 décembre : Laurent Nuñez redoute un samedi «à haut risque», la CGT déclare un parcours République-Nation à Paris",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/mobilisation-du-19-decembre-la-cgt-a-declare-un-parcours-de-manifestation-a-paris-pour-samedi-20261216_HAOJQJFEZNHCXPIOJF3YTNGMYE/"
+   },
+   {
+    "nom": "TF1 Info : Vers un \"nouveau 17 octobre\" ? Laurent Nuñez redoute un samedi de mobilisation à \"haut risque\" le 19 décembre",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/societe/vers-un-nouveau-17-octobre-laurent-nunez-redoute-un-samedi-de-mobilisation-a-haut-risque-le-19-decembre-2483048.html"
+   },
+   {
+    "nom": "franceinfo : Mobilisation du 19 décembre : le ministre de l'Intérieur demande aux préfets d'être \"très réactifs\" lors de cette journée \"à haut risque\"",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-ministre-de-l-interieur-demande-aux-prefets-d-etre-tres-reactifs-face-a-une-journee-a-haut-risque_8331915.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Entre quelles places la CGT Paris a-t-elle déclaré un parcours de manifestation pour le 19 décembre 2026 ?",
+    "choix": [
+     "Bastille et Opéra",
+     "Nation et Denfert-Rochereau",
+     "République et Nation",
+     "Concorde et Invalides"
+    ],
+    "bonne": 2,
+    "explication": "La CGT Paris a déclaré un parcours entre République et Nation pour le samedi 19 décembre 2026. Elle devait encore décider si elle appelait à manifester.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quel événement passé Laurent Nuñez a-t-il dit craindre de voir se répéter lors de la mobilisation du 19 décembre 2026 ?",
+    "choix": [
+     "Le 1er mai",
+     "Le 10 septembre",
+     "Le 17 octobre",
+     "Le 5 décembre"
+    ],
+    "bonne": 2,
+    "explication": "Dans son courrier aux préfets, Laurent Nuñez redoute « un nouveau 17 octobre ». Il craint des cortèges non autorisés et un climat insurrectionnel.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-loi-logement-passoires-thermiques-assemblee",
+  "titre": "Loi logement : l'interdiction de louer les passoires assouplie",
+  "rubrique": "societe",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": false,
+  "resume": "Le 16 décembre 2026, l'Assemblée adopte en nouvelle lecture le projet de loi logement. Elle assouplit l'interdiction de louer les passoires thermiques ; le texte repart au Sénat.",
+  "retenir": [
+   "Texte « relance et décentralisation du logement », adopté mercredi 16 décembre 2026",
+   "Interdiction de louer les passoires énergétiques assouplie",
+   "Le RN n'a pas réussi à supprimer l'obligation de rénover",
+   "Prochaine étape : le Sénat"
+  ],
+  "contexte": "Faits tirés du Monde et de TF1 Info.",
+  "acteurs": [
+   "Assemblée nationale",
+   "Rassemblement national",
+   "Sénat"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Les députés adoptent le projet de loi logement, en assouplissant l’interdiction de louer les passoires thermiques",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/17/les-deputes-adoptent-le-projet-de-loi-logement-en-assouplissant-l-interdiction-de-louer-les-passoires-thermiques_6822493_3224.html"
+   },
+   {
+    "nom": "TF1 Info : Projet de loi sur le logement : les députés assouplissent l'interdiction de louer les passoires thermiques",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/immobilier/projet-de-loi-sur-le-logement-les-deputes-assouplissent-l-interdiction-de-louer-les-passoires-thermiques-2483098.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Que le projet de loi logement adopté par l'Assemblée le 16 décembre 2026 assouplit-il ?",
+    "choix": [
+     "L'obligation de rénover les copropriétés",
+     "Le plafond des loyers à Paris",
+     "Le taux du prêt à taux zéro",
+     "L'interdiction de louer les passoires thermiques"
+    ],
+    "bonne": 3,
+    "explication": "Les députés ont assoupli l'interdiction de louer les passoires énergétiques, sans que le RN supprime l'obligation de rénover. Le texte revient au Sénat.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-insee-conjoncture-croissance-0-2-pourcent-2026",
+  "titre": "L'Insee prévoit une « morosité persistante » début 2027",
+  "rubrique": "economie",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": true,
+  "resume": "Dans sa note de conjoncture du 16 décembre 2026, l'Insee table sur 0,2 % de croissance en 2026, puis 0,1 % aux deux premiers trimestres 2027. Il anticipe 120 000 emplois détruits d'ici juin 2027.",
+  "retenir": [
+   "Note de conjoncture de l'Insee, mercredi 16 décembre 2026",
+   "Croissance de 0,2 % en 2026, 0,1 % aux 1er et 2e trimestres 2027",
+   "120 000 emplois détruits d'ici juin 2027, selon Europe 1",
+   "Embellie passagère au 4e trimestre 2026, inflation élevée jusqu'au printemps"
+  ],
+  "contexte": "L'Insee parle de « morosité persistante » pour l'économie française.",
+  "acteurs": [
+   "Insee"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Économie française : l'Insee prévoit une croissance quasi nulle et 120 000 emplois détruits d'ici juin 2027",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/economie-francaise-linsee-prevoit-une-croissance-quasi-nulle-et-120-000-emplois-detruits-dici-juin-2027-1259582"
+   },
+   {
+    "nom": "Libération : Emploi, Céline Dion, paquebot… L’économie française en eaux troubles pour 2027",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/emploi-celine-dion-paquebot-leconomie-francaise-en-eaux-troubles-pour-2027-20261216_CANPHXGJFRAZLBONF2XMFUCQYE/"
+   },
+   {
+    "nom": "TF1 Info : \"Morosité persistante\" : l'Insee assombrit ses perspectives de croissance pour l'économie française",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/economie/morosite-persistante-l-insee-assombrit-ses-perspectives-de-croissance-pour-l-economie-francaise-2483060.html"
+   },
+   {
+    "nom": "franceinfo : L'Insee prévoit une \"morosité persistante\" pour l'économie française début 2027",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle croissance pour 2026 l'Insee prévoit-il dans sa note de conjoncture du 16 décembre 2026 ?",
+    "choix": [
+     "0,6 %",
+     "0,4 %",
+     "0,2 %",
+     "0,8 %"
+    ],
+    "bonne": 2,
+    "explication": "L'Insee a abaissé sa prévision à 0,2 % pour 2026, puis 0,1 % aux deux premiers trimestres 2027. Il évoque une « morosité persistante » après une embellie passagère fin 2026.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Combien d'emplois l'Insee prévoit-il de détruire d'ici juin 2027 dans sa note de conjoncture du 16 décembre 2026 ?",
+    "choix": [
+     "60 000",
+     "120 000",
+     "90 000",
+     "150 000"
+    ],
+    "bonne": 1,
+    "explication": "L'Insee anticipe 120 000 emplois détruits d'ici juin 2027, avec une hausse du chômage. L'inflation resterait élevée jusqu'au printemps 2027.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-essais-nucleaires-algerie-tebboune-indemnisation",
+  "titre": "Essais nucléaires : Tebboune exige que la France indemnise",
+  "rubrique": "international",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": false,
+  "resume": "Le 16 décembre 2026, le président algérien Abdelmadjid Tebboune dit que la France « doit payer » et décontaminer les sites. Le gouvernement français a saisi le Conseil constitutionnel sur la loi d'indemnisation.",
+  "retenir": [
+   "Abdelmadjid Tebboune : la France « doit payer, qu'elle le veuille ou non, et nettoyer »",
+   "Loi facilitant l'indemnisation des victimes des essais en Algérie et en Polynésie",
+   "Le gouvernement français a saisi le Conseil constitutionnel"
+  ],
+  "contexte": "Faits tirés des titres et résumés.",
+  "acteurs": [
+   "Abdelmadjid Tebboune",
+   "Conseil constitutionnel"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Essais nucléaires en Algérie : Abdelmadjid Tebboune relance la France sur les indemnisations",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/france/20261217-algerie-essais-nucleaires-abdelmadjid-tebboune-relance-france-indemnisations-decontamination"
+   },
+   {
+    "nom": "Le Monde : Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html"
+   },
+   {
+    "nom": "Ouest-France : Essais nucléaires en Algérie : le président algérien Abdelmadjid Tebboune exige de nouveau que la France indemnise les victimes",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/environnement/nucleaire/essais-nucleaires-en-algerie-le-president-algerien-abdelmadjid-tebboune-exige-de-nouveau-que-la-france-indemnise-les-victimes-d5e7d2bc-f9c0-11f1-bc35-f5b0b2963f67"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle institution le gouvernement français a-t-il saisie après l'adoption de la loi sur l'indemnisation des victimes des essais nucléaires, en décembre 2026 ?",
+    "choix": [
+     "Le Conseil d'État",
+     "Le Conseil constitutionnel",
+     "La Cour de cassation",
+     "La Cour des comptes"
+    ],
+    "bonne": 1,
+    "explication": "Le gouvernement a saisi le Conseil constitutionnel sur cette loi qui concerne l'Algérie et la Polynésie. Abdelmadjid Tebboune a réagi le 16 décembre 2026.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-celio-nos-l-noel-havas",
+  "titre": "celio : la campagne de Noël « Nos L » signée Havas Paris",
+  "rubrique": "medias",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": false,
+  "resume": "Pour Noël 2026, celio lance « Nos L », signée Havas Paris, avec six égéries en lutins dont Léa Elui, Amel Bent et Éric & Ramzy. La marque a « volé » les L d'autres enseignes.",
+  "retenir": [
+   "Marque : celio, agence Havas Paris",
+   "Signature : « Parce que chez celio, “Nos L”, c'est essentiel »",
+   "Égéries : Léa Elui, Amel Bent, GMK, Florent Manaudou, Éric & Ramzy",
+   "Opération dévoilée le 7 décembre 2026, après l'emballage des « L » en magasin le 29 novembre",
+   "Nissan devient « Lissan », OUIGO « Louigo »"
+  ],
+  "contexte": "Source unique : jai-un-pote-dans-la.com (10 décembre 2026).",
+  "acteurs": [
+   "celio",
+   "Havas Paris",
+   "Léa Elui",
+   "Amel Bent",
+   "Éric & Ramzy"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "J'ai un pote dans la... : « Nos L » : le stunt de Noël signé celio et Havas Paris",
+    "type": "web",
+    "url": "https://jai-un-pote-dans-la.com/nosl-jeu-mot-noel-signe-celio-havas-paris/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle agence a signé la campagne de Noël 2026 « Nos L » de celio ?",
+    "choix": [
+     "BETC",
+     "DDB Paris",
+     "Havas Paris",
+     "TBWA\\Paris"
+    ],
+    "bonne": 2,
+    "explication": "La campagne « Nos L » de celio a été signée par l'agence Havas Paris. Elle réunit six égéries en lutins, dont Amel Bent et Éric & Ramzy.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quelle marque, rebaptisée « Lissan » dans la campagne de Noël 2026 de celio, a vu son nom modifié ?",
+    "choix": [
+     "Renault",
+     "Peugeot",
+     "Nissan",
+     "Toyota"
+    ],
+    "bonne": 2,
+    "explication": "Dans « Nos L », celio ajoute un L aux noms d'autres marques : Nissan devient « Lissan ». OUIGO devient « Louigo » et Écouter Voir « Lécouter Voir ».",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-cdiscount-cyberattaque-fuite-donnees",
+  "titre": "Cdiscount victime d'une fuite de données",
+  "rubrique": "sciences",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": false,
+  "resume": "Cdiscount a subi une fuite de données touchant « une petite partie » de ses clients, annoncée le 16 décembre 2026. Les données bancaires ne sont pas concernées.",
+  "retenir": [
+   "Noms, prénoms, dates de naissance, adresses et mots de passe concernés",
+   "Données bancaires non compromises",
+   "Cnil notifiée, mail envoyé aux clients"
+  ],
+  "contexte": "Faits tirés des titres et résumés d'Europe 1 et TF1 Info.",
+  "acteurs": [
+   "Cdiscount",
+   "Cnil"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Cdiscount victime d'une cyberattaque, les données bancaires des clients non compromises",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/cdiscount-victime-dune-cyberattaque-les-donnees-bancaires-des-clients-non-compromises-1259531"
+   },
+   {
+    "nom": "TF1 Info : Cyberattaque : le site Cdiscount victime d'une fuite de données touchant une \"petite partie\" de ses clients",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/cyberattaque-le-site-cdiscount-victime-d-une-fuite-de-donnees-touchant-une-petite-partie-de-ses-clients-2483055.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle autorité Cdiscount a-t-elle notifiée après la fuite de données annoncée le 16 décembre 2026 ?",
+    "choix": [
+     "L'Arcom",
+     "La Cnil",
+     "L'Anssi",
+     "La DGCCRF"
+    ],
+    "bonne": 1,
+    "explication": "Cdiscount a notifié la Cnil de la fuite de données. Mots de passe, adresses et dates de naissance sont concernés, pas les données bancaires.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-budget-2027-indemnites-licenciement-retroactif",
+  "titre": "Budget 2027 : les indemnités de licenciement rattrapées par l'impôt",
+  "rubrique": "economie",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": false,
+  "resume": "Le budget 2027, adopté par 49.3, plafonne l'exonération fiscale des indemnités de rupture du contrat de travail. La mesure est rétroactive pour celles perçues dès 2026.",
+  "retenir": [
+   "Concerne licenciements et ruptures conventionnelles",
+   "Régime rétroactif : indemnités versées dès 2026",
+   "Texte du gouvernement revenu dans sa version initiale à l'Assemblée (lundi 14 décembre 2026)",
+   "Le gouvernement n'a pas retenu les modifications du Sénat"
+  ],
+  "contexte": "Le Sénat a rejeté la nouvelle lecture du PLFSS le 16 décembre ; les 49.3 dominent la procédure.",
+  "acteurs": [
+   "Gouvernement Lecornu",
+   "Assemblée nationale",
+   "Sénat"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "LCP : Budget 2027: les indemnités de rupture de contrat de travail versées en 2026 rattrapées par l'impôt au-delà de ​48.060 euros",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/budget-2027-les-indemnites-de-rupture-de-contrat-de-travail-versees-en-2026-rattrapees"
+   },
+   {
+    "nom": "Public Sénat : Budget 2027 : un nouveau régime fiscal rétroactif concernera les indemnités de licenciement versées dès 2026",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-un-nouveau-regime-fiscal-retroactif-concernera-les-indemnites-de-licenciement-versees-des-2026"
+   },
+   {
+    "nom": "Le Figaro : Budget 2027 : ce que vous pourriez payer en plus sur les indemnités de licenciement et de rupture conventionnelle perçues en 2026",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/conjoncture/budget-2027-ce-que-vous-pourriez-payer-en-plus-sur-les-indemnites-de-licenciement-et-de-rupture-conventionnelle-percues-en-2026-20261216"
+   },
+   {
+    "nom": "TF1 Info : Le Grand Dossier « 15 milliards d'euros d'impôts : on va tous payer ! » du mercredi 16 décembre 2026",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/replay-lci/videos/video-le-grand-dossier-15-milliards-d-euros-d-impots-on-va-tous-payer-du-mercredi-16-decembre-2026-2483066.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À partir de quelle année les indemnités de rupture du contrat de travail sont-elles concernées par le plafonnement de l'exonération fiscale prévu au budget 2027 ?",
+    "choix": [
+     "2025",
+     "2027",
+     "2026",
+     "2028"
+    ],
+    "bonne": 2,
+    "explication": "La mesure est rétroactive : elle vise les indemnités perçues dès 2026. Le gouvernement a rétabli sa version initiale, sans les changements du Sénat.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-bruel-cour-appel-versailles-plainte-2000",
+  "titre": "Affaire Bruel : la cour d'appel de Versailles relance une plainte",
+  "rubrique": "societe",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": false,
+  "resume": "Le 16 décembre 2026, la cour d'appel de Versailles ordonne d'instruire une plainte pour viol de 2000 visant Patrick Bruel, jusque-là jugée prescrite. L'artiste est présumé innocent.",
+  "retenir": [
+   "Décision de la cour d'appel de Versailles, mercredi 16 décembre 2026",
+   "Faits présumés datant de 2000, considérés jusqu'ici comme prescrits",
+   "Peut rouvrir d'autres plaintes"
+  ],
+  "contexte": "Simple décision d'instruction ; aucune condamnation.",
+  "acteurs": [
+   "Patrick Bruel",
+   "Cour d'appel de Versailles"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Affaire Patrick Bruel : Pourquoi la justice relance une plainte pour viol de 2000 visant le chanteur ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4270509-20261216-affaire-patrick-bruel-pourquoi-justice-relance-plainte-viol-2000-visant-chanteur"
+   },
+   {
+    "nom": "TF1 Info : Bruel : une plainte pour viol réexaminée 26 ans après",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-bruel-une-plainte-pour-viol-reexaminee-26-ans-apres-90689-2482991.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle cour d'appel a ordonné, le 16 décembre 2026, d'instruire une plainte pour viol de 2000 visant Patrick Bruel ?",
+    "choix": [
+     "Paris",
+     "Aix-en-Provence",
+     "Versailles",
+     "Lyon"
+    ],
+    "bonne": 2,
+    "explication": "La cour d'appel de Versailles a demandé aux juges d'instruire la plainte, jusque-là considérée comme prescrite. Patrick Bruel reste présumé innocent.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-bebe-ne-dans-avion-air-caraibes-guadeloupe-paris",
+  "titre": "Un bébé naît en plein vol entre la Guadeloupe et Paris",
+  "rubrique": "societe",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": true,
+  "resume": "Le 16 décembre 2026, une passagère a accouché à bord d'un vol Air Caraïbes entre Pointe-à-Pitre et Paris. La compagnie offre au garçon un vol long-courrier par an jusqu'à ses 18 ans.",
+  "retenir": [
+   "Mercredi 16 décembre 2026, vol Air Caraïbes Pointe-à-Pitre – Paris",
+   "Naissance d'un petit garçon avec l'aide de l'équipage",
+   "Air Caraïbes offre un vol long-courrier par an jusqu'à ses 18 ans"
+  ],
+  "contexte": "Faits tirés des titres et résumés des médias.",
+  "acteurs": [
+   "Air Caraïbes"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Un bébé naît dans l’avion entre Paris et la Guadeloupe, un énorme cadeau lui est promis",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4270560-20261216-bebe-nait-avion-entre-paris-guadeloupe-enorme-cadeau-promis"
+   },
+   {
+    "nom": "Europe 1 : Un petit garçon naît en plein vol reliant la Guadeloupe à Paris et bénéficie d'un vol long-courrier par an jusqu'à ses 18 ans",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/un-petit-garcon-nait-en-plein-vol-reliant-la-guadeloupe-a-paris-et-beneficie-dun-vol-long-courrier-par-an-jusqua-ses-18-ans-1259528"
+   },
+   {
+    "nom": "TF1 Info : \"Tout est allé très vite\" : un bébé naît dans un avion entre la Guadeloupe et Paris, le chef de cabine raconte ce \"bel événement\"",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/reportage-tout-est-alle-tres-vite-un-bebe-nait-lors-d-un-vol-entre-la-guadeloupe-et-paris-le-chef-de-cabine-raconte-ce-bel-evenement-2482996.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle compagnie aérienne a promis un vol long-courrier par an jusqu'à ses 18 ans au bébé né en plein vol le 16 décembre 2026 ?",
+    "choix": [
+     "Corsair",
+     "Air Caraïbes",
+     "French Bee",
+     "Air France"
+    ],
+    "bonne": 1,
+    "explication": "Air Caraïbes offrira un billet d'avion long-courrier par an au garçon né à bord du vol Guadeloupe–Paris. L'accouchement a eu lieu avec l'aide de l'équipage.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-bce-hernandez-de-cos-succede-lagarde",
+  "titre": "Pablo Hernández de Cos nommé à la tête de la BCE",
+  "rubrique": "economie",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": true,
+  "resume": "Les dirigeants européens ont formellement nommé l'Espagnol Pablo Hernández de Cos à la présidence de la BCE. Il remplacera Christine Lagarde le 8 février 2027.",
+  "retenir": [
+   "Pablo Hernández de Cos, Espagnol, directeur de la Banque des règlements internationaux",
+   "Ancien gouverneur de la Banque d'Espagne",
+   "Prise de fonctions le 8 février 2027, au lendemain du départ de Christine Lagarde",
+   "Il succède à la Française Christine Lagarde"
+  ],
+  "contexte": "Les médias ne donnent pas le même jour pour la nomination formelle (lundi ou mercredi 16 décembre 2026).",
+  "acteurs": [
+   "Pablo Hernández de Cos",
+   "Christine Lagarde",
+   "BCE",
+   "Banque des règlements internationaux"
+  ],
+  "echeances": [
+   {
+    "date": "2027-02-08",
+    "label": "Prise de fonctions à la tête de la BCE"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Union européenne : C’est officiel… L’Espagnol Pablo Hernandez de Cos va prendre la tête de la BCE",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4270566-20261217-union-europeenne-officiel-espagnol-pablo-hernandez-cos-va-prendre-tete-bce"
+   },
+   {
+    "nom": "France 24 : L'Espagnol Pablo Hernandez de Cos officiellement nommé à la tête de la BCE",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9co-tech/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-t%C3%AAte-de-la-bce"
+   },
+   {
+    "nom": "Ouest-France : L’économiste espagnol Pablo Hernandez de Cos succède à Christine Lagarde à la présidence de la BCE",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/economie/leconomiste-espagnol-pablo-hernandez-de-cos-succede-a-christine-lagarde-a-la-presidence-de-la-bce-df474446-f9a7-11f1-bc35-f5b0b2963f67"
+   },
+   {
+    "nom": "RFI : L'Espagnol Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261216-l-espagnol-pablo-hernandez-de-cos-officiellement-nomm%C3%A9-%C3%A0-la-pr%C3%A9sidence-de-la-bce"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel économiste a été officiellement nommé en décembre 2026 pour succéder à Christine Lagarde à la présidence de la BCE ?",
+    "choix": [
+     "Klaas Knot",
+     "Isabel Schnabel",
+     "Joachim Nagel",
+     "Pablo Hernández de Cos"
+    ],
+    "bonne": 3,
+    "explication": "L'Espagnol Pablo Hernández de Cos, ancien gouverneur de la Banque d'Espagne, prend la tête de la BCE. Il dirigeait la Banque des règlements internationaux.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "À quelle date Pablo Hernández de Cos doit-il prendre ses fonctions à la présidence de la BCE, après sa nomination de décembre 2026 ?",
+    "choix": [
+     "1er janvier 2027",
+     "8 mars 2027",
+     "1er mars 2027",
+     "8 février 2027"
+    ],
+    "bonne": 3,
+    "explication": "Il prendra ses fonctions le 8 février 2027, au lendemain du départ de Christine Lagarde. La nomination a été décidée par les dirigeants européens réunis en sommet.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-17-arcom-pluralisme-createurs-contenu-presidentielle",
+  "titre": "Arcom : le pluralisme imposé à certains créateurs de contenu",
+  "rubrique": "medias",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-17",
+  "croise": false,
+  "resume": "L'Arcom a annoncé le 19 novembre 2026 que certains créateurs de contenu devront respecter le pluralisme avant la présidentielle 2027. Quatre semaines avant le 1er tour et deux entre les deux tours.",
+  "retenir": [
+   "Règles annoncées le 19 novembre 2026 par l'Arcom (président : Martin Ajdari)",
+   "Équité puis égalité d'exposition des candidats : 4 semaines avant le 1er tour, 2 semaines entre les tours",
+   "Dès janvier 2027 : « mesure » dans le traitement de la campagne",
+   "Visés : créateurs à plusieurs centaines de milliers de vues et des millions d'abonnés",
+   "Sanctions possibles"
+  ],
+  "contexte": "Fiche fondée sur un article de CB News du 2 décembre 2026 ; critiques de créateurs (Jean Massiet).",
+  "acteurs": [
+   "Arcom",
+   "Martin Ajdari",
+   "Jean Massiet"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Mesure demandée aux créateurs dans la campagne"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "CB News : Pluralisme des créateurs de contenu : l'Arcom répond aux critiques",
+    "type": "web",
+    "url": "https://www.cbnews.fr/medias/pluralisme-createurs-contenu-arcom-repond-aux-critiques"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de semaines avant le premier tour de la présidentielle 2027 les créateurs de contenu visés doivent-ils assurer l'équité d'exposition des candidats, selon l'Arcom ?",
+    "choix": [
+     "Six semaines",
+     "Quatre semaines",
+     "Deux semaines",
+     "Huit semaines"
+    ],
+    "bonne": 1,
+    "explication": "Les créateurs visés doivent assurer équité puis égalité d'exposition pendant quatre semaines avant le premier tour. Cela vaut aussi pour les deux semaines de l'entre-deux-tours.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "Ginette Kolinka",
+   "Emmanuel Macron",
+   "Jordan Bardella",
+   "Sébastien Chenu"
+  ],
+  "ajoute": "2026-12-15",
+  "contexte": "Kolinka avait toujours dit son rejet de l'extrême droite. Faits tirés des titres et résumés.",
+  "croise": true,
+  "date": "2026-12-17",
+  "echeances": [
+   {
+    "date": "2026-12-17",
+    "label": "Hommage national aux Invalides"
+   }
+  ],
+  "id": "2026-12-15-ginette-kolinka-hommage-national-rn",
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "19 ans",
+     "17 ans",
+     "21 ans",
+     "23 ans"
+    ],
+    "difficulte": 3,
+    "enonce": "À quel âge Ginette Kolinka, morte le 9 décembre 2026, a-t-elle été arrêtée avant d'être déportée à Auschwitz ?",
+    "explication": "Ginette Kolinka a été arrêtée à 19 ans puis déportée à Auschwitz-Birkenau. Elle a témoigné de la Shoah auprès des jeunes jusqu'à plus de 100 ans."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Les Invalides",
+     "Le Panthéon",
+     "Le Mémorial de la Shoah",
+     "Notre-Dame de Paris"
+    ],
+    "difficulte": 1,
+    "enonce": "Dans quel lieu se tient l'hommage national à Ginette Kolinka le 17 décembre 2026 ?",
+    "explication": "L'hommage national, présidé par Emmanuel Macron, a lieu aux Invalides le jeudi 17 décembre. La famille s'oppose à la présence du RN."
+   }
+  ],
+  "resume": "Ginette Kolinka, rescapée d'Auschwitz morte le 9 décembre 2026 à 101 ans, reçoit un hommage national aux Invalides le 17 décembre. Sa famille y assiste finalement malgré la présence du RN.",
+  "retenir": [
+   "Ginette Kolinka est morte le 9 décembre 2026, à 101 ans",
+   "Hommage national jeudi 17 décembre 2026 à 11 h 30, cour d'honneur des Invalides, présidé par Emmanuel Macron",
+   "La famille, opposée à la venue du RN, assistera finalement à la cérémonie",
+   "Le RN est représenté (Jordan Bardella, Sébastien Chenu)",
+   "Arrêtée à 19 ans, déportée à Auschwitz-Birkenau"
+  ],
+  "rubrique": "politique",
+  "sources": [
+   {
+    "nom": "Le Monde : Hommage national à Ginette Kolinka : sa famille assistera à la cérémonie malgré la présence du RN",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/16/hommage-national-a-ginette-kolinka-sa-famille-assistera-a-la-ceremonie-malgre-la-presence-du-rn_6822240_3224.html"
+   },
+   {
+    "nom": "Ouest-France : Hommage national à Ginette Kolinka : comment va se dérouler la cérémonie présidée par Emmanuel Macron aux Invalides",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/culture/histoire/hommage-national-a-ginette-kolinka-comment-va-se-derouler-la-ceremonie-presidee-par-emmanuel-macron-aux-invalides-680e9056-f956-11f1-8d3c-6c4c1e8f88a2"
+   },
+   {
+    "nom": "TF1 Info : EN DIRECT - Hommage national à Ginette Kolinka : suivez la cérémonie sur LCI",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/societe/en-direct-hommage-national-a-ginette-kolinka-rescapee-de-la-shoah-suivez-la-ceremonie-sur-lci-preside-par-emmanuel-macron-en-presence-du-rassemblement-national-2483093.html"
+   },
+   {
+    "nom": "RFI : Hommage national à Ginette Kolinka en France: un moment de recueillement obscurci par le RN",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20261217-hommage-national-%C3%A0-ginette-kolinka-en-france-un-moment-de-recueillement-obscurci-par-le-rn"
+   },
+   {
+    "nom": "Europe 1 : Ginette Kolinka : quels sont les usages et les règles d'un hommage national ?",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/ginette-kolinka-quels-sont-les-usages-et-les-regles-dun-hommage-national-1259639"
+   }
+  ],
+  "titre": "Hommage national à Ginette Kolinka : le RN sera présent malgré la famille"
+ },
+ {
+  "acteurs": [
+   "Volodymyr Zelensky",
+   "Emmanuel Macron"
+  ],
+  "ajoute": "2026-12-16",
+  "contexte": "Chiffrage du projet à recouper : seuls des extraits des articles ont été lus.",
+  "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Freyja",
+     "Aegis",
+     "Skyshield",
+     "Thor"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel est le nom du projet d'intercepteur antibalistique discuté à Paris le 16 décembre 2026 avec Volodymyr Zelensky ?",
+    "explication": "Le projet Freyja, initié par l'Ukraine et développé avec les Européens, vise un système de défense contre les missiles balistiques. La réunion a lieu à Paris le 16 décembre."
+   }
+  ],
   "resume": "Volodymyr Zelensky est reçu à Paris le 16 décembre pour une réunion sur « Freyja », un projet d'intercepteur de missiles balistiques développé avec les Européens.",
   "retenir": [
    "Réunion à Paris le mercredi 16 décembre 2026, annoncée par l'Élysée",
    "Projet « Freyja » : intercepteur contre missiles et drones russes, initié par l'Ukraine",
    "Coalition antibalistique avec les Européens, en pleine intensification des frappes russes"
   ],
-  "contexte": "Chiffrage du projet à recouper : seuls des extraits des articles ont été lus.",
-  "acteurs": [
-   "Volodymyr Zelensky",
-   "Emmanuel Macron"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "BFMTV : L'ÉDITO INTERNATIONAL - Guerre en Ukraine: qu’est-ce que Freyja, le système de défense antibalistiques?",
@@ -35,28 +1048,32 @@
     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-president-ukrainien-volodymyr-zelensky-sera-a-paris-mercredi-pour-une-reunion-sur-la-defense-antiaerienne_8330286.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel est le nom du projet d'intercepteur antibalistique discuté à Paris le 16 décembre 2026 avec Volodymyr Zelensky ?",
-    "choix": [
-     "Freyja",
-     "Aegis",
-     "Skyshield",
-     "Thor"
-    ],
-    "bonne": 0,
-    "explication": "Le projet Freyja, initié par l'Ukraine et développé avec les Européens, vise un système de défense contre les missiles balistiques. La réunion a lieu à Paris le 16 décembre.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Zelensky à Paris pour le projet Freyja d'intercepteur antibalistique",
+  "id": "2026-12-16-zelensky-paris-freyja-intercepteur"
  },
  {
-  "id": "2026-12-16-tours-gendarme-20-ans-viols-torture",
-  "titre": "Tours : un gendarme condamné à 20 ans pour viols avec torture",
-  "rubrique": "societe",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Gendarme de Tours"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "Faits relayés par trois médias (presse, télé).",
   "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "10 ans de réclusion",
+     "15 ans de réclusion",
+     "20 ans de réclusion",
+     "30 ans de réclusion"
+    ],
+    "difficulte": 2,
+    "enonce": "À quelle peine un ex-gendarme a-t-il été condamné le 15 décembre 2026 à Tours pour viols avec torture sur deux anciennes compagnes ?",
+    "explication": "La cour l'a condamné à 20 ans de réclusion criminelle. Les faits, commis entre 2014 et 2022, ont toujours été contestés par l'accusé."
+   }
+  ],
   "resume": "Un ex-gendarme de 56 ans est condamné le 15 décembre à Tours à 20 ans de réclusion pour viols avec torture ou actes de barbarie sur deux anciennes compagnes.",
   "retenir": [
    "Condamné le mardi 15 décembre 2026 à Tours : 20 ans de réclusion criminelle",
@@ -64,11 +1081,7 @@
    "Faits commis entre 2014 et 2022 sur deux femmes sous emprise",
    "Il a toujours contesté les faits"
   ],
-  "contexte": "Faits relayés par trois médias (presse, télé).",
-  "acteurs": [
-   "Gendarme de Tours"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Tours : Un ex-gendarme prend 20 ans de prison pour viols avec torture et actes de barbarie",
@@ -86,28 +1099,38 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/tours-un-gendarme-condamne-a-20-ans-de-prison-pour-viols-avec-torture-sur-deux-anciennes-compagnes-2482854.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "À quelle peine un ex-gendarme a-t-il été condamné le 15 décembre 2026 à Tours pour viols avec torture sur deux anciennes compagnes ?",
-    "choix": [
-     "10 ans de réclusion",
-     "15 ans de réclusion",
-     "20 ans de réclusion",
-     "30 ans de réclusion"
-    ],
-    "bonne": 2,
-    "explication": "La cour l'a condamné à 20 ans de réclusion criminelle. Les faits, commis entre 2014 et 2022, ont toujours été contestés par l'accusé.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Tours : un gendarme condamné à 20 ans pour viols avec torture",
+  "id": "2026-12-16-tours-gendarme-20-ans-viols-torture"
  },
  {
-  "id": "2026-12-16-tesla-conduite-assistee-feu-vert-ue",
-  "titre": "Conduite assistée : feu vert des Vingt-Sept à Tesla",
-  "rubrique": "economie",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Tesla",
+   "Commission européenne"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "Des questions de sécurité subsistent, même avec des garde-fous.",
   "croise": true,
+  "date": "2026-12-16",
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Approbation attendue de la Commission (janvier)"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Tesla",
+     "Volkswagen",
+     "Mercedes-Benz",
+     "Waymo"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle entreprise a obtenu le 15 décembre 2026 un feu vert des Vingt-Sept pour son système de conduite assistée de niveau 2 ?",
+    "explication": "Les Vingt-Sept ont voté pour Tesla le 15 décembre ; la Commission doit encore approuver en janvier. La France faisait partie des États favorables."
+   }
+  ],
   "resume": "Le 15 décembre, les Vingt-Sept votent pour autoriser le système de conduite assistée de niveau 2 de Tesla ; la Commission doit confirmer en janvier.",
   "retenir": [
    "Vote des États de l'UE le 15 décembre 2026",
@@ -115,17 +1138,7 @@
    "La Commission européenne doit encore l'approuver en janvier 2027",
    "La France, comme 12 autres États, s'était dite favorable"
   ],
-  "contexte": "Des questions de sécurité subsistent, même avec des garde-fous.",
-  "acteurs": [
-   "Tesla",
-   "Commission européenne"
-  ],
-  "echeances": [
-   {
-    "date": "2027-01-01",
-    "label": "Approbation attendue de la Commission (janvier)"
-   }
-  ],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Libération : Conduite assistée : l’UE ouvre la voie à Tesla pour déployer sa technologie en France et dans le reste de l’Europe",
@@ -143,45 +1156,45 @@
     "url": "https://www.tf1info.fr/high-tech/tesla-obtient-un-feu-vert-pour-son-systeme-de-conduite-autonome-de-niveau-2-quels-vehicules-utilisent-cette-technologie-2482132.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle entreprise a obtenu le 15 décembre 2026 un feu vert des Vingt-Sept pour son système de conduite assistée de niveau 2 ?",
-    "choix": [
-     "Tesla",
-     "Volkswagen",
-     "Mercedes-Benz",
-     "Waymo"
-    ],
-    "bonne": 0,
-    "explication": "Les Vingt-Sept ont voté pour Tesla le 15 décembre ; la Commission doit encore approuver en janvier. La France faisait partie des États favorables.",
-    "difficulte": 1
-   }
-  ]
+  "titre": "Conduite assistée : feu vert des Vingt-Sept à Tesla",
+  "id": "2026-12-16-tesla-conduite-assistee-feu-vert-ue"
  },
  {
-  "id": "2026-12-16-senat-racisme-antisemitisme-unanimite",
-  "titre": "Le Sénat adopte à l'unanimité le projet de loi contre le racisme et l'antisémitisme",
-  "rubrique": "politique",
-  "date": "2026-12-16",
-  "ajoute": "2026-12-16",
-  "croise": true,
-  "resume": "Le Sénat adopte à l'unanimité le projet de loi du gouvernement contre le racisme et l'antisémitisme, malgré des réserves sur sa portée.",
-  "retenir": [
-   "Vote à l'unanimité du Sénat, article du 16 décembre 2026",
-   "Texte initié par l'exécutif, présenté comme réponse à la hausse des actes de haine",
-   "Examen à l'Assemblée nationale prévu à la mi-janvier 2027, plus houleux"
-  ],
-  "contexte": "Une précédente initiative sur ce thème avait fait polémique.",
   "acteurs": [
    "Sénat",
    "Assemblée nationale"
   ],
+  "ajoute": "2026-12-16",
+  "contexte": "Une précédente initiative sur ce thème avait fait polémique.",
+  "croise": true,
+  "date": "2026-12-16",
   "echeances": [
    {
     "date": "2027-01-15",
     "label": "Examen à l'Assemblée (mi-janvier)"
    }
   ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Fin décembre 2026",
+     "Mi-janvier 2027",
+     "Début mars 2027",
+     "Fin avril 2027"
+    ],
+    "difficulte": 2,
+    "enonce": "Quand le projet de loi contre le racisme et l'antisémitisme, adopté par le Sénat en décembre 2026, doit-il être examiné à l'Assemblée nationale ?",
+    "explication": "Après l'adoption unanime au Sénat, l'examen à l'Assemblée est attendu à la mi-janvier 2027. Il s'annonce plus mouvementé."
+   }
+  ],
+  "resume": "Le Sénat adopte à l'unanimité le projet de loi du gouvernement contre le racisme et l'antisémitisme, malgré des réserves sur sa portée.",
+  "retenir": [
+   "Vote à l'unanimité du Sénat, article du 16 décembre 2026",
+   "Texte initié par l'exécutif, présenté comme réponse à la hausse des actes de haine",
+   "Examen à l'Assemblée nationale prévu à la mi-janvier 2027, plus houleux"
+  ],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "Le Monde : Le Sénat adopte à l’unanimité le projet de loi contre le racisme et l’antisémitisme, malgré des réserves sur sa portée",
@@ -199,39 +1212,39 @@
     "url": "https://www.sudradio.fr/societe/projet-de-loi-racisme-et-antisemitisme-vote-unanime-au-senat-malgre-des-reserves"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quand le projet de loi contre le racisme et l'antisémitisme, adopté par le Sénat en décembre 2026, doit-il être examiné à l'Assemblée nationale ?",
-    "choix": [
-     "Fin décembre 2026",
-     "Mi-janvier 2027",
-     "Début mars 2027",
-     "Fin avril 2027"
-    ],
-    "bonne": 1,
-    "explication": "Après l'adoption unanime au Sénat, l'examen à l'Assemblée est attendu à la mi-janvier 2027. Il s'annonce plus mouvementé.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Le Sénat adopte à l'unanimité le projet de loi contre le racisme et l'antisémitisme",
+  "id": "2026-12-16-senat-racisme-antisemitisme-unanimite"
  },
  {
-  "id": "2026-12-16-papillomavirus-academie-medecine-obligatoire",
-  "titre": "HPV : l'Académie de médecine réclame la vaccination obligatoire",
-  "rubrique": "sciences",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Académie nationale de médecine"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "Une proposition de loi sur le sujet est évoquée.",
   "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "60 %",
+     "70 %",
+     "80 %",
+     "95 %"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel objectif de couverture vaccinale contre les papillomavirus la France s'est-elle fixé pour 2030, selon l'Académie de médecine en décembre 2026 ?",
+    "explication": "L'objectif national est de 80 % en 2030, alors que seuls 55 % des jeunes de 15 ans sont vaccinés. L'Académie veut rendre le vaccin obligatoire à 11-14 ans."
+   }
+  ],
   "resume": "L'Académie nationale de médecine demande le 15 décembre la vaccination obligatoire contre les papillomavirus pour les 11-14 ans, filles et garçons.",
   "retenir": [
    "Demande du mardi 15 décembre 2026 : vaccination HPV obligatoire à 11-14 ans",
    "Seuls 55 % des jeunes de 15 ans sont vaccinés",
    "Objectif national : 80 % en 2030"
   ],
-  "contexte": "Une proposition de loi sur le sujet est évoquée.",
-  "acteurs": [
-   "Académie nationale de médecine"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "20 Minutes : Papillomavirus : L’Académie de médecine réclame de rendre la vaccination obligatoire",
@@ -249,40 +1262,40 @@
     "url": "https://www.tf1info.fr/sante/papillomavirus-l-academie-de-medecine-exhorte-a-rendre-la-vaccination-obligatoire-pour-les-jeunes-de-11-a-14-ans-2482833.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel objectif de couverture vaccinale contre les papillomavirus la France s'est-elle fixé pour 2030, selon l'Académie de médecine en décembre 2026 ?",
-    "choix": [
-     "60 %",
-     "70 %",
-     "80 %",
-     "95 %"
-    ],
-    "bonne": 2,
-    "explication": "L'objectif national est de 80 % en 2030, alors que seuls 55 % des jeunes de 15 ans sont vaccinés. L'Académie veut rendre le vaccin obligatoire à 11-14 ans.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "HPV : l'Académie de médecine réclame la vaccination obligatoire",
+  "id": "2026-12-16-papillomavirus-academie-medecine-obligatoire"
  },
  {
-  "id": "2026-12-16-lycees-paris-interdiction-rassemblement-suspendue",
-  "titre": "Lycées : la justice suspend l'interdiction de rassemblement à Paris",
-  "rubrique": "societe",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Préfecture de police de Paris",
+   "Tribunal administratif de Paris"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "Le nombre de lycées concernés diverge selon les médias (16 ou une quinzaine).",
   "croise": true,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Conseil d'État",
+     "Tribunal administratif de Paris",
+     "Conseil constitutionnel",
+     "Tribunal judiciaire de Paris"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle juridiction a suspendu le 15 décembre 2026 l'interdiction de se rassembler devant des lycées parisiens ?",
+    "explication": "Le tribunal administratif de Paris a jugé la mesure de la préfecture une « atteinte grave » aux libertés. Il a statué en urgence après saisine de syndicats."
+   }
+  ],
   "resume": "Le tribunal administratif de Paris suspend le 15 décembre l'arrêté de la préfecture de police interdisant les rassemblements devant des lycées parisiens.",
   "retenir": [
    "Décision du mardi 15 décembre 2026 du tribunal administratif de Paris",
    "Motif : « atteinte grave » aux libertés, mesure jugée « disproportionnée »",
    "Saisine par des syndicats ; la préfecture n'a pas démontré les risques de troubles"
   ],
-  "contexte": "Le nombre de lycées concernés diverge selon les médias (16 ou une quinzaine).",
-  "acteurs": [
-   "Préfecture de police de Paris",
-   "Tribunal administratif de Paris"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "Libération : «Atteinte grave» aux libertés : la justice suspend l’interdiction de se rassembler devant les lycées à Paris",
@@ -300,39 +1313,39 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/une-atteinte-grave-aux-libertes-la-justice-suspend-l-interdiction-de-se-rassembler-devant-les-lycees-a-paris-2482425.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle juridiction a suspendu le 15 décembre 2026 l'interdiction de se rassembler devant des lycées parisiens ?",
-    "choix": [
-     "Conseil d'État",
-     "Tribunal administratif de Paris",
-     "Conseil constitutionnel",
-     "Tribunal judiciaire de Paris"
-    ],
-    "bonne": 1,
-    "explication": "Le tribunal administratif de Paris a jugé la mesure de la préfecture une « atteinte grave » aux libertés. Il a statué en urgence après saisine de syndicats.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Lycées : la justice suspend l'interdiction de rassemblement à Paris",
+  "id": "2026-12-16-lycees-paris-interdiction-rassemblement-suspendue"
  },
  {
-  "id": "2026-12-16-lisnard-grand-prix-humour-politique",
-  "titre": "David Lisnard remporte le Grand Prix 2026 de l'Humour politique",
-  "rubrique": "medias",
-  "date": "2026-12-16",
+  "acteurs": [
+   "David Lisnard"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "",
   "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Édouard Philippe",
+     "David Lisnard",
+     "Bruno Retailleau",
+     "Raphaël Glucksmann"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel candidat à la présidentielle 2027 a remporté le Grand Prix 2026 de l'Humour politique en décembre ?",
+    "explication": "David Lisnard a été primé pour sa phrase « Ne perdez plus de temps à essayer de me convaincre, je vais voter pour moi ». Il est candidat à la présidentielle 2027."
+   }
+  ],
   "resume": "Le candidat à la présidentielle David Lisnard remporte le Grand Prix 2026 de l'Humour politique pour sa phrase sur son vote.",
   "retenir": [
    "Prix décerné le 15 décembre 2026 (articles du 16)",
    "Phrase primée : « Ne perdez plus de temps à essayer de me convaincre, je vais voter pour moi »",
    "Lauréat : David Lisnard, candidat à la présidentielle 2027"
   ],
-  "contexte": "",
-  "acteurs": [
-   "David Lisnard"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "20 Minutes : EN DIRECT Présidentielle 2027 : Lisnard remporte le prix de l’Humour politique 2026…",
@@ -345,45 +1358,45 @@
     "url": "https://www.bfmtv.com/politique/ne-perdez-plus-de-temps-a-essayer-de-me-convaincre-je-vais-voter-pour-moi-david-lisnard-remporte-le-prix-de-l-humour-politique-2026_AD-202612150959.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel candidat à la présidentielle 2027 a remporté le Grand Prix 2026 de l'Humour politique en décembre ?",
-    "choix": [
-     "Édouard Philippe",
-     "David Lisnard",
-     "Bruno Retailleau",
-     "Raphaël Glucksmann"
-    ],
-    "bonne": 1,
-    "explication": "David Lisnard a été primé pour sa phrase « Ne perdez plus de temps à essayer de me convaincre, je vais voter pour moi ». Il est candidat à la présidentielle 2027.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "David Lisnard remporte le Grand Prix 2026 de l'Humour politique",
+  "id": "2026-12-16-lisnard-grand-prix-humour-politique"
  },
  {
-  "id": "2026-12-16-lana-nusseibeh-succession-guterres",
-  "titre": "ONU : l'Émiratie Lana Nusseibeh favorite pour succéder à Guterres",
-  "rubrique": "international",
-  "date": "2026-12-16",
-  "ajoute": "2026-12-16",
-  "croise": false,
-  "resume": "Lana Nusseibeh, des Émirats arabes unis, est l'une des favorites pour succéder à Antonio Guterres, mais le rôle des Émirats au Soudan la dessert.",
-  "retenir": [
-   "Soutenue par Moscou et Washington selon RFI",
-   "Le mandat de Guterres prend fin le 31 décembre",
-   "Le Conseil de sécurité n'a pas encore choisi le nom du prochain secrétaire général"
-  ],
-  "contexte": "Informations de deux médias (radio, télé).",
   "acteurs": [
    "Lana Nusseibeh",
    "Antonio Guterres"
   ],
+  "ajoute": "2026-12-16",
+  "contexte": "Informations de deux médias (radio, télé).",
+  "croise": false,
+  "date": "2026-12-16",
   "echeances": [
    {
     "date": "2026-12-31",
     "label": "Fin du mandat de Guterres"
    }
   ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Émirat du Qatar",
+     "Émirats arabes unis",
+     "Royaume d'Arabie saoudite",
+     "Royaume de Jordanie"
+    ],
+    "difficulte": 2,
+    "enonce": "De quel pays est originaire Lana Nusseibeh, candidate à la succession d'Antonio Guterres à l'ONU en décembre 2026 ?",
+    "explication": "Lana Nusseibeh est émiratie et fait partie des favorites pour succéder à Antonio Guterres. Le rôle des Émirats arabes unis au Soudan suscite la controverse et pénalise sa candidature."
+   }
+  ],
+  "resume": "Lana Nusseibeh, des Émirats arabes unis, est l'une des favorites pour succéder à Antonio Guterres, mais le rôle des Émirats au Soudan la dessert.",
+  "retenir": [
+   "Soutenue par Moscou et Washington selon RFI",
+   "Le mandat de Guterres prend fin le 31 décembre",
+   "Le Conseil de sécurité n'a pas encore choisi le nom du prochain secrétaire général"
+  ],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "RFI : Lana Nusseibeh, la candidate qui divise l'ONU",
@@ -396,28 +1409,33 @@
     "url": "https://www.franceinfo.fr/monde/onu/pourquoi-l-emiratie-lana-nusseibeh-l-une-des-favorites-pour-succeder-a-antonio-guterres-au-secretariat-general-de-l-onu-est-elle-decriee_8328504.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "De quel pays est originaire Lana Nusseibeh, candidate à la succession d'Antonio Guterres à l'ONU en décembre 2026 ?",
-    "choix": [
-     "Émirat du Qatar",
-     "Émirats arabes unis",
-     "Royaume d'Arabie saoudite",
-     "Royaume de Jordanie"
-    ],
-    "bonne": 1,
-    "explication": "Lana Nusseibeh est émiratie et fait partie des favorites pour succéder à Antonio Guterres. Le rôle des Émirats arabes unis au Soudan suscite la controverse et pénalise sa candidature.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "ONU : l'Émiratie Lana Nusseibeh favorite pour succéder à Guterres",
+  "id": "2026-12-16-lana-nusseibeh-succession-guterres"
  },
  {
-  "id": "2026-12-16-imane-khelif-debuts-professionnels",
-  "titre": "Boxe : Imane Khelif gagne ses débuts professionnels à Paris",
-  "rubrique": "sport",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Imane Khelif",
+   "Elsa Hemat"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "",
   "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Elsa Hemat",
+     "Estelle Mossely",
+     "Sarah Ourahmoune",
+     "Maïva Hamadouche"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle boxeuse française Imane Khelif a-t-elle battue pour ses débuts professionnels le 15 décembre 2026 ?",
+    "explication": "Imane Khelif a battu Elsa Hemat par arrêt de l'arbitre à Paris. L'Algérienne n'avait plus combattu depuis son titre olympique de 2024."
+   }
+  ],
   "resume": "Imane Khelif bat la Française Elsa Hemat par arrêt de l'arbitre le 15 décembre à Paris pour ses débuts pros, deux ans après son titre olympique.",
   "retenir": [
    "Combat du mardi 15 décembre 2026, soirée « She's Back », Maison de la Mutualité à Paris",
@@ -425,12 +1443,7 @@
    "Championne olympique des moins de 66 kg à Paris 2024",
    "Décision dénoncée par son adversaire"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Imane Khelif",
-   "Elsa Hemat"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "France 24 : Boxe : Imane Khelif réussit son retour sur les rings deux ans après la polémique",
@@ -448,40 +1461,40 @@
     "url": "https://www.sudradio.fr/sport-rugby/sport/boxe-deux-ans-apres-imane-khelif-simpose-pour-ses-debuts-professionnels"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle boxeuse française Imane Khelif a-t-elle battue pour ses débuts professionnels le 15 décembre 2026 ?",
-    "choix": [
-     "Elsa Hemat",
-     "Estelle Mossely",
-     "Sarah Ourahmoune",
-     "Maïva Hamadouche"
-    ],
-    "bonne": 0,
-    "explication": "Imane Khelif a battu Elsa Hemat par arrêt de l'arbitre à Paris. L'Algérienne n'avait plus combattu depuis son titre olympique de 2024.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Boxe : Imane Khelif gagne ses débuts professionnels à Paris",
+  "id": "2026-12-16-imane-khelif-debuts-professionnels"
  },
  {
-  "id": "2026-12-16-grenoble-fin-jumelage-rehovot",
-  "titre": "Grenoble met fin à son jumelage avec Rehovot (Israël)",
-  "rubrique": "politique",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Laurence Ruffin",
+   "Crif"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "Maire citée : Laurence Ruffin selon Le Monde.",
   "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Rehovot",
+     "Haïfa",
+     "Netanya",
+     "Beer-Sheva"
+    ],
+    "difficulte": 2,
+    "enonce": "Avec quelle ville israélienne Grenoble a-t-elle mis fin à son jumelage le 15 décembre 2026 ?",
+    "explication": "Grenoble a voté la rupture de son jumelage de 42 ans avec Rehovot à cause de son « silence » sur Gaza. LFI a voté la motion, le Crif l'a dénoncée."
+   }
+  ],
   "resume": "Le conseil municipal de Grenoble vote le 15 décembre la fin de son jumelage avec la ville israélienne de Rehovot, en raison de son « silence » sur Gaza.",
   "retenir": [
    "Vote le mardi 15 décembre 2026, motion de la majorité écologiste",
    "Jumelage vieux de 42 ans",
    "Soutenu par LFI ; critiqué par la droite et le Crif régional"
   ],
-  "contexte": "Maire citée : Laurence Ruffin selon Le Monde.",
-  "acteurs": [
-   "Laurence Ruffin",
-   "Crif"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Grenoble : La municipalité vote la fin du jumelage avec la ville israélienne de Rehovot",
@@ -499,28 +1512,32 @@
     "url": "https://www.ouest-france.fr/auvergne-rhone-alpes/grenoble-38000/grenoble-vote-la-fin-de-son-jumelage-avec-la-ville-israelienne-de-rehovot-5246773e-f8e3-11f1-8d3c-6c4c1e8f88a2"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Avec quelle ville israélienne Grenoble a-t-elle mis fin à son jumelage le 15 décembre 2026 ?",
-    "choix": [
-     "Rehovot",
-     "Haïfa",
-     "Netanya",
-     "Beer-Sheva"
-    ],
-    "bonne": 0,
-    "explication": "Grenoble a voté la rupture de son jumelage de 42 ans avec Rehovot à cause de son « silence » sur Gaza. LFI a voté la motion, le Crif l'a dénoncée.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Grenoble met fin à son jumelage avec Rehovot (Israël)",
+  "id": "2026-12-16-grenoble-fin-jumelage-rehovot"
  },
  {
-  "id": "2026-12-16-fleury-merogis-surveillante-feminicide",
-  "titre": "Fleury-Mérogis : une surveillante pénitentiaire tuée, son compagnon arrêté",
-  "rubrique": "societe",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Fleury-Mérogis"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "Enquête pour féminicide en cours.",
   "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "21 ans",
+     "25 ans",
+     "29 ans",
+     "34 ans"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel âge avait la surveillante pénitentiaire tuée à Fleury-Mérogis en décembre 2026 ?",
+    "explication": "La jeune femme de 25 ans a été tuée à coups de couteau dans son logement de fonction, sur le site de la prison. Son compagnon a été arrêté et une minute de silence a eu lieu dans les prisons d'Île-de-France."
+   }
+  ],
   "resume": "Une surveillante de 25 ans est tuée à coups de couteau dans son logement de fonction à Fleury-Mérogis ; son compagnon est arrêté.",
   "retenir": [
    "Faits dans la nuit du lundi 14 au mardi 15 décembre 2026",
@@ -528,11 +1545,7 @@
    "Le compagnon a été arrêté et placé en garde à vue",
    "Minute de silence à 13 h dans les prisons d'Île-de-France"
   ],
-  "contexte": "Enquête pour féminicide en cours.",
-  "acteurs": [
-   "Fleury-Mérogis"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "Europe 1 : Une surveillante pénitentiaire de Fleury-Mérogis tuée de plusieurs coups de couteau à son domicile",
@@ -550,28 +1563,47 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/fleury-merogis-une-surveillante-penitentiaire-tuee-a-son-domicile-ou-etaient-deux-enfants-son-compagnon-place-en-garde-a-vue-2482157.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel âge avait la surveillante pénitentiaire tuée à Fleury-Mérogis en décembre 2026 ?",
-    "choix": [
-     "21 ans",
-     "25 ans",
-     "29 ans",
-     "34 ans"
-    ],
-    "bonne": 1,
-    "explication": "La jeune femme de 25 ans a été tuée à coups de couteau dans son logement de fonction, sur le site de la prison. Son compagnon a été arrêté et une minute de silence a eu lieu dans les prisons d'Île-de-France.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "Fleury-Mérogis : une surveillante pénitentiaire tuée, son compagnon arrêté",
+  "id": "2026-12-16-fleury-merogis-surveillante-feminicide"
  },
  {
-  "id": "2026-12-16-avengers-doomsday-sortie-salles",
-  "titre": "Avengers: Doomsday sort en salles",
-  "rubrique": "culture",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Anthony Russo",
+   "Joe Russo",
+   "Robert Downey Jr.",
+   "Marvel"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "Film Marvel réunissant X-Men, Quatre Fantastiques et Avengers.",
   "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Robert Downey Jr.",
+     "Chris Hemsworth",
+     "Tom Hiddleston",
+     "Benedict Cumberbatch"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel acteur incarne le Docteur Doom dans « Avengers: Doomsday », sorti en salles en France le 16 décembre 2026 ?",
+    "explication": "Robert Downey Jr. joue le Docteur Doom dans le film des frères Russo. Le film était initialement attendu pour avril 2026."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Les frères Russo",
+     "Les frères Duffer",
+     "James Gunn",
+     "Les frères Safdie"
+    ],
+    "difficulte": 2,
+    "enonce": "Quels réalisateurs signent « Avengers: Doomsday », sorti le 16 décembre 2026 ?",
+    "explication": "Anthony et Joe Russo réalisent le film, qui réunit X-Men, Quatre Fantastiques et Avengers. Le Figaro le décrit comme un blockbuster crépusculaire."
+   }
+  ],
   "resume": "Le nouvel opus de la saga Marvel, réalisé par Anthony et Joe Russo, sort en salles le mercredi 16 décembre, avec Robert Downey Jr. en Docteur Doom.",
   "retenir": [
    "Sortie en salles en France : mercredi 16 décembre 2026",
@@ -580,14 +1612,7 @@
    "Initialement attendu pour avril 2026",
    "Critiques partagées : « crépusculaire » (Le Figaro), « grosse soupe » (Libération)"
   ],
-  "contexte": "Film Marvel réunissant X-Men, Quatre Fantastiques et Avengers.",
-  "acteurs": [
-   "Anthony Russo",
-   "Joe Russo",
-   "Robert Downey Jr.",
-   "Marvel"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "Le Figaro : Avengers Doomsday : un déluge de super-héros pour magnifier le Docteur Doom",
@@ -610,40 +1635,35 @@
     "url": "https://www.franceinfo.fr/culture/cinema/avengers-doomsday-reunion-xxl-de-super-heros-pour-le-film-le-plus-attendu-de-cette-fin-d-annee_8330436.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel acteur incarne le Docteur Doom dans « Avengers: Doomsday », sorti en salles en France le 16 décembre 2026 ?",
-    "choix": [
-     "Robert Downey Jr.",
-     "Chris Hemsworth",
-     "Tom Hiddleston",
-     "Benedict Cumberbatch"
-    ],
-    "bonne": 0,
-    "explication": "Robert Downey Jr. joue le Docteur Doom dans le film des frères Russo. Le film était initialement attendu pour avril 2026.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Quels réalisateurs signent « Avengers: Doomsday », sorti le 16 décembre 2026 ?",
-    "choix": [
-     "Les frères Russo",
-     "Les frères Duffer",
-     "James Gunn",
-     "Les frères Safdie"
-    ],
-    "bonne": 0,
-    "explication": "Anthony et Joe Russo réalisent le film, qui réunit X-Men, Quatre Fantastiques et Avengers. Le Figaro le décrit comme un blockbuster crépusculaire.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Avengers: Doomsday sort en salles",
+  "id": "2026-12-16-avengers-doomsday-sortie-salles"
  },
  {
-  "id": "2026-12-16-arbitrage-ligue-1-responsables-mis-a-pied",
-  "titre": "Arbitrage : Benoît Bastien et Philippe Jeanne mis à pied",
-  "rubrique": "sport",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Benoît Bastien",
+   "Philippe Jeanne",
+   "Clément Turpin",
+   "FFF"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "",
   "croise": false,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Clément Turpin",
+     "François Letexier",
+     "Jérémie Pignard",
+     "Benoît Millot"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel arbitre a été critiqué dans une vidéo par Benoît Bastien et Philippe Jeanne, mis à pied le 15 décembre 2026 ?",
+    "explication": "Les deux responsables de l'arbitrage ont accusé Clément Turpin d'« acheter certains » de ses confrères. La FFF les a suspendus à titre conservatoire."
+   }
+  ],
   "resume": "Les deux managers de l'arbitrage français, Benoît Bastien et Philippe Jeanne, sont suspendus à titre conservatoire après leurs critiques sur Clément Turpin.",
   "retenir": [
    "Mise à pied le mardi 15 décembre 2026",
@@ -651,14 +1671,7 @@
    "Dans une vidéo, ils accusaient Clément Turpin d'« acheter certains » de ses confrères",
    "Réunions avec les acteurs de l'arbitrage début 2027, annonce la FFF"
   ],
-  "contexte": "",
-  "acteurs": [
-   "Benoît Bastien",
-   "Philippe Jeanne",
-   "Clément Turpin",
-   "FFF"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "RMC : Les responsables de l'arbitrage de la Ligue 1 évincés",
@@ -671,28 +1684,47 @@
     "url": "https://www.tf1info.fr/sport/football-une-mauvaise-affaire-deux-responsables-de-l-arbitrage-francais-mis-a-pied-apres-des-critiques-sur-clement-turpin-2482820.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel arbitre a été critiqué dans une vidéo par Benoît Bastien et Philippe Jeanne, mis à pied le 15 décembre 2026 ?",
-    "choix": [
-     "Clément Turpin",
-     "François Letexier",
-     "Jérémie Pignard",
-     "Benoît Millot"
-    ],
-    "bonne": 0,
-    "explication": "Les deux responsables de l'arbitrage ont accusé Clément Turpin d'« acheter certains » de ses confrères. La FFF les a suspendus à titre conservatoire.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "Arbitrage : Benoît Bastien et Philippe Jeanne mis à pied",
+  "id": "2026-12-16-arbitrage-ligue-1-responsables-mis-a-pied"
  },
  {
-  "id": "2026-12-16-alex-pretti-agent-ice-inculpe",
-  "titre": "Meurtre d'Alex Pretti : un agent de l'ICE inculpé",
-  "rubrique": "international",
-  "date": "2026-12-16",
+  "acteurs": [
+   "Alex Pretti",
+   "Jesus Ochoa",
+   "Renee Good",
+   "Donald Trump"
+  ],
   "ajoute": "2026-12-16",
+  "contexte": "L'affaire avait déclenché des manifestations quotidiennes à Minneapolis. Les médias désignent l'agent comme agent de l'ICE ou de la police aux frontières.",
   "croise": true,
+  "date": "2026-12-16",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Chicago",
+     "Minneapolis",
+     "Portland",
+     "Los Angeles"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quelle ville américaine Alex Pretti a-t-il été tué le 24 janvier 2026 lors d'une manifestation contre les opérations anti-migrants ?",
+    "explication": "Alex Pretti, infirmier de 37 ans, a été tué à Minneapolis le 24 janvier 2026. Son meurtre a provoqué des manifestations quotidiennes dans la ville."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Un agent de l'ICE, Jesus Ochoa",
+     "Un policier municipal de Minneapolis",
+     "Un agent du FBI",
+     "Un garde national du Minnesota"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel agent a été inculpé le 15 décembre 2026 pour le meurtre d'Alex Pretti ?",
+    "explication": "Le procureur du Minnesota a inculpé Jesus Ochoa, agent de l'immigration vivant au Texas. Un second agent fédéral impliqué n'est pas poursuivi."
+   }
+  ],
   "resume": "Un agent de la police de l'immigration, Jesus Ochoa, est inculpé le 15 décembre pour le meurtre de l'infirmier Alex Pretti, tué à Minneapolis en janvier.",
   "retenir": [
    "Inculpé le mardi 15 décembre 2026 : Jesus Ochoa, agent de l'ICE vivant au Texas",
@@ -701,14 +1733,7 @@
    "Un second agent fédéral impliqué n'est pas poursuivi",
    "Renee Good, autre Américaine morte peu avant, avait aussi indigné le pays"
   ],
-  "contexte": "L'affaire avait déclenché des manifestations quotidiennes à Minneapolis. Les médias désignent l'agent comme agent de l'ICE ou de la police aux frontières.",
-  "acteurs": [
-   "Alex Pretti",
-   "Jesus Ochoa",
-   "Renee Good",
-   "Donald Trump"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : États-Unis : Un agent fédéral inculpé pour le meurtre d’Alex Pretti",
@@ -736,32 +1761,167 @@
     "url": "https://www.tf1info.fr/international/mort-d-alex-pretti-un-agent-de-l-ice-inculpe-pour-le-meurtre-de-l-infirmier-a-minneapolis-en-janvier-2482851.html"
    }
   ],
+  "titre": "Meurtre d'Alex Pretti : un agent de l'ICE inculpé",
+  "id": "2026-12-16-alex-pretti-agent-ice-inculpe"
+ },
+ {
+  "acteurs": [
+   "PSG",
+   "Mamelodi Sundowns",
+   "Luis Enrique",
+   "Ferran Torres",
+   "Quentin Ndjantou",
+   "Palmeiras"
+  ],
+  "ajoute": "2026-12-13",
+  "contexte": "Les Sundowns avaient battu Palmeiras aux tirs au but (0-0, 5-4) le 12 décembre. Le PSG était qualifié d'office pour la finale.",
+  "croise": true,
+  "date": "2026-12-16",
+  "echeances": [],
+  "id": "2026-12-12-coupe-intercontinentale-sundowns-palmeiras-psg",
   "questions": [
    {
-    "enonce": "Dans quelle ville américaine Alex Pretti a-t-il été tué le 24 janvier 2026 lors d'une manifestation contre les opérations anti-migrants ?",
+    "enonce": "Quel joueur du PSG a marqué, avec Quentin Ndjantou, lors de la victoire 2-0 en finale de la Coupe intercontinentale le 16 décembre 2026 ?",
     "choix": [
-     "Chicago",
-     "Minneapolis",
-     "Portland",
-     "Los Angeles"
+     "Gonçalo Ramos",
+     "Bradley Barcola",
+     "Désiré Doué",
+     "Ferran Torres"
     ],
-    "bonne": 1,
-    "explication": "Alex Pretti, infirmier de 37 ans, a été tué à Minneapolis le 24 janvier 2026. Son meurtre a provoqué des manifestations quotidiennes dans la ville.",
-    "difficulte": 2
+    "bonne": 3,
+    "explication": "Ferran Torres et Quentin Ndjantou ont marqué les buts du 2-0 face aux Mamelodi Sundowns. Le PSG conserve ainsi la Coupe intercontinentale.",
+    "difficulte": 3
    },
    {
-    "enonce": "Quel agent a été inculpé le 15 décembre 2026 pour le meurtre d'Alex Pretti ?",
+    "enonce": "Quel rang occupe ce titre parmi les trophées de l'ère Luis Enrique au PSG, après la finale du 16 décembre 2026 ?",
     "choix": [
-     "Un agent de l'ICE, Jesus Ochoa",
-     "Un policier municipal de Minneapolis",
-     "Un agent du FBI",
-     "Un garde national du Minnesota"
+     "Douzième",
+     "Treizième",
+     "Quinzième",
+     "Quatorzième"
     ],
-    "bonne": 0,
-    "explication": "Le procureur du Minnesota a inculpé Jesus Ochoa, agent de l'immigration vivant au Texas. Un second agent fédéral impliqué n'est pas poursuivi.",
+    "bonne": 3,
+    "explication": "D'après 20 Minutes, c'est le quatorzième trophée de l'ère Luis Enrique. Le PSG s'est imposé 2-0 contre une équipe sud-africaine très défensive.",
     "difficulte": 3
    }
-  ]
+  ],
+  "resume": "Le 16 décembre 2026, le PSG bat les Sud-Africains de Mamelodi Sundowns 2-0 en finale de la Coupe intercontinentale, à Al Rayyan (Qatar). C'est sa deuxième Coupe intercontinentale de suite.",
+  "retenir": [
+   "PSG 2, Mamelodi Sundowns 0, mercredi 16 décembre 2026, Al Rayyan (Qatar)",
+   "Buts de Ferran Torres et Quentin Ndjantou (franceinfo)",
+   "Deuxième Coupe intercontinentale consécutive pour le PSG",
+   "Quatorzième trophée de l'ère Luis Enrique (20 Minutes)"
+  ],
+  "rubrique": "sport",
+  "sources": [
+   {
+    "nom": "Libération : Le PSG remporte sa deuxième Coupe intercontinentale de suite, en battant les Mamelodi Sundowns",
+    "type": "presse",
+    "url": "https://www.liberation.fr/sports/football/le-psg-remporte-sa-deuxieme-coupe-intercontinentale-en-battant-les-mamelodi-sundowns-20261216_HDQRUMD55JCTHK5JRIJDYAFFRE/"
+   },
+   {
+    "nom": "franceinfo : Le PSG conserve la Coupe intercontinentale en enrayant les Sud-Africains des Mamelodi Sundowns",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/foot/le-psg-conserve-la-coupe-intercontinentale-en-dominant-le-club-sud-africain-des-mamelodi-sundowns_8332266.html"
+   },
+   {
+    "nom": "TF1 Info : Coupe intercontinentale : le PSG s'offre un nouveau \"back-to-back\" pour conclure l'année 2026",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sport/football-coupe-intercontinentale-le-psg-s-offre-un-nouveau-back-to-back-pour-conclure-l-annee-2026-2483067.html"
+   },
+   {
+    "nom": "Europe 1 : Football : le PSG remporte la Coupe intercontinentale face aux Mamelodi Sundowns",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/football-le-psg-remporte-la-coupe-intercontinentale-face-aux-mamelodi-sundowns-1259642"
+   },
+   {
+    "nom": "RFI : Face aux Sud-Africains du Mamelodi Sundowns, le PSG s'offre la Coupe intercontinentale",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/sports/20261216-face-aux-sud-africains-du-mamelodi-sundowns-le-psg-s-offre-la-coupe-intercontinentale"
+   }
+  ],
+  "titre": "Coupe intercontinentale : le PSG bat Mamelodi Sundowns 2-0"
+ },
+ {
+  "acteurs": [
+   "Marine Le Pen",
+   "Cour de cassation",
+   "Rassemblement national",
+   "Jean-Luc Mélenchon"
+  ],
+  "ajoute": "2026-12-11",
+  "contexte": "La date du 4 mars 2027 reste conditionnelle (« devrait se tenir »). Décision attendue avant le scrutin.",
+  "croise": true,
+  "date": "2026-12-16",
+  "echeances": [
+   {
+    "date": "2027-03-04",
+    "label": "Examen du pourvoi de Marine Le Pen en cassation"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Que la Cour de cassation a-t-elle écarté le 16 décembre 2026 dans le dossier de Marine Le Pen ?",
+    "choix": [
+     "Sa demande de report d'audience",
+     "Son pourvoi pour irrecevabilité",
+     "Ses questions prioritaires de constitutionnalité",
+     "Sa demande de renvoi devant une autre cour"
+    ],
+    "bonne": 2,
+    "explication": "La Cour de cassation a écarté les QPC soulevées par Marine Le Pen dans l'affaire des assistants parlementaires. Son pourvoi reste examiné par la Cour.",
+    "difficulte": 3
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "4 février 2027",
+     "18 février 2027",
+     "4 mars 2027",
+     "18 mars 2027"
+    ],
+    "difficulte": 2,
+    "enonce": "À quelle date la Cour de cassation a-t-elle annoncé, le 10 décembre 2026, que l'examen du pourvoi de Marine Le Pen devrait se tenir ?",
+    "explication": "Le pourvoi de Marine Le Pen devrait être examiné le 4 mars 2027, a annoncé la Cour de cassation. C'est quelques semaines avant le premier tour de la présidentielle."
+   }
+  ],
+  "resume": "Le 16 décembre 2026, la Cour de cassation écarte les QPC de Marine Le Pen dans l'affaire des assistants parlementaires. L'examen de son pourvoi devrait se tenir le 4 mars 2027.",
+  "retenir": [
+   "Mercredi 16 décembre 2026 : la Cour de cassation écarte les questions prioritaires de constitutionnalité (QPC) de Marine Le Pen",
+   "Examen du pourvoi attendu le 4 mars 2027, quelques semaines avant le 1er tour",
+   "Affaire des assistants parlementaires du FN au Parlement européen",
+   "Jean-Luc Mélenchon refuse que la justice arbitre son duel avec Marine Le Pen"
+  ],
+  "rubrique": "politique",
+  "sources": [
+   {
+    "nom": "20 Minutes : Présidentielle 2027 : Mélenchon refuse que la justice arbitre son duel avec Le Pen",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4270584-20261217-presidentielle-2027-melenchon-refuse-justice-arbitre-duel-pen"
+   },
+   {
+    "nom": "LCP : Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort"
+   },
+   {
+    "nom": "France 24 : 🔴 Marine Le Pen sera fixée sur son pourvoi en cassation avant le premier tour de la présidentielle",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/france/20261215-affaire-des-assistants-parlementaires-du-fn-d%C3%A9cision-de-la-cour-de-cassation-en-fin-d-apr%C3%A8s-midi"
+   },
+   {
+    "nom": "Libération : L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/"
+   },
+   {
+    "nom": "Europe 1 : Procès du RN : l'examen du pourvoi de Marine Le Pen «devrait se tenir» le 4 mars 2027",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-1255568?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   }
+  ],
+  "titre": "Le Pen : examen du pourvoi en cassation prévu le 4 mars 2027",
+  "id": "2026-12-10-le-pen-cassation-4-mars-2027"
  },
  {
   "acteurs": [
@@ -1062,88 +2222,6 @@
  },
  {
   "acteurs": [
-   "Ginette Kolinka",
-   "Emmanuel Macron",
-   "Jordan Bardella",
-   "Sébastien Chenu"
-  ],
-  "ajoute": "2026-12-15",
-  "contexte": "Kolinka avait toujours dit son rejet de l'extrême droite. Faits tirés des titres et résumés.",
-  "croise": true,
-  "date": "2026-12-15",
-  "echeances": [
-   {
-    "date": "2026-12-17",
-    "label": "Hommage national aux Invalides"
-   }
-  ],
-  "id": "2026-12-15-ginette-kolinka-hommage-national-rn",
-  "questions": [
-   {
-    "bonne": 0,
-    "choix": [
-     "19 ans",
-     "17 ans",
-     "21 ans",
-     "23 ans"
-    ],
-    "difficulte": 3,
-    "enonce": "À quel âge Ginette Kolinka, morte le 9 décembre 2026, a-t-elle été arrêtée avant d'être déportée à Auschwitz ?",
-    "explication": "Ginette Kolinka a été arrêtée à 19 ans puis déportée à Auschwitz-Birkenau. Elle a témoigné de la Shoah auprès des jeunes jusqu'à plus de 100 ans."
-   },
-   {
-    "bonne": 0,
-    "choix": [
-     "Les Invalides",
-     "Le Panthéon",
-     "Le Mémorial de la Shoah",
-     "Notre-Dame de Paris"
-    ],
-    "difficulte": 1,
-    "enonce": "Dans quel lieu se tient l'hommage national à Ginette Kolinka le 17 décembre 2026 ?",
-    "explication": "L'hommage national, présidé par Emmanuel Macron, a lieu aux Invalides le jeudi 17 décembre. La famille s'oppose à la présence du RN."
-   }
-  ],
-  "resume": "Le RN sera représenté à l'hommage national à Ginette Kolinka, malgré l'opposition de sa famille. La cérémonie a lieu le 17 décembre aux Invalides.",
-  "retenir": [
-   "Ginette Kolinka, rescapée d'Auschwitz, est morte le 9 décembre 2026",
-   "Hommage national jeudi 17 décembre 2026 aux Invalides, présidé par Emmanuel Macron",
-   "La famille s'oppose à la présence du RN et envisage de ne pas venir",
-   "Le RN confirme sa présence (entourage de Jordan Bardella, selon RMC)",
-   "Elle avait été arrêtée à 19 ans et déportée à Auschwitz"
-  ],
-  "rubrique": "politique",
-  "sources": [
-   {
-    "nom": "20 Minutes : Hommage national à Ginette Kolinka : Malgré le refus de la famille, le RN sera bien présent, affirme Chenu",
-    "type": "presse",
-    "url": "https://www.20minutes.fr/societe/4270083-20261214-hommage-national-ginette-kolinka-malgre-refus-famille-rn-bien-present-affirme-chenu?at_medium=display&at_campaign=149"
-   },
-   {
-    "nom": "BFMTV : La famille de Ginette Kolinka s'oppose à la présence du RN à l'hommage national, le parti annonce qu'il sera quand même ",
-    "type": "tv",
-    "url": "https://www.bfmtv.com/societe/video-la-famille-de-ginette-kolinka-s-oppose-a-la-presence-du-rn-a-l-hommage-national-le-parti-annonce-qu-il-sera-quand-meme-represente_VN-202612150070.html"
-   },
-   {
-    "nom": "RMC : Hommage national à Ginette Kolinka: le Rassemblement national confirme sa présence, malgré le souhait exprimé par la fam",
-    "type": "radio",
-    "url": "https://rmc.bfmtv.com/actualites/politique/hommage-national-a-ginette-kolinka-le-rassemblement-national-confirme-sa-presence-malgre-le-souhait-exprime-par-la-famille_AN-202612140751.html"
-   },
-   {
-    "nom": "Libération : Hommage national à Ginette Kolinka : le RN s’impose, les proches de la survivante d’Auschwitz envisagent de ne pas venir",
-    "type": "presse",
-    "url": "https://www.liberation.fr/politique/les-proches-de-ginette-kolinka-sopposent-a-la-venue-du-rn-a-lhommage-national-20261214_HOJDL5QZSJBONAPFJB2M2N6BEQ/"
-   },
-   {
-    "nom": "Public Sénat : Disparition de Ginette Kolinka, son témoignage dans « Un monde, un regard »",
-    "type": "tv",
-    "url": "https://www.publicsenat.fr/actualites/societe/disparition-de-ginette-kolinka-son-temoignage-dans-un-monde-un-regard"
-   }
-  ],
-  "titre": "Hommage national à Ginette Kolinka : le RN sera présent malgré la famille"
- },
- {
-  "acteurs": [
    "Donald Trump",
    "Vladimir Poutine",
    "Emmanuel Macron",
@@ -1242,7 +2320,6 @@
     "label": "Date visée pour la hausse"
    }
   ],
-  "id": "2026-12-12-vinci-peages-hausse-61-8-pourcent",
   "questions": [
    {
     "bonne": 2,
@@ -1257,16 +2334,16 @@
     "explication": "La demande, révélée par Le Parisien, viserait une hausse dès le 1er février 2027. Elle découle d'un conflit fiscal entre Vinci et le gouvernement."
    },
    {
-    "enonce": "Quelle hausse moyenne des péages le gouvernement a-t-il confirmée le 15 décembre 2026 pour le 1er février 2027 ?",
+    "bonne": 1,
     "choix": [
      "1,5 %",
      "2,5 %",
      "3,5 %",
      "4,5 %"
     ],
-    "bonne": 1,
-    "explication": "Le ministre Philippe Tabarot maintient une hausse moyenne de 2,5 % au 1er février 2027. Il rejette les hausses de 30 à 60 % réclamées par Vinci.",
-    "difficulte": 3
+    "difficulte": 3,
+    "enonce": "Quelle hausse moyenne des péages le gouvernement a-t-il confirmée le 15 décembre 2026 pour le 1er février 2027 ?",
+    "explication": "Le ministre Philippe Tabarot maintient une hausse moyenne de 2,5 % au 1er février 2027. Il rejette les hausses de 30 à 60 % réclamées par Vinci."
    }
   ],
   "resume": "Vinci réclamait jusqu'à 61,8 % de hausse des péages ; le 15 décembre, le ministre Philippe Tabarot dénonce des chiffres « délirants » et maintient +2,5 % au 1er février 2027.",
@@ -1304,7 +2381,8 @@
     "url": "https://www.franceinfo.fr/economie/budget/de-fausses-menaces-delirantes-on-vous-explique-la-passe-d-armes-entre-vinci-et-le-gouvernement-autour-de-la-hausse-des-tarifs-des-peages_8330163.html#xtor=RSS-3-[lestitres]"
    }
   ],
-  "titre": "Péages : Vinci demanderait jusqu'à 61,8 % de hausse en 2027"
+  "titre": "Péages : Vinci demanderait jusqu'à 61,8 % de hausse en 2027",
+  "id": "2026-12-12-vinci-peages-hausse-61-8-pourcent"
  },
  {
   "acteurs": [
@@ -3887,70 +4965,6 @@
  },
  {
   "acteurs": [
-   "Mamelodi Sundowns",
-   "Palmeiras",
-   "PSG"
-  ],
-  "ajoute": "2026-12-13",
-  "contexte": "Le PSG est déjà qualifié pour la finale.",
-  "croise": false,
-  "date": "2026-12-12",
-  "echeances": [
-   {
-    "date": "2026-12-16",
-    "label": "Finale PSG - Mamelodi Sundowns"
-   }
-  ],
-  "id": "2026-12-12-coupe-intercontinentale-sundowns-palmeiras-psg",
-  "questions": [
-   {
-    "bonne": 1,
-    "choix": [
-     "Orlando Pirates",
-     "Mamelodi Sundowns",
-     "Kaizer Chiefs",
-     "Al Ahly"
-    ],
-    "difficulte": 2,
-    "enonce": "Quel club sud-africain affrontera le PSG en finale de la Coupe intercontinentale, le 16 décembre 2026 ?",
-    "explication": "Les Mamelodi Sundowns ont battu Palmeiras aux tirs au but (0-0, 5-4) le 12 décembre 2026. Ils jouent la finale mercredi contre le PSG."
-   },
-   {
-    "bonne": 2,
-    "choix": [
-     "Flamengo",
-     "Botafogo",
-     "Palmeiras",
-     "Fluminense"
-    ],
-    "difficulte": 3,
-    "enonce": "Quel club brésilien les Mamelodi Sundowns ont-ils éliminé aux tirs au but le 12 décembre 2026 ?",
-    "explication": "Le club brésilien a été battu après un nul 0-0, puis 5 tirs au but à 4, samedi 12 décembre 2026. Les Sundowns affronteront le PSG en finale mercredi 16 décembre."
-   }
-  ],
-  "resume": "Le 12 décembre 2026, les Mamelodi Sundowns battent Palmeiras aux tirs au but (0-0, 5-4) et défieront le PSG en finale mercredi 16 décembre.",
-  "retenir": [
-   "Mamelodi Sundowns (Afrique du Sud) bat Palmeiras 0-0, 5 tirs au but à 4",
-   "Stade Jassim Bin Hamad",
-   "Finale contre le PSG mercredi 16 décembre 2026"
-  ],
-  "rubrique": "sport",
-  "sources": [
-   {
-    "nom": "RFI : Football: le Mamelodi Sundowns affrontera le PSG en finale de la Coupe intercontinentale",
-    "type": "radio",
-    "url": "https://www.rfi.fr/fr/afrique-foot/20261212-football-le-mamelodi-sundowns-affrontera-le-psg-en-finale-de-la-coupe-intercontinentale"
-   },
-   {
-    "nom": "Sud Radio : Les Mamelodi Sundowns éliminent Palmeiras aux tirs au but et défieront le PSG",
-    "type": "radio",
-    "url": "https://www.sudradio.fr/sport-rugby/sport/coupe-intercontinentale-les-mamelodi-sundowns-battent-palmeiras-et-joueront-le-psg-en-finale"
-   }
-  ],
-  "titre": "Coupe intercontinentale : Mamelodi Sundowns en finale contre le PSG"
- },
- {
-  "acteurs": [
    "Banque de France",
    "Insee"
   ],
@@ -6336,86 +7350,6 @@
   ],
   "titre": "Ligue Europa, 6e journée : l'OM et l'OL font match nul, Rennes gagne",
   "id": "2026-12-10-ligue-europa-6e-journee"
- },
- {
-  "acteurs": [
-   "Marine Le Pen",
-   "Cour de cassation",
-   "Rassemblement national"
-  ],
-  "ajoute": "2026-12-11",
-  "contexte": "La date reste conditionnelle (« devrait se tenir »).",
-  "croise": true,
-  "date": "2026-12-10",
-  "echeances": [
-   {
-    "date": "2027-03-04",
-    "label": "Examen du pourvoi de Marine Le Pen en cassation"
-   }
-  ],
-  "questions": [
-   {
-    "bonne": 2,
-    "choix": [
-     "4 février 2027",
-     "18 février 2027",
-     "4 mars 2027",
-     "18 mars 2027"
-    ],
-    "difficulte": 2,
-    "enonce": "À quelle date la Cour de cassation a-t-elle annoncé, le 10 décembre 2026, que l'examen du pourvoi de Marine Le Pen devrait se tenir ?",
-    "explication": "Le pourvoi de Marine Le Pen devrait être examiné le 4 mars 2027, a annoncé la Cour de cassation. C'est quelques semaines avant le premier tour de la présidentielle."
-   },
-   {
-    "bonne": 0,
-    "choix": [
-     "Les assistants parlementaires du FN au Parlement européen",
-     "Le financement libyen de la campagne de 2007",
-     "Les emplois fictifs de la mairie de Paris",
-     "Les sondages de l'Élysée sous Sarkozy"
-    ],
-    "difficulte": 1,
-    "enonce": "Dans quelle affaire le pourvoi en cassation de Marine Le Pen sera-t-il examiné en mars 2027 ?",
-    "explication": "Marine Le Pen a été condamnée dans l'affaire des assistants parlementaires du Front national. Son pourvoi sera examiné par la Cour de cassation à la date annoncée le 10 décembre 2026."
-   }
-  ],
-  "resume": "La Cour de cassation annonce le 10 décembre 2026 que l'examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027. C'est quelques semaines avant le premier tour de la présidentielle.",
-  "retenir": [
-   "Annonce de la Cour de cassation jeudi 10 décembre 2026",
-   "Examen du pourvoi attendu le 4 mars 2027",
-   "Affaire des assistants parlementaires du Front national au Parlement européen",
-   "Quelques semaines avant le premier tour de l'élection présidentielle de 2027"
-  ],
-  "rubrique": "politique",
-  "sources": [
-   {
-    "nom": "20 Minutes : Marine Le Pen : L’examen de son pourvoi en cassation « devrait se tenir » le 4 mars, pour une décision avant le scrutin",
-    "type": "presse",
-    "url": "https://www.20minutes.fr/justice/4269295-20261210-marine-pen-examen-pourvoi-cassation-devrait-tenir-4-mars-decision-avant-scrutin?at_medium=display&at_campaign=149"
-   },
-   {
-    "nom": "Libération : L’examen du pourvoi en cassation de Marine Le Pen «devrait se tenir» le 4 mars 2027, avant la présidentielle",
-    "type": "presse",
-    "url": "https://www.liberation.fr/societe/police-justice/lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-20261210_OTPBCPSNBRHZPOMSX3WEBPIHDQ/"
-   },
-   {
-    "nom": "TF1 Info : Procès RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027, juste avant la présidentielle",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/politique/elections/presidentielle/proces-rn-l-examen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-une-decision-attendue-juste-avant-la-presidentielle-2481206.html"
-   },
-   {
-    "nom": "franceinfo : L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon l",
-    "type": "tv",
-    "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "nom": "Europe 1 : Procès du RN : l'examen du pourvoi de Marine Le Pen «devrait se tenir» le 4 mars 2027",
-    "type": "radio",
-    "url": "https://www.europe1.fr/politique/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-1255568?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
-   }
-  ],
-  "titre": "Le Pen : examen du pourvoi en cassation prévu le 4 mars 2027",
-  "id": "2026-12-10-le-pen-cassation-4-mars-2027"
  },
  {
   "acteurs": [
