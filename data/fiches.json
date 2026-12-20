@@ -1,5 +1,752 @@
 [
  {
+  "titre": "Tempête Diane : vents, vagues et pluie sur l'ouest de la France",
+  "rubrique": "environnement",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": true,
+  "resume": "La tempête Diane touche l'ouest de la France dans la nuit du 19 au 20 décembre 2026, avec au moins 59 départements en vigilance vent.",
+  "retenir": [
+   "Tempête Diane : au moins 59 départements en vigilance pour vent fort (Météo-France)",
+   "Littoral atlantique du Finistère au Pays basque en vigilance jaune vagues-submersion",
+   "Creux de 10 à 12 mètres au large, vagues jusqu'à 7-8 m sur la côte",
+   "Neige en montagne ; événements de Noël annulés en Bretagne"
+  ],
+  "contexte": "Dépression circulant le long de la Manche, dimanche 20 décembre 2026, avec des températures encore douces.",
+  "acteurs": [
+   "Météo-France"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Tempête Diane : Orages, pluie, rafales… À quoi faut-il s’attendre ce week-end ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/planete/4270948-20261218-tempete-diane-orages-pluie-rafales-quoi-faut-attendre-week-end"
+   },
+   {
+    "nom": "BFMTV : Tempête Diane: le littoral atlantique en vigilance jaune \"vagues-submersion\"",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/meteo/video-tempete-diane-le-littoral-atlantique-en-vigilance-jaune-vagues-submersion_VN-202612200041.html"
+   },
+   {
+    "nom": "Europe 1 : Alpes, Pyrénées, Jura... La neige sera-t-elle au rendez-vous dans les stations de ski pour le premier week-end",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/alpes-pyrenees-jura-la-neige-sera-t-elle-au-rendez-vous-dans-les-stations-de-ski-pour-le-premier-week-end-de-noel-1261214"
+   },
+   {
+    "nom": "Libération : Rafales, pluies, vagues jusqu’à 10 mètres : la tempête Diane sur le point de toucher le pays, de la Bretagne j",
+    "type": "presse",
+    "url": "https://www.liberation.fr/environnement/climat/rafales-pluies-vagues-jusqua-10-metres-la-tempete-diane-sur-le-point-de-toucher-le-pays-de-la-bretagne-jusqua-la-nouvelle-aquitaine-20261219_V336772OSNAYNLD2OWDXQVBEAE/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel nom a été donné à la tempête qui a balayé l'ouest de la France dans la nuit du 19 au 20 décembre 2026 ?",
+    "choix": [
+     "Danielle",
+     "Dorothée",
+     "Denise",
+     "Diane"
+    ],
+    "bonne": 3,
+    "explication": "La tempête Diane a placé au moins 59 départements en vigilance vent et le littoral atlantique en vigilance vagues-submersion. Des creux de 10 à 12 mètres étaient attendus au large.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-20-tempete-diane-vigilance-ouest"
+ },
+ {
+  "titre": "Molsheim : incendie sur le site Seveso de Safran, habitants confinés",
+  "rubrique": "societe",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": true,
+  "resume": "Le 19 décembre 2026, un incendie a touché le site Safran de Molsheim (Bas-Rhin), classé Seveso seuil haut. Le feu a été maîtrisé.",
+  "retenir": [
+   "Samedi 19 décembre 2026, matin : incendie chez Safran à Molsheim (Bas-Rhin)",
+   "Site classé Seveso « seuil haut » ; préfet : confinement des habitants alentour",
+   "Blessés légers : 3 (préfecture, Europe 1) à 4 (BFMTV)",
+   "Feu maîtrisé, confinement levé"
+  ],
+  "contexte": "Les médias divergent sur le nombre de blessés légers (3 ou 4).",
+  "acteurs": [
+   "Safran",
+   "préfecture du Bas-Rhin"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Incendie sur le site industriel de Safran à Molsheim, classé Seveso \"seuil haut\", quatre blessés légers recens",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/alsace/bas-rhin/un-incendie-en-cours-sur-le-site-industriel-de-safran-a-molsheim-classe-seveso-seuil-haut-les-habitants-invites-a-se-confiner_AV-202612190171.html"
+   },
+   {
+    "nom": "Europe 1 : Incendie dans un site industriel de Safran classé Seveso en Alsace, le feu maitrisé",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/incendie-dans-un-site-industriel-de-safran-classe-seveso-en-alsace-le-feu-maitrise-1261718"
+   },
+   {
+    "nom": "Libération : Alsace : l’impressionnant incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé",
+    "type": "presse",
+    "url": "https://www.liberation.fr/environnement/pollution/alsace-un-impressionnant-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-seuil-haut-20261219_BSCAHW7TQFCFRHSCNR2F6TVCBQ/"
+   },
+   {
+    "nom": "TF1 Info : Site Seveso en feu : un quartier confiné",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-site-seveso-en-feu-un-quartier-confine-37303-2483683.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle commune d'Alsace un incendie a-t-il touché un site Safran classé Seveso seuil haut le 19 décembre 2026 ?",
+    "choix": [
+     "Haguenau",
+     "Molsheim",
+     "Colmar",
+     "Sélestat"
+    ],
+    "bonne": 1,
+    "explication": "L'incendie s'est déclaré à Molsheim, dans le Bas-Rhin, et les habitants alentour ont été confinés jusqu'à la maîtrise du feu. Le site produit des équipements pour l'aéronautique et la défense.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-20-safran-molsheim-incendie-seveso"
+ },
+ {
+  "titre": "Mer Noire : trois navires marchands frappés par des drones, la Roumanie accuse la Russie",
+  "rubrique": "international",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": true,
+  "resume": "Trois navires marchands ont été frappés par des drones le 18 décembre 2026 près des côtes roumaines. Bucarest accuse Moscou.",
+  "retenir": [
+   "Vendredi 18 décembre 2026 : trois navires marchands touchés en mer Noire, le capitaine de l'un d'eux est porté disparu",
+   "Le président roumain Nicusor Dan accuse la Russie (samedi 19 décembre)",
+   "La Roumanie a abattu un drone dans son espace aérien samedi",
+   "Macron et Antonio Costa (Conseil européen) condamnent ; l'UE prépare un « protocole d'urgence » en cas d'actes hostiles"
+  ],
+  "contexte": "Escalade en mer Noire à la veille des trêves de Noël évoquées pour l'Ukraine. La Russie n'a pas été citée comme reconnaissant les faits dans les sources lues.",
+  "acteurs": [
+   "Nicusor Dan",
+   "Emmanuel Macron",
+   "Antonio Costa",
+   "Russie",
+   "Roumanie"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consulte",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM/"
+   },
+   {
+    "nom": "BFMTV : La Roumanie accuse la Russie d'être responsable des attaques contre trois navires marchands en mer Noire",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/asie/russie/video-la-roumanie-accuse-la-russie-d-etre-responsable-des-attaques-contre-trois-navires-marchands-en-mer-noire_VN-202612200038.html"
+   },
+   {
+    "nom": "RFI : La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire"
+   },
+   {
+    "nom": "Le Monde : EN DIRECT, guerre en Ukraine : les attaques de drones contre trois navires marchands en mer Noire, attribuées ",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-les-attaques-de-drones-contre-trois-navires-marchands-en-mer-noire-attribuees-a-la-russie-continue-de-susciter-des-reactions_6823647_3210.html"
+   },
+   {
+    "nom": "franceinfo : Trois navires marchands attaqués par des drones en mer Noire, la Roumanie accuse Moscou",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/europe/trois-navires-marchands-attaques-par-des-drones-en-mer-noire-la-roumanie-accuse-moscou_8336589.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel pays a accusé la Russie, le 19 décembre 2026, après des frappes de drones contre trois navires marchands en mer Noire ?",
+    "choix": [
+     "La Bulgarie",
+     "La Turquie",
+     "La Roumanie",
+     "La Géorgie"
+    ],
+    "bonne": 2,
+    "explication": "La Roumanie, dont les côtes sont proches des navires touchés le 18 décembre 2026, a accusé Moscou. Son président Nicusor Dan l'a déclaré, et un drone a été abattu le lendemain.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quel président a accusé la Russie, le 19 décembre 2026, après les attaques de drones contre des navires marchands en mer Noire ?",
+    "choix": [
+     "Klaus Iohannis",
+     "Nicusor Dan",
+     "Rumen Radev",
+     "Maia Sandu"
+    ],
+    "bonne": 1,
+    "explication": "Le président roumain Nicusor Dan a attribué à Moscou les frappes de drones du 18 décembre près des côtes roumaines. La Roumanie a aussi abattu un drone dans son espace aérien le lendemain.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-20-roumanie-drones-trois-navires-mer-noire"
+ },
+ {
+  "titre": "Noël : Picard s'associe à Harry Potter pour neuf desserts",
+  "rubrique": "culture",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": false,
+  "resume": "Picard propose une collection de neuf desserts Harry Potter, pour les 25 ans du premier film, disponible jusqu'au 25 décembre 2026.",
+  "retenir": [
+   "Marque : Picard ; partenaire Warner Bros.",
+   "Thème : 25 ans du premier film Harry Potter",
+   "Collection de neuf desserts, disponible jusqu'au 25 décembre 2026",
+   "Film réalisé par Tom Green ; chaîne de diffusion non précisée"
+  ],
+  "contexte": "Source unique (La Réclame, 17 décembre 2026).",
+  "acteurs": [
+   "Picard",
+   "Warner Bros.",
+   "Harry Potter",
+   "Tom Green"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-25",
+    "label": "Fin de disponibilité de la collection"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "La Réclame : Les meilleures pubs de Noël 2026",
+    "type": "web",
+    "url": "https://lareclame.fr/top-campagnes-noel-2026-345140"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Avec quelle saga Picard s'est-il associé pour sa collection de neuf desserts de Noël 2026 ?",
+    "choix": [
+     "Star Wars",
+     "Le Seigneur des anneaux",
+     "La Reine des neiges",
+     "Harry Potter"
+    ],
+    "bonne": 3,
+    "explication": "Picard célèbre les 25 ans du premier film Harry Potter avec neuf desserts disponibles jusqu'au 25 décembre 2026. L'opération est menée avec Warner Bros.",
+    "difficulte": 1
+   }
+  ],
+  "id": "2026-12-20-pub-noel-picard-harry-potter-neuf-desserts"
+ },
+ {
+  "titre": "Pub de Noël : IKEA et Buzzman, « Fêtez chaque Noël comme le premier »",
+  "rubrique": "medias",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": false,
+  "resume": "IKEA signe un film de Noël 2026 réalisé par Julie Navarro avec l'agence Buzzman, sur la signature « Fêtez chaque Noël comme le premier ».",
+  "retenir": [
+   "Marque : IKEA ; agence Buzzman ; réalisatrice Julie Navarro",
+   "Signature : « Fêtez chaque Noël comme le premier »",
+   "Scénario : un couple prépare le réveillon du 24 décembre, son seul convive est leur enfant",
+   "Date et chaîne de diffusion non précisées"
+  ],
+  "contexte": "Source unique (La Réclame, 17 décembre 2026).",
+  "acteurs": [
+   "IKEA",
+   "Buzzman",
+   "Julie Navarro"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "La Réclame : Les meilleures pubs de Noël 2026",
+    "type": "web",
+    "url": "https://lareclame.fr/top-campagnes-noel-2026-345140"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle enseigne signe son film de Noël 2026 « Fêtez chaque Noël comme le premier », réalisé par Julie Navarro avec Buzzman ?",
+    "choix": [
+     "Conforama",
+     "Maisons du Monde",
+     "IKEA",
+     "But"
+    ],
+    "bonne": 2,
+    "explication": "IKEA a confié son film de Noël 2026 à l'agence Buzzman, avec Julie Navarro à la réalisation. Un couple y prépare le réveillon avec leur enfant pour seul convive.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-20-pub-noel-ikea-buzzman-julie-navarro"
+ },
+ {
+  "titre": "Pub de fin d'année : France Pare-Brise avec Sébastien Loeb sur TF1",
+  "rubrique": "medias",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": false,
+  "resume": "France Pare-Brise a diffusé du 30 novembre au 20 décembre 2026 une campagne TV de fin d'année avec Sébastien Loeb, sur TF1 et ses chaînes.",
+  "retenir": [
+   "Marque : France Pare-Brise (groupe Saint-Gobain) ; agence R2",
+   "Ambassadeur : Sébastien Loeb (depuis décembre 2025), avec « Olivier », ancien visage d'un concurrent",
+   "Diffusion du 30 novembre au 20 décembre 2026 : TF1, TMC, TFX, BFMTV, RMC Story, L'Équipe TV…",
+   "Replay sur TF1+ avec ciblage"
+  ],
+  "contexte": "Source unique (CB News, 3 décembre 2026). Le mot Noël n'y est pas cité.",
+  "acteurs": [
+   "France Pare-Brise",
+   "Sébastien Loeb",
+   "R2"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-20",
+    "label": "Fin de la diffusion de la campagne"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "CB News : Et encore... Orange, LG, France Pare-Brise, iGraal, Famileo",
+    "type": "web",
+    "url": "https://www.cbnews.fr/node/104782"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel pilote est l'ambassadeur de France Pare-Brise dans sa campagne TV de fin d'année diffusée du 30 novembre au 20 décembre 2026 ?",
+    "choix": [
+     "Sébastien Ogier",
+     "Romain Grosjean",
+     "Sébastien Loeb",
+     "Jean-Éric Vergne"
+    ],
+    "bonne": 2,
+    "explication": "Sébastien Loeb est l'ambassadeur de la marque depuis décembre 2025. La campagne, créée par l'agence R2, passe sur TF1, TMC, TFX et BFMTV.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-20-pub-noel-france-pare-brise-sebastien-loeb-tf1"
+ },
+ {
+  "titre": "Présidentielle 2027 : Hollande reporte sa décision à janvier, Cazeneuve soutient Glucksmann",
+  "rubrique": "politique",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": true,
+  "resume": "François Hollande a reporté à janvier sa décision de se présenter en 2027. Bernard Cazeneuve a apporté son soutien à Raphaël Glucksmann le 18 décembre.",
+  "retenir": [
+   "Hollande : décision sur une candidature reportée à janvier 2027, stratégie du centre (30 à 35 % d'électeurs)",
+   "Bernard Cazeneuve soutient Raphaël Glucksmann (annonce le 18 décembre 2026)",
+   "Marine Le Pen ne retire pas son pourvoi en Cassation, après le rejet d'une QPC le mercredi 16 décembre",
+   "Édouard Philippe devancé par David Lisnard dans les derniers sondages"
+  ],
+  "contexte": "Campagne en cours ; les positions évoluent chaque semaine.",
+  "acteurs": [
+   "François Hollande",
+   "Raphaël Glucksmann",
+   "Bernard Cazeneuve",
+   "Marine Le Pen",
+   "Édouard Philippe",
+   "David Lisnard"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01",
+    "label": "Décision de François Hollande sur sa candidature"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Libération : Présidentielle 2027 : François Hollande dans un trou de souris",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-francois-hollande-dans-un-trou-de-souris-20261219_K57ZCIWCUBHITOVAGDYIA4KUAY/"
+   },
+   {
+    "nom": "Le Monde : Présidentielle 2027 : François Hollande, la stratégie du centre pour espérer évincer Raphaël Glucksmann",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-francois-hollande-la-strategie-du-centre-pour-esperer-evincer-raphael-glucksmann_6823645_823448.html"
+   },
+   {
+    "nom": "Europe 1 : Marine Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en Cassation",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-1261319"
+   },
+   {
+    "nom": "LCP : Présidentielle 2027: le dépôt d'une procuration désormais soumis à une date limite",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100"
+   },
+   {
+    "nom": "Public Sénat : « Il n’a pas besoin que Glucksmann trébuche » : François Hollande lorgne sur le centre pour revenir dans le je",
+    "type": "tv",
+    "url": "https://www.publicsenat.fr/actualites/politique/il-na-pas-besoin-que-glucksmann-trebuche-francois-hollande-lorgne-sur-le-centre-pour-revenir-dans-le-jeu"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Pour quel mois François Hollande a-t-il reporté sa décision de se présenter à la présidentielle de 2027 ?",
+    "choix": [
+     "Janvier",
+     "Février",
+     "Mars",
+     "Avril"
+    ],
+    "bonne": 0,
+    "explication": "Selon Libération, l'ancien président a reporté à janvier sa décision. Il mise sur un rassemblement des modérés et sur les 30 à 35 % d'électeurs du centre.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel ancien Premier ministre a officialisé, le 18 décembre 2026, son soutien à Raphaël Glucksmann pour 2027 ?",
+    "choix": [
+     "Manuel Valls",
+     "Jean Castex",
+     "Bernard Cazeneuve",
+     "Élisabeth Borne"
+    ],
+    "bonne": 2,
+    "explication": "Bernard Cazeneuve, ancien Premier ministre de François Hollande, a annoncé son soutien lors d'une conférence de presse commune à Paris. Il pousse Glucksmann vers un rassemblement.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-20-presidentielle-hollande-reporte-janvier-cazeneuve-glucksmann"
+ },
+ {
+  "titre": "Mobilisation du 19 décembre : 73 000 manifestants, pas de « 17 octobre bis »",
+  "rubrique": "societe",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": true,
+  "resume": "Le 19 décembre 2026, la mobilisation contre la vie chère a réuni 73 000 personnes selon le ministère de l'Intérieur, face à 70 000 policiers et gendarmes.",
+  "retenir": [
+   "Samedi 19 décembre 2026 : 73 000 manifestants (Intérieur), environ 5 000 à Paris",
+   "70 000 policiers et gendarmes mobilisés ; manifestations interdites dans les centres-villes",
+   "Laurent Nuñez avait fait supprimer 500 « messages à caractère insurrectionnel »",
+   "Journée surnommée le « Noël du peuple », peur d'un nouveau 17 octobre",
+   "Sébastien Lecornu : projet de loi « casseurs-payeurs » examiné en février 2027 à l'Assemblée"
+  ],
+  "contexte": "Journée classée à haut risque par les autorités, premier jour des vacances de Noël. Les chiffres de participation viennent du ministère de l'Intérieur.",
+  "acteurs": [
+   "Laurent Nuñez",
+   "Sébastien Lecornu",
+   "gilets jaunes",
+   "syndicats étudiants"
+  ],
+  "echeances": [
+   {
+    "date": "2027-02",
+    "label": "Examen du projet de loi « casseurs-payeurs » à l'Assemblée"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Figaro : Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’évi",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-le-recul-de-la-mobilisation-et-l-imposant-dispositif-policier-ont-permis-d-eviter-un-17-octobre-bis-20261219"
+   },
+   {
+    "nom": "Libération : Mobilisation du 19 décembre : 73 000 manifestants face à 70 000 policiers et gendarmes ce samedi, selon le min",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/"
+   },
+   {
+    "nom": "franceinfo : \"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilis",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/manifestations/je-crois-qu-on-a-ete-invisibles-a-paris-une-capitale-verrouillee-par-les-forces-de-l-ordre-et-une-mobilisation-en-berne_8336658.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Sud Radio : Mobilisation sociale : quelques tensions et une mobilisation limitée",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/mobilisation-sociale-nunez-monte-un-dispositif-de-securite-extremement-dur-face-a-la-crainte-dun-nouveau-17-octobre"
+   },
+   {
+    "nom": "RFI : Mobilisation du 19 décembre en France: une journée de manifestations moins suivie face à un important disposit",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20261219-ri"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de manifestants le ministère de l'Intérieur a-t-il comptés en France lors de la mobilisation contre la vie chère du 19 décembre 2026 ?",
+    "choix": [
+     "53 000",
+     "63 000",
+     "73 000",
+     "93 000"
+    ],
+    "bonne": 2,
+    "explication": "Le ministère de l'Intérieur a compté 73 000 manifestants le 19 décembre 2026, face à 70 000 policiers et gendarmes. Les autorités redoutaient un nouveau « 17 octobre ».",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Pour quel mois de 2027 Sébastien Lecornu a-t-il annoncé l'examen du projet de loi « casseurs-payeurs » à l'Assemblée ?",
+    "choix": [
+     "Janvier",
+     "Février",
+     "Mars",
+     "Avril"
+    ],
+    "bonne": 1,
+    "explication": "Le Premier ministre a annoncé le 19 décembre 2026 un examen en février 2027 par les députés. Le texte avait été adopté fin octobre au Sénat, après la journée du 17 octobre.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-20-mobilisation-19-decembre-bilan-73000"
+ },
+ {
+  "titre": "Israël : Netanyahou mobilise la rue contre Eisenkot ; Barrot attendu chez Lapid",
+  "rubrique": "international",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": true,
+  "resume": "Pour le deuxième samedi de suite, des milliers de partisans de Benyamin Netanyahou ont manifesté à Tel-Aviv contre le gouvernement Eisenkot.",
+  "retenir": [
+   "Samedi 19 décembre 2026 : deuxième manifestation pro-Netanyahou à Tel-Aviv, heurts violents",
+   "Cible : le gouvernement de Gadi Eisenkot, soutenu par des députés arabes",
+   "Dimanche 20 décembre : Jean-Noël Barrot doit rencontrer son homologue Yaïr Lapid",
+   "Objectif : relancer la relation franco-israélienne, tendue sous Netanyahou"
+  ],
+  "contexte": "Visite du chef de la diplomatie française décrite comme une tentative de dégel après plusieurs années de tensions.",
+  "acteurs": [
+   "Benyamin Netanyahou",
+   "Gadi Eisenkot",
+   "Jean-Noël Barrot",
+   "Yaïr Lapid"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-20",
+    "label": "Rencontre Barrot - Lapid en Israël"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Monde : En Israël, Benyamin Nétanyahou engage la bataille de la rue contre le gouvernement Eisenkot",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/20/en-israel-benyamin-netanyahou-engage-la-bataille-de-la-rue-contre-le-gouvernement-eisenkot_6823546_3210.html"
+   },
+   {
+    "nom": "France 24 : Israël : plusieurs milliers de partisans de Benjamin Netanyahu manifestent contre Gadi Eisenkot",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/moyen-orient/20261219-isra%C3%ABl-plusieurs-milliers-de-partisans-de-benjamin-netanyahu-manifestent-contre-gadi-eisenkot"
+   },
+   {
+    "nom": "RFI : Israël: violents heurts à Tel-Aviv lors d'une manifestation pro-Netanyahu contre le gouvernement Eisenkot",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261220-isra%C3%ABl-violents-heurts-%C3%A0-tel-aviv-lors-d-une-manifestation-pro-netanyahu-contre-le-gouvernement-eisenkot"
+   },
+   {
+    "nom": "BFMTV : Le chef de la diplomatie française en visite en Israël pour tenter de relancer les relations bilatérales, dété",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/moyen-orient/israel/le-chef-de-la-diplomatie-francaise-en-visite-en-israel-pour-tenter-de-relancer-les-relations-bilaterales-deteriorees-sous-benjamin-netanyahu_AD-202612200042.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Le gouvernement de quel dirigeant israélien est visé par les manifestations pro-Netanyahou à Tel-Aviv du 19 décembre 2026 ?",
+    "choix": [
+     "Naftali Bennett",
+     "Yaïr Lapid",
+     "Benny Gantz",
+     "Gadi Eisenkot"
+    ],
+    "bonne": 3,
+    "explication": "Les partisans de Benyamin Netanyahou contestent la légitimité du gouvernement de Gadi Eisenkot, soutenu par des députés arabes. C'était le deuxième samedi consécutif de rassemblement.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel homologue israélien Jean-Noël Barrot doit-il rencontrer en Israël le 20 décembre 2026 ?",
+    "choix": [
+     "Gadi Eisenkot",
+     "Avigdor Liberman",
+     "Benny Gantz",
+     "Yaïr Lapid"
+    ],
+    "bonne": 3,
+    "explication": "Le ministre français des Affaires étrangères doit voir Yaïr Lapid, son homologue israélien, le dimanche 20 décembre. Il cherche à relancer des relations bilatérales dégradées.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-20-israel-netanyahou-manifestation-tel-aviv-barrot-lapid"
+ },
+ {
+  "titre": "Mort de François Walthéry, créateur de « Natacha »",
+  "rubrique": "culture",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": false,
+  "resume": "Le dessinateur belge François Walthéry est mort le 19 décembre 2026 à Liège, à 80 ans. Il avait créé l'hôtesse de l'air Natacha.",
+  "retenir": [
+   "Mort le samedi 19 décembre 2026 à Liège (Belgique), à 80 ans",
+   "Créateur de Natacha, hôtesse de l'air de bande dessinée",
+   "Figure majeure du journal Spirou (éditions Dupuis)"
+  ],
+  "contexte": "Le personnage de Natacha a été repris par de nombreux scénaristes.",
+  "acteurs": [
+   "François Walthéry",
+   "Natacha",
+   "Spirou",
+   "Dupuis"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html"
+   },
+   {
+    "nom": "Le Figaro : Mort de François Walthéry, le papa de Natacha qui suscita les premiers émois des lecteurs de Spirou",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/bd/mort-de-francois-walthery-le-papa-de-natacha-qui-suscita-les-premiers-emois-des-lecteurs-de-spirou-20261219"
+   },
+   {
+    "nom": "20 Minutes : François Walthéry, figure de la bande dessinée et créateur de Natacha, est mort à 80 ans",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/culture/4271147-20261220-francois-walthery-figure-bande-dessinee-createur-natacha-mort-80-ans"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel personnage de bande dessinée, hôtesse de l'air, avait créé François Walthéry, mort le 19 décembre 2026 ?",
+    "choix": [
+     "Yoko Tsuno",
+     "Natacha",
+     "Mélusine",
+     "Sophie"
+    ],
+    "bonne": 1,
+    "explication": "François Walthéry est le père de Natacha, hôtesse de l'air née dans les pages de Spirou. Le dessinateur belge est mort à Liège le 19 décembre 2026, à l'âge de 80 ans.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quel journal de bande dessinée François Walthéry a-t-il été une figure majeure ?",
+    "choix": [
+     "Pilote",
+     "Tintin",
+     "Fluide Glacial",
+     "Spirou"
+    ],
+    "bonne": 3,
+    "explication": "Les éditions Dupuis rappellent que François Walthéry était une figure majeure de l'histoire du journal Spirou. C'est dans ce magazine belge de bande dessinée que Natacha a fait ses débuts.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-20-francois-walthery-mort-natacha"
+ },
+ {
+  "titre": "Coupe de France (32es) : le PSG écrase Milizac 6-0, Auxerre et Brest passent",
+  "rubrique": "sport",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": true,
+  "resume": "Le PSG a battu Saint-Pierre Milizac (N2) 6-0 à Brest le 19 décembre 2026, en 32es de finale de la Coupe de France.",
+  "retenir": [
+   "Samedi 19 décembre 2026 : Milizac (N2) 0 - 6 PSG, à Brest",
+   "Auxerre et Brest se qualifient aussi, dans la douleur",
+   "Dimanche 20 décembre : Sablé FC (N2) - Stade Rennais"
+  ],
+  "contexte": "Aucune mauvaise surprise pour les clubs de Ligue 1 samedi.",
+  "acteurs": [
+   "PSG",
+   "Saint-Pierre Milizac",
+   "Auxerre",
+   "Brest",
+   "Stade Rennais"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-20",
+    "label": "Sablé FC - Stade Rennais (32es)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "franceinfo : Le PSG fait le métier face aux amateurs de Milizac et se qualifie sans ciller pour les 16e de finale de la Cou",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/le-psg-fait-le-metier-face-aux-amateurs-de-milizac-et-se-qualifie-sans-ciller-pour-les-16e-de-finale-de-la-coupe-de-france_8336913.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Sud Radio : Coupe de France : le PSG déroule 6-0, Auxerre et Brest passent dans la douleur",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/coupe-de-france-pas-de-mauvaise-surprise-pour-les-clubs-de-l1-le-psg-en-balade"
+   },
+   {
+    "nom": "20 Minutes : Milizac - PSG : Paris dicte sa loi et colle un set sec aux vaillants amateurs de Milizac... Revivez ce match a",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/football/coupe-de-france/4270717-20261219-direct-milizac-psg-amateurs-finistere-face-double-champion-europe-titre-suivez-match"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel score le PSG a-t-il infligé à Milizac (N2) en 32es de finale de la Coupe de France le 19 décembre 2026 ?",
+    "choix": [
+     "4-0",
+     "5-0",
+     "7-0",
+     "6-0"
+    ],
+    "bonne": 3,
+    "explication": "Le PSG s'est imposé 6-0 face à Saint-Pierre Milizac, club de National 2, et se qualifie pour les 16es. Auxerre et Brest ont aussi passé le tour, avec plus de difficulté.",
+    "difficulte": 1
+   }
+  ],
+  "id": "2026-12-20-coupe-de-france-32es-psg-milizac-6-0"
+ },
+ {
+  "titre": "Cyberattaque contre Crédit Mutuel Arkéa : neuf mises en examen, 220 millions d'euros de préjudice",
+  "rubrique": "economie",
+  "date": "2026-12-20",
+  "ajoute": "2026-12-20",
+  "croise": true,
+  "resume": "Neuf personnes ont été mises en examen après la cyberattaque de début novembre 2026 contre Crédit Mutuel Arkéa, préjudice estimé à 220 millions d'euros.",
+  "retenir": [
+   "9 personnes mises en examen (annonce du 19 décembre 2026, parquet de Paris)",
+   "Préjudice évalué à environ 220 millions d'euros",
+   "Piratage et blanchiment entre le 1er juillet et le 15 décembre 2026 selon le parquet",
+   "Attaque survenue début novembre 2026"
+  ],
+  "contexte": "Chiffre de préjudice présenté comme réévalué ; il peut encore évoluer.",
+  "acteurs": [
+   "Crédit Mutuel Arkéa",
+   "parquet de Paris"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Neuf mises en examen après la cyberattaque ayant coûté 220 millions d’euros au Crédit mutuel Arkéa",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/economie/4271114-20261219-neuf-mises-examen-apres-cyberattaque-coute-220-millions-euros-credit-mutuel-arkea"
+   },
+   {
+    "nom": "Europe 1 : Cyberattaque visant le Crédit Mutuel Arkéa : neuf personnes mises en examen, le préjudice estimé à 220 million",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/cyberattaque-visant-le-credit-mutuel-arkea-neuf-personnes-mises-en-examen-le-prejudice-estime-a-220-millions-deuros-1261871"
+   },
+   {
+    "nom": "franceinfo : Piratage du Crédit Mutuel Arkéa : le préjudice réévalué à 220 millions d'euros, neuf personnes mises en examen",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/piratage-du-credit-mutuel-arkea-neuf-personnes-mises-en-examen-pour-association-de-malfaiteurs-et-blanchiment-aggrave_8336640.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de personnes ont été mises en examen en décembre 2026 après la cyberattaque contre Crédit Mutuel Arkéa ?",
+    "choix": [
+     "7",
+     "12",
+     "5",
+     "9"
+    ],
+    "bonne": 3,
+    "explication": "Neuf personnes ont été mises en examen pour leur participation présumée au piratage de début novembre et au blanchiment qui a suivi. Le préjudice est estimé à 220 millions d'euros.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-20-arkea-cyberattaque-neuf-mises-en-examen-220-millions"
+ },
+ {
   "titre": "Ukraine : Zelensky mise sur les trois trêves de fin d'année",
   "rubrique": "international",
   "date": "2026-12-19",
