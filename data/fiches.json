@@ -1,10 +1,470 @@
 [
  {
-  "titre": "Pub de Noël Dior : un court-métrage animé signé Sylvain Chomet",
-  "rubrique": "medias",
-  "date": "2026-12-21",
-  "ajoute": "2026-12-21",
+  "titre": "UE : échec sur la fin des voitures thermiques en 2035",
+  "rubrique": "economie",
+  "date": "2026-12-22",
+  "ajoute": "2026-12-22",
   "croise": false,
+  "resume": "Les Vingt-Sept échouent à Bruxelles, le 21 décembre, à assouplir l'interdiction de vendre des voitures thermiques neuves dès 2035.",
+  "retenir": [
+   "Réunion « de la dernière chance » à Bruxelles le 21 décembre 2026.",
+   "Pas d'accord sur l'assouplissement de l'interdiction de 2035.",
+   "Pas d'accord non plus sur la définition du « Made in Europe » pour les pièces.",
+   "Les négociations reprendront en 2027 (biocarburants, Japon, Corée du Sud)."
+  ],
+  "contexte": "Deux médias seulement (Le Figaro, RFI) ; télévision à recouper.",
+  "acteurs": [
+   "Union européenne",
+   "Vingt-Sept"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Reprise des négociations (2027)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Figaro : Automobile : les membres de l’UE échouent à s’entendre sur la fin du moteur thermique et le « made in Europe »",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/conjoncture/automobile-les-membres-de-l-ue-echouent-a-s-entendre-sur-la-fin-du-moteur-thermique-et-le-made-in-europe-20261221"
+   },
+   {
+    "nom": "RFI : UE: les Vingt-Sept échouent à s'entendre sur la fin des voitures thermiques en 2035",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261222-ue-les-vingt-sept-%C3%A9chouent-%C3%A0-s-entendre-sur-la-fin-des-voitures-thermiques-en-2035"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À partir de quelle année la vente de voitures thermiques neuves doit-elle être interdite dans l'UE, selon le texte discuté le 21 décembre 2026 ?",
+    "choix": [
+     "2030",
+     "2033",
+     "2035",
+     "2040"
+    ],
+    "bonne": 2,
+    "explication": "L'interdiction vise les ventes à partir de 2035. Le 21 décembre 2026, les Vingt-Sept n'ont pas réussi à s'entendre pour l'assouplir.",
+    "difficulte": 1
+   }
+  ],
+  "id": "2026-12-22-ue-voitures-thermiques-2035-echec-vingt-sept"
+ },
+ {
+  "titre": "Sénégal : le FMI approuve une aide de 2 milliards de dollars",
+  "rubrique": "economie",
+  "date": "2026-12-22",
+  "ajoute": "2026-12-22",
+  "croise": false,
+  "resume": "Le conseil d'administration du FMI valide un prêt de 2 milliards de dollars pour aider le Sénégal, très endetté, après deux ans d'attente.",
+  "retenir": [
+   "Le FMI approuve une aide de 2 milliards de dollars pour le Sénégal.",
+   "Premier versement immédiat de 366 millions de dollars.",
+   "Le Sénégal attendait ce feu vert depuis deux ans.",
+   "Objectif : sortir de la crise de la dette."
+  ],
+  "contexte": "Seules une télévision et une radio ont été vues ; à recouper avec la presse. RFI date l'annonce du « lundi 22 décembre ».",
+  "acteurs": [
+   "FMI",
+   "Sénégal"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Le Sénégal attendait ce feu vert depuis deux ans: le FMI approuve une aide de 2 milliards de dollars pour sort",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/le-senegal-attendait-ce-feu-vert-depuis-deux-ans-le-fmi-approuve-une-aide-de-2-milliards-de-dollars-pour-sortir-le-pays-de-la-crise-de-la-dette_AD-202612220032.html"
+   },
+   {
+    "nom": "RFI : Sénégal: le conseil d'administration du FMI valide une aide de 2 milliards de dollars",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/en-bref/20261222-s%C3%A9n%C3%A9gal-le-conseil-d-administration-du-fmi-valide-une-aide-de-2-milliards-de-dollars"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel montant le FMI a-t-il approuvé pour le Sénégal fin décembre 2026 ?",
+    "choix": [
+     "1 milliard de dollars",
+     "2 milliards de dollars",
+     "3,5 milliards de dollars",
+     "5 milliards de dollars"
+    ],
+    "bonne": 1,
+    "explication": "Le conseil d'administration du FMI a validé 2 milliards de dollars, dont 366 millions versés immédiatement. Le Sénégal attendait cette décision depuis deux ans.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-22-senegal-fmi-aide-2-milliards-dollars"
+ },
+ {
+  "titre": "Pub de Noël SharkNinja : Beckham, Brady, Hart et Sabalenka",
+  "rubrique": "medias",
+  "date": "2026-12-22",
+  "ajoute": "2026-12-22",
+  "croise": false,
+  "resume": "SharkNinja lance sa première campagne de fin d'année, « There's No Home Like a SharkNinja Home », avec quatre ambassadeurs mondiaux.",
+  "retenir": [
+   "Marque : SharkNinja ; campagne « There's No Home Like a SharkNinja Home ».",
+   "Ambassadeurs : David Beckham, Tom Brady, Kevin Hart, Aryna Sabalenka.",
+   "Tom Brady : Shark CryoGlow ; Kevin Hart : Ninja Crispi Pro ; Sabalenka : Ninja SLUSHi.",
+   "Conçue en interne par Creative Labs, produite par Studio 99.",
+   "Article CB News du 4 novembre 2026 ; chaîne non précisée."
+  ],
+  "contexte": "Elle prolonge la série « Neighbors » lancée en 2025 avec Beckham et Kevin Hart.",
+  "acteurs": [
+   "SharkNinja",
+   "David Beckham",
+   "Tom Brady",
+   "Kevin Hart",
+   "Aryna Sabalenka"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "CB News : SharkNinja réunit Beckham, Brady, Hart et Sabalenka pour Noël",
+    "type": "web",
+    "url": "https://www.cbnews.fr/node/104197"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel ambassadeur de SharkNinja présente le Shark CryoGlow dans sa campagne de Noël 2026 ?",
+    "choix": [
+     "Tom Brady",
+     "David Beckham",
+     "Kevin Hart",
+     "Aryna Sabalenka"
+    ],
+    "bonne": 0,
+    "explication": "Tom Brady y présente le Shark CryoGlow. La campagne « There's No Home Like a SharkNinja Home » réunit aussi Beckham, Kevin Hart et Aryna Sabalenka.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-22-pub-noel-sharkninja-beckham-brady-hart-sabalenka"
+ },
+ {
+  "titre": "Pérou : coulée de boue, 25 morts",
+  "rubrique": "environnement",
+  "date": "2026-12-22",
+  "ajoute": "2026-12-22",
+  "croise": false,
+  "resume": "Les recherches s'achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne du Pérou.",
+  "retenir": [
+   "Bilan final : 25 morts, deux derniers corps retrouvés le 21 décembre 2026.",
+   "Glissement de terrain survenu mercredi 16 décembre dans la région de Huancavelica.",
+   "40 habitations détruites, 127 sinistrés.",
+   "Cause : de fortes pluies."
+  ],
+  "contexte": "Deux journaux seulement (Le Monde, Ouest-France) ; télévision et radio à recouper.",
+  "acteurs": [
+   "Autorités péruviennes",
+   "Huancavelica"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Au Pérou, les recherches s’achèvent après la coulée de boue qui a fait 25 morts dans un village de montagne",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/au-perou-les-recherches-s-achevent-apres-la-coulee-de-boue-qui-a-fait-25-morts-dans-un-village-de-montagne_6824173_3210.html"
+   },
+   {
+    "nom": "Ouest-France : Pérou : 25 morts dans une coulée de boue, les recherches terminées",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/monde/perou/perou-25-morts-dans-une-coulee-de-boue-les-recherches-terminees-f6e8a970-fda6-11f1-a606-fb5dc38b9a4b"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle région du Pérou la coulée de boue de décembre 2026 a-t-elle fait 25 morts ?",
+    "choix": [
+     "Huancavelica",
+     "Cajamarca",
+     "Lambayeque",
+     "Moquegua"
+    ],
+    "bonne": 0,
+    "explication": "La coulée de boue a frappé un village de la région de Huancavelica et fait 25 morts. Elle a aussi détruit 40 habitations et fait 127 sinistrés.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-22-perou-coulee-de-boue-huancavelica-25-morts"
+ },
+ {
+  "titre": "Israël : Gadi Eisenkot rencontre Trump à Mar-a-Lago",
+  "rubrique": "international",
+  "date": "2026-12-22",
+  "ajoute": "2026-12-22",
+  "croise": false,
+  "resume": "Le nouveau Premier ministre israélien Gadi Eisenkot voit Donald Trump mardi 22 décembre en Floride ; l'Iran sera le principal sujet.",
+  "retenir": [
+   "Gadi Eisenkot est Premier ministre d'Israël depuis le 10 décembre 2026.",
+   "Première rencontre avec Donald Trump le 22 décembre à Mar-a-Lago (Floride).",
+   "Sujet principal : l'Iran.",
+   "Visite éclair."
+  ],
+  "contexte": "Seules des télévisions ont été vues sur ce sujet ; à recouper avec presse et radio.",
+  "acteurs": [
+   "Gadi Eisenkot",
+   "Donald Trump"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-22",
+    "label": "Rencontre Eisenkot-Trump"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "BFMTV : \"La principale question à l'ordre du jour sera l'Iran\": première rencontre majeure ce mardi entre Donald Trump",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump/la-principale-question-a-l-ordre-du-jour-sera-l-iran-premiere-rencontre-majeure-ce-mardi-entre-donald-trump-et-le-nouveau-premier-ministre-israelien-gadi-eisenkot_AV-202612210747.html"
+   },
+   {
+    "nom": "France 24 : Israël : Gadi Eisenkot va rencontrer Donald Trump pour la première fois à Mar-a-Lago",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/moyen-orient/20261222-israel-gadi-eisenkot-va-rencontrer-donald-trump-mar-a-lago-etats-unis"
+   },
+   {
+    "nom": "franceinfo : Le nouveau Premier ministre israélien, Gadi Eisenkot, va rencontrer Donald Trump aux Etats-Unis, l'Iran \"princ",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/israel/le-nouveau-premier-ministre-israelien-gadi-eisenkot-va-rencontrer-donald-trump-aux-etats-unis-l-iran-principal-sujet-a-l-ordre-du-jour_8339531.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel Premier ministre israélien rencontre Donald Trump à Mar-a-Lago le 22 décembre 2026 ?",
+    "choix": [
+     "Gadi Eisenkot",
+     "Naftali Bennett",
+     "Yaïr Lapid",
+     "Benny Gantz"
+    ],
+    "bonne": 0,
+    "explication": "Gadi Eisenkot, en poste depuis le 10 décembre, y fait sa première visite à Trump. L'Iran est le principal sujet de la rencontre.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-22-eisenkot-trump-mar-a-lago-iran"
+ },
+ {
+  "titre": "Égypte : tombe de la famille de Ramsès II découverte",
+  "rubrique": "culture",
+  "date": "2026-12-22",
+  "ajoute": "2026-12-22",
+  "croise": false,
+  "resume": "Des archéologues découvrent à Saqqarah, au sud du Caire, les sarcophages de la reine Isis-Néféret et de son fils Khâemouaset.",
+  "retenir": [
+   "Tombeau vieux de 3 000 ans découvert à Saqqarah, au sud du Caire.",
+   "Sarcophages en granite rose de la reine Isis-Néféret et de son fils Khâemouaset.",
+   "Famille de Ramsès II ; Khâemouaset était prince héritier.",
+   "Découverte annoncée le 21 décembre 2026."
+  ],
+  "contexte": "Le Premier ministre égyptien parle d'une « importance exceptionnelle ». Deux télévisions seulement ; presse et radio à recouper.",
+  "acteurs": [
+   "Ramsès II",
+   "Isis-Néféret",
+   "Khâemouaset"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "TF1 Info : Égypte : découverte \"d'une importance exceptionnelle\" d'une tombe liée à la famille de Ramsès II",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/egypte-decouverte-d-une-importance-exceptionnelle-d-une-tombe-liee-a-la-famille-de-ramses-ii-2484043.html"
+   },
+   {
+    "nom": "franceinfo : \"Une découverte magnifique\" : les tombes d'une épouse de Ramsès II et de son fils retrouvées au sud du Caire",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/afrique/egypte/une-decouverte-magnifique-les-tombes-d-une-epouse-de-ramses-ii-et-de-son-fils-retrouvees-au-sud-du-caire_8339183.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel fils de Ramsès II repose dans le tombeau découvert à Saqqarah et annoncé le 21 décembre 2026 ?",
+    "choix": [
+     "Khâemouaset",
+     "Mérenptah",
+     "Amonherkhépeshef",
+     "Séthi"
+    ],
+    "bonne": 0,
+    "explication": "Les sarcophages de la reine Isis-Néféret et de son fils Khâemouaset ont été retrouvés à Saqqarah. Le tombeau a environ 3 000 ans.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-22-egypte-tombe-ramses-ii-saqqarah-khaemouaset"
+ },
+ {
+  "titre": "Soldes d'hiver 2027 : prolongés d'une semaine",
+  "rubrique": "economie",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Sébastien Lecornu annonce sur X une semaine de soldes en plus pour aider les commerçants touchés par les manifestations.",
+  "retenir": [
+   "Le 21 décembre 2026, Sébastien Lecornu annonce la prolongation d'une semaine des soldes d'hiver.",
+   "Les soldes devaient débuter le 6 janvier 2027.",
+   "Le ministre Serge Papin doit signer l'arrêté avant Noël.",
+   "Certains commerçants disent avoir perdu jusqu'à 30 % de chiffre d'affaires."
+  ],
+  "contexte": "La mesure répond aux dégradations et aux manifestations de l'automne. Le Conseil du commerce de France y voit « une vraie opportunité ».",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Serge Papin",
+   "Conseil du commerce de France"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-06",
+    "label": "Début des soldes d'hiver"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Soutien aux commerçants : Les soldes d’hiver seront prolongés d’une semaine",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/economie/4271535-20261221-soutien-commercants-soldes-hiver-prolonges-semaine"
+   },
+   {
+    "nom": "Europe 1 : Soldes d'hiver 2027 : le Premier ministre Sébastien Lecornu annonce une prolongation d'une semaine",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/soldes-dhiver-2027-le-premier-ministre-sebastien-lecornu-annonce-une-prolongation-dune-semaine-1262546"
+   },
+   {
+    "nom": "Sud Radio : Soldes d’hiver : Sébastien Lecornu annonce une prolongation exceptionnelle",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/soutien-aux-commercants-les-soldes-dhiver-prolonges-dune-semaine-annonce-le-premier-ministre"
+   },
+   {
+    "nom": "TF1 Info : Les soldes d'hiver prolongés à la demande du Premier ministre pour \"soutenir les commerçants\"",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/conso/les-soldes-d-hiver-prolonges-d-une-semaine-a-la-demande-du-premier-ministre-pour-soutenir-les-commercants-6-janvier-9-fevrier-2027-2484015.html"
+   },
+   {
+    "nom": "franceinfo : \"C'est une vraie opportunité\", se réjouit le Conseil du commerce de France après la prolongation des soldes d'",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/c-est-une-vraie-opportunite-se-rejouit-le-conseil-du-commerce-de-france-apres-la-prolongation-des-soldes-d-hiver-d-une-semaine_8339537.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "De combien de temps le Premier ministre a-t-il annoncé, le 21 décembre 2026, la prolongation des soldes d'hiver 2027 ?",
+    "choix": [
+     "Trois jours",
+     "Une semaine",
+     "Deux semaines",
+     "Un mois"
+    ],
+    "bonne": 1,
+    "explication": "Sébastien Lecornu a annoncé sur X une semaine de soldes supplémentaire. Elle vise à soutenir les commerçants touchés par les dégradations de l'automne.",
+    "difficulte": 1
+   }
+  ],
+  "id": "2026-12-21-soldes-hiver-2027-prolonges-une-semaine"
+ },
+ {
+  "titre": "Royaume-Uni : le « Pelicot britannique » condamné à la prison à vie",
+  "rubrique": "international",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Philip Young, ancien élu conservateur, est condamné le 21 décembre à la prison à vie pour avoir drogué et violé sa femme Joanne et l'avoir livrée à des inconnus.",
+  "retenir": [
+   "Philip Young condamné le 21 décembre 2026 à la prison à vie.",
+   "Peine assortie d'au moins 24 ans de prison (Le Monde).",
+   "Il a drogué et violé son ex-femme Joanne pendant 13 ans.",
+   "Joanne Young a levé son droit à l'anonymat, comme Gisèle Pelicot.",
+   "Première affaire de soumission chimique de cette ampleur au Royaume-Uni."
+  ],
+  "contexte": "L'affaire rappelle celle des viols de Mazan. Young recrutait des hommes en ligne pour abuser de sa femme.",
+  "acteurs": [
+   "Philip Young",
+   "Joanne Young",
+   "Gisèle Pelicot"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Royaume-Uni : L’ex-prince Andrew fait une apparition en visio, comme victime, à un procès",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/royaume-uni/4271525-20261221-royaume-uni-ex-prince-andrew-fait-apparition-visio-comme-victime-proces"
+   },
+   {
+    "nom": "BFMTV : Un Britannique condamné à la prison à vie pour des viols par soumission chimique sur sa femme",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/video-un-britannique-condamne-a-la-prison-a-vie-pour-des-viols-par-soumission-chimique-sur-sa-femme_VN-202612210702.html"
+   },
+   {
+    "nom": "Europe 1 : Royaume-Uni : prison à vie pour Philip Young ayant drogué et violé sa femme, livrée à des inconnus",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/royaume-uni-prison-a-vie-pour-philip-young-ayant-drogue-et-viole-sa-femme-livree-a-des-inconnus-1262564"
+   },
+   {
+    "nom": "Le Monde : Royaume-Uni : au-delà de la condamnation de Philip Young, le « Pelicot britannique », une série d’affaires com",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html"
+   },
+   {
+    "nom": "TF1 Info : L'ex-élu britannique Philip Young condamné à la prison à vie pour avoir drogué, violé et livré sa femme à des ",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/royaume-uni-l-ex-elu-philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-a-des-inconnus-2483992.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Pendant combien d'années Philip Young a-t-il drogué et violé son ex-femme, selon sa condamnation du 21 décembre 2026 ?",
+    "choix": [
+     "Cinq ans",
+     "Huit ans",
+     "Treize ans",
+     "Vingt ans"
+    ],
+    "bonne": 2,
+    "explication": "Philip Young a agi pendant treize ans sur Joanne et l'a livrée à des inconnus recrutés en ligne. Il a été condamné à la prison à vie le 21 décembre 2026.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-21-royaume-uni-philip-young-prison-a-vie"
+ },
+ {
+  "acteurs": [
+   "Dior",
+   "Sylvain Chomet",
+   "Robert Pattinson"
+  ],
+  "ajoute": "2026-12-21",
+  "contexte": "Source unique (La Réclame, 17 décembre 2026) ; chaîne de diffusion non précisée.",
+  "croise": false,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Sylvain Chomet",
+     "Michel Ocelot",
+     "Michel Gondry",
+     "Rémi Chayé"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel réalisateur a dessiné à la main le court-métrage animé de Noël 2026 de la maison Dior ?",
+    "explication": "Sylvain Chomet a signé le court-métrage animé de Noël 2026 de Dior, dessiné à la main. Il imagine une rencontre entre Christian Dior et Marlene Dietrich."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Robert Pattinson",
+     "Timothée Chalamet",
+     "Cillian Murphy",
+     "Paul Mescal"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel acteur assure la narration du court-métrage animé de Noël 2026 de Dior ?",
+    "explication": "Robert Pattinson est le narrateur du film de Noël 2026 de Dior. Louis Garrel, Camille Cottin, Rihanna et Josh O'Connor y prêtent aussi leur voix."
+   }
+  ],
   "resume": "Pour Noël 2026, Dior diffuse un court-métrage animé dessiné à la main par Sylvain Chomet, avec Robert Pattinson en narrateur.",
   "retenir": [
    "Marque : Dior ; campagne de fin d'année diffusée en décembre 2026",
@@ -12,13 +472,7 @@
    "Narration : Robert Pattinson ; voix de Louis Garrel, Camille Cottin, Rihanna et Josh O'Connor",
    "Histoire : rencontre imaginée entre Christian Dior et Marlene Dietrich, robe à confectionner en une nuit"
   ],
-  "contexte": "Source unique (La Réclame, 17 décembre 2026) ; chaîne de diffusion non précisée.",
-  "acteurs": [
-   "Dior",
-   "Sylvain Chomet",
-   "Robert Pattinson"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "La Réclame : Les meilleures pubs de Noël 2026",
@@ -26,40 +480,34 @@
     "url": "https://lareclame.fr/top-campagnes-noel-2026-345140"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel réalisateur a dessiné à la main le court-métrage animé de Noël 2026 de la maison Dior ?",
-    "choix": [
-     "Sylvain Chomet",
-     "Michel Ocelot",
-     "Michel Gondry",
-     "Rémi Chayé"
-    ],
-    "bonne": 0,
-    "explication": "Sylvain Chomet a signé le court-métrage animé de Noël 2026 de Dior, dessiné à la main. Il imagine une rencontre entre Christian Dior et Marlene Dietrich.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Quel acteur assure la narration du court-métrage animé de Noël 2026 de Dior ?",
-    "choix": [
-     "Robert Pattinson",
-     "Timothée Chalamet",
-     "Cillian Murphy",
-     "Paul Mescal"
-    ],
-    "bonne": 0,
-    "explication": "Robert Pattinson est le narrateur du film de Noël 2026 de Dior. Louis Garrel, Camille Cottin, Rihanna et Josh O'Connor y prêtent aussi leur voix.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Pub de Noël Dior : un court-métrage animé signé Sylvain Chomet",
   "id": "2026-12-21-pub-noel-dior-court-metrage-sylvain-chomet"
  },
  {
-  "titre": "Pub de Noël Barbour : « Warm Wishes » avec Wallace et Gromit",
-  "rubrique": "medias",
-  "date": "2026-12-21",
+  "acteurs": [
+   "Barbour",
+   "Aardman",
+   "Wallace et Gromit"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Source unique (La Réclame, 17 décembre 2026) ; chaîne de diffusion non précisée.",
   "croise": false,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Barbour",
+     "Burberry",
+     "Levi's",
+     "Heinz"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle marque a réalisé « Warm Wishes », son film de Noël 2026 avec Wallace et Gromit ?",
+    "explication": "Barbour a lancé « Warm Wishes » en décembre 2026, un film en stop-motion avec Wallace et Gromit et le studio Aardman. Une collection capsule en édition limitée accompagne la campagne."
+   }
+  ],
   "resume": "Barbour fête Noël 2026 avec « Warm Wishes », un film en stop-motion avec Wallace et Gromit, réalisé avec le studio Aardman.",
   "retenir": [
    "Marque : Barbour ; campagne « Warm Wishes », décembre 2026",
@@ -67,13 +515,7 @@
    "Réalisation : Steve Harding-Hill, en stop-motion",
    "Invention du film : le « Walk-o-matic » ; collection capsule en édition limitée"
   ],
-  "contexte": "Source unique (La Réclame, 17 décembre 2026) ; chaîne de diffusion non précisée.",
-  "acteurs": [
-   "Barbour",
-   "Aardman",
-   "Wallace et Gromit"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "La Réclame : Les meilleures pubs de Noël 2026",
@@ -81,28 +523,99 @@
     "url": "https://lareclame.fr/top-campagnes-noel-2026-345140"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle marque a réalisé « Warm Wishes », son film de Noël 2026 avec Wallace et Gromit ?",
-    "choix": [
-     "Barbour",
-     "Burberry",
-     "Levi's",
-     "Heinz"
-    ],
-    "bonne": 0,
-    "explication": "Barbour a lancé « Warm Wishes » en décembre 2026, un film en stop-motion avec Wallace et Gromit et le studio Aardman. Une collection capsule en édition limitée accompagne la campagne.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Pub de Noël Barbour : « Warm Wishes » avec Wallace et Gromit",
   "id": "2026-12-21-pub-noel-barbour-wallace-et-gromit-aardman"
  },
  {
-  "titre": "Détroit d'Ormuz : un pétrolier et un vraquier touchés par des projectiles",
-  "rubrique": "international",
+  "titre": "Projet d'attentat contre LFI : deux jeunes mis en examen",
+  "rubrique": "societe",
   "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Deux jeunes de 17 et 18 ans, liés au « nihilisme violent », ont été écroués pour un projet terroriste visant notamment le siège de LFI.",
+  "retenir": [
+   "Deux suspects de 17 et 18 ans mis en examen le 21 novembre 2026 et écroués.",
+   "Projet visant notamment le siège de La France insoumise et des personnalités politiques.",
+   "Les suspects seraient rattachés à la mouvance du « nihilisme violent ».",
+   "Laurent Nuñez a confirmé l'affaire le 20 décembre sur France Inter.",
+   "LFI accuse Nuñez de minimiser les menaces."
+  ],
+  "contexte": "Cette mouvance est née en ligne et valorise l'ultraviolence. 20 Minutes évoque aussi de la ricine que les suspects envisageaient d'utiliser.",
+  "acteurs": [
+   "Laurent Nuñez",
+   "La France insoumise",
+   "Manuel Bompard",
+   "DGSI",
+   "Parquet antiterroriste"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Qu’est-ce que le « nihilisme violent », cette mouvance qui place des ados dans le viseur de l’antiterrorisme ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4271506-20261221-nihilisme-violent-mouvance-place-ados-viseur-antiterrorisme"
+   },
+   {
+    "nom": "Libération : Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/deux-jeunes-hommes-mis-en-examen-pour-un-projet-dattentat-qui-visait-notamment-la-france-insoumise-20261220_EVY7G26E3FA3FJN6VFPDK552SE/"
+   },
+   {
+    "nom": "Europe 1 : Projet d'attentat : Laurent Nuñez accusé par LFI de «minimiser» les menaces, «des personnalités du RN» égaleme",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/projet-dattentat-laurent-nunez-accuse-par-lfi-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen-1262456"
+   },
+   {
+    "nom": "RMC : Un projet terroriste contre des responsables politiques de la France insoumise",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/politique/video-un-projet-terroriste-contre-des-responsables-politiques-de-la-france-insoumise_VN-202612210451.html"
+   },
+   {
+    "nom": "franceinfo : Projet d'attentat déjoué : le nihilisme violent est une \"mouvance transnationale\" et \"essentiellement numériqu",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/terrorisme/le-nihilisme-violent-est-une-mouvance-transnationale-et-essentiellement-numerique-explique-une-specialiste_8338335.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle mouvance les deux suspects mis en examen pour un projet d'attentat contre LFI auraient-ils rejoint, selon les médias du 21 décembre 2026 ?",
+    "choix": [
+     "Le nihilisme violent",
+     "L'ultradroite identitaire",
+     "Le djihadisme en ligne",
+     "L'écoterrorisme"
+    ],
+    "bonne": 0,
+    "explication": "Les deux jeunes de 17 et 18 ans, écroués après leur mise en examen le 21 novembre, seraient liés au « nihilisme violent ». Cette mouvance née en ligne glorifie l'ultraviolence.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-21-projet-attentat-lfi-nihilisme-violent"
+ },
+ {
+  "acteurs": [
+   "Détroit d'Ormuz",
+   "Iran"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Origine des tirs non précisée dans les sources lues.",
   "croise": false,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Un pétrolier et un vraquier",
+     "Un porte-conteneurs et un méthanier",
+     "Deux cargos de croisière",
+     "Un ferry et un chalutier"
+    ],
+    "difficulte": 3,
+    "enonce": "Quels types de navires ont été touchés par des projectiles dans le détroit d'Ormuz, selon les informations du 21 décembre 2026 ?",
+    "explication": "Un pétrolier et un vraquier ont été touchés par des projectiles dans le détroit d'Ormuz, provoquant des incendies sans victime. L'agence britannique de sécurité maritime a appelé à la prudence."
+   }
+  ],
   "resume": "Deux navires, un pétrolier et un vraquier, ont signalé un incendie à bord après des tirs de projectiles dans le détroit d'Ormuz, sans faire de victime.",
   "retenir": [
    "Un pétrolier et un vraquier touchés par des projectiles dans le détroit d'Ormuz",
@@ -110,12 +623,7 @@
    "L'agence britannique de sécurité maritime appelle les navigants à la « prudence »",
    "Contexte : guerre au Moyen-Orient, tensions avec l'Iran"
   ],
-  "contexte": "Origine des tirs non précisée dans les sources lues.",
-  "acteurs": [
-   "Détroit d'Ormuz",
-   "Iran"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "franceinfo : Deux navires signalent un incendie à bord dans le détroit d'Ormuz, après des tirs de projectile",
@@ -128,28 +636,209 @@
     "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-navires-touches-dans-le-detroit-dormuz-un-mort-lors-du-rassemblement-du-hezbollah-au-liban-les-dernieres-infos-8a2b5c90-fc36-11f1-a606-fb5dc38b9a4b"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quels types de navires ont été touchés par des projectiles dans le détroit d'Ormuz, selon les informations du 21 décembre 2026 ?",
-    "choix": [
-     "Un pétrolier et un vraquier",
-     "Un porte-conteneurs et un méthanier",
-     "Deux cargos de croisière",
-     "Un ferry et un chalutier"
-    ],
-    "bonne": 0,
-    "explication": "Un pétrolier et un vraquier ont été touchés par des projectiles dans le détroit d'Ormuz, provoquant des incendies sans victime. L'agence britannique de sécurité maritime a appelé à la prudence.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Détroit d'Ormuz : un pétrolier et un vraquier touchés par des projectiles",
   "id": "2026-12-21-ormuz-petrolier-vraquier-projectiles"
  },
  {
-  "titre": "Macron au Liban auprès des Casques bleus français de la Finul",
+  "titre": "ONU : Catherine Pollard recommandée pour diriger l'organisation par intérim",
   "rubrique": "international",
   "date": "2026-12-21",
-  "ajoute": "2026-12-21",
+  "ajoute": "2026-12-22",
   "croise": true,
+  "resume": "Faute d'accord après onze votes, le Conseil de sécurité recommande la Guyanienne Catherine Pollard pour diriger l'ONU par intérim dès le 1er janvier.",
+  "retenir": [
+   "Le 21 décembre 2026, le Conseil de sécurité recommande Catherine Pollard (Guyana) pour l'intérim.",
+   "Onze scrutins sur la succession d'António Guterres ont échoué.",
+   "L'intérim doit durer au moins deux mois à partir du 1er janvier.",
+   "Le mandat de Guterres (Portugal) s'achève le 31 décembre."
+  ],
+  "contexte": "Le Conseil de sécurité n'a pas réussi à désigner un nouveau secrétaire général. Pollard est une haute fonctionnaire de l'ONU.",
+  "acteurs": [
+   "Catherine Pollard",
+   "António Guterres",
+   "Conseil de sécurité de l'ONU"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-31",
+    "label": "Fin du mandat de Guterres"
+   },
+   {
+    "date": "2027-01-01",
+    "label": "Début de l'intérim de Pollard"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : ONU : La Guyanienne Catherine Pollard pressentie pour succéder provisoirement à António Guterres",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4271555-20261222-onu-guyanienne-catherine-pollard-pressentie-succeder-provisoirement-antonio-guterres"
+   },
+   {
+    "nom": "BFMTV : Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/video-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_VN-202612210724.html"
+   },
+   {
+    "nom": "France 24 : 🔴 ONU : la Guyanienne Catherine Pollard désignée pour assurer la présidence par intérim",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres"
+   },
+   {
+    "nom": "Libération : Qui est Catherine Pollard, recommandée par le Conseil de sécurité pour un CDD de courte durée à la tête de l’O",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/qui-est-catherine-pollard-pressentie-pour-etre-la-premiere-femme-a-la-tete-de-lonu-pour-un-cdd-de-courte-duree-20261221_NSZW2766FVF6LHCP26XFQWV4PU/"
+   },
+   {
+    "nom": "RFI : ONU: le Conseil de sécurité recommande de nommer Catherine Pollard secrétaire générale par intérim",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/monde/20261221-onu-le-conseil-de-s%C3%A9curit%C3%A9-recommande-de-nommer-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim"
+   },
+   {
+    "nom": "franceinfo : La diplomate du Guyana Catherine Pollard recommandée par le Conseil de sécurité pour diriger l'ONU par intérim",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/onu/la-diplomate-du-guyana-catherine-pollard-recommandee-par-le-conseil-de-securite-pour-diriger-l-onu-par-interim_8339192.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui le Conseil de sécurité de l'ONU a-t-il recommandé le 21 décembre 2026 pour diriger l'ONU par intérim ?",
+    "choix": [
+     "Catherine Pollard",
+     "Lana Nusseibeh",
+     "Amina Mohammed",
+     "Rebeca Grynspan"
+    ],
+    "bonne": 0,
+    "explication": "Le 21 décembre 2026, la Guyanienne Catherine Pollard a été recommandée après onze votes infructueux. Elle assurerait l'intérim au moins deux mois dès le 1er janvier.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Après combien de scrutins infructueux le Conseil de sécurité a-t-il recommandé un intérim à la tête de l'ONU le 21 décembre 2026 ?",
+    "choix": [
+     "Cinq",
+     "Huit",
+     "Onze",
+     "Quinze"
+    ],
+    "bonne": 2,
+    "explication": "Le Conseil de sécurité a tenu onze votes sans désigner de successeur à António Guterres. Il a donc recommandé une solution provisoire de deux mois minimum.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-21-onu-catherine-pollard-interim-guterres"
+ },
+ {
+  "titre": "Morbihan : l'enfant placé Denzel va être confié à sa famille",
+  "rubrique": "societe",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Après quatre jours de blocages près de Pontivy, Denzel, 9 ans, devrait être confié à ses grands-parents ou sa tante avant Noël.",
+  "retenir": [
+   "Denzel, 9 ans, placé le 17 décembre 2026 par le parquet de Lorient.",
+   "Il a dénoncé des violences physiques et sexuelles dans sa famille.",
+   "Quatre jours de blocages parfois violents autour de Pontivy (Morbihan).",
+   "Il doit être confié à sa famille avant Noël ; décision attendue mercredi."
+  ],
+  "contexte": "La communauté des gens du voyage a bloqué les routes du centre de la Bretagne. Le calme est revenu lundi.",
+  "acteurs": [
+   "Denzel",
+   "Parquet de Lorient",
+   "Aide sociale à l'enfance",
+   "Maire de Pontivy"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-23",
+    "label": "Décision attendue sur l'accueil de Denzel"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Gens du voyage : L’enfant placé de la communauté va être confié à des membres de sa famille",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/justice/4271527-20261221-gens-voyage-enfant-place-communaute-va-etre-confie-membres-famille"
+   },
+   {
+    "nom": "Europe 1 : Bretagne : l'enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/bretagne-lenfant-place-de-la-communaute-des-gens-du-voyage-va-etre-confie-a-des-membres-de-sa-famille-1262549"
+   },
+   {
+    "nom": "France Inter : Morbihan : l'enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/morbihan-l-enfant-place-de-la-communaute-des-gens-du-voyage-doit-etre-confie-a-des-membres-de-sa-famille-7755749"
+   },
+   {
+    "nom": "Le Figaro : À Pontivy, l’explosion de colère de la communauté des gens du voyage, après le placement en urgence d’un enfan",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/actualite-france/a-pontivy-l-explosion-de-colere-de-la-communaute-des-gens-du-voyage-apres-le-placement-en-urgence-d-un-enfant-20261221"
+   },
+   {
+    "nom": "franceinfo : Denzel, l'enfant placé de la communauté des gens du voyage dans le Morbihan, pourrait être confié à des membre",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/denzel-l-enfant-place-de-la-communaute-des-gens-du-voyage-pourrait-etre-confie-a-sa-famille-avant-noel_8339066.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Près de quelle ville du Morbihan les gens du voyage ont-ils bloqué des routes après le placement de Denzel le 17 décembre 2026 ?",
+    "choix": [
+     "Pontivy",
+     "Vannes",
+     "Ploërmel",
+     "Lorient"
+    ],
+    "bonne": 0,
+    "explication": "Les blocages, parfois violents, se sont déroulés près de Pontivy pendant quatre jours. Le placement avait été décidé par le parquet de Lorient.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-21-morbihan-denzel-gens-du-voyage-pontivy"
+ },
+ {
+  "acteurs": [
+   "Emmanuel Macron",
+   "Finul",
+   "Hezbollah"
+  ],
+  "ajoute": "2026-12-21",
+  "contexte": "Le mandat de la Finul prend fin dans une dizaine de jours.",
+  "croise": true,
+  "date": "2026-12-21",
+  "echeances": [
+   {
+    "date": "2026-12-31",
+    "label": "Fin du mandat de la Finul"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "La Monusco (Congo)",
+     "La Finul (Liban)",
+     "La Minusca (Centrafrique)",
+     "La Minurso (Sahara occidental)"
+    ],
+    "difficulte": 2,
+    "enonce": "Auprès de quelle force de l'ONU Emmanuel Macron est-il attendu le 21 décembre 2026 pour fêter Noël avec les troupes ?",
+    "explication": "Macron rend visite le 21 décembre 2026 aux soldats français de la Finul au Liban, pour son dernier Noël de président avec les troupes. La force onusienne prépare son retrait après un vote du Conseil de sécurité."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "38 ans",
+     "43 ans",
+     "48 ans",
+     "53 ans"
+    ],
+    "difficulte": 3,
+    "enonce": "Depuis combien d'années les Casques bleus de la Finul sont-ils présents au Liban, avant l'imminent retrait annoncé en décembre 2026 ?",
+    "explication": "BFMTV parle d'un retrait imminent « après 48 ans » de présence de la Finul au Liban. Le Conseil de sécurité de l'ONU a voté une résolution encadrant ce départ."
+   }
+  ],
   "resume": "Emmanuel Macron est attendu le lundi 21 décembre 2026 au Liban auprès des soldats français de la Finul, dont le retrait approche après 48 ans de présence.",
   "retenir": [
    "Visite de Macron le lundi 21 décembre 2026 auprès du contingent français de la Finul",
@@ -157,18 +846,7 @@
    "Résolution du Conseil de sécurité de l'ONU encadrant le départ de la Finul (après 48 ans de présence)",
    "Dimanche 20 décembre : environ 200 000 personnes au rassemblement du Hezbollah à Beyrouth, contre son désarmement"
   ],
-  "contexte": "Le mandat de la Finul prend fin dans une dizaine de jours.",
-  "acteurs": [
-   "Emmanuel Macron",
-   "Finul",
-   "Hezbollah"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-31",
-    "label": "Fin du mandat de la Finul"
-   }
-  ],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban",
@@ -196,40 +874,211 @@
     "url": "https://www.rfi.fr/fr/moyen-orient/20261220-emmanuel-macron-attendu-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Auprès de quelle force de l'ONU Emmanuel Macron est-il attendu le 21 décembre 2026 pour fêter Noël avec les troupes ?",
-    "choix": [
-     "La Monusco (Congo)",
-     "La Finul (Liban)",
-     "La Minusca (Centrafrique)",
-     "La Minurso (Sahara occidental)"
-    ],
-    "bonne": 1,
-    "explication": "Macron rend visite le 21 décembre 2026 aux soldats français de la Finul au Liban, pour son dernier Noël de président avec les troupes. La force onusienne prépare son retrait après un vote du Conseil de sécurité.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Depuis combien d'années les Casques bleus de la Finul sont-ils présents au Liban, avant l'imminent retrait annoncé en décembre 2026 ?",
-    "choix": [
-     "38 ans",
-     "43 ans",
-     "48 ans",
-     "53 ans"
-    ],
-    "bonne": 2,
-    "explication": "BFMTV parle d'un retrait imminent « après 48 ans » de présence de la Finul au Liban. Le Conseil de sécurité de l'ONU a voté une résolution encadrant ce départ.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Macron au Liban auprès des Casques bleus français de la Finul",
   "id": "2026-12-21-macron-liban-finul-noel-troupes"
  },
  {
-  "titre": "Fraudes à la consommation : 12 milliards d'euros de préjudice en 2026",
-  "rubrique": "economie",
+  "titre": "Libye : Saddam Haftar succède à son père à la tête de l'armée",
+  "rubrique": "international",
   "date": "2026-12-21",
-  "ajoute": "2026-12-21",
+  "ajoute": "2026-12-22",
   "croise": false,
+  "resume": "Le Parlement de l'est libyen désigne Saddam Haftar, fils du maréchal Khalifa Haftar, à la tête de l'Armée nationale libyenne.",
+  "retenir": [
+   "Vote du Parlement le lundi 21 décembre 2026.",
+   "Saddam Haftar, environ 35 ans, benjamin de la fratrie, succède à son père.",
+   "Il dirige l'Armée nationale libyenne (ANL)."
+  ],
+  "contexte": "Deux médias (France 24, RFI) ; presse à recouper.",
+  "acteurs": [
+   "Saddam Haftar",
+   "Khalifa Haftar"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Le fils du maréchal Haftar prend la tête de l'armée libyenne",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261221-le-fils-du-mar%C3%A9chal-haftar-prend-la-t%C3%AAte-de-l-arm%C3%A9e-libyenne"
+   },
+   {
+    "nom": "RFI : En Libye, Saddam Haftar va succéder à son père à la tête de l'armée",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/afrique/20261221-en-libye-saddam-haftar-va-succ%C3%A9der-%C3%A0-son-p%C3%A8re-%C3%A0-la-t%C3%AAte-de-l-arm%C3%A9e"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui succède au maréchal Khalifa Haftar à la tête de l'armée libyenne, selon le vote du 21 décembre 2026 ?",
+    "choix": [
+     "Saddam Haftar",
+     "Khaled Haftar",
+     "Abdelhamid Dbeibah",
+     "Aguila Saleh"
+    ],
+    "bonne": 0,
+    "explication": "Son fils Saddam Haftar, environ 35 ans, a été désigné après un vote du Parlement. Il dirige désormais l'Armée nationale libyenne.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-21-libye-saddam-haftar-chef-armee"
+ },
+ {
+  "titre": "Présidentielle 2027 : Amine Kessaci quitte la direction des Écologistes",
+  "rubrique": "politique",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Amine Kessaci quitte son poste de porte-parole des Écologistes pour protester contre l'accord avec LFI pour 2027.",
+  "retenir": [
+   "Le 21 décembre 2026, Amine Kessaci annonce quitter son poste de porte-parole des Écologistes.",
+   "Il occupait la fonction depuis deux mois.",
+   "Il refuse l'accord conclu avec LFI pour la présidentielle 2027.",
+   "La trésorière Samia Lakehal part aussi.",
+   "Kessaci est un militant marseillais contre le narcotrafic."
+  ],
+  "contexte": "Marine Tondelier a conclu un rapprochement avec La France insoumise. Kessaci dit rester « profondément écologiste ».",
+  "acteurs": [
+   "Amine Kessaci",
+   "Samia Lakehal",
+   "Marine Tondelier",
+   "Jean-Luc Mélenchon"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Présidentielle 2027 : Amine Kessaci quitte ses fonctions de porte-parole des Écologistes, après l’accord avec ",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4271505-20261221-presidentielle-2027-amine-kessaci-quitte-fonctions-porte-parole-ecologistes-apres-accord-lfi"
+   },
+   {
+    "nom": "Libération : Amine Kessaci et Samia Lakehal quittent leurs postes chez les Ecologistes",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/elections/amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-20261221_YBYHEF6CMZG3VA76NUYWZXZ3AM/"
+   },
+   {
+    "nom": "Europe 1 : Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes-apres-leur-rapprochement-avec-lfi-1262465"
+   },
+   {
+    "nom": "franceinfo : \"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle fonction Amine Kessaci a-t-il quittée le 21 décembre 2026 chez les Écologistes ?",
+    "choix": [
+     "Porte-parole",
+     "Secrétaire national",
+     "Trésorier",
+     "Candidat à la présidentielle"
+    ],
+    "bonne": 0,
+    "explication": "Amine Kessaci a quitté son poste de porte-parole, qu'il occupait depuis deux mois. Il refuse l'accord des Écologistes avec LFI pour la présidentielle 2027.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel désaccord a poussé Amine Kessaci à quitter la direction des Écologistes le 21 décembre 2026 ?",
+    "choix": [
+     "L'accord avec LFI",
+     "Le choix de Marine Tondelier",
+     "La ligne sur le nucléaire",
+     "Le financement du parti"
+    ],
+    "bonne": 0,
+    "explication": "Il conteste le rapprochement conclu entre les Écologistes et La France insoumise pour 2027. La trésorière Samia Lakehal quitte aussi ses fonctions.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-21-kessaci-quitte-ecologistes-accord-lfi"
+ },
+ {
+  "titre": "Grippe : l'offre de soins renforcée les 24 et 31 décembre",
+  "rubrique": "sciences",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Face à la triple épidémie de grippe, Covid-19 et bronchiolite, la ministre de la Santé renforce l'offre de soins avant les urgences pendant les fêtes.",
+  "retenir": [
+   "Annonce de Stéphanie Rist le 21 décembre 2026.",
+   "Soins de garde renforcés les 24 et 31 décembre.",
+   "Trois virus circulent : grippe, Covid-19 et bronchiolite.",
+   "Les hôpitaux sont déjà sous tension."
+  ],
+  "contexte": "La grippe touche tout l'Hexagone. La mesure vise à désengorger les urgences.",
+  "acteurs": [
+   "Stéphanie Rist",
+   "Hôpitaux"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-24",
+    "label": "Soins de garde renforcés"
+   },
+   {
+    "date": "2026-12-31",
+    "label": "Soins de garde renforcés"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Grippe : Les hôpitaux déjà sous tension, l’offre de soins en amont des urgences renforcée",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sante/4271515-20261221-grippe-hopitaux-deja-sous-tension-offre-soins-amont-urgences-renforcee"
+   },
+   {
+    "nom": "Europe 1 : Grippe : la ministre de la Santé entend «renforcer» l'offre de soins en amont des urgences",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sante/grippe-la-ministre-de-la-sante-entend-renforcer-loffre-de-soins-en-amont-des-urgences-1262567"
+   },
+   {
+    "nom": "TF1 Info : Épidémie de grippe : l'offre de soins \"renforcée\" pour les fêtes, annonce la ministre de la Santé",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/epidemie-de-grippe-l-offre-de-soins-renforcee-pour-les-fetes-annonce-la-ministre-de-la-sante-stephanie-rist-2484050.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quels jours l'offre de soins de garde est-elle renforcée, selon l'annonce de Stéphanie Rist du 21 décembre 2026 ?",
+    "choix": [
+     "Les 24 et 31 décembre",
+     "Les 25 et 26 décembre",
+     "Les 24 et 25 décembre",
+     "Les 31 décembre et 1er janvier"
+    ],
+    "bonne": 0,
+    "explication": "La ministre de la Santé renforce les soins de garde les 24 et 31 décembre. L'objectif est de soulager les urgences face à la grippe, au Covid-19 et à la bronchiolite.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-21-grippe-hopitaux-offre-de-soins-24-31-decembre"
+ },
+ {
+  "acteurs": [
+   "DGCCRF"
+  ],
+  "ajoute": "2026-12-21",
+  "contexte": "Le taux exact de personnes touchées diffère légèrement selon les médias (35 % ou près d'un sur trois).",
+  "croise": false,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "4 milliards d'euros",
+     "8 milliards d'euros",
+     "12 milliards d'euros",
+     "20 milliards d'euros"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel montant les fraudes à la consommation ont-elles coûté aux Français sur un an, selon l'enquête de la DGCCRF de décembre 2026 ?",
+    "explication": "Selon la DGCCRF, les fraudes à la consommation ont coûté 12 milliards d'euros aux Français en 2026. Environ un consommateur sur trois en a été victime."
+   }
+  ],
   "resume": "Selon la DGCCRF, les fraudes à la consommation ont coûté 12 milliards d'euros aux Français en 2026, avec environ un Français sur trois touché.",
   "retenir": [
    "Préjudice de 12 milliards d'euros sur un an (enquête DGCCRF, décembre 2026)",
@@ -237,11 +1086,7 @@
    "Arnaques, mensonges sur la qualité des produits",
    "DGCCRF : Direction générale de la Concurrence, de la Consommation et de la Répression des fraudes"
   ],
-  "contexte": "Le taux exact de personnes touchées diffère légèrement selon les médias (35 % ou près d'un sur trois).",
-  "acteurs": [
-   "DGCCRF"
-  ],
-  "echeances": [],
+  "rubrique": "economie",
   "sources": [
    {
     "nom": "Europe 1 : Arnaques, mensonges sur la qualité... Les fraudes à la consommation ont coûté 12 milliards d'euros aux Français en 2026",
@@ -254,28 +1099,45 @@
     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/etude-arnaques-5989565"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel montant les fraudes à la consommation ont-elles coûté aux Français sur un an, selon l'enquête de la DGCCRF de décembre 2026 ?",
-    "choix": [
-     "4 milliards d'euros",
-     "8 milliards d'euros",
-     "12 milliards d'euros",
-     "20 milliards d'euros"
-    ],
-    "bonne": 2,
-    "explication": "Selon la DGCCRF, les fraudes à la consommation ont coûté 12 milliards d'euros aux Français en 2026. Environ un consommateur sur trois en a été victime.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Fraudes à la consommation : 12 milliards d'euros de préjudice en 2026",
   "id": "2026-12-21-fraudes-consommation-12-milliards-dgccrf"
  },
  {
-  "titre": "Mort de Frankie Valli, chanteur des Four Seasons, à 92 ans",
-  "rubrique": "culture",
-  "date": "2026-12-21",
+  "acteurs": [
+   "Frankie Valli",
+   "The Four Seasons"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Les médias divergent sur le jour du décès (dimanche 20 ou lundi 21 décembre 2026).",
   "croise": true,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "The Beach Boys",
+     "The Four Seasons",
+     "The Four Tops",
+     "The Temptations"
+    ],
+    "difficulte": 1,
+    "enonce": "De quel groupe le chanteur Frankie Valli, mort en décembre 2026 à 92 ans, était-il le chanteur principal ?",
+    "explication": "Frankie Valli était le chanteur principal des Four Seasons, quatuor créé en 1960. Il avait prêté sa voix de tête à des tubes comme « Can't Take My Eyes Off You »."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "88 ans",
+     "90 ans",
+     "92 ans",
+     "95 ans"
+    ],
+    "difficulte": 2,
+    "enonce": "À quel âge le chanteur Frankie Valli est-il mort, selon l'annonce de ses proches en décembre 2026 ?",
+    "explication": "Frankie Valli est mort à 92 ans, selon le communiqué de sa famille et du groupe. Le jour exact du décès (20 ou 21 décembre 2026) diffère selon les médias."
+   }
+  ],
   "resume": "Frankie Valli, chanteur principal des Four Seasons et voix de « Can't Take My Eyes Off You », est mort à 92 ans, ont annoncé ses proches.",
   "retenir": [
    "Frankie Valli, chanteur principal des Four Seasons, est mort à 92 ans",
@@ -283,12 +1145,7 @@
    "Tube : « Can't Take My Eyes Off You »",
    "Groupe The Four Seasons créé en 1960"
   ],
-  "contexte": "Les médias divergent sur le jour du décès (dimanche 20 ou lundi 21 décembre 2026).",
-  "acteurs": [
-   "Frankie Valli",
-   "The Four Seasons"
-  ],
-  "echeances": [],
+  "rubrique": "culture",
   "sources": [
    {
     "nom": "BFMTV : Frankie Valli, notamment connu pour \"Can't take my eyes of you\", est mort à 92 ans",
@@ -306,40 +1163,99 @@
     "url": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "De quel groupe le chanteur Frankie Valli, mort en décembre 2026 à 92 ans, était-il le chanteur principal ?",
-    "choix": [
-     "The Beach Boys",
-     "The Four Seasons",
-     "The Four Tops",
-     "The Temptations"
-    ],
-    "bonne": 1,
-    "explication": "Frankie Valli était le chanteur principal des Four Seasons, quatuor créé en 1960. Il avait prêté sa voix de tête à des tubes comme « Can't Take My Eyes Off You ».",
-    "difficulte": 1
-   },
-   {
-    "enonce": "À quel âge le chanteur Frankie Valli est-il mort, selon l'annonce de ses proches en décembre 2026 ?",
-    "choix": [
-     "88 ans",
-     "90 ans",
-     "92 ans",
-     "95 ans"
-    ],
-    "bonne": 2,
-    "explication": "Frankie Valli est mort à 92 ans, selon le communiqué de sa famille et du groupe. Le jour exact du décès (20 ou 21 décembre 2026) diffère selon les médias.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Mort de Frankie Valli, chanteur des Four Seasons, à 92 ans",
   "id": "2026-12-21-frankie-valli-mort-four-seasons"
  },
  {
-  "titre": "Équateur : inondations meurtrières à San Vicente liées à « super El Niño »",
-  "rubrique": "environnement",
+  "titre": "Cyberattaques : Fnac Darty et IKEA préviennent leurs clients",
+  "rubrique": "economie",
   "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Après E. Leclerc, IKEA et Fnac Darty alertent leurs clients d'une possible fuite de coordonnées, le 21 décembre 2026.",
+  "retenir": [
+   "Le 21 décembre 2026, Fnac Darty alerte ses clients d'une possible fuite de données.",
+   "Noms, adresses e-mail et adresses postales susceptibles d'être compromis.",
+   "IKEA et E. Leclerc ont aussi été visés ces derniers jours.",
+   "La Commission de la carte de presse a elle aussi subi un vol de données.",
+   "Fnac Darty ne donne pas le nombre de clients concernés."
+  ],
+  "contexte": "Un expert, Vincent Trély, parle d'une série de cyberattaques « historique ».",
+  "acteurs": [
+   "Fnac Darty",
+   "IKEA",
+   "E. Leclerc",
+   "Vincent Trély"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cyberattaques : Après E. Leclerc, les données des clients d’IKEA et de Fnac-Darty exposées",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4271458-20261221-cyberattaques-apres-e-leclerc-donnees-clients-ikea-fnac-darty-exposees"
+   },
+   {
+    "nom": "Europe 1 : Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d'être compromises",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-detre-compromises-1262438"
+   },
+   {
+    "nom": "France Inter : Fnac Darty, Ikea, E. Leclerc : une série de cyberattaques \"historique\" et \"spectaculaire\", note l'expert Vince",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/fnac-darty-ikea-e-leclerc-une-serie-de-cyberattaques-historique-et-spectaculaire-note-l-expert-vincent-trely-1458350"
+   },
+   {
+    "nom": "Libération : Fnac Darty visé par une cyberattaque, des coordonnées susceptibles d’être compromises",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-detre-compromises-20261221_FMTMPCN2JFCVFL4M42JRT5K2KM/"
+   },
+   {
+    "nom": "TF1 Info : Fnac Darty visé par une cyberattaque, des coordonnées de clients susceptibles d'être compromises",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/conso/fnac-darty-vise-par-une-cyberattaque-des-coordonnees-de-clients-susceptibles-d-etre-compromises-2483982.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel groupe de distribution a alerté ses clients d'une cyberattaque le 21 décembre 2026, après IKEA et E. Leclerc ?",
+    "choix": [
+     "Fnac Darty",
+     "Boulanger",
+     "Carrefour",
+     "Cdiscount"
+    ],
+    "bonne": 0,
+    "explication": "Fnac Darty a prévenu que des noms, e-mails et adresses de clients pouvaient être compromis. Le nombre de personnes concernées n'est pas précisé.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-21-fnac-darty-ikea-cyberattaques-donnees"
+ },
+ {
+  "acteurs": [
+   "Équateur",
+   "San Vicente",
+   "El Niño"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Bilans susceptibles d'évoluer ; aucune source radio consultée.",
   "croise": false,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Esmeraldas",
+     "San Vicente",
+     "Manta",
+     "Guayaquil"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel village d'Équateur a vu ses maisons et son cimetière emportés par des inondations le 18 décembre 2026 ?",
+    "explication": "À San Vicente, quatre cours d'eau ont débordé le 18 décembre 2026, emportant maisons, véhicules et cimetière. Les inondations sont liées au phénomène « super El Niño »."
+   }
+  ],
   "resume": "Des inondations ont emporté maisons et cimetière à San Vicente, en Équateur, le vendredi 18 décembre 2026. Le bilan dépasse 19 morts dans ce village.",
   "retenir": [
    "Vendredi 18 décembre 2026 : quatre cours d'eau débordent à San Vicente (côte pacifique)",
@@ -347,13 +1263,7 @@
    "Au moins 19 morts et un disparu dans le village (bilan évolutif)",
    "Phénomène attribué à « super El Niño » ; le pire reste à venir sur la côte nord (franceinfo)"
   ],
-  "contexte": "Bilans susceptibles d'évoluer ; aucune source radio consultée.",
-  "acteurs": [
-   "Équateur",
-   "San Vicente",
-   "El Niño"
-  ],
-  "echeances": [],
+  "rubrique": "environnement",
   "sources": [
    {
     "nom": "France 24 : El Niño en Équateur : à San Vicente, des inondations meurtrières emportent le cimetière",
@@ -371,28 +1281,92 @@
     "url": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/reportage-en-equateur-les-habitants-desempares-face-aux-inondations-provoquees-par-super-el-nino-et-inquiets-pour-l-avenir_8336712.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel village d'Équateur a vu ses maisons et son cimetière emportés par des inondations le 18 décembre 2026 ?",
-    "choix": [
-     "Esmeraldas",
-     "San Vicente",
-     "Manta",
-     "Guayaquil"
-    ],
-    "bonne": 1,
-    "explication": "À San Vicente, quatre cours d'eau ont débordé le 18 décembre 2026, emportant maisons, véhicules et cimetière. Les inondations sont liées au phénomène « super El Niño ».",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Équateur : inondations meurtrières à San Vicente liées à « super El Niño »",
   "id": "2026-12-21-equateur-super-el-nino-san-vicente-inondations"
  },
  {
-  "titre": "Sébastien Delogu : condamné à deux ans avec sursis, il a fait appel",
-  "rubrique": "politique",
+  "titre": "Dune 3 : projections annulées en Chine après une polémique",
+  "rubrique": "culture",
   "date": "2026-12-21",
-  "ajoute": "2026-12-21",
+  "ajoute": "2026-12-22",
   "croise": false,
+  "resume": "En Chine, les avant-premières et projections de Dune 3 sont annulées à cause d'un costume de Timothée Chalamet inspiré du dalaï-lama.",
+  "retenir": [
+   "Les annulations s'enchaînent en Chine à partir du 21 décembre 2026.",
+   "En cause : un costume de Timothée Chalamet inspiré d'un modèle porté par le dalaï-lama.",
+   "Pékin dénonce des « activités séparatistes » du dalaï-lama."
+  ],
+  "contexte": "La créatrice de costumes a revendiqué cette inspiration. Deux médias seulement (France 24, Libération) ; à recouper.",
+  "acteurs": [
+   "Timothée Chalamet",
+   "Dalaï-lama",
+   "Pékin"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Chine : l'avant-première de \"Dune 3\" annulée après une polémique sur le dalaï-lama",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-chine-l-avant-premi%C3%A8re-de-dune-3-annul%C3%A9e-apr%C3%A8s-une-pol%C3%A9mique-sur-le-dala%C3%AF-lama"
+   },
+   {
+    "nom": "Libération : La sortie du nouveau «Dune» menacée en Chine à cause d’un costume inspiré du dalaï-lama",
+    "type": "presse",
+    "url": "https://www.liberation.fr/culture/cinema/la-sortie-du-nouveau-dune-menacee-en-chine-a-cause-dun-costume-inspire-du-dalai-lama-20261221_XVYVTQBS3VGKXGRIN4XCDG6EWQ/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel pays les avant-premières de Dune 3 ont-elles été annulées après une polémique sur un costume, le 21 décembre 2026 ?",
+    "choix": [
+     "Chine",
+     "Inde",
+     "Corée du Sud",
+     "Japon"
+    ],
+    "bonne": 0,
+    "explication": "En Chine, les projections et avant-premières sont annulées. Le costume de Timothée Chalamet s'inspire d'un modèle du dalaï-lama, ce que Pékin condamne.",
+    "difficulte": 2
+   }
+  ],
+  "id": "2026-12-21-dune-3-chine-avant-premieres-annulees-dalai-lama"
+ },
+ {
+  "acteurs": [
+   "Sébastien Delogu",
+   "LFI"
+  ],
+  "ajoute": "2026-12-21",
+  "contexte": "Faits de divulgation de documents (détail à recouper).",
+  "croise": false,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Sébastien Delogu",
+     "Manuel Bompard",
+     "Louis Boyard",
+     "Thomas Portes"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel député LFI des Bouches-du-Rhône a été condamné le 11 décembre 2026 à deux ans de prison avec sursis ?",
+    "explication": "Sébastien Delogu a été condamné le 11 décembre 2026 à deux ans de prison avec sursis. Il a fait appel et n'est plus la tête de gondole de LFI à Marseille."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Six mois",
+     "Un an",
+     "Deux ans",
+     "Cinq ans"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle peine d'inéligibilité a été prononcée contre le député Sébastien Delogu le 11 décembre 2026, sans exécution immédiate ?",
+    "explication": "Sébastien Delogu a écopé d'un an d'inéligibilité, sans exécution immédiate, en plus de deux ans de prison avec sursis. Il a fait appel de cette condamnation."
+   }
+  ],
   "resume": "Le député LFI Sébastien Delogu a été condamné le 11 décembre 2026 à deux ans de prison avec sursis et un an d'inéligibilité. Il a fait appel.",
   "retenir": [
    "Condamnation le vendredi 11 décembre 2026 : deux ans de prison avec sursis",
@@ -400,12 +1374,7 @@
    "Député LFI des Bouches-du-Rhône ; condamné pour divulgation de documents",
    "Il a fait appel ; il n'est plus la tête de gondole de LFI à Marseille (Le Monde, 21 décembre)"
   ],
-  "contexte": "Faits de divulgation de documents (détail à recouper).",
-  "acteurs": [
-   "Sébastien Delogu",
-   "LFI"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "LCP : Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis",
@@ -418,51 +1387,323 @@
     "url": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel député LFI des Bouches-du-Rhône a été condamné le 11 décembre 2026 à deux ans de prison avec sursis ?",
-    "choix": [
-     "Sébastien Delogu",
-     "Manuel Bompard",
-     "Louis Boyard",
-     "Thomas Portes"
-    ],
-    "bonne": 0,
-    "explication": "Sébastien Delogu a été condamné le 11 décembre 2026 à deux ans de prison avec sursis. Il a fait appel et n'est plus la tête de gondole de LFI à Marseille.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle peine d'inéligibilité a été prononcée contre le député Sébastien Delogu le 11 décembre 2026, sans exécution immédiate ?",
-    "choix": [
-     "Six mois",
-     "Un an",
-     "Deux ans",
-     "Cinq ans"
-    ],
-    "bonne": 1,
-    "explication": "Sébastien Delogu a écopé d'un an d'inéligibilité, sans exécution immédiate, en plus de deux ans de prison avec sursis. Il a fait appel de cette condamnation.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Sébastien Delogu : condamné à deux ans avec sursis, il a fait appel",
   "id": "2026-12-21-delogu-condamne-appel-marseille"
  },
  {
-  "titre": "Handicap : le cumul AAH et ASS maintenu jusqu'à fin 2027",
-  "rubrique": "societe",
+  "titre": "Congrès américain : restrictions sur les exportations de puces vers la Chine",
+  "rubrique": "economie",
   "date": "2026-12-21",
-  "ajoute": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Le Congrès américain adopte une loi limitant les exportations de puces avancées vers la Chine ; Pékin promet une réponse « vigoureuse ».",
+  "retenir": [
+   "Loi adoptée le 21 décembre 2026, à l'unanimité à la Chambre des représentants.",
+   "Elle limite l'exportation de puces avancées pour l'IA, notamment vers la Chine.",
+   "Donald Trump doit encore la promulguer.",
+   "Pékin promet une réponse « vigoureuse » ; l'Europe et les Pays-Bas s'inquiètent."
+  ],
+  "contexte": "Le texte menace la trêve commerciale entre les États-Unis et la Chine. Trump pourrait exercer son droit de veto.",
+  "acteurs": [
+   "Congrès américain",
+   "Donald Trump",
+   "Pékin",
+   "Pays-Bas"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Etats-Unis : Le Congrès adopte une loi pour limiter les exportations de puces IA vers la Chine",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4271540-20261222-etats-unis-congres-adopte-loi-limiter-exportations-puces-ia-vers-chine"
+   },
+   {
+    "nom": "BFMTV : Le Congrès américain adopte à l'unanimité une loi restreignant ses exportations de puces, au risque de provoqu",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/tech/intelligence-artificielle/le-congres-americain-adopte-a-l-unanimite-une-loi-restreignant-ses-exportations-de-puces-au-risque-de-provoquer-une-nouvelle-escalade-commerciale-avec-pekin-et-de-froisser-ses-allies-europeens_AD-202612220044.html"
+   },
+   {
+    "nom": "Le Monde : Le Congrès américain approuve des restrictions sur l’exportation de puces informatiques ; Pékin promet une rép",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/22/le-congres-americain-approuve-des-restrictions-sur-l-exportation-de-puces-informatiques-pekin-promet-une-reponse-vigoureuse_6824140_3210.html"
+   },
+   {
+    "nom": "RFI : Le Congrès américain restreint l'exportation de puces informatiques, la Chine s'agace de la mesure",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261221-le-congr%C3%A8s-am%C3%A9ricain-restreint-l-exportation-de-puces-informatiques-la-chine-s-agace-de-la-mesure"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel produit le Congrès américain a-t-il restreint à l'exportation par une loi adoptée le 21 décembre 2026 ?",
+    "choix": [
+     "Puces avancées",
+     "Terres rares",
+     "Drones civils",
+     "Batteries"
+    ],
+    "bonne": 0,
+    "explication": "La loi vise surtout les puces avancées pour l'IA envoyées vers la Chine. Pékin a promis une réponse « vigoureuse » et Trump doit encore promulguer le texte.",
+    "difficulte": 1
+   }
+  ],
+  "id": "2026-12-21-congres-americain-puces-ia-chine"
+ },
+ {
+  "titre": "Cancer du pancréas : une patiente porte plainte contre Rist et Lecornu",
+  "rubrique": "sciences",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Une patiente de 65 ans réclame en urgence un traitement contre le cancer du pancréas et porte plainte contre la ministre de la Santé et le Premier ministre.",
+  "retenir": [
+   "Plainte déposée le 21 décembre 2026 contre Stéphanie Rist et Sébastien Lecornu.",
+   "Motif : non-assistance à personne en péril.",
+   "Elle saisit la Cour de justice de la République (franceinfo).",
+   "Elle veut accéder au Daraxonrasib, déjà utilisé en Allemagne ou aux États-Unis."
+  ],
+  "contexte": "Les médias donnent son prénom différemment (Valérie ou Stéphanie Paecht) : à recouper. Le traitement rallonge la survie de six mois à plus d'un an selon franceinfo.",
+  "acteurs": [
+   "Stéphanie Rist",
+   "Sébastien Lecornu",
+   "Cour de justice de la République"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France Inter : Une patiente souffrant d'un cancer du pancréas porte plainte contre la ministre de la Santé et le Premier mini",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/une-patiente-atteinte-d-un-cancer-du-pancreas-porte-plainte-contre-la-ministre-de-la-sante-4471180"
+   },
+   {
+    "nom": "Libération : Cancer du pancréas : Stéphanie Paecht porte plainte contre Sébastien Lecornu et Stéphanie Rist pour «non-assis",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-stephanie-paecht-porte-plainte-contre-sebastien-lecornu-et-stephanie-rist-pour-non-assistance-a-personne-en-peril-20261221_KL23MIJWBVBYRNMDQERTP5GGSE/"
+   },
+   {
+    "nom": "franceinfo : Une patiente souffrant d'un cancer du pancréas annonce avoir déposé plainte à la CJR contre la ministre de la ",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/justice/info-radio-france-une-patiente-souffrant-d-un-cancer-du-pancreas-veut-saisir-la-cjr-contre-la-ministre-de-la-sante-stephanie-rist-pour-non-assistance-a-personne-en-peril_8339018.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Pour quel motif une patiente atteinte d'un cancer du pancréas a-t-elle porté plainte contre Stéphanie Rist et Sébastien Lecornu le 21 décembre 2026 ?",
+    "choix": [
+     "Non-assistance à personne en péril",
+     "Mise en danger de la vie d'autrui",
+     "Homicide involontaire",
+     "Abus d'autorité"
+    ],
+    "bonne": 0,
+    "explication": "Elle reproche aux responsables de lui refuser un accès rapide à un traitement prometteur. Sa plainte vise la ministre de la Santé et le Premier ministre.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-21-cancer-pancreas-plainte-rist-lecornu"
+ },
+ {
+  "titre": "Canal+ menace de résilier ses accords de financement du cinéma",
+  "rubrique": "medias",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "En réaction à la hausse de la TVA du budget 2027, Canal+ ouvre la résiliation de ses accords avec le cinéma français.",
+  "retenir": [
+   "Courrier de Canal+ daté du 21 décembre 2026 aux organisations du cinéma.",
+   "Rendez-vous donné en janvier 2027.",
+   "Le groupe de Vincent Bolloré pourrait revenir sur 980 millions d'euros d'engagements.",
+   "Canal+ est le premier financeur du cinéma français."
+  ],
+  "contexte": "La hausse de la TVA sur la télévision payante figure dans le budget 2027.",
+  "acteurs": [
+   "Canal+",
+   "Vincent Bolloré",
+   "Cinéma français"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Rendez-vous avec les organisations du cinéma (janvier)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Canal+ : Suite à la hausse de la TVA, le groupe veut résilier ses accords de financement du cinéma",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/cinema/4271483-20261221-canal-suite-hausse-tva-groupe-veut-resilier-accords-financement-cinema"
+   },
+   {
+    "nom": "Le Monde : Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html"
+   },
+   {
+    "nom": "LCP : Résiliation de ses accords de financement par le groupe Canal+: le cinéma français menacé?",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/resiliation-de-ses-accords-de-financement-par-le-groupe-canal-le-cinema-francais-menace"
+   },
+   {
+    "nom": "RFI : France: Canal+ menace de résilier ses accords de financement avec le cinéma",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/culture/20261221-france-canal-menace-de-r%C3%A9silier-ses-accords-de-financement-avec-le-cin%C3%A9ma"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel montant d'engagements envers le cinéma Canal+ pourrait-il remettre en cause après la hausse de la TVA, selon Le Monde du 21 décembre 2026 ?",
+    "choix": [
+     "450 millions d'euros",
+     "650 millions d'euros",
+     "980 millions d'euros",
+     "1,2 milliard d'euros"
+    ],
+    "bonne": 2,
+    "explication": "Le groupe de Vincent Bolloré pourrait revenir sur 980 millions d'euros d'investissements promis. Canal+ est le premier financeur du cinéma français.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-21-canal-plus-resiliation-accords-cinema-tva"
+ },
+ {
+  "titre": "BCE : garder du liquide face aux cyberattaques bancaires",
+  "rubrique": "economie",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
   "croise": false,
+  "resume": "Une responsable de la BCE conseille de garder un peu d'argent liquide chez soi : les incidents informatiques déclarés par les banques ont doublé en 2026.",
+  "retenir": [
+   "Le 21 décembre 2026, une responsable de la BCE recommande de garder du liquide.",
+   "Les incidents déclarés par les banques à la BCE passent de 45 à 90 en 2026.",
+   "Objectif : faire face à d'éventuelles perturbations."
+  ],
+  "contexte": "Le conseil vise les « urgences ». Seuls la radio et la télé ont été vues sur ce sujet ; presse à recouper.",
+  "acteurs": [
+   "BCE",
+   "Banques de l'Union européenne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Cyberattaques bancaires : la BCE conseille de garder du liquide chez soi",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/cyberattaques-bancaires-la-bce-conseille-de-garder-du-liquide-chez-soi-1262462"
+   },
+   {
+    "nom": "France 24 : Cyberattaques : la BCE recommande de garder une réserve d'argent liquide chez soi",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations"
+   },
+   {
+    "nom": "franceinfo : \"Suffisamment d'argent liquide pour les urgences\" : face à la hausse des cyberattaques bancaires, la BCE conse",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/suffisamment-d-argent-liquide-pour-les-urgences-face-a-la-hausse-des-cyberattaques-bancaires-la-bce-conseille-de-garder-des-especes-chez-soi_8339150.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien d'incidents informatiques les banques ont-elles signalé à la BCE en 2026, selon sa responsable le 21 décembre ?",
+    "choix": [
+     "60",
+     "75",
+     "90",
+     "120"
+    ],
+    "bonne": 2,
+    "explication": "Les incidents signalés sont passés de 45 à 90 en 2026, soit le double. La BCE conseille donc de garder du liquide pour les urgences.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-21-bce-cyberattaques-bancaires-liquide"
+ },
+ {
+  "titre": "Jean-Noël Barrot entre brièvement dans la bande de Gaza",
+  "rubrique": "international",
+  "date": "2026-12-21",
+  "ajoute": "2026-12-22",
+  "croise": true,
+  "resume": "Le ministre des Affaires étrangères entre symboliquement à Gaza le 21 décembre avec sept camions d'aide, une première en trois ans pour un chef de la diplomatie.",
+  "retenir": [
+   "Le 21 décembre 2026, Jean-Noël Barrot franchit le poste de Kerem Shalom.",
+   "Il accompagne sept camions d'aide humanitaire.",
+   "Première entrée d'un ministre des Affaires étrangères à Gaza en trois ans (France Inter).",
+   "Médecins du monde juge l'aide « insuffisante »."
+  ],
+  "contexte": "C'est son premier déplacement en Israël depuis la chute de Benyamin Nétanyahou.",
+  "acteurs": [
+   "Jean-Noël Barrot",
+   "Médecins du monde",
+   "Israël"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Barrot dit être entré brièvement à Gaza alors que les frappes israéliennes se poursuivent",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261221-barrot-dit-%C3%AAtre-entr%C3%A9-bri%C3%A8vement-%C3%A0-gaza-alors-que-les-frappes-isra%C3%A9liennes-se-poursuivent"
+   },
+   {
+    "nom": "France Inter : Jean-Noël Barrot à Gaza : \"C'est insuffisant\", dénonce Médecins du monde qui demande de débloquer l'aide human",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/les-ong-a-gaza-face-a-la-venue-de-jean-noel-barrot-7844794"
+   },
+   {
+    "nom": "Le Monde : Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html"
+   },
+   {
+    "nom": "Libération : Jean-Noël Barrot «symboliquement» à Gaza pour y acheminer de l’aide humanitaire",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/moyen-orient/jean-noel-barrot-entre-symboliquement-dans-la-bande-de-gaza-20261221_LXZLNHVU5JC4RIXEMXCVYGUKLA/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Par quel poste-frontière Jean-Noël Barrot est-il entré dans Gaza le 21 décembre 2026 ?",
+    "choix": [
+     "Poste de Rafah",
+     "Poste de Kerem Shalom",
+     "Poste d'Erez",
+     "Poste de Zikim"
+    ],
+    "bonne": 1,
+    "explication": "Il a franchi le poste de Kerem Shalom pour accompagner sept camions d'aide. Aucun chef de la diplomatie française n'y était entré depuis trois ans.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-21-barrot-entre-dans-gaza-kerem-shalom"
+ },
+ {
+  "acteurs": [
+   "APF France handicap"
+  ],
+  "ajoute": "2026-12-21",
+  "contexte": "Source unique consultée (franceinfo), à recouper.",
+  "croise": false,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Fin juin 2027",
+     "Fin 2027",
+     "Fin 2028",
+     "Fin 2030"
+    ],
+    "difficulte": 2,
+    "enonce": "Jusqu'à quand le cumul des allocations AAH et ASS est-il maintenu, selon l'annonce du 21 décembre 2026 ?",
+    "explication": "Le cumul AAH-ASS est maintenu jusqu'à fin 2027, alors qu'il devait s'arrêter fin 2026. Près de 8 000 bénéficiaires sont concernés, selon APF France handicap."
+   }
+  ],
   "resume": "Le cumul de l'allocation aux adultes handicapés (AAH) et de l'allocation de solidarité spécifique (ASS) est maintenu jusqu'à fin 2027, alors qu'il devait s'arrêter fin 2026.",
   "retenir": [
    "Cumul AAH + ASS maintenu jusqu'à fin 2027",
    "Il devait prendre fin à la fin de l'année 2026",
    "Environ 8 000 bénéficiaires concernés, selon APF France handicap"
   ],
-  "contexte": "Source unique consultée (franceinfo), à recouper.",
-  "acteurs": [
-   "APF France handicap"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "franceinfo : Handicap : le cumul des allocations AAH et ASS maintenu jusqu'à fin 2027",
@@ -470,28 +1711,45 @@
     "url": "https://www.franceinfo.fr/sante/handicap/handicap-le-cumul-des-allocations-aah-et-ass-maintenu-jusqu-a-fin-2027_8338107.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Jusqu'à quand le cumul des allocations AAH et ASS est-il maintenu, selon l'annonce du 21 décembre 2026 ?",
-    "choix": [
-     "Fin juin 2027",
-     "Fin 2027",
-     "Fin 2028",
-     "Fin 2030"
-    ],
-    "bonne": 1,
-    "explication": "Le cumul AAH-ASS est maintenu jusqu'à fin 2027, alors qu'il devait s'arrêter fin 2026. Près de 8 000 bénéficiaires sont concernés, selon APF France handicap.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Handicap : le cumul AAH et ASS maintenu jusqu'à fin 2027",
   "id": "2026-12-21-aah-ass-cumul-maintenu-fin-2027"
  },
  {
-  "titre": "Tempête Diane : vagues et rafales sur la façade atlantique, un disparu en Espagne",
-  "rubrique": "environnement",
-  "date": "2026-12-21",
+  "acteurs": [
+   "Météo-France",
+   "Saint-Sébastien"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Le nombre de départements en vigilance jaune diffère selon les médias (neuf, vingtaine ou 26).",
   "croise": true,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Bilbao (Biscaye)",
+     "Saint-Sébastien (Guipuscoa)",
+     "Barcelone (Catalogne)",
+     "Santander (Cantabrie)"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quelle ville espagnole une personne est-elle portée disparue après le passage de la tempête Diane, les 19 et 20 décembre 2026 ?",
+    "explication": "Un homme de 22 ans est porté disparu à Saint-Sébastien, au Pays basque, après la tempête Diane. En Espagne, trois personnes ont été blessées, dont une à Barcelone."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Plus de 90 km/h",
+     "Plus de 110 km/h",
+     "Plus de 130 km/h",
+     "Plus de 150 km/h"
+    ],
+    "difficulte": 2,
+    "enonce": "À partir de quelle vitesse de rafales la tempête Diane a-t-elle été signalée sur la façade atlantique française le 20 décembre 2026 ?",
+    "explication": "Les rafales ont dépassé 110 km/h sur la façade atlantique le 20 décembre 2026, avec des vagues spectaculaires. La France n'a recensé aucune victime."
+   }
+  ],
   "resume": "La tempête Diane a balayé le littoral atlantique les 19 et 20 décembre 2026, avec des rafales de plus de 110 km/h. Un homme de 22 ans est porté disparu en Espagne.",
   "retenir": [
    "Rafales dépassant 110 km/h et vagues jusqu'à 20 m selon franceinfo, de la Bretagne à la Nouvelle-Aquitaine",
@@ -499,12 +1757,7 @@
    "France : aucune victime, quelques perturbations de transports",
    "Vigilance jaune de Météo-France dimanche 20 décembre"
   ],
-  "contexte": "Le nombre de départements en vigilance jaune diffère selon les médias (neuf, vingtaine ou 26).",
-  "acteurs": [
-   "Météo-France",
-   "Saint-Sébastien"
-  ],
-  "echeances": [],
+  "rubrique": "environnement",
   "sources": [
    {
     "nom": "BFMTV : Une personne portée disparue en Espagne après le passage de la tempête Diane",
@@ -527,40 +1780,98 @@
     "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/en-images-vagues-hautes-de-20-m-rafales-de-vent-depassant-110-km-h-la-tempete-diane-a-balaye-le-littoral-atlantique_8337324.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle ville espagnole une personne est-elle portée disparue après le passage de la tempête Diane, les 19 et 20 décembre 2026 ?",
-    "choix": [
-     "Bilbao (Biscaye)",
-     "Saint-Sébastien (Guipuscoa)",
-     "Barcelone (Catalogne)",
-     "Santander (Cantabrie)"
-    ],
-    "bonne": 1,
-    "explication": "Un homme de 22 ans est porté disparu à Saint-Sébastien, au Pays basque, après la tempête Diane. En Espagne, trois personnes ont été blessées, dont une à Barcelone.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "À partir de quelle vitesse de rafales la tempête Diane a-t-elle été signalée sur la façade atlantique française le 20 décembre 2026 ?",
-    "choix": [
-     "Plus de 90 km/h",
-     "Plus de 110 km/h",
-     "Plus de 130 km/h",
-     "Plus de 150 km/h"
-    ],
-    "bonne": 1,
-    "explication": "Les rafales ont dépassé 110 km/h sur la façade atlantique le 20 décembre 2026, avec des vagues spectaculaires. La France n'a recensé aucune victime.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Tempête Diane : vagues et rafales sur la façade atlantique, un disparu en Espagne",
   "id": "2026-12-20-tempete-diane-vigilance-ouest"
  },
  {
-  "titre": "Lycéen éborgné à Tours : Nuñez juge « inappropriés » les propos d'un policier",
-  "rubrique": "societe",
-  "date": "2026-12-20",
+  "acteurs": [
+   "SpaceX",
+   "Elon Musk"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Le résultat de la récupération du vaisseau n'est pas connu dans les sources lues ; aucune source presse ni radio.",
   "croise": false,
+  "date": "2026-12-21",
+  "echeances": [],
+  "questions": [
+   {
+    "enonce": "Combien de satellites Starlink le vaisseau Starship devait-il déployer lors du vol du 21 décembre 2026 ?",
+    "choix": [
+     "12",
+     "18",
+     "24",
+     "36"
+    ],
+    "bonne": 2,
+    "explication": "Le vaisseau devait déployer 24 satellites Starlink avant d'être récupéré après plus de 22 heures de vol. L'étage inférieur, lui, a été rattrapé par les bras du pas de tir.",
+    "difficulte": 3
+   }
+  ],
+  "resume": "SpaceX a lancé Starship le 21 décembre 2026 après un report ; l'étage inférieur a été rattrapé par les bras du pas de tir.",
+  "retenir": [
+   "Vol décollé de Starbase (Texas) le lundi 21 décembre 2026, après un report du 20.",
+   "Étage inférieur rattrapé par les bras du pas de tir environ six minutes après le décollage.",
+   "Le vaisseau doit déployer 24 satellites Starlink, puis être récupéré après plus de 22 heures de vol.",
+   "Fusée de 124 mètres ; but : une fusée entièrement réutilisable (Lune, Mars)."
+  ],
+  "rubrique": "sciences",
+  "sources": [
+   {
+    "nom": "BFMTV : \"Un problème au sol\": SpaceX reporte le lancement de sa mégafusée Starship prévu dimanche",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/sciences/un-probleme-au-sol-space-x-reporte-le-lancement-de-sa-megafusee-starship-prevu-dimanche-apres-un-probleme-au-sol_AD-202612200389.html"
+   },
+   {
+    "nom": "TF1 Info : Nouveau vol test de Starship annulé, SpaceX reporte sa tentative de récupérer les deux étages de sa mégafusée",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sciences-et-innovation/nouveau-vol-test-de-starship-ce-soir-spacex-va-tenter-de-recuperer-les-deux-etages-de-sa-megafusee-2483725.html"
+   },
+   {
+    "nom": "France 24 : La fusée Starship de SpaceX décolle pour tenter de rattraper ses deux étages",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9co-tech/20261221-la-fus%C3%A9e-starship-de-spacex-d%C3%A9colle-pour-tenter-de-rattraper-ses-deux-%C3%A9tages"
+   }
+  ],
+  "titre": "Starship : décollage le 21 décembre et étage inférieur rattrapé",
+  "id": "2026-12-20-starship-vol-test-reporte-spacex"
+ },
+ {
+  "acteurs": [
+   "Laurent Nuñez",
+   "Maël",
+   "Libération"
+  ],
+  "ajoute": "2026-12-21",
+  "contexte": "Les médias divergent sur l'arme en cause (tir de LBD ou grenade).",
+  "croise": false,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Laurent Nuñez",
+     "Jean-Noël Barrot",
+     "Sébastien Lecornu",
+     "Édouard Geffray"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel ministre a jugé « inappropriés », le 20 décembre 2026, les propos d'un policier après l'éborgnement d'un lycéen à Tours ?",
+    "explication": "Le ministre de l'Intérieur Laurent Nuñez a jugé « inappropriés » les propos d'un policier, sur France Inter le 20 décembre 2026. Il réagissait à une enquête de Libération sur le lycéen éborgné à Tours."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Le 16 septembre 2026",
+     "Le 30 septembre 2026",
+     "Le 9 octobre 2026",
+     "Le 17 octobre 2026"
+    ],
+    "difficulte": 3,
+    "enonce": "À quelle date un lycéen a-t-il été éborgné à Tours lors du mouvement lycéen, affaire relancée en décembre 2026 ?",
+    "explication": "Le lycéen a été éborgné à Tours le 30 septembre 2026. L'affaire a été relancée le 20 décembre par une enquête de Libération s'appuyant sur des enregistrements de caméras."
+   }
+  ],
   "resume": "Après une enquête de Libération, le ministre de l'Intérieur Laurent Nuñez juge « inappropriés » les propos d'un policier après qu'un lycéen a été éborgné à Tours le 30 septembre 2026.",
   "retenir": [
    "Lycéen (Maël) éborgné à Tours le 30 septembre 2026, pendant le mouvement lycéen",
@@ -568,13 +1879,7 @@
    "Dimanche 20 décembre 2026 : Laurent Nuñez (France Inter) juge les propos d'un policier « inappropriés »",
    "Nuñez demande d'arrêter d'imaginer que le policier se réjouisse de ce qui s'est passé"
   ],
-  "contexte": "Les médias divergent sur l'arme en cause (tir de LBD ou grenade).",
-  "acteurs": [
-   "Laurent Nuñez",
-   "Maël",
-   "Libération"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Lycéen éborgné à Tours : Laurent Nunez juge « inappropriés » les propos d'un policier",
@@ -597,40 +1902,45 @@
     "url": "https://www.liberation.fr/societe/police-justice/laurent-nunez-reagit-a-nos-revelations-sur-la-blessure-de-mael-des-regrets-face-a-son-eborgnement-des-propos-moqueurs-lies-a-une-decompensation-20261220_J4SRNWKLX5GFPJ2E3VU6O5BLZY/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel ministre a jugé « inappropriés », le 20 décembre 2026, les propos d'un policier après l'éborgnement d'un lycéen à Tours ?",
-    "choix": [
-     "Laurent Nuñez",
-     "Jean-Noël Barrot",
-     "Sébastien Lecornu",
-     "Édouard Geffray"
-    ],
-    "bonne": 0,
-    "explication": "Le ministre de l'Intérieur Laurent Nuñez a jugé « inappropriés » les propos d'un policier, sur France Inter le 20 décembre 2026. Il réagissait à une enquête de Libération sur le lycéen éborgné à Tours.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "À quelle date un lycéen a-t-il été éborgné à Tours lors du mouvement lycéen, affaire relancée en décembre 2026 ?",
-    "choix": [
-     "Le 16 septembre 2026",
-     "Le 30 septembre 2026",
-     "Le 9 octobre 2026",
-     "Le 17 octobre 2026"
-    ],
-    "bonne": 1,
-    "explication": "Le lycéen a été éborgné à Tours le 30 septembre 2026. L'affaire a été relancée le 20 décembre par une enquête de Libération s'appuyant sur des enregistrements de caméras.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Lycéen éborgné à Tours : Nuñez juge « inappropriés » les propos d'un policier",
   "id": "2026-12-20-tours-lyceen-eborgne-nunez-propos-inappropries"
  },
  {
-  "titre": "Boxe : Tony Yoka mis K.-O. au 4e round par Jarrell Miller à Accra",
-  "rubrique": "sport",
-  "date": "2026-12-20",
+  "acteurs": [
+   "Tony Yoka",
+   "Jarrell Miller"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Yoka avait déjà trois revers chez les pros avant ce combat.",
   "croise": false,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Jarrell Miller",
+     "Filip Hrgovic",
+     "Martin Bakole",
+     "Daniel Dubois"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel boxeur américain a battu Tony Yoka par K.-O. le 20 décembre 2026 ?",
+    "explication": "Jarrell Miller a mis Tony Yoka K.-O. d'un uppercut au 4e round le 20 décembre 2026. Yoka, champion olympique 2016, perd là son quatrième combat chez les professionnels."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Lagos",
+     "Accra",
+     "Dakar",
+     "Abidjan"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quelle ville Tony Yoka a-t-il combattu Jarrell Miller le 20 décembre 2026 ?",
+    "explication": "Le combat Yoka-Miller s'est tenu à Accra, au Ghana, le 20 décembre 2026. Yoka, champion olympique 2016, y a été battu par K.-O. au 4e round et perd un quatrième combat chez les pros."
+   }
+  ],
   "resume": "Le poids lourd français Tony Yoka a été battu par K.-O. au 4e round par l'Américain Jarrell Miller, le dimanche 20 décembre 2026 à Accra.",
   "retenir": [
    "Combat le dimanche 20 décembre 2026 à Accra (Ghana)",
@@ -638,12 +1948,7 @@
    "Quatrième défaite chez les professionnels pour Yoka",
    "Enjeu : une ceinture mondiale des poids lourds"
   ],
-  "contexte": "Yoka avait déjà trois revers chez les pros avant ce combat.",
-  "acteurs": [
-   "Tony Yoka",
-   "Jarrell Miller"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "RFI : Boxe: désillusion pour Tony Yoka, tombé K.O. contre Jarrell Miller",
@@ -656,99 +1961,41 @@
     "url": "https://www.tf1info.fr/sport/boxe-la-ceinture-mondiale-s-eloigne-pour-tony-yoka-mis-k-o-par-jarrell-miller-au-4-round-2483842.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel boxeur américain a battu Tony Yoka par K.-O. le 20 décembre 2026 ?",
-    "choix": [
-     "Jarrell Miller",
-     "Filip Hrgovic",
-     "Martin Bakole",
-     "Daniel Dubois"
-    ],
-    "bonne": 0,
-    "explication": "Jarrell Miller a mis Tony Yoka K.-O. d'un uppercut au 4e round le 20 décembre 2026. Yoka, champion olympique 2016, perd là son quatrième combat chez les professionnels.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Dans quelle ville Tony Yoka a-t-il combattu Jarrell Miller le 20 décembre 2026 ?",
-    "choix": [
-     "Lagos",
-     "Accra",
-     "Dakar",
-     "Abidjan"
-    ],
-    "bonne": 1,
-    "explication": "Le combat Yoka-Miller s'est tenu à Accra, au Ghana, le 20 décembre 2026. Yoka, champion olympique 2016, y a été battu par K.-O. au 4e round et perd un quatrième combat chez les pros.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Boxe : Tony Yoka mis K.-O. au 4e round par Jarrell Miller à Accra",
   "id": "2026-12-20-tony-yoka-ko-jarrell-miller-accra"
  },
  {
-  "titre": "SpaceX reporte le vol test de Starship et la récupération des deux étages",
-  "rubrique": "sciences",
-  "date": "2026-12-20",
-  "ajoute": "2026-12-21",
-  "croise": false,
-  "resume": "SpaceX a reporté le dimanche 20 décembre 2026 le vol test de Starship, qui devait tenter de récupérer les deux étages de la fusée, pour un « problème au sol ».",
-  "retenir": [
-   "Vol test prévu le dimanche 20 décembre 2026, reporté pour un « problème au sol »",
-   "Objectif : récupérer les deux étages, une première pour un lanceur orbital",
-   "SpaceX (Elon Musk) vise une fusée entièrement réutilisable"
-  ],
-  "contexte": "Nouvelle date non connue dans les sources lues ; aucune source presse ni radio.",
   "acteurs": [
-   "SpaceX",
-   "Elon Musk"
+   "Serbie",
+   "Russie",
+   "New York Times"
   ],
+  "ajoute": "2026-12-21",
+  "contexte": "Information du New York Times relayée par les médias français, non confirmée officiellement.",
+  "croise": true,
+  "date": "2026-12-20",
   "echeances": [],
-  "sources": [
-   {
-    "nom": "BFMTV : \"Un problème au sol\": SpaceX reporte le lancement de sa mégafusée Starship prévu dimanche",
-    "type": "tv",
-    "url": "https://www.bfmtv.com/sciences/un-probleme-au-sol-space-x-reporte-le-lancement-de-sa-megafusee-starship-prevu-dimanche-apres-un-probleme-au-sol_AD-202612200389.html"
-   },
-   {
-    "nom": "TF1 Info : Nouveau vol test de Starship annulé, SpaceX reporte sa tentative de récupérer les deux étages de sa mégafusée",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/sciences-et-innovation/nouveau-vol-test-de-starship-ce-soir-spacex-va-tenter-de-recuperer-les-deux-etages-de-sa-megafusee-2483725.html"
-   }
-  ],
   "questions": [
    {
-    "enonce": "Que devait tenter SpaceX lors du vol test de Starship prévu le 20 décembre 2026, finalement reporté ?",
-    "choix": [
-     "Récupérer les deux étages de la fusée",
-     "Se poser sur la Lune",
-     "Ravitailler une fusée en orbite",
-     "Lancer une capsule vers Mars"
-    ],
     "bonne": 0,
-    "explication": "SpaceX voulait récupérer les deux étages de Starship, une première pour un lanceur orbital, mais a reporté le vol le 20 décembre 2026 pour un « problème au sol ». L'entreprise vise une fusée entièrement réutilisable.",
-    "difficulte": 2
+    "choix": [
+     "La Russie",
+     "L'Iran",
+     "La Chine",
+     "La Biélorussie"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel pays le renseignement américain soupçonne-t-il, selon le New York Times du 20 décembre 2026, d'être à l'origine de l'explosion d'une usine de munitions en Serbie ?",
+    "explication": "Selon le New York Times, les agences américaines estiment que le renseignement militaire russe est à l'origine de l'explosion du 12 décembre 2026 près de Belgrade. La Serbie réclame une enquête internationale."
    }
   ],
-  "id": "2026-12-20-starship-vol-test-reporte-spacex"
- },
- {
-  "titre": "Serbie : l'explosion d'une usine de munitions attribuée à la Russie par le renseignement américain",
-  "rubrique": "international",
-  "date": "2026-12-20",
-  "ajoute": "2026-12-21",
-  "croise": true,
   "resume": "Selon le New York Times, le renseignement américain attribue à l'armée russe l'explosion du 12 décembre 2026 dans une usine de munitions près de Belgrade. La Serbie réclame une enquête internationale.",
   "retenir": [
    "Explosion le samedi 12 décembre 2026 dans une usine de munitions près de Belgrade : au moins 16 morts",
    "Selon le New York Times (20 décembre), le renseignement américain pointe le renseignement militaire russe",
    "La Serbie réclame une enquête internationale"
   ],
-  "contexte": "Information du New York Times relayée par les médias français, non confirmée officiellement.",
-  "acteurs": [
-   "Serbie",
-   "Russie",
-   "New York Times"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "BFMTV : Explosion en Serbie: le pays réclame une enquête internationale",
@@ -766,40 +2013,40 @@
     "url": "https://www.liberation.fr/international/europe/explosion-en-serbie-le-renseignement-americain-pointe-du-doigt-la-russie-selon-le-new-york-times-20261220_3BPVPGYJCFG2VJAJFHCVVKSVCM/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel pays le renseignement américain soupçonne-t-il, selon le New York Times du 20 décembre 2026, d'être à l'origine de l'explosion d'une usine de munitions en Serbie ?",
-    "choix": [
-     "La Russie",
-     "L'Iran",
-     "La Chine",
-     "La Biélorussie"
-    ],
-    "bonne": 0,
-    "explication": "Selon le New York Times, les agences américaines estiment que le renseignement militaire russe est à l'origine de l'explosion du 12 décembre 2026 près de Belgrade. La Serbie réclame une enquête internationale.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Serbie : l'explosion d'une usine de munitions attribuée à la Russie par le renseignement américain",
   "id": "2026-12-20-serbie-explosion-usine-munitions-russie-nyt"
  },
  {
-  "titre": "Saint-Ouen : mort d'un homme en garde à vue, causes « pas encore déterminées »",
-  "rubrique": "societe",
-  "date": "2026-12-20",
+  "acteurs": [
+   "Alexandre de Bosschère",
+   "Parquet de Bobigny"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Aucune source radio consultée ; accusation de l'avocat non établie.",
   "croise": false,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le parquet de Bobigny",
+     "Le parquet de Paris",
+     "Le parquet de Créteil",
+     "Le parquet de Nanterre"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel parquet a indiqué le 20 décembre 2026 que les causes de la mort d'un homme en garde à vue à Saint-Ouen n'étaient pas encore déterminées ?",
+    "explication": "Le parquet de Bobigny, par la voix du procureur Alexandre de Bosschère, a réagi le 20 décembre 2026. L'avocat de la famille dénonce un « lynchage à caractère raciste »."
+   }
+  ],
   "resume": "Le parquet de Bobigny dit ne pas avoir déterminé les causes de la mort d'un Angolais de 44 ans en garde à vue fin octobre 2026 à Saint-Ouen-sur-Seine.",
   "retenir": [
    "Homme de 44 ans, de nationalité angolaise, mort en garde à vue fin octobre 2026 au commissariat de Saint-Ouen-sur-Seine",
    "Causes « pas encore déterminées » (procureur de Bobigny Alexandre de Bosschère, 20 décembre)",
    "L'avocat de la famille dénonce un « lynchage à caractère raciste »"
   ],
-  "contexte": "Aucune source radio consultée ; accusation de l'avocat non établie.",
-  "acteurs": [
-   "Alexandre de Bosschère",
-   "Parquet de Bobigny"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Seine-Saint-Denis : Après la mort d'un homme dans un commissariat, les causes « pas encore déterminées »",
@@ -812,20 +2059,7 @@
     "url": "https://www.franceinfo.fr/faits-divers/police/les-causes-de-la-mort-d-un-homme-au-commissariat-de-saint-ouen-sur-seine-ne-sont-pas-encore-determinees-selon-le-parquet-de-bobigny_8337678.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel parquet a indiqué le 20 décembre 2026 que les causes de la mort d'un homme en garde à vue à Saint-Ouen n'étaient pas encore déterminées ?",
-    "choix": [
-     "Le parquet de Bobigny",
-     "Le parquet de Paris",
-     "Le parquet de Créteil",
-     "Le parquet de Nanterre"
-    ],
-    "bonne": 0,
-    "explication": "Le parquet de Bobigny, par la voix du procureur Alexandre de Bosschère, a réagi le 20 décembre 2026. L'avocat de la famille dénonce un « lynchage à caractère raciste ».",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Saint-Ouen : mort d'un homme en garde à vue, causes « pas encore déterminées »",
   "id": "2026-12-20-saint-ouen-mort-garde-a-vue-bobigny"
  },
  {
@@ -1103,11 +2337,44 @@
   "id": "2026-12-20-pub-noel-france-pare-brise-sebastien-loeb-tf1"
  },
  {
-  "titre": "Présidentielle : passe d'armes Lisnard-Bayrou, Mélenchon et Lisnard au coude-à-coude",
-  "rubrique": "politique",
-  "date": "2026-12-20",
+  "acteurs": [
+   "David Lisnard",
+   "François Bayrou",
+   "Jean-Luc Mélenchon",
+   "Marine Le Pen",
+   "Édouard Philippe"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Lisnard est candidat « Nouvelle Énergie » à la présidentielle de 2027.",
   "croise": true,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Toluna Harris Interactive",
+     "Ipsos BVA Opinion",
+     "Ifop-Fiducial Conseil",
+     "Odoxa-Backbone Consulting"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel institut a publié le 20 décembre 2026 un sondage plaçant Mélenchon et Lisnard au coude-à-coude pour le second tour de la présidentielle ?",
+    "explication": "Un sondage Toluna Harris Interactive publié le 20 décembre 2026 montre Mélenchon et Lisnard au coude-à-coude pour le second tour. Marine Le Pen reste largement en tête au premier tour."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "François Bayrou",
+     "Édouard Philippe",
+     "Dominique de Villepin",
+     "Bernard Cazeneuve"
+    ],
+    "difficulte": 2,
+    "enonce": "Qui a refusé d'« abandonner le terrain » à David Lisnard dans une lettre publiée le 19 décembre 2026 sur le site du Modem ?",
+    "explication": "François Bayrou a répondu dans une lettre du 19 décembre 2026 à Lisnard, qui lui demandait de « ne plus squatter la République ». Lisnard a rétorqué qu'« il faut partir maintenant »."
+   }
+  ],
   "resume": "François Bayrou refuse d'« abandonner le terrain » à David Lisnard. Un sondage Toluna Harris Interactive du 20 décembre 2026 place Mélenchon et Lisnard au coude-à-coude pour le second tour.",
   "retenir": [
    "Samedi 19 décembre 2026 : lettre de François Bayrou sur le site du Modem, qui refuse d'« abandonner le terrain » à Lisnard",
@@ -1116,15 +2383,7 @@
    "Marine Le Pen reste largement en tête au premier tour",
    "Édouard Philippe voit LFI et le RN comme « les deux mâchoires du même étau »"
   ],
-  "contexte": "Lisnard est candidat « Nouvelle Énergie » à la présidentielle de 2027.",
-  "acteurs": [
-   "David Lisnard",
-   "François Bayrou",
-   "Jean-Luc Mélenchon",
-   "Marine Le Pen",
-   "Édouard Philippe"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Présidentielle 2027 : Philippe tacle LFI et le RN, Mélenchon et Lisnard toujours au coude à coude",
@@ -1147,32 +2406,7 @@
     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-ne-plus-squatter-la-republique-le-ton-monte-entre-david-lisnard-et-francois-bayrou-2483728.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel institut a publié le 20 décembre 2026 un sondage plaçant Mélenchon et Lisnard au coude-à-coude pour le second tour de la présidentielle ?",
-    "choix": [
-     "Toluna Harris Interactive",
-     "Ipsos BVA Opinion",
-     "Ifop-Fiducial Conseil",
-     "Odoxa-Backbone Consulting"
-    ],
-    "bonne": 0,
-    "explication": "Un sondage Toluna Harris Interactive publié le 20 décembre 2026 montre Mélenchon et Lisnard au coude-à-coude pour le second tour. Marine Le Pen reste largement en tête au premier tour.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Qui a refusé d'« abandonner le terrain » à David Lisnard dans une lettre publiée le 19 décembre 2026 sur le site du Modem ?",
-    "choix": [
-     "François Bayrou",
-     "Édouard Philippe",
-     "Dominique de Villepin",
-     "Bernard Cazeneuve"
-    ],
-    "bonne": 0,
-    "explication": "François Bayrou a répondu dans une lettre du 19 décembre 2026 à Lisnard, qui lui demandait de « ne plus squatter la République ». Lisnard a rétorqué qu'« il faut partir maintenant ».",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Présidentielle : passe d'armes Lisnard-Bayrou, Mélenchon et Lisnard au coude-à-coude",
   "id": "2026-12-20-presidentielle-lisnard-bayrou-sondage-harris"
  },
  {
@@ -1259,11 +2493,42 @@
   "id": "2026-12-20-presidentielle-hollande-reporte-janvier-cazeneuve-glucksmann"
  },
  {
-  "titre": "Ukraine : le pont de Crimée de nouveau attaqué, Sloviansk appelée à évacuer",
-  "rubrique": "international",
-  "date": "2026-12-20",
+  "acteurs": [
+   "Ukraine",
+   "Russie",
+   "Maire de Sloviansk"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Les autorités russes de la région et l'armée ukrainienne confirment l'attaque.",
   "croise": true,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Le pont de Crimée",
+     "Le barrage de Kakhovka",
+     "Le pont Antonovsky de Kherson",
+     "Le pont de Kertch-Nord"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel ouvrage l'Ukraine a-t-elle de nouveau attaqué le dimanche 20 décembre 2026, après une première attaque le 18 décembre ?",
+    "explication": "L'Ukraine a revendiqué le 20 décembre 2026 une nouvelle attaque contre le pont de Crimée, qui relie la péninsule à la Russie. Le trafic y était suspendu, l'ouvrage ayant déjà été visé le 18 décembre."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Kramatorsk",
+     "Sloviansk",
+     "Pokrovsk",
+     "Kharkiv"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quelle ville de l'Est de l'Ukraine le maire a-t-il appelé les familles à évacuer pendant la trêve de Noël, le 20 décembre 2026 ?",
+    "explication": "Le maire de Sloviansk a exhorté le 20 décembre 2026 les familles à quitter la ville pendant la trêve de Noël. Fin octobre, les familles avec enfants de Sloviansk et Kramatorsk avaient déjà reçu l'ordre d'évacuer."
+   }
+  ],
   "resume": "L'Ukraine a revendiqué le dimanche 20 décembre 2026 une nouvelle attaque contre le pont de Crimée, déjà visé le vendredi 18. Le maire de Sloviansk appelle les familles à évacuer.",
   "retenir": [
    "Dimanche 20 décembre 2026 : missiles et drones ukrainiens contre le pont de Crimée (Kertch), trafic suspendu",
@@ -1271,13 +2536,7 @@
    "Le maire de Sloviansk appelle les familles à évacuer pendant la trêve de Noël",
    "Frappe russe contre l'Alliance française de Dnipro (avant le 20 décembre)"
   ],
-  "contexte": "Les autorités russes de la région et l'armée ukrainienne confirment l'attaque.",
-  "acteurs": [
-   "Ukraine",
-   "Russie",
-   "Maire de Sloviansk"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "20 Minutes : Guerre en Ukraine : Le pont de Crimée à nouveau attaqué, le maire de Sloviansk appelle à évacuer",
@@ -1305,32 +2564,7 @@
     "url": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-kiev-visee-par-des-frappes-russes-le-pont-de-kerch-de-nouveau-endommage-par-des-bombardements-ukrainiens_6823647_3210.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel ouvrage l'Ukraine a-t-elle de nouveau attaqué le dimanche 20 décembre 2026, après une première attaque le 18 décembre ?",
-    "choix": [
-     "Le pont de Crimée",
-     "Le barrage de Kakhovka",
-     "Le pont Antonovsky de Kherson",
-     "Le pont de Kertch-Nord"
-    ],
-    "bonne": 0,
-    "explication": "L'Ukraine a revendiqué le 20 décembre 2026 une nouvelle attaque contre le pont de Crimée, qui relie la péninsule à la Russie. Le trafic y était suspendu, l'ouvrage ayant déjà été visé le 18 décembre.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Dans quelle ville de l'Est de l'Ukraine le maire a-t-il appelé les familles à évacuer pendant la trêve de Noël, le 20 décembre 2026 ?",
-    "choix": [
-     "Kramatorsk",
-     "Sloviansk",
-     "Pokrovsk",
-     "Kharkiv"
-    ],
-    "bonne": 1,
-    "explication": "Le maire de Sloviansk a exhorté le 20 décembre 2026 les familles à quitter la ville pendant la trêve de Noël. Fin octobre, les familles avec enfants de Sloviansk et Kramatorsk avaient déjà reçu l'ordre d'évacuer.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Ukraine : le pont de Crimée de nouveau attaqué, Sloviansk appelée à évacuer",
   "id": "2026-12-20-pont-de-crimee-attaque-ukraine-sloviansk"
  },
  {
@@ -1416,23 +2650,48 @@
   "id": "2026-12-20-mobilisation-19-decembre-bilan-73000"
  },
  {
-  "titre": "Mali : frappe de drone sur dix civils et 22 associations suspendues",
-  "rubrique": "international",
-  "date": "2026-12-20",
+  "acteurs": [
+   "Mali",
+   "Africa Corps"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Aucune source presse consultée.",
   "croise": false,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Taoudénit",
+     "Kidal",
+     "Gao",
+     "Tombouctou"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quelle région du nord du Mali une frappe de drone a-t-elle tué dix civils d'une même famille le 19 décembre 2026 ?",
+    "explication": "La frappe du 19 décembre 2026 a eu lieu dans la région de Taoudénit, alors que la famille fuyait vers la Mauritanie. L'armée malienne et Africa Corps sont mis en cause."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "12",
+     "22",
+     "32",
+     "42"
+    ],
+    "difficulte": 3,
+    "enonce": "Combien d'associations la junte malienne a-t-elle suspendues au moment des faits de décembre 2026 ?",
+    "explication": "La junte malienne a suspendu 22 associations critiques des autorités, selon France 24. La mesure intervient alors que l'armée est accusée d'une frappe ayant tué dix civils."
+   }
+  ],
   "resume": "Dix civils d'une même famille ont été tués le 19 décembre 2026 par une frappe de drone dans le nord du Mali. La junte suspend par ailleurs 22 associations critiques.",
   "retenir": [
    "Samedi 19 décembre 2026 : frappe de drone dans la région de Taoudénit, dix civils tués dont un nourrisson de 10 jours",
    "L'armée malienne et Africa Corps mis en cause par des rescapés",
    "La junte suspend 22 associations critiques des autorités"
   ],
-  "contexte": "Aucune source presse consultée.",
-  "acteurs": [
-   "Mali",
-   "Africa Corps"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "France 24 : La junte malienne interdit les ONG critiques des autorités",
@@ -1445,40 +2704,45 @@
     "url": "https://www.rfi.fr/fr/afrique/20261220-mali-dix-civils-d-une-m%C3%AAme-famille-tu%C3%A9s-par-un-drone-l-arm%C3%A9e-et-africa-corps-mis-en-cause"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quelle région du nord du Mali une frappe de drone a-t-elle tué dix civils d'une même famille le 19 décembre 2026 ?",
-    "choix": [
-     "Taoudénit",
-     "Kidal",
-     "Gao",
-     "Tombouctou"
-    ],
-    "bonne": 0,
-    "explication": "La frappe du 19 décembre 2026 a eu lieu dans la région de Taoudénit, alors que la famille fuyait vers la Mauritanie. L'armée malienne et Africa Corps sont mis en cause.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Combien d'associations la junte malienne a-t-elle suspendues au moment des faits de décembre 2026 ?",
-    "choix": [
-     "12",
-     "22",
-     "32",
-     "42"
-    ],
-    "bonne": 1,
-    "explication": "La junte malienne a suspendu 22 associations critiques des autorités, selon France 24. La mesure intervient alors que l'armée est accusée d'une frappe ayant tué dix civils.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Mali : frappe de drone sur dix civils et 22 associations suspendues",
   "id": "2026-12-20-mali-frappe-drone-dix-civils-ong-suspendues"
  },
  {
-  "titre": "E.Leclerc victime d'une cyberattaque : des données de cartes de fidélité compromises",
-  "rubrique": "societe",
-  "date": "2026-12-20",
+  "acteurs": [
+   "E.Leclerc",
+   "Eurostar"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Même jour, Eurostar a aussi signalé un incident de sécurité des données.",
   "croise": true,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Carrefour",
+     "E.Leclerc",
+     "Auchan",
+     "Intermarché"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle enseigne de la grande distribution a annoncé le 20 décembre 2026 une cyberattaque touchant les données de sa carte de fidélité ?",
+    "explication": "E.Leclerc a annoncé le dimanche 20 décembre 2026 une cyberattaque ayant pu compromettre des données de sa carte de fidélité. Les pirates n'ont récupéré ni données bancaires ni mots de passe."
+   },
+   {
+    "bonne": 2,
+    "choix": [
+     "Mercredi 16 décembre",
+     "Jeudi 17 décembre",
+     "Vendredi 18 décembre",
+     "Samedi 19 décembre"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel jour E.Leclerc a-t-il été piraté, d'après son mail aux clients relayé par Libération (décembre 2026) ?",
+    "explication": "Le piratage date du vendredi 18 décembre 2026, selon le mail envoyé aux clients. Le groupe a annoncé l'incident le dimanche 20 décembre en le disant « maîtrisé »."
+   }
+  ],
   "resume": "E.Leclerc a annoncé le dimanche 20 décembre 2026 une cyberattaque ayant pu compromettre des données de détenteurs de sa carte de fidélité. Ni données bancaires ni mots de passe n'ont été récupérés.",
   "retenir": [
    "Annonce du groupe E.Leclerc le dimanche 20 décembre 2026",
@@ -1486,12 +2750,7 @@
    "Données de cartes de fidélité compromises ; ni données bancaires, ni codes secrets, ni mots de passe",
    "Le groupe parle d'un incident « maîtrisé » et invite à la vigilance contre l'usurpation d'identité"
   ],
-  "contexte": "Même jour, Eurostar a aussi signalé un incident de sécurité des données.",
-  "acteurs": [
-   "E.Leclerc",
-   "Eurostar"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "20 Minutes : Cyberattaque : E. Leclerc visé, des données de cartes de fidélité compromises",
@@ -1514,40 +2773,46 @@
     "url": "https://www.liberation.fr/economie/economie-numerique/le-groupe-e-leclerc-victime-dune-cyberattaque-visant-les-donnees-des-clients-de-son-programme-de-fidelite-20261220_2C2G2QXIEJGW5IWLC27B74IZ3M/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle enseigne de la grande distribution a annoncé le 20 décembre 2026 une cyberattaque touchant les données de sa carte de fidélité ?",
-    "choix": [
-     "Carrefour",
-     "E.Leclerc",
-     "Auchan",
-     "Intermarché"
-    ],
-    "bonne": 1,
-    "explication": "E.Leclerc a annoncé le dimanche 20 décembre 2026 une cyberattaque ayant pu compromettre des données de sa carte de fidélité. Les pirates n'ont récupéré ni données bancaires ni mots de passe.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Quel jour E.Leclerc a-t-il été piraté, d'après son mail aux clients relayé par Libération (décembre 2026) ?",
-    "choix": [
-     "Mercredi 16 décembre",
-     "Jeudi 17 décembre",
-     "Vendredi 18 décembre",
-     "Samedi 19 décembre"
-    ],
-    "bonne": 2,
-    "explication": "Le piratage date du vendredi 18 décembre 2026, selon le mail envoyé aux clients. Le groupe a annoncé l'incident le dimanche 20 décembre en le disant « maîtrisé ».",
-    "difficulte": 3
-   }
-  ],
+  "titre": "E.Leclerc victime d'une cyberattaque : des données de cartes de fidélité compromises",
   "id": "2026-12-20-leclerc-cyberattaque-cartes-fidelite"
  },
  {
-  "titre": "États-Unis : JD Vance hué lors du congrès de Turning Point USA",
-  "rubrique": "international",
-  "date": "2026-12-20",
+  "acteurs": [
+   "JD Vance",
+   "Turning Point USA",
+   "Charlie Kirk"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Aucune source radio consultée.",
   "croise": false,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Texas",
+     "Floride",
+     "Arizona",
+     "Géorgie"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quel État américain JD Vance a-t-il été hué lors d'un discours le 19 décembre 2026 ?",
+    "explication": "JD Vance a été hué le 19 décembre 2026 à Phoenix, en Arizona, lors de l'AmericaFest de Turning Point USA. Il a été interpellé notamment sur la guerre en Iran."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "L'AmericaFest 2026",
+     "Le CPAC 2026",
+     "Le Student Action Summit",
+     "Le Young Republicans Summit"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel événement du groupe Turning Point USA a vu JD Vance interrompu le 19 décembre 2026 ?",
+    "explication": "JD Vance s'exprimait à l'AmericaFest 2026, organisé par Turning Point USA, dont le fondateur Charlie Kirk a été tué l'an dernier. Il est pressenti pour la présidentielle de 2028."
+   }
+  ],
   "resume": "Le vice-président JD Vance a été interrompu et hué le samedi 19 décembre 2026 lors de l'AmericaFest de Turning Point USA, à Phoenix (Arizona).",
   "retenir": [
    "Samedi 19 décembre 2026 : discours de JD Vance à l'AmericaFest 2026, événement de Turning Point USA",
@@ -1555,13 +2820,7 @@
    "Interpellé notamment sur la guerre en Iran ; il met ses détracteurs au défi de le rejoindre sur scène",
    "Pressenti pour la présidentielle de 2028 ; Charlie Kirk, fondateur de Turning Point, a été tué l'an dernier"
   ],
-  "contexte": "Aucune source radio consultée.",
-  "acteurs": [
-   "JD Vance",
-   "Turning Point USA",
-   "Charlie Kirk"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "France 24 : Aux États-Unis, J.D. Vance chahuté par de jeunes conservateurs à l'approche de 2028",
@@ -1579,40 +2838,45 @@
     "url": "https://www.tf1info.fr/international/etats-unis-turning-point-usa-jd-vance-interrompu-et-hue-lors-d-un-discours-en-arizona-2483756.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Dans quel État américain JD Vance a-t-il été hué lors d'un discours le 19 décembre 2026 ?",
-    "choix": [
-     "Texas",
-     "Floride",
-     "Arizona",
-     "Géorgie"
-    ],
-    "bonne": 2,
-    "explication": "JD Vance a été hué le 19 décembre 2026 à Phoenix, en Arizona, lors de l'AmericaFest de Turning Point USA. Il a été interpellé notamment sur la guerre en Iran.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel événement du groupe Turning Point USA a vu JD Vance interrompu le 19 décembre 2026 ?",
-    "choix": [
-     "L'AmericaFest 2026",
-     "Le CPAC 2026",
-     "Le Student Action Summit",
-     "Le Young Republicans Summit"
-    ],
-    "bonne": 0,
-    "explication": "JD Vance s'exprimait à l'AmericaFest 2026, organisé par Turning Point USA, dont le fondateur Charlie Kirk a été tué l'an dernier. Il est pressenti pour la présidentielle de 2028.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "États-Unis : JD Vance hué lors du congrès de Turning Point USA",
   "id": "2026-12-20-jd-vance-hue-americafest-turning-point"
  },
  {
-  "titre": "Mort de Jacques Peyrat, ancien maire de Nice, à 95 ans",
-  "rubrique": "politique",
-  "date": "2026-12-20",
+  "acteurs": [
+   "Jacques Peyrat",
+   "Éric Ciotti"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Aucune source radio consultée.",
   "croise": false,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Nice",
+     "Toulon",
+     "Cannes",
+     "Marseille"
+    ],
+    "difficulte": 1,
+    "enonce": "De quelle ville Jacques Peyrat, mort le 20 décembre 2026 à 95 ans, a-t-il été maire de 1995 à 2008 ?",
+    "explication": "Jacques Peyrat a dirigé Nice de 1995 à 2008. Ancien légionnaire et avocat, il est passé du Front national au RPR avant de devenir maire."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Éric Ciotti",
+     "Christian Estrosi",
+     "Marine Le Pen",
+     "Laurent Wauquiez"
+    ],
+    "difficulte": 2,
+    "enonce": "Qui a annoncé le 20 décembre 2026 la mort de Jacques Peyrat, son prédécesseur à la mairie de Nice ?",
+    "explication": "Éric Ciotti, maire de Nice (UDR), a annoncé le décès de Jacques Peyrat le 20 décembre 2026. Les drapeaux de l'Hôtel de ville ont été mis en berne."
+   }
+  ],
   "resume": "Jacques Peyrat, maire de Nice de 1995 à 2008, est mort le dimanche 20 décembre 2026 à 95 ans. Son décès a été annoncé par Éric Ciotti, maire de Nice.",
   "retenir": [
    "Décès de Jacques Peyrat le 20 décembre 2026, à 95 ans",
@@ -1620,12 +2884,7 @@
    "Ex-légionnaire et avocat, d'abord au Front national puis au RPR",
    "Annonce par Éric Ciotti (UDR), actuel maire de Nice ; drapeaux en berne à l'Hôtel de ville"
   ],
-  "contexte": "Aucune source radio consultée.",
-  "acteurs": [
-   "Jacques Peyrat",
-   "Éric Ciotti"
-  ],
-  "echeances": [],
+  "rubrique": "politique",
   "sources": [
    {
     "nom": "20 Minutes : Décès à l'âge de 95 ans de Jacques Peyrat, ancien maire de Nice entre 1995 et 2008",
@@ -1643,32 +2902,7 @@
     "url": "https://www.tf1info.fr/politique/mort-de-jacques-peyrat-l-ancien-maire-de-nice-age-de-95-ans-annonce-eric-ciotti-2483763.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "De quelle ville Jacques Peyrat, mort le 20 décembre 2026 à 95 ans, a-t-il été maire de 1995 à 2008 ?",
-    "choix": [
-     "Nice",
-     "Toulon",
-     "Cannes",
-     "Marseille"
-    ],
-    "bonne": 0,
-    "explication": "Jacques Peyrat a dirigé Nice de 1995 à 2008. Ancien légionnaire et avocat, il est passé du Front national au RPR avant de devenir maire.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Qui a annoncé le 20 décembre 2026 la mort de Jacques Peyrat, son prédécesseur à la mairie de Nice ?",
-    "choix": [
-     "Éric Ciotti",
-     "Christian Estrosi",
-     "Marine Le Pen",
-     "Laurent Wauquiez"
-    ],
-    "bonne": 0,
-    "explication": "Éric Ciotti, maire de Nice (UDR), a annoncé le décès de Jacques Peyrat le 20 décembre 2026. Les drapeaux de l'Hôtel de ville ont été mis en berne.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Mort de Jacques Peyrat, ancien maire de Nice, à 95 ans",
   "id": "2026-12-20-jacques-peyrat-ancien-maire-nice-mort"
  },
  {
@@ -1813,11 +3047,28 @@
   "id": "2026-12-20-francois-walthery-mort-natacha"
  },
  {
-  "titre": "Eurostar visée par une cyberattaque : données personnelles de passagers",
-  "rubrique": "societe",
-  "date": "2026-12-20",
+  "acteurs": [
+   "Eurostar"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Source unique consultée (TF1 Info), à recouper.",
   "croise": false,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Eurostar",
+     "Ouigo",
+     "Air France",
+     "Thalys"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle compagnie de transport a annoncé le 20 décembre 2026 un incident de sécurité des données lié à une cyberattaque ?",
+    "explication": "Eurostar a annoncé le 20 décembre 2026 une cyberattaque pouvant avoir touché des données de passagers. La compagnie assure qu'aucune donnée de paiement ni passeport n'a été compromise."
+   }
+  ],
   "resume": "Eurostar a indiqué le dimanche 20 décembre 2026 avoir subi une cyberattaque ayant pu compromettre des données personnelles de passagers.",
   "retenir": [
    "Annonce d'Eurostar le dimanche 20 décembre 2026",
@@ -1825,11 +3076,7 @@
    "Aucune donnée de paiement, information de passeport ni mot de passe compromise, selon la compagnie",
    "Même jour : cyberattaque contre E.Leclerc (cartes de fidélité)"
   ],
-  "contexte": "Source unique consultée (TF1 Info), à recouper.",
-  "acteurs": [
-   "Eurostar"
-  ],
-  "echeances": [],
+  "rubrique": "societe",
   "sources": [
    {
     "nom": "TF1 Info : « Un incident de sécurité des données » : la compagnie Eurostar visée par une cyberattaque",
@@ -1837,28 +3084,47 @@
     "url": "https://www.tf1info.fr/justice-faits-divers/un-incident-de-securite-des-donnees-la-compagnie-eurostar-visee-par-une-cyberattaque-2483831.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle compagnie de transport a annoncé le 20 décembre 2026 un incident de sécurité des données lié à une cyberattaque ?",
-    "choix": [
-     "Eurostar",
-     "Ouigo",
-     "Air France",
-     "Thalys"
-    ],
-    "bonne": 0,
-    "explication": "Eurostar a annoncé le 20 décembre 2026 une cyberattaque pouvant avoir touché des données de passagers. La compagnie assure qu'aucune donnée de paiement ni passeport n'a été compromise.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Eurostar visée par une cyberattaque : données personnelles de passagers",
   "id": "2026-12-20-eurostar-cyberattaque-donnees-passagers"
  },
  {
-  "titre": "Euro de handball : les Bleues championnes d'Europe en battant l'Allemagne 28-18",
-  "rubrique": "sport",
-  "date": "2026-12-20",
+  "acteurs": [
+   "Laura Glauser",
+   "Hatadou Sako",
+   "Sébastien Gardillou",
+   "Allemagne"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "En demi-finale, les Bleues avaient battu la Norvège 33-32 après prolongations.",
   "croise": true,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "28-18",
+     "28-24",
+     "26-18",
+     "30-21"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel est le score de la finale de l'Euro de handball féminin gagnée par la France contre l'Allemagne le 20 décembre 2026 ?",
+    "explication": "La France a battu l'Allemagne 28-18 en finale le 20 décembre 2026 et décroché son deuxième titre européen après 2018. Les gardiennes Laura Glauser et Hatadou Sako ont été décisives."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Katowice",
+     "Cracovie",
+     "Gdansk",
+     "Varsovie"
+    ],
+    "difficulte": 3,
+    "enonce": "Dans quelle ville polonaise s'est jouée la finale de l'Euro de handball féminin remportée par les Bleues le 20 décembre 2026 ?",
+    "explication": "La finale France-Allemagne (28-18) s'est disputée à Katowice, en Pologne, le 20 décembre 2026. Les Bleues y ont décroché leur deuxième titre européen après celui de 2018."
+   }
+  ],
   "resume": "Les handballeuses françaises ont remporté l'Euro 2026 en battant l'Allemagne 28-18 en finale le dimanche 20 décembre à Katowice. C'est leur deuxième titre, après 2018.",
   "retenir": [
    "Finale du dimanche 20 décembre 2026 : France 28 - Allemagne 18, à Katowice (Pologne)",
@@ -1866,14 +3132,7 @@
    "Gardiennes décisives : Laura Glauser et Hatadou Sako",
    "Sélectionneur : Sébastien Gardillou"
   ],
-  "contexte": "En demi-finale, les Bleues avaient battu la Norvège 33-32 après prolongations.",
-  "acteurs": [
-   "Laura Glauser",
-   "Hatadou Sako",
-   "Sébastien Gardillou",
-   "Allemagne"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : Euro de hand : « Elles sont monstrueuses »… Comment les gardiennes Laura Glauser et Hatadou Sako ont dégoûté l'Allemagne",
@@ -1901,32 +3160,7 @@
     "url": "https://www.tf1info.fr/sport/resultat-handball-france-allemagne-match-les-bleues-championnes-d-europe-pour-la-deuxieme-fois-de-leur-histoire-2483794.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel est le score de la finale de l'Euro de handball féminin gagnée par la France contre l'Allemagne le 20 décembre 2026 ?",
-    "choix": [
-     "28-18",
-     "28-24",
-     "26-18",
-     "30-21"
-    ],
-    "bonne": 0,
-    "explication": "La France a battu l'Allemagne 28-18 en finale le 20 décembre 2026 et décroché son deuxième titre européen après 2018. Les gardiennes Laura Glauser et Hatadou Sako ont été décisives.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Dans quelle ville polonaise s'est jouée la finale de l'Euro de handball féminin remportée par les Bleues le 20 décembre 2026 ?",
-    "choix": [
-     "Katowice",
-     "Cracovie",
-     "Gdansk",
-     "Varsovie"
-    ],
-    "bonne": 0,
-    "explication": "La finale France-Allemagne (28-18) s'est disputée à Katowice, en Pologne, le 20 décembre 2026. Les Bleues y ont décroché leur deuxième titre européen après celui de 2018.",
-    "difficulte": 3
-   }
-  ],
+  "titre": "Euro de handball : les Bleues championnes d'Europe en battant l'Allemagne 28-18",
   "id": "2026-12-20-euro-handball-feminin-bleues-championnes-allemagne"
  },
  {
@@ -1989,19 +3223,6 @@
   "id": "2026-12-20-coupe-de-france-32es-psg-milizac-6-0"
  },
  {
-  "titre": "Coupe de France : bilan des 32es et tirage des 16es de finale",
-  "rubrique": "sport",
-  "date": "2026-12-20",
-  "ajoute": "2026-12-21",
-  "croise": true,
-  "resume": "Le 20 décembre 2026, Rennes bat Sablé 6-0 et l'OL passe aux tirs au but contre Nancy. Au tirage des 16es, Concarneau affrontera le PSG et Marseille Endoume l'OL.",
-  "retenir": [
-   "32es : Sablé FC 0 - Rennes 6 ; Sochaux élimine le Paris FC ; l'OL passe aux tirs au but contre Nancy",
-   "Monaco, Rennes et l'OM se qualifient facilement",
-   "16es : Concarneau - PSG ; Marseille Endoume - OL ; derby breton Brest - Rennes ; Nîmes - Montpellier",
-   "Les Ulis et Marseille Endoume, derniers petits poucets en lice"
-  ],
-  "contexte": "Tirage effectué le dimanche 20 décembre 2026, avant le dernier match des 32es.",
   "acteurs": [
    "PSG",
    "OL",
@@ -2010,7 +3231,45 @@
    "Concarneau",
    "Marseille Endoume"
   ],
+  "ajoute": "2026-12-21",
+  "contexte": "Tirage effectué le dimanche 20 décembre 2026, avant le dernier match des 32es.",
+  "croise": true,
+  "date": "2026-12-20",
   "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Concarneau",
+     "Marseille Endoume",
+     "Sablé FC",
+     "Milizac"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel club affrontera le PSG en 16es de finale de la Coupe de France, d'après le tirage du 20 décembre 2026 ?",
+    "explication": "Le tirage du 20 décembre 2026 a désigné Concarneau comme adversaire du PSG en 16es de finale. L'OL, lui, affrontera le petit poucet Marseille Endoume."
+   },
+   {
+    "bonne": 3,
+    "choix": [
+     "Concarneau (Finistère)",
+     "Sablé FC (Sarthe)",
+     "Les Ulis (Essonne)",
+     "Marseille Endoume"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel club amateur affrontera l'OL en 16es de finale de la Coupe de France après le tirage du 20 décembre 2026 ?",
+    "explication": "Marseille Endoume, petit poucet qualifié le 20 décembre 2026, affrontera l'OL en 16es. L'OL s'était qualifié aux tirs au but contre Nancy, tandis que Concarneau jouera le PSG."
+   }
+  ],
+  "resume": "Le 20 décembre 2026, Rennes bat Sablé 6-0 et l'OL passe aux tirs au but contre Nancy. Au tirage des 16es, Concarneau affrontera le PSG et Marseille Endoume l'OL.",
+  "retenir": [
+   "32es : Sablé FC 0 - Rennes 6 ; Sochaux élimine le Paris FC ; l'OL passe aux tirs au but contre Nancy",
+   "Monaco, Rennes et l'OM se qualifient facilement",
+   "16es : Concarneau - PSG ; Marseille Endoume - OL ; derby breton Brest - Rennes ; Nîmes - Montpellier",
+   "Les Ulis et Marseille Endoume, derniers petits poucets en lice"
+  ],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "Europe 1 : Derbies Brest-Rennes et Nîmes-Montpellier, tirages cléments pour le PSG et l'OM... Retrouvez les affiches des 16es de finale de la Coupe de France",
@@ -2028,40 +3287,45 @@
     "url": "https://www.ouest-france.fr/sport/football/sable-sur-sarthe-fc/coupe-de-france-apres-un-quart-dheure-despoir-le-sable-fc-a-craque-face-a-un-solide-stade-rennais-en-32e-de-finale-ad33faae-fc9e-11f1-9174-017bc1fb2c8f"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel club affrontera le PSG en 16es de finale de la Coupe de France, d'après le tirage du 20 décembre 2026 ?",
-    "choix": [
-     "Concarneau",
-     "Marseille Endoume",
-     "Sablé FC",
-     "Milizac"
-    ],
-    "bonne": 0,
-    "explication": "Le tirage du 20 décembre 2026 a désigné Concarneau comme adversaire du PSG en 16es de finale. L'OL, lui, affrontera le petit poucet Marseille Endoume.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel club amateur affrontera l'OL en 16es de finale de la Coupe de France après le tirage du 20 décembre 2026 ?",
-    "choix": [
-     "Concarneau (Finistère)",
-     "Sablé FC (Sarthe)",
-     "Les Ulis (Essonne)",
-     "Marseille Endoume"
-    ],
-    "bonne": 3,
-    "explication": "Marseille Endoume, petit poucet qualifié le 20 décembre 2026, affrontera l'OL en 16es. L'OL s'était qualifié aux tirs au but contre Nancy, tandis que Concarneau jouera le PSG.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Coupe de France : bilan des 32es et tirage des 16es de finale",
   "id": "2026-12-20-coupe-de-france-32es-bilan-tirage-16es"
  },
  {
-  "titre": "Chine : trois cas de coronavirus MERS dont un mortel, selon l'OMS",
-  "rubrique": "sciences",
-  "date": "2026-12-20",
+  "acteurs": [
+   "OMS",
+   "Urumqi"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Le MERS-CoV reste peu contagieux entre humains.",
   "croise": true,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Urumqi",
+     "Wuhan",
+     "Harbin",
+     "Chengdu"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle ville chinoise est concernée par les trois cas de coronavirus MERS annoncés par l'OMS le 20 décembre 2026 ?",
+    "explication": "Les trois malades du MERS n'avaient pas quitté Urumqi dans les 14 jours précédant les symptômes, selon Pékin. Un des trois cas a été mortel."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "Deux",
+     "Trois",
+     "Cinq",
+     "Sept"
+    ],
+    "difficulte": 2,
+    "enonce": "Combien de cas de coronavirus MERS, dont un mortel, l'OMS a-t-elle signalés en Chine le 20 décembre 2026 ?",
+    "explication": "L'OMS a signalé trois cas de MERS en Chine, dont un mortel. Ce virus, apparu en 2012 en Arabie saoudite, se transmet surtout par contact avec des dromadaires infectés."
+   }
+  ],
   "resume": "L'OMS a annoncé trois cas de coronavirus MERS en Chine, dont un mortel. Aucun des malades n'a voyagé hors d'Urumqi avant les symptômes, selon Pékin.",
   "retenir": [
    "Trois cas de coronavirus MERS (syndrome respiratoire du Moyen-Orient) en Chine, dont un mortel (OMS, 20 décembre 2026)",
@@ -2069,12 +3333,7 @@
    "Virus apparu en 2012 en Arabie saoudite, transmis par contact avec des dromadaires infectés",
    "Cousin du SRAS, plus mortel mais moins contagieux"
   ],
-  "contexte": "Le MERS-CoV reste peu contagieux entre humains.",
-  "acteurs": [
-   "OMS",
-   "Urumqi"
-  ],
-  "echeances": [],
+  "rubrique": "sciences",
   "sources": [
    {
     "nom": "20 Minutes : Chine : Trois cas de coronavirus MERS, dont un mortel, détectés",
@@ -2097,40 +3356,46 @@
     "url": "https://www.liberation.fr/societe/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-loms-20261220_4ATT7POMJBDSNBEYYTKERFNGEQ/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quelle ville chinoise est concernée par les trois cas de coronavirus MERS annoncés par l'OMS le 20 décembre 2026 ?",
-    "choix": [
-     "Urumqi",
-     "Wuhan",
-     "Harbin",
-     "Chengdu"
-    ],
-    "bonne": 0,
-    "explication": "Les trois malades du MERS n'avaient pas quitté Urumqi dans les 14 jours précédant les symptômes, selon Pékin. Un des trois cas a été mortel.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Combien de cas de coronavirus MERS, dont un mortel, l'OMS a-t-elle signalés en Chine le 20 décembre 2026 ?",
-    "choix": [
-     "Deux",
-     "Trois",
-     "Cinq",
-     "Sept"
-    ],
-    "bonne": 1,
-    "explication": "L'OMS a signalé trois cas de MERS en Chine, dont un mortel. Ce virus, apparu en 2012 en Arabie saoudite, se transmet surtout par contact avec des dromadaires infectés.",
-    "difficulte": 2
-   }
-  ],
+  "titre": "Chine : trois cas de coronavirus MERS dont un mortel, selon l'OMS",
   "id": "2026-12-20-coronavirus-mers-chine-urumqi-oms"
  },
  {
-  "titre": "Barrot en Israël : rencontre avec Yaïr Lapid et appel au retrait du Liban",
-  "rubrique": "international",
-  "date": "2026-12-20",
+  "acteurs": [
+   "Jean-Noël Barrot",
+   "Yaïr Lapid",
+   "Gadi Eisenkot"
+  ],
   "ajoute": "2026-12-21",
+  "contexte": "Visite de 48 heures, sans condition préalable posée par Paris (Le Monde, 19 décembre).",
   "croise": true,
+  "date": "2026-12-20",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Yaïr Lapid",
+     "Gadi Eisenkot",
+     "Benjamin Netanyahou",
+     "Naftali Bennett"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel responsable israélien Jean-Noël Barrot a-t-il rencontré à Jérusalem le 20 décembre 2026 ?",
+    "explication": "Jean-Noël Barrot a rencontré Yaïr Lapid à Jérusalem le 20 décembre 2026, pour relancer le dialogue entre Paris et Israël. Il y a aussi appelé au retrait israélien du Liban."
+   },
+   {
+    "bonne": 0,
+    "choix": [
+     "Du Liban",
+     "De la Syrie",
+     "De l'Égypte",
+     "De la Jordanie"
+    ],
+    "difficulte": 1,
+    "enonce": "Au retrait des forces israéliennes de quel pays Jean-Noël Barrot a-t-il appelé lors de sa visite en Israël, le 20 décembre 2026 ?",
+    "explication": "Barrot a appelé le 20 décembre 2026 au retrait des forces israéliennes du sud du Liban. Il a aussi condamné la « progression effrénée » de la colonisation en Cisjordanie."
+   }
+  ],
   "resume": "En visite en Israël le 20 décembre 2026, Jean-Noël Barrot a rencontré Yaïr Lapid à Jérusalem. Il a appelé au retrait israélien du Liban et dénoncé la colonisation.",
   "retenir": [
    "Dimanche 20 décembre 2026 : Barrot rencontre Yaïr Lapid à Jérusalem",
@@ -2139,13 +3404,7 @@
    "Dénonce la poursuite des bombardements contre les civils à Gaza",
    "Visite pour relancer les relations après l'arrivée au pouvoir de Gadi Eisenkot"
   ],
-  "contexte": "Visite de 48 heures, sans condition préalable posée par Paris (Le Monde, 19 décembre).",
-  "acteurs": [
-   "Jean-Noël Barrot",
-   "Yaïr Lapid",
-   "Gadi Eisenkot"
-  ],
-  "echeances": [],
+  "rubrique": "international",
   "sources": [
    {
     "nom": "France 24 : Replay - Jean-Noël Barrot rencontre Yaïr Lapid en Israël",
@@ -2173,32 +3432,7 @@
     "url": "https://www.tf1info.fr/international/en-israel-jean-noel-barrot-denonce-la-progression-effrenee-de-la-colonisation-en-cisjordanie-occupee-2483795.html"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel responsable israélien Jean-Noël Barrot a-t-il rencontré à Jérusalem le 20 décembre 2026 ?",
-    "choix": [
-     "Yaïr Lapid",
-     "Gadi Eisenkot",
-     "Benjamin Netanyahou",
-     "Naftali Bennett"
-    ],
-    "bonne": 0,
-    "explication": "Jean-Noël Barrot a rencontré Yaïr Lapid à Jérusalem le 20 décembre 2026, pour relancer le dialogue entre Paris et Israël. Il y a aussi appelé au retrait israélien du Liban.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Au retrait des forces israéliennes de quel pays Jean-Noël Barrot a-t-il appelé lors de sa visite en Israël, le 20 décembre 2026 ?",
-    "choix": [
-     "Du Liban",
-     "De la Syrie",
-     "De l'Égypte",
-     "De la Jordanie"
-    ],
-    "bonne": 0,
-    "explication": "Barrot a appelé le 20 décembre 2026 au retrait des forces israéliennes du sud du Liban. Il a aussi condamné la « progression effrénée » de la colonisation en Cisjordanie.",
-    "difficulte": 1
-   }
-  ],
+  "titre": "Barrot en Israël : rencontre avec Yaïr Lapid et appel au retrait du Liban",
   "id": "2026-12-20-barrot-israel-lapid-retrait-liban"
  },
  {
@@ -3941,6 +5175,50 @@
   ],
   "titre": "Hommage national à Ginette Kolinka : le RN sera présent malgré la famille",
   "id": "2026-12-15-ginette-kolinka-hommage-national-rn"
+ },
+ {
+  "titre": "Pubs de Noël 2026 : Intermarché, Carrefour et Heinz",
+  "rubrique": "medias",
+  "date": "2026-12-17",
+  "ajoute": "2026-12-22",
+  "croise": false,
+  "resume": "La Réclame classe les meilleures pubs de Noël 2026 : Intermarché (agence Romance), Carrefour (pulls de Noël) et Heinz.",
+  "retenir": [
+   "Intermarché : film d'animation de 2 min 30, suite du « Mal-Aimé », agence Romance.",
+   "Carrefour : campagne sur les pulls de Noël, Publicis Conseil, réalisateur Frédéric Planchon.",
+   "Heinz : « Tant pis pour la déco. Tant qu'on a le goût. », première campagne de fêtes en France et en Espagne.",
+   "Article du 17 décembre 2026 ; chaînes non précisées."
+  ],
+  "contexte": "Le classement cite aussi Orange (Publicis Conseil), Disney+ et John Lewis.",
+  "acteurs": [
+   "Intermarché",
+   "Carrefour",
+   "Heinz",
+   "Agence Romance"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "La Réclame : Les meilleures pubs de Noël 2026",
+    "type": "web",
+    "url": "https://lareclame.fr/top-campagnes-noel-2026-345140"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle agence a réalisé le film de Noël 2026 d'Intermarché, suite du « Mal-Aimé » ?",
+    "choix": [
+     "Romance",
+     "Buzzman",
+     "Publicis Conseil",
+     "Mother"
+    ],
+    "bonne": 0,
+    "explication": "Intermarché a confié son film d'animation de 2 minutes 30 à l'agence Romance. Carrefour, lui, a travaillé avec Publicis Conseil sur ses pulls de Noël.",
+    "difficulte": 3
+   }
+  ],
+  "id": "2026-12-22-pubs-noel-2026-intermarche-carrefour-heinz"
  },
  {
   "acteurs": [
