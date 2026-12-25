@@ -1,168 +1,881 @@
 [
  {
-  "id": "2026-12-24-polynesie-depression-zita-vigilance-rouge",
-  "titre": "Polynésie : la dépression Zita place quatre atolls en vigilance rouge",
-  "rubrique": "environnement",
-  "date": "2026-12-24",
-  "ajoute": "2026-12-24",
+  "id": "2026-12-25-ukraine-treve-noel-346-violations-f16-belges",
+  "titre": "Ukraine : la trêve de Noël globalement respectée malgré des violations",
+  "rubrique": "international",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
   "croise": true,
-  "resume": "La dépression tropicale Zita menace les Tuamotu (Polynésie française). Quatre îles sont en vigilance rouge, avec confinement des habitants et évacuations.",
+  "resume": "Le cessez-le-feu de Noël tient globalement le 24 décembre 2026. Zelensky veut le prolonger, le Kremlin reste inflexible.",
   "retenir": [
-   "Dépression tropicale Zita : quatre atolls des Tuamotu en vigilance rouge",
-   "Rafales jusqu'à 150 km/h et vagues de 9 m près de l'atoll de Mataiva",
-   "Habitants confinés dans la nuit du 23 au 24 décembre 2026",
-   "La tempête doit passer à l'est de Tahiti et de Moorea"
+   "Trêve de Noël entre Moscou et Kiev, entrée en vigueur mercredi 23 décembre au soir",
+   "Le ministère russe de la Défense dit avoir recensé 346 violations le 24 décembre",
+   "Poutine juge la trêve respectée « par les deux parties » ; Zelensky réclame sa prolongation",
+   "La Belgique transfère dix avions F-16 à l'Ukraine",
+   "Trois cessez-le-feu de 48 heures prévus pendant les fêtes catholiques et orthodoxes"
   ],
-  "contexte": "Les autorités ont demandé aux habitants de rester confinés ; peu ont accepté de quitter leur île.",
+  "contexte": "Le décompte des violations vient du ministère russe ; Kiev dénonce aussi des violations.",
   "acteurs": [
-   "Zita",
-   "Mataiva",
-   "Tuamotu",
-   "Polynésie française"
+   "Vladimir Poutine",
+   "Volodymyr Zelensky",
+   "Belgique"
   ],
   "echeances": [],
   "sources": [
    {
-    "nom": "Le Monde : La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
+    "nom": "20 Minutes : Guerre en Ukraine : Poutine assure que la trêve de Noël tient, Zelensky veut prolonger le fragile cessez-le-fe",
     "type": "presse",
-    "url": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html"
+    "url": "https://www.20minutes.fr/monde/ukraine/4272050-20261224-guerre-ukraine-poutine-assure-treve-noel-tient-zelensky-veut-prolonger-cessez-feu?at_medium=display&at_campaign=149"
    },
    {
-    "nom": "BFMTV : \"On ne peut pas obliger les gens à quitter leur île\": à l'approche de la dangereuse dépression Zita, peu d'habit",
+    "nom": "BFMTV : Le cessez-le-feu toujours en cours entre l'Ukraine et la Russie malgré des violations rapportées par les deux ",
     "type": "tv",
-    "url": "https://www.bfmtv.com/outre-mer/on-ne-peut-pas-obliger-les-gens-a-quitter-leur-ile-a-l-approche-de-la-dangereuse-depression-zita-peu-d-habitants-acceptent-de-quitter-mataiva_AD-202612240043.html"
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-cessez-le-feu-toujours-en-cours-entre-l-ukraine-et-la-russie-malgre-des-violations-rapportees-par-les-deux-camps_VN-202612250029.html"
    },
    {
-    "nom": "Sud Radio : Polynésie : les habitants du nord des Tuamotu confinés face à la dépression Zita",
+    "nom": "Europe 1 : Guerre en Ukraine : la trêve de Noël «respectée par les deux parties», affirme Vladimir Poutine",
     "type": "radio",
-    "url": "https://www.sudradio.fr/societe/polynesie-vigilance-rouge-evacuations-et-sites-touristiques-fermes-face-a-la-depression-zita"
+    "url": "https://www.europe1.fr/international/guerre-en-ukraine-la-treve-de-noel-respectee-par-les-deux-parties-affirme-vladimir-poutine-1263566?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Le Monde : EN DIRECT, guerre en Ukraine : l’Ukraine célèbre un cinquième Noël en temps de guerre, au cœur d’un cessez-le-",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-l-ukraine-celebre-un-cinquieme-noel-en-temps-de-guerre-au-c-ur-d-un-cessez-le-feu-provisoire-globalement-respecte_6823647_3210.html"
+   },
+   {
+    "nom": "Libération : Début d’une trêve de Noël fragile entre l’Ukraine et la Russie, des violations évoquées de part et d’autre",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4/"
+   },
+   {
+    "nom": "RFI : Guerre en Ukraine: une première journée de trêve globalement respectée malgré des «violations»",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261224-en-direct-ukraine-kiev-et-moscou-s-accusent-mutuellement-de-violer-la-tr%C3%AAve-de-no%C3%ABl-malgr%C3%A9-une-situation-calme"
    }
   ],
   "questions": [
    {
-    "enonce": "Quelle dépression tropicale a placé quatre îles des Tuamotu en vigilance rouge en décembre 2026 ?",
+    "enonce": "Combien de violations de la trêve de Noël le ministère russe de la Défense a-t-il recensées le 24 décembre 2026 ?",
     "choix": [
-     "Zita",
-     "Yvette",
-     "Zoé",
-     "Ana"
+     "212",
+     "346",
+     "428",
+     "134"
     ],
-    "bonne": 0,
-    "explication": "La dépression tropicale Zita a frappé le nord-ouest des Tuamotu le 23 décembre 2026. Elle doit générer des rafales de 150 km/h et des vagues de 9 mètres.",
+    "bonne": 1,
+    "explication": "Le ministère russe de la Défense a recensé 346 violations de la trêve le 24 décembre 2026. Kiev a aussi dénoncé des violations, mais Poutine juge la trêve respectée.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quel pays transfère dix avions de combat F-16 à l'Ukraine, selon l'annonce du 24 décembre 2026 ?",
+    "choix": [
+     "Pays-Bas",
+     "Danemark",
+     "Belgique",
+     "Norvège"
+    ],
+    "bonne": 2,
+    "explication": "La Belgique transfère dix F-16 à l'Ukraine, annonce faite le 24 décembre 2026. Le même jour, Zelensky a demandé la prolongation de la trêve de Noël.",
     "difficulte": 2
    }
   ]
  },
  {
-  "id": "2026-12-24-emily-in-paris-saison-6-netflix",
-  "titre": "Emily in Paris : la saison 6, dernière, arrive sur Netflix",
-  "rubrique": "culture",
-  "date": "2026-12-24",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "La saison 6 d'Emily in Paris, ultime chapitre de la série, arrive sur Netflix le 24 décembre 2026. Le cap est mis sur la Grèce.",
+  "id": "2026-12-25-presidentielle-dates-11-25-avril-lfi-surcout",
+  "titre": "Présidentielle 2027 : dates avancées aux 11 et 25 avril, LFI chiffre le surcoût",
+  "rubrique": "politique",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": true,
+  "resume": "L'Élysée a avancé la présidentielle aux 11 et 25 avril 2027. LFI évalue le surcoût de sa campagne à 1,4 à 2 millions d'euros.",
   "retenir": [
-   "Saison 6 sur Netflix le 24 décembre 2026",
-   "Dernière saison de la série",
-   "Destination annoncée : la Grèce (rumeurs autour de Monaco)",
-   "Six ans après l'arrivée d'Emily à Paris"
+   "Annonce de l'Élysée le 23 décembre 2026 : premier tour le 11 avril, second tour le 25 avril 2027",
+   "Dates initialement envisagées : 18 avril et 2 mai",
+   "LFI estime le surcoût de sa campagne entre 1,4 et 2 millions d'euros",
+   "Environ 16 000 jeunes privés de vote selon 20 Minutes (majorité atteinte la semaine suivant un tour)"
   ],
-  "contexte": "Sources limitées ; pas de détail d'intrigue confirmé.",
+  "contexte": "Le chiffre de 16 000 jeunes est celui de 20 Minutes, à recouper.",
   "acteurs": [
-   "Emily in Paris",
-   "Netflix"
+   "Élysée",
+   "Jean-Luc Mélenchon",
+   "Raphaël Glucksmann",
+   "La France insoumise"
   ],
   "echeances": [
    {
-    "date": "2026-12-24",
-    "label": "Sortie de la saison 6"
+    "date": "2027-04-11",
+    "label": "Premier tour de la présidentielle"
+   },
+   {
+    "date": "2027-04-25",
+    "label": "Second tour de la présidentielle"
    }
   ],
   "sources": [
    {
-    "nom": "BFMTV : Six ans après son arrivée dans la capitale, la dernière saison d'Emily in Paris est dévoilée ce 24 décembre",
+    "nom": "LCP : Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
     "type": "tv",
-    "url": "https://www.bfmtv.com/culture/video-six-ans-apres-son-arrivee-dans-la-capitale-la-derniere-saison-d-emily-in-paris-est-devoilee-ce-24-decembre_VN-202612240040.html"
+    "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee"
    },
    {
-    "nom": "20 Minutes : « Emily in Paris » : Avec qui doit-elle terminer la série ? On a imaginé plusieurs scénarios",
+    "nom": "Libération : Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon fu",
     "type": "presse",
-    "url": "https://www.20minutes.fr/arts-stars/serie/4269363-20261223-emily-in-paris-doit-terminer-serie-imagine-plusieurs-scenarios"
+    "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/"
    },
    {
-    "nom": "TF1 Info : \"C’est 100% grâce à vous\" : les stars de la série \"Emily in Paris\" ont un message d'adieu pour vous",
+    "nom": "RMC : Le 11 et le 25 avril 2027 : voici les nouvelles dates de l'élection présidentielle",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-le-11-et-le-25-avril-2027-voici-les-nouvelles-dates-de-l-election-presidentielle_VN-202612240382.html"
+   },
+   {
+    "nom": "franceinfo : La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à ",
     "type": "tv",
-    "url": "https://www.tf1info.fr/culture/programme-tv-series-emily-in-paris-saison-6-sur-netflix-c-est-100-grace-a-vous-les-stars-de-la-serie-ont-un-message-d-adieu-pour-vous-2484380.html"
+    "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "20 Minutes : Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149"
    }
   ],
   "questions": [
    {
-    "enonce": "Vers quelle destination la dernière saison d'Emily in Paris, sortie le 24 décembre 2026, met-elle le cap ?",
+    "enonce": "Quelles sont les dates des deux tours de la présidentielle 2027, annoncées par l'Élysée le 23 décembre 2026 ?",
     "choix": [
-     "La Grèce",
-     "L'Italie",
-     "L'Espagne",
-     "Le Portugal"
+     "18 avril et 2 mai",
+     "4 et 18 avril",
+     "10 et 24 avril",
+     "11 et 25 avril"
     ],
-    "bonne": 0,
-    "explication": "Le cap est annoncé vers la Grèce, avec des rumeurs autour de Monaco. La saison 6, dernière de la série, sort sur Netflix le 24 décembre 2026.",
+    "bonne": 3,
+    "explication": "L'Élysée a fixé la présidentielle aux 11 et 25 avril 2027, une semaine plus tôt que les 18 avril et 2 mai envisagés. LFI parle d'un surcoût de campagne.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel surcoût de campagne LFI estime-t-elle après l'avancée des dates de la présidentielle, selon BFMTV le 24 décembre 2026 ?",
+    "choix": [
+     "De 0,4 à 1 million d'euros",
+     "De 1,4 à 2 millions d'euros",
+     "De 3 à 4 millions d'euros",
+     "De 5 à 6 millions d'euros"
+    ],
+    "bonne": 1,
+    "explication": "LFI évalue le surcoût entre 1,4 et 2 millions d'euros après l'avancée des dates au 11 et 25 avril 2027. Mélenchon avait jugé la situation « insupportable ».",
     "difficulte": 2
    }
   ]
  },
  {
-  "id": "2026-12-24-ski-paco-rassat-slalom-madonna",
-  "titre": "Ski : Paco Rassat remporte le slalom de Madonna di Campiglio",
-  "rubrique": "sport",
-  "date": "2026-12-24",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Le Français Paco Rassat a remporté le slalom de Madonna di Campiglio, première victoire française de l'hiver. Clément Noël a fini au pied du podium.",
+  "id": "2026-12-25-pantin-jumelles-defenestrees-une-morte",
+  "titre": "Pantin : une des jumelles de trois mois défenestrées est morte",
+  "rubrique": "societe",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": true,
+  "resume": "Deux bébés de trois mois ont été jetés du 3e étage le 23 décembre 2026 à Pantin. L'une est morte, l'ex-compagnon de la mère est suspecté.",
   "retenir": [
-   "Paco Rassat vainqueur du slalom de Madonna di Campiglio (décembre 2026)",
-   "Première victoire française de l'hiver",
-   "Clément Noël au pied du podium"
+   "Faits le mercredi 23 décembre 2026 après-midi, à Pantin (Seine-Saint-Denis)",
+   "L'une des jumelles est morte, l'autre est en soins intensifs (parquet de Bobigny, 24 décembre)",
+   "Suspect : l'ex-compagnon de la mère, interpellé sur place",
+   "Faits requalifiés en homicide volontaire sur mineur de moins de 15 ans et tentative d'homicide aggravé",
+   "Une centaine de personnes rassemblées jeudi 24 décembre devant l'immeuble"
   ],
-  "contexte": "Date exacte de l'épreuve à recouper.",
+  "contexte": "Enquête en cours ; le mobile reste à établir.",
   "acteurs": [
-   "Paco Rassat",
-   "Clément Noël"
+   "Parquet de Bobigny",
+   "Pantin"
   ],
   "echeances": [],
   "sources": [
    {
-    "nom": "Sud Radio : Paco Rassat remporte le slalom de Madonna, première victoire française de l’hiver",
-    "type": "radio",
-    "url": "https://www.sudradio.fr/sport-rugby/sport/sk-i-paco-rassat-remporte-sans-trembler-le-slalom-de-madonna-di-campiglio"
+    "nom": "BFMTV : Une centaine de personnes rassemblées à Pantin en hommage aux jumelles de trois mois défenestrées, dont l'une ",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-une-centaine-de-personnes-rassemblees-a-pantin-en-hommage-aux-jumelles-de-trois-mois-defenestrees-dont-l-une-est-morte_VN-202612250028.html"
    },
    {
-    "nom": "Sud Radio : Paco Rassat remporte le slalom de Madonna et offre une première victoire à la France",
+    "nom": "Europe 1 : «Il y a des violences que l'on ne peut pardonner» : une centaine de personnes réunies après le drame de Pantin",
     "type": "radio",
-    "url": "https://www.sudradio.fr/sport-rugby/sport/ski-le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio"
+    "url": "https://www.europe1.fr/societe/il-y-a-des-violences-que-lon-ne-peut-pardonner-une-centaine-de-personnes-reunies-apres-le-drame-de-pantin-1263569?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Le Monde : Bébés défenestrés à Pantin : l’une des jumelles est morte ; le suspect, ex-conjoint de la mère des deux enfant",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html"
+   },
+   {
+    "nom": "Libération : Trêve en Ukraine, calendrier de la présidentielle et violences vicariantes à Pantin... L’actu de ce jeudi 24 d",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/treve-en-ukraine-calendrier-de-la-presidentielle-et-drame-a-pantin-lactu-de-ce-vendredi-24-decembre-au-matin-au-matin-20261224_EVPNXAJO55HSJBH3QZKXVPHAP4/"
+   },
+   {
+    "nom": "RMC : Deux bébés de 3 mois ont été défenestrés du 3e étage par l'ex-compagnon de leur mère",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-deux-bebes-de-3-mois-ont-ete-defenestres-du-3e-etage-par-l-ex-compagnon-de-leur-mere_VN-202612240332.html"
    }
   ],
   "questions": [
    {
-    "enonce": "Quel skieur français a remporté le slalom de Madonna di Campiglio en décembre 2026 ?",
+    "enonce": "Dans quelle commune de Seine-Saint-Denis deux jumelles de trois mois ont-elles été défenestrées le 23 décembre 2026 ?",
     "choix": [
-     "Clément Noël",
-     "Steven Amiot",
-     "Paco Rassat",
-     "Victor Muffat-Jeandet"
+     "Montreuil",
+     "Bondy",
+     "Saint-Denis",
+     "Pantin"
     ],
-    "bonne": 2,
-    "explication": "Paco Rassat a remporté le slalom de Madonna di Campiglio, en décembre 2026. C'est la première victoire française de l'hiver en Coupe du monde, Clément Noël finissant au pied du podium.",
+    "bonne": 3,
+    "explication": "Les deux bébés ont été jetés du 3e étage d'un immeuble de Pantin le 23 décembre 2026. L'une des jumelles est morte, l'autre est restée en soins intensifs.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quel parquet a annoncé le 24 décembre 2026 la mort d'une des jumelles défenestrées à Pantin ?",
+    "choix": [
+     "Parquet de Paris",
+     "Parquet de Bobigny",
+     "Parquet de Créteil",
+     "Parquet de Nanterre"
+    ],
+    "bonne": 1,
+    "explication": "Le parquet de Bobigny a annoncé la mort d'une jumelle le 24 décembre 2026. Les faits ont été requalifiés en homicide volontaire sur mineur de moins de 15 ans.",
     "difficulte": 2
    }
   ]
  },
  {
-  "id": "2026-12-24-el-nino-amerique-du-sud-catastrophes",
-  "titre": "El Niño : plus de 120 morts en Amérique du Sud, le Paraguay en catastrophe climatique",
-  "rubrique": "environnement",
-  "date": "2026-12-24",
-  "ajoute": "2026-12-24",
+  "id": "2026-12-25-bhv-fermeture-definitive-27-decembre",
+  "titre": "BHV : fermeture définitive le 27 décembre au soir",
+  "rubrique": "economie",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
   "croise": true,
+  "resume": "La direction annonce le 24 décembre 2026 la fermeture du BHV Marais et de Parly 2 le 27 décembre à 19 h, faute de repreneur.",
+  "retenir": [
+   "Fermeture définitive dimanche 27 décembre 2026 à 19 heures",
+   "Sites concernés : BHV Marais (Paris) et BHV Parly 2 (Yvelines)",
+   "Après 170 ans d'existence ; liquidation judiciaire attendue, faute d'offre de reprise suffisante",
+   "Redressement judiciaire ouvert début novembre"
+  ],
+  "contexte": "Fiche à rapprocher de celle du 18 décembre sur les offres de reprise.",
+  "acteurs": [
+   "BHV",
+   "Tribunal de commerce"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-27",
+    "label": "Fermeture définitive à 19 h"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Paris : La direction annonce la fermeture définitive du BHV le 27 décembre au soir",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/economie/4272058-20261224-paris-direction-annonce-fermeture-definitive-bhv-27-decembre-soir?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "BFMTV : Le BHV Marais et le BHV Parly 2 fermeront définitivement le 27 décembre",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-le-bhv-marais-et-le-bhv-parly-2-fermeront-definitivement-le-27-decembre_VN-202612250032.html"
+   },
+   {
+    "nom": "Le Monde : Le BHV Marais et son antenne de Parly 2 vont définitivement fermer leurs portes le 27 décembre au soir",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/24/le-bhv-marais-et-son-antenne-de-parly-2-vont-definitivement-fermer-leurs-portes-le-27-decembre-au-soir_6825127_3234.html"
+   },
+   {
+    "nom": "Sud Radio : Le BHV Marais et Parly 2 fermeront définitivement dimanche à 19 heures",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/le-bhv-fermera-definitivement-ses-portes-le-27-decembre-au-soir-annonce-la-direction"
+   },
+   {
+    "nom": "franceinfo : Le BHV, emblématique grand magasin de Paris, fermera définitivement ses portes le 27 décembre au soir",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/commerce/le-bhv-emblematique-grand-magasin-de-paris-fermera-definitivement-ses-portes-le-27-decembre-au-soir_8343392.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel jour le BHV Marais fermera-t-il définitivement, selon l'annonce de sa direction du 24 décembre 2026 ?",
+    "choix": [
+     "Le 27 décembre 2026 à 19 h",
+     "Le 30 décembre 2026 à 19 h",
+     "Le 31 décembre 2026 à 19 h",
+     "Le 2 janvier 2027 à 19 h"
+    ],
+    "bonne": 0,
+    "explication": "Le BHV Marais et le BHV Parly 2 fermeront le dimanche 27 décembre 2026 à 19 h. Redressement judiciaire début novembre, liquidation attendue faute de repreneur.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Après combien d'années d'existence le BHV, grand magasin parisien, ferme-t-il, selon BFMTV le 24 décembre 2026 ?",
+    "choix": [
+     "120 ans",
+     "150 ans",
+     "190 ans",
+     "170 ans"
+    ],
+    "bonne": 3,
+    "explication": "Le BHV ferme après 170 ans d'existence, a rappelé BFMTV le 24 décembre 2026. Il s'apprêtait à être placé en liquidation judiciaire faute d'offre de reprise valable.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-iss-sortie-spatiale-noel-refroidissement",
+  "titre": "ISS : sortie spatiale d'urgence la veille de Noël",
+  "rubrique": "sciences",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": true,
+  "resume": "Anil Menon et Joshua Kutryk sont sortis le 24 décembre 2026 pour réparer le refroidissement de l'ISS. Une 2e sortie est prévue le 26.",
+  "retenir": [
+   "Sortie du jeudi 24 décembre 2026 : l'Américain Anil Menon et le Canadien Joshua Kutryk",
+   "Plus de six heures dehors (RFI)",
+   "Circuit de refroidissement en partie hors service depuis lundi 21 décembre ; remplacement d'un module de pompe",
+   "Deuxième sortie prévue samedi 26 décembre ; équipage en sécurité selon la Nasa"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Anil Menon",
+   "Joshua Kutryk",
+   "Nasa"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-26",
+    "label": "Deuxième sortie spatiale"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : ISS : Deux astronautes jouent les plombiers de l’espace à Noël",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/high-tech/sciences/4272048-20261224-iss-deux-astronautes-jouent-plombiers-espace-noel?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "BFMTV : \"Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe\": sortie spatiale urgente la veille de Noël po",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/sciences/tout-ce-qu-on-veut-pour-noel-c-est-un-nouveau-module-de-pompe-sortie-spatiale-urgente-la-veille-de-noel-pour-effectuer-des-reparations-sur-l-iss_AD-202612240530.html"
+   },
+   {
+    "nom": "France 24 : Une sortie spatiale menée en urgence la veille de Noël pour effectuer des réparations sur l'ISS",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9co-tech/20261224-la-veille-de-no%C3%ABl-une-sortie-spatiale-men%C3%A9e-en-urgence-pour-effectuer-des-r%C3%A9parations-sur-l-iss"
+   },
+   {
+    "nom": "Le Monde : Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’u",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html"
+   },
+   {
+    "nom": "RFI : Station spatiale internationale: une intervention de Noël hors les murs pour les occupants des lieux",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/science/20261225-station-spatiale-internationale-une-intervention-de-no%C3%ABl-hors-les-murs-pour-les-occupants-des-lieux"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel système de l'ISS les astronautes ont-ils réparé en urgence lors de la sortie du 24 décembre 2026 ?",
+    "choix": [
+     "Le système d'alimentation en oxygène",
+     "Le système de communications",
+     "Le circuit de refroidissement",
+     "Les panneaux solaires"
+    ],
+    "bonne": 2,
+    "explication": "La sortie du 24 décembre 2026 visait le circuit de refroidissement, en panne partielle depuis le 21, avec remplacement d'un module de pompe. Menon et Kutryk y ont passé plus de six heures.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "À quelle date une deuxième sortie spatiale est-elle prévue pour réparer l'ISS, après celle du 24 décembre 2026 ?",
+    "choix": [
+     "Le 26 décembre",
+     "Le 27 décembre",
+     "Le 28 décembre",
+     "Le 29 décembre"
+    ],
+    "bonne": 0,
+    "explication": "Une deuxième sortie est prévue le samedi 26 décembre 2026, a indiqué BFMTV. Elle fait suite à la panne de refroidissement apparue le lundi 21 décembre.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-venezuela-seismes-etude-anova-34800-morts",
+  "titre": "Venezuela : une étude évalue à 34 800 les morts des séismes de 2026",
+  "rubrique": "international",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": true,
+  "resume": "Selon le cabinet Anova, le double séisme de 2026 au Venezuela aurait fait 34 800 morts, contre 6 500 au bilan officiel.",
+  "retenir": [
+   "Étude probabiliste du cabinet Anova : 34 800 morts à La Guaira",
+   "Bilan officiel : 6 500 morts, avec de nombreux disparus",
+   "Plus de cinq fois le dernier chiffre officiel",
+   "Veillée de Noël d'environ 400 personnes sur les ruines le 24 décembre"
+  ],
+  "contexte": "Les médias divergent sur la date (24 juin pour RFI et 20 Minutes, « juillet » pour Ouest-France) ; chiffre d'étude privée, non officiel.",
+  "acteurs": [
+   "Anova",
+   "La Guaira"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Venezuela : 34.800 personnes seraient mortes lors des séismes de juin selon une étude, bien plus que le bilan ",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4272052-20261224-venezuela-34-800-personnes-mortes-lors-double-seisme-juin-selon-etude-loin-bilan-officiel?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "RFI : Séismes au Venezuela: une étude estime à 34 800 le nombre de victimes, loin du bilan officiel",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-s%C3%A9ismes-au-venezuela-une-%C3%A9tude-estime-%C3%A0-34-800-le-nombre-de-victimes-loin-du-bilan-officiel"
+   },
+   {
+    "nom": "franceinfo : Au Venezuela, le double séisme de juin a fait 34 800 morts, selon une étude probabiliste",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/venezuela/au-venezuela-le-double-seisme-de-juin-a-fait-34-800-morts-selon-une-etude-probabiliste_8343359.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Ouest-France : Au Venezuela, une veillée de Noël sur les ruines du double séisme meurtrier de juillet qui a fait plus de 6 50",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/monde/venezuela/au-venezuela-une-veillee-de-noel-sur-les-ruines-du-double-seisme-meurtrier-de-juillet-qui-a-fait-plus-de-6-500-morts-3c3349f6-0020-11f2-a58a-82dd8596aa49"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de morts le cabinet Anova attribue-t-il au double séisme de 2026 au Venezuela, dans son étude de décembre 2026 ?",
+    "choix": [
+     "14 800",
+     "24 800",
+     "34 800",
+     "44 800"
+    ],
+    "bonne": 2,
+    "explication": "L'étude du cabinet Anova avance 34 800 morts à La Guaira, contre 6 500 au bilan officiel. C'est un chiffre estimé, non reconnu par les autorités.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-boxe-doumbe-jake-paul-ko-dubai",
+  "titre": "Boxe : Cédric Doumbé bat Jake Paul par KO à Dubaï",
+  "rubrique": "sport",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": false,
+  "resume": "Cédric Doumbé a battu l'influenceur américain Jake Paul par KO au 6e round, le 24 décembre 2026 à Dubaï.",
+  "retenir": [
+   "Combat du jeudi 24 décembre 2026 à Dubaï, catégorie lourds-légers",
+   "Victoire du Français Cédric Doumbé par KO à la 6e reprise",
+   "Troisième défaite en quinze combats pour Jake Paul",
+   "Aucun match de Ligue 1 ou de coupe d'Europe sur la période selon les flux lus"
+  ],
+  "contexte": "Pas de score de clubs français à ajouter ce matin : aucun match de L1 ou de coupe d'Europe vu dans les flux.",
+  "acteurs": [
+   "Cédric Doumbé",
+   "Jake Paul"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Boxe : Cédric Doumbé met K.-O. l’influenceur Jake Paul avec un violent crochet du droit",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sport/boxe/4272063-20261225-boxe-cedric-doumbe-met-k-o-influenceur-jake-paul-violent-crochet-droit?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Ouest-France : Boxe : Cédric Doumbé inflige à Jake Paul une défaite par KO dans un combat médiatisé qui frustre les fans de b",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/sport/boxe/boxe-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko-dans-un-combat-mediatise-qui-frustre-les-fans-de-boxe-4fcb34e6-fff9-11f1-83ca-55352d6cd7ec"
+   },
+   {
+    "nom": "Sud Radio : Cédric Doumbé met Jake Paul KO au sixième round à Dubai",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/boxe-cedric-doumbe-inflige-a-jake-paul-une-defaite-par-ko"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui Cédric Doumbé a-t-il battu par KO le 24 décembre 2026 à Dubaï ?",
+    "choix": [
+     "Logan Paul",
+     "Tommy Fury",
+     "Anthony Joshua",
+     "Jake Paul"
+    ],
+    "bonne": 3,
+    "explication": "Cédric Doumbé a battu l'influenceur américain Jake Paul par KO à Dubaï le 24 décembre 2026. C'est la troisième défaite de Paul en quinze combats.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "À quel round Cédric Doumbé a-t-il mis Jake Paul KO le 24 décembre 2026 ?",
+    "choix": [
+     "Au 3e round",
+     "Au 4e round",
+     "Au 6e round",
+     "Au 8e round"
+    ],
+    "bonne": 2,
+    "explication": "Le KO est survenu à la 6e reprise, sur un crochet du droit, à Dubaï le 24 décembre 2026. Le combat, très médiatisé, a divisé les puristes de la boxe.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-harry-potter-serie-hbo-max-25-decembre",
+  "titre": "Harry Potter : la série débarque sur HBO Max le 25 décembre",
+  "rubrique": "culture",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": false,
+  "resume": "La série Harry Potter arrive sur HBO Max le 25 décembre 2026 avec deux épisodes, puis un par semaine.",
+  "retenir": [
+   "Mise en ligne vendredi 25 décembre 2026 sur HBO Max",
+   "Deux premiers épisodes le 25 décembre, puis un épisode chaque vendredi",
+   "25 ans après la sortie du premier film",
+   "Gains de J.K. Rowling tirés de l'univers : 2,7 milliards de dollars depuis 1997 (Forbes)"
+  ],
+  "contexte": "Opération à gros budget de Warner Bros.",
+  "acteurs": [
+   "HBO Max",
+   "Warner Bros.",
+   "J.K. Rowling"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-25",
+    "label": "Sortie des deux premiers épisodes"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "BFMTV : Harry Potter fait son retour en série sur HBO Max ce vendredi",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-harry-potter-fait-son-retour-en-serie-sur-hbo-max-ce-vendredi_VN-202612250037.html"
+   },
+   {
+    "nom": "Ouest-France : ENTRETIEN. Série Harry Potter : recyclage de l’histoire d’Harry, distance avec J.K Rowling, casting… Tout comp",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/cinema/harry-potter/entretien-serie-harry-potter-recyclage-de-lhistoire-dharry-distance-avec-j-k-rowling-casting-tout-comprendre-sur-la-strategie-de-hbo-2c287228-fafa-11f1-ac39-07ca3283b1bc"
+   },
+   {
+    "nom": "20 Minutes : En images. « Harry Potter » : Des films à la série, comment les personnages cultes de la saga changent de visa",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/serie/diaporama-4269216-images-harry-potter-films-serie-comment-personnages-cultes-saga-changent-visage?at_medium=display&at_campaign=149"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Sur quelle plateforme la série Harry Potter est-elle diffusée à partir du 25 décembre 2026 ?",
+    "choix": [
+     "Netflix",
+     "HBO Max",
+     "Disney+",
+     "Prime Video"
+    ],
+    "bonne": 1,
+    "explication": "La série Harry Potter est disponible sur HBO Max dès le 25 décembre 2026. Deux épisodes sont mis en ligne, puis un par semaine chaque vendredi.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Combien d'épisodes de la série Harry Potter sont mis en ligne le 25 décembre 2026 ?",
+    "choix": [
+     "Un",
+     "Trois",
+     "Quatre",
+     "Deux"
+    ],
+    "bonne": 3,
+    "explication": "Les deux premiers épisodes sont dévoilés le 25 décembre 2026, puis un épisode paraît chaque vendredi. La série arrive 25 ans après le premier film.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-azov-campagne-recrutement-style-gta-vi",
+  "titre": "Ukraine : la brigade Azov recrute avec une campagne façon GTA VI",
+  "rubrique": "medias",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": false,
+  "resume": "Les brigades ukrainiennes ont une identité de marque. Azov lance une campagne de recrutement façon GTA VI (RFI, 25 décembre 2026).",
+  "retenir": [
+   "Campagne de recrutement de la brigade Azov, style jeu vidéo GTA VI",
+   "Murs des grandes villes ukrainiennes couverts de publicités de régiments",
+   "Chaque brigade a son identité de marque et une communication soignée",
+   "Reportage RFI du 25 décembre 2026"
+  ],
+  "contexte": "Source unique (RFI), résumé seul lu.",
+  "acteurs": [
+   "Brigade Azov",
+   "RFI"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "RFI : Guerre en Ukraine: la nouvelle campagne façon GTA VI de la brigade Azov pour recruter",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261225-guerre-en-ukraine-fa%C3%A7on-gta-vi-la-nouvelle-campagne-de-la-brigade-azov-pour-recruter"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle brigade ukrainienne a lancé une campagne de recrutement façon GTA VI, selon RFI le 25 décembre 2026 ?",
+    "choix": [
+     "Kraken",
+     "Aïdar",
+     "Azov",
+     "Carpates"
+    ],
+    "bonne": 2,
+    "explication": "RFI décrit le 25 décembre 2026 la campagne façon GTA VI de la brigade Azov. Les brigades rivalisent de communication pour recruter malgré la durée de la guerre.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-cuba-trump-intervention-prochaines-semaines",
+  "titre": "Cuba : Trump décidera dans « les prochaines semaines » d'une intervention",
+  "rubrique": "international",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": true,
+  "resume": "Le 24 décembre 2026, Trump dit qu'il décidera « au cours des prochaines semaines » d'une éventuelle intervention militaire à Cuba.",
+  "retenir": [
+   "Annonce de Donald Trump le jeudi 24 décembre 2026",
+   "Il évoque « l'étranglement lent d'un boa constrictor » parmi les options",
+   "« Quand nous irons à Cuba, Marco Rubio s'en occupera très bien »",
+   "Pression accrue sur La Havane depuis la capture de Maduro, début 2026"
+  ],
+  "contexte": "Libération juge une attaque peu probable ; propos sans précision.",
+  "acteurs": [
+   "Donald Trump",
+   "Marco Rubio"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
+   },
+   {
+    "nom": "Le Figaro : Parmi les options contre Cuba, Donald Trump évoque «l’étranglement lent d’un boa constrictor» contre l’île com",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/international/parmi-les-options-contre-cuba-donald-trump-evoque-l-etranglement-lent-d-un-boa-constrictor-contre-l-ile-communiste-20261224"
+   },
+   {
+    "nom": "Le Monde : Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des E",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html"
+   },
+   {
+    "nom": "Libération : Faute de négociation avec Cuba, les Etats-Unis réactivent la menace militaire",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/amerique/faute-de-negociation-avec-cuba-les-etats-unis-reactivent-la-menace-militaire-20261224_MDTNVWVP3NG6FEFLWH4HHOAO5Q/"
+   },
+   {
+    "nom": "TF1 Info : Cuba : Trump dit qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/cuba-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-2484680.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui Donald Trump dit-il chargé de « s'occuper très bien » de Cuba, le 24 décembre 2026 ?",
+    "choix": [
+     "Pete Hegseth",
+     "JD Vance",
+     "Marco Rubio",
+     "Scott Bessent"
+    ],
+    "bonne": 2,
+    "explication": "Trump a assuré le 24 décembre 2026 que Marco Rubio s'en occuperait très bien. Il décidera dans les prochaines semaines d'une éventuelle intervention.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle image animale Trump a-t-il employée le 24 décembre 2026 pour décrire une option contre Cuba ?",
+    "choix": [
+     "Un boa constrictor",
+     "Un anaconda",
+     "Un cobra",
+     "Un python royal"
+    ],
+    "bonne": 0,
+    "explication": "Il a évoqué « l'étranglement lent d'un boa constrictor » contre l'île, selon Le Figaro du 24 décembre 2026. Il n'a donné aucune précision sur le calendrier.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-trump-loi-agricole-53-denominations-aop",
+  "titre": "États-Unis : une loi agricole menace les AOP européennes",
+  "rubrique": "economie",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-25",
+  "croise": false,
+  "resume": "Trump a promulgué le 23 décembre 2026 une loi agricole autorisant 53 dénominations comme camembert, parmesan ou feta.",
+  "retenir": [
+   "Loi-cadre agricole promulguée le mercredi 23 décembre 2026 par Donald Trump",
+   "53 dénominations alimentaires utilisables par les producteurs américains",
+   "Exemples : camembert, munster, parmesan, feta",
+   "Le secteur laitier américain dénonce l'« utilisation abusive » par l'UE"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Donald Trump",
+   "Union européenne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Etats-Unis : Trump fait adopter une loi menaçant les appellations européennes protégées",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4272055-20261224-etats-unis-trump-fait-adopter-loi-menacant-appellations-europeennes-protegees?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Figaro : Bientôt du camembert, du parmesan ou de la feta «made in USA» ? Les AOP européennes menacées par une nouvelle ",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/conso/bientot-du-camembert-du-parmesan-ou-de-la-feta-made-in-usa-les-aop-europeennes-menacees-par-une-nouvelle-loi-de-donald-trump-20261224"
+   },
+   {
+    "nom": "TF1 Info : Bientôt un camembert 100% américain ? Une loi menace les appellations d'origine protégées européennes",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/bientot-un-camembert-100-americain-une-loi-promulguee-par-trump-menace-les-appellations-d-origine-protegees-europeennes-2484661.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de dénominations alimentaires la loi agricole promulguée par Trump le 23 décembre 2026 autorise-t-elle les producteurs américains à utiliser ?",
+    "choix": [
+     "33",
+     "43",
+     "53",
+     "63"
+    ],
+    "bonne": 2,
+    "explication": "La loi autorise 53 dénominations alimentaires, dont des appellations protégées européennes comme camembert, parmesan ou feta. Elle a été promulguée le 23 décembre 2026.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "acteurs": [
+   "GTA VI"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Une seule source lue.",
+  "croise": false,
+  "date": "2026-12-24",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "GTA VI",
+     "Call of Duty",
+     "FIFA 27",
+     "Zelda"
+    ],
+    "difficulte": 1,
+    "enonce": "Quelle sortie a fait exploser la demande de consoles de jeux avant Noël 2026 ?",
+    "explication": "La sortie de GTA VI a fait grimper la demande. S'y ajoute une pénurie de composants électroniques, monopolisés par l'IA."
+   }
+  ],
+  "resume": "Les consoles seront peu nombreuses sous le sapin : demande en hausse avec la sortie de GTA VI et pénurie de composants électroniques monopolisés par l'IA.",
+  "retenir": [
+   "Consoles plus rares et plus chères",
+   "Explosion de la demande avec la sortie de GTA VI",
+   "Pénurie de composants monopolisés par l'IA"
+  ],
+  "rubrique": "economie",
+  "sources": [
+   {
+    "nom": "BFMTV : Voici pourquoi les consoles de jeux seront peu nombreuses sous le sapin cette année",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-voici-pourquoi-les-consoles-de-jeux-seront-peu-nombreuses-sous-le-sapin-cette-annee_VN-202612240035.html"
+   }
+  ],
+  "titre": "Noël : les consoles de jeux se font rares et chères",
+  "id": "2026-12-24-consoles-rares-gta-vi-ia-composants"
+ },
+ {
+  "acteurs": [
+   "Luka Gaugein",
+   "Police allemande"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "La police allemande traite le dossier comme une disparition.",
+  "croise": false,
+  "date": "2026-12-24",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Fribourg",
+     "Offenburg",
+     "Kehl",
+     "Karlsruhe"
+    ],
+    "difficulte": 2,
+    "enonce": "Dans quelle ville allemande Luka Gaugein a-t-il disparu dans la nuit du 11 au 12 décembre 2026 ?",
+    "explication": "Luka Gaugein a disparu à Kehl, ville allemande située face à Strasbourg, après une soirée en discothèque. Âgé de 21 ans, il était sorti sans veste ni téléphone et sa famille poursuit les recherches."
+   }
+  ],
+  "resume": "Luka Gaugein, 21 ans, a disparu dans la nuit du 11 au 12 décembre 2026 à Kehl, à la frontière franco-allemande. Sa famille reste mobilisée.",
+  "retenir": [
+   "Alsacien de 21 ans disparu à la sortie d'une boîte de nuit à Kehl (Allemagne)",
+   "Disparu sans veste ni téléphone",
+   "Battue citoyenne d'environ 800 personnes",
+   "Police allemande : aucune preuve d'un crime"
+  ],
+  "rubrique": "societe",
+  "sources": [
+   {
+    "nom": "Libération : «J’aimerais bien passer Noël avec mon fils» : après la disparition de Luka en Allemagne, sa famille toujour",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/jaimerais-bien-passer-noel-avec-mon-fils-apres-la-disparition-de-luka-en-allemagne-sa-famille-toujours-mobilisee-20261223_DQAZO6HOCVCCJAYQZB3NRRSJMM/"
+   },
+   {
+    "nom": "BFMTV : Les proches de Luka toujours mobilisés pour retrouver le jeune homme",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-les-proches-de-luka-toujours-mobilises-pour-retrouver-le-jeune-homme_VN-202612240046.html"
+   },
+   {
+    "nom": "TF1 Info : Disparition de Luka : sa famille cherche des réponses",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-disparition-de-luka-sa-famille-cherche-des-reponses-71684-2484484.html"
+   }
+  ],
+  "titre": "Disparition de Luka Gaugein à Kehl, en Allemagne",
+  "id": "2026-12-24-disparition-luka-gaugein-kehl"
+ },
+ {
+  "acteurs": [
+   "Pedro Alliana",
+   "El Niño",
+   "Pérou",
+   "Paraguay"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Le bilan de la coulée de boue au Pérou diverge selon les médias (34 morts pour France 24, 54 pour Libération).",
+  "croise": true,
+  "date": "2026-12-24",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Pérou",
+     "Bolivie",
+     "Paraguay",
+     "Équateur"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel pays a décrété le 23 décembre 2026 l'état de « catastrophe climatique » après des inondations liées à El Niño ?",
+    "explication": "Le Paraguay, par la voix du président Pedro Alliana, a déclaré la catastrophe climatique. Les intempéries y ont fait 24 morts et touché 160 000 personnes."
+   }
+  ],
   "resume": "Les pluies liées à El Niño ont fait plus de 120 morts au Pérou, en Bolivie, en Équateur et au Paraguay. Le Paraguay est en état de catastrophe climatique.",
   "retenir": [
    "Plus de 120 morts (Pérou, Bolivie, Équateur, Paraguay)",
@@ -171,14 +884,7 @@
    "Paraguay : 24 morts, 160 000 personnes touchées",
    "Pérou : nouvelle coulée de boue dans les Andes"
   ],
-  "contexte": "Le bilan de la coulée de boue au Pérou diverge selon les médias (34 morts pour France 24, 54 pour Libération).",
-  "acteurs": [
-   "Pedro Alliana",
-   "El Niño",
-   "Pérou",
-   "Paraguay"
-  ],
-  "echeances": [],
+  "rubrique": "environnement",
   "sources": [
    {
     "nom": "20 Minutes : El Niño : Pérou, Bolivie, Paraguay, Equateur… les catastrophes climatiques s’enchaînent, faisant des dizain",
@@ -201,120 +907,145 @@
     "url": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel pays a décrété le 23 décembre 2026 l'état de « catastrophe climatique » après des inondations liées à El Niño ?",
-    "choix": [
-     "Pérou",
-     "Bolivie",
-     "Paraguay",
-     "Équateur"
-    ],
-    "bonne": 2,
-    "explication": "Le Paraguay, par la voix du président Pedro Alliana, a déclaré la catastrophe climatique. Les intempéries y ont fait 24 morts et touché 160 000 personnes.",
-    "difficulte": 2
-   }
-  ]
+  "titre": "El Niño : plus de 120 morts en Amérique du Sud, le Paraguay en catastrophe climatique",
+  "id": "2026-12-24-el-nino-amerique-du-sud-catastrophes"
  },
  {
-  "id": "2026-12-24-disparition-luka-gaugein-kehl",
-  "titre": "Disparition de Luka Gaugein à Kehl, en Allemagne",
-  "rubrique": "societe",
-  "date": "2026-12-24",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Luka Gaugein, 21 ans, a disparu dans la nuit du 11 au 12 décembre 2026 à Kehl, à la frontière franco-allemande. Sa famille reste mobilisée.",
-  "retenir": [
-   "Alsacien de 21 ans disparu à la sortie d'une boîte de nuit à Kehl (Allemagne)",
-   "Disparu sans veste ni téléphone",
-   "Battue citoyenne d'environ 800 personnes",
-   "Police allemande : aucune preuve d'un crime"
-  ],
-  "contexte": "La police allemande traite le dossier comme une disparition.",
   "acteurs": [
-   "Luka Gaugein",
-   "Police allemande"
+   "Emily in Paris",
+   "Netflix"
   ],
-  "echeances": [],
-  "sources": [
+  "ajoute": "2026-12-24",
+  "contexte": "Sources limitées ; pas de détail d'intrigue confirmé.",
+  "croise": false,
+  "date": "2026-12-24",
+  "echeances": [
    {
-    "nom": "Libération : «J’aimerais bien passer Noël avec mon fils» : après la disparition de Luka en Allemagne, sa famille toujour",
-    "type": "presse",
-    "url": "https://www.liberation.fr/societe/police-justice/jaimerais-bien-passer-noel-avec-mon-fils-apres-la-disparition-de-luka-en-allemagne-sa-famille-toujours-mobilisee-20261223_DQAZO6HOCVCCJAYQZB3NRRSJMM/"
-   },
-   {
-    "nom": "BFMTV : Les proches de Luka toujours mobilisés pour retrouver le jeune homme",
-    "type": "tv",
-    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-les-proches-de-luka-toujours-mobilises-pour-retrouver-le-jeune-homme_VN-202612240046.html"
-   },
-   {
-    "nom": "TF1 Info : Disparition de Luka : sa famille cherche des réponses",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-disparition-de-luka-sa-famille-cherche-des-reponses-71684-2484484.html"
+    "date": "2026-12-24",
+    "label": "Sortie de la saison 6"
    }
   ],
   "questions": [
    {
-    "enonce": "Dans quelle ville allemande Luka Gaugein a-t-il disparu dans la nuit du 11 au 12 décembre 2026 ?",
-    "choix": [
-     "Fribourg",
-     "Offenburg",
-     "Kehl",
-     "Karlsruhe"
-    ],
-    "bonne": 2,
-    "explication": "Luka Gaugein a disparu à Kehl, ville allemande située face à Strasbourg, après une soirée en discothèque. Âgé de 21 ans, il était sorti sans veste ni téléphone et sa famille poursuit les recherches.",
-    "difficulte": 2
-   }
-  ]
- },
- {
-  "id": "2026-12-24-consoles-rares-gta-vi-ia-composants",
-  "titre": "Noël : les consoles de jeux se font rares et chères",
-  "rubrique": "economie",
-  "date": "2026-12-24",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Les consoles seront peu nombreuses sous le sapin : demande en hausse avec la sortie de GTA VI et pénurie de composants électroniques monopolisés par l'IA.",
-  "retenir": [
-   "Consoles plus rares et plus chères",
-   "Explosion de la demande avec la sortie de GTA VI",
-   "Pénurie de composants monopolisés par l'IA"
-  ],
-  "contexte": "Une seule source lue.",
-  "acteurs": [
-   "GTA VI"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "BFMTV : Voici pourquoi les consoles de jeux seront peu nombreuses sous le sapin cette année",
-    "type": "tv",
-    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-voici-pourquoi-les-consoles-de-jeux-seront-peu-nombreuses-sous-le-sapin-cette-annee_VN-202612240035.html"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Quelle sortie a fait exploser la demande de consoles de jeux avant Noël 2026 ?",
-    "choix": [
-     "GTA VI",
-     "Call of Duty",
-     "FIFA 27",
-     "Zelda"
-    ],
     "bonne": 0,
-    "explication": "La sortie de GTA VI a fait grimper la demande. S'y ajoute une pénurie de composants électroniques, monopolisés par l'IA.",
-    "difficulte": 1
+    "choix": [
+     "La Grèce",
+     "L'Italie",
+     "L'Espagne",
+     "Le Portugal"
+    ],
+    "difficulte": 2,
+    "enonce": "Vers quelle destination la dernière saison d'Emily in Paris, sortie le 24 décembre 2026, met-elle le cap ?",
+    "explication": "Le cap est annoncé vers la Grèce, avec des rumeurs autour de Monaco. La saison 6, dernière de la série, sort sur Netflix le 24 décembre 2026."
    }
-  ]
+  ],
+  "resume": "La saison 6 d'Emily in Paris, ultime chapitre de la série, arrive sur Netflix le 24 décembre 2026. Le cap est mis sur la Grèce.",
+  "retenir": [
+   "Saison 6 sur Netflix le 24 décembre 2026",
+   "Dernière saison de la série",
+   "Destination annoncée : la Grèce (rumeurs autour de Monaco)",
+   "Six ans après l'arrivée d'Emily à Paris"
+  ],
+  "rubrique": "culture",
+  "sources": [
+   {
+    "nom": "BFMTV : Six ans après son arrivée dans la capitale, la dernière saison d'Emily in Paris est dévoilée ce 24 décembre",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/culture/video-six-ans-apres-son-arrivee-dans-la-capitale-la-derniere-saison-d-emily-in-paris-est-devoilee-ce-24-decembre_VN-202612240040.html"
+   },
+   {
+    "nom": "20 Minutes : « Emily in Paris » : Avec qui doit-elle terminer la série ? On a imaginé plusieurs scénarios",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/serie/4269363-20261223-emily-in-paris-doit-terminer-serie-imagine-plusieurs-scenarios"
+   },
+   {
+    "nom": "TF1 Info : \"C’est 100% grâce à vous\" : les stars de la série \"Emily in Paris\" ont un message d'adieu pour vous",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/programme-tv-series-emily-in-paris-saison-6-sur-netflix-c-est-100-grace-a-vous-les-stars-de-la-serie-ont-un-message-d-adieu-pour-vous-2484380.html"
+   }
+  ],
+  "titre": "Emily in Paris : la saison 6, dernière, arrive sur Netflix",
+  "id": "2026-12-24-emily-in-paris-saison-6-netflix"
  },
  {
-  "id": "2026-12-24-pub-noel-lego-daft-punk",
-  "titre": "Pub de Noël LEGO 2026 : les Daft Punk en minifigurines",
-  "rubrique": "medias",
-  "date": "2026-12-24",
+  "acteurs": [
+   "Zita",
+   "Mataiva",
+   "Tuamotu",
+   "Polynésie française"
+  ],
   "ajoute": "2026-12-24",
+  "contexte": "Les autorités ont demandé aux habitants de rester confinés ; peu ont accepté de quitter leur île.",
+  "croise": true,
+  "date": "2026-12-24",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 0,
+    "choix": [
+     "Zita",
+     "Yvette",
+     "Zoé",
+     "Ana"
+    ],
+    "difficulte": 2,
+    "enonce": "Quelle dépression tropicale a placé quatre îles des Tuamotu en vigilance rouge en décembre 2026 ?",
+    "explication": "La dépression tropicale Zita a frappé le nord-ouest des Tuamotu le 23 décembre 2026. Elle doit générer des rafales de 150 km/h et des vagues de 9 mètres."
+   }
+  ],
+  "resume": "La dépression tropicale Zita menace les Tuamotu (Polynésie française). Quatre îles sont en vigilance rouge, avec confinement des habitants et évacuations.",
+  "retenir": [
+   "Dépression tropicale Zita : quatre atolls des Tuamotu en vigilance rouge",
+   "Rafales jusqu'à 150 km/h et vagues de 9 m près de l'atoll de Mataiva",
+   "Habitants confinés dans la nuit du 23 au 24 décembre 2026",
+   "La tempête doit passer à l'est de Tahiti et de Moorea"
+  ],
+  "rubrique": "environnement",
+  "sources": [
+   {
+    "nom": "Le Monde : La Polynésie française placée en vigilance rouge à l’approche de la dépression tropicale Zita",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/23/la-polynesie-francaise-placee-en-vigilance-rouge-a-l-approche-de-la-depression-tropicale-zita_6824922_3244.html"
+   },
+   {
+    "nom": "BFMTV : \"On ne peut pas obliger les gens à quitter leur île\": à l'approche de la dangereuse dépression Zita, peu d'habit",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/outre-mer/on-ne-peut-pas-obliger-les-gens-a-quitter-leur-ile-a-l-approche-de-la-dangereuse-depression-zita-peu-d-habitants-acceptent-de-quitter-mataiva_AD-202612240043.html"
+   },
+   {
+    "nom": "Sud Radio : Polynésie : les habitants du nord des Tuamotu confinés face à la dépression Zita",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/polynesie-vigilance-rouge-evacuations-et-sites-touristiques-fermes-face-a-la-depression-zita"
+   }
+  ],
+  "titre": "Polynésie : la dépression Zita place quatre atolls en vigilance rouge",
+  "id": "2026-12-24-polynesie-depression-zita-vigilance-rouge"
+ },
+ {
+  "acteurs": [
+   "LEGO",
+   "Daft Punk",
+   "Michael Gracey"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Source : La Réclame (05/11/2026) ; date de diffusion non précisée, chaîne non confirmée.",
   "croise": false,
+  "date": "2026-12-24",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Justice",
+     "Air",
+     "Daft Punk",
+     "Phoenix"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel groupe apparaît en minifigurines dans le film de Noël 2026 de LEGO ?",
+    "explication": "Le film met en scène Thomas Bangalter et Guy-Manuel de Homem-Christo des Daft Punk dans un atelier de Noël. Il est réalisé par Michael Gracey sur « One More Time »."
+   }
+  ],
   "resume": "Le film de Noël 2026 de LEGO, réalisé par Michael Gracey, réunit les Daft Punk en minifigurines dans un atelier de Noël, sur « One More Time ».",
   "retenir": [
    "Marque : LEGO, film de Noël 2026 (campagne mondiale)",
@@ -323,13 +1054,7 @@
    "Musique : « One More Time »",
    "Set LEGO Ideas Daft Punk prévu en 2027"
   ],
-  "contexte": "Source : La Réclame (05/11/2026) ; date de diffusion non précisée, chaîne non confirmée.",
-  "acteurs": [
-   "LEGO",
-   "Daft Punk",
-   "Michael Gracey"
-  ],
-  "echeances": [],
+  "rubrique": "medias",
   "sources": [
    {
     "nom": "La Réclame : LEGO réunit les Daft Punk dans son film publicitaire pour Noël 2026",
@@ -337,20 +1062,107 @@
     "url": "https://lareclame.fr/lego-noel-2026-daft-punk-343394"
    }
   ],
+  "titre": "Pub de Noël LEGO 2026 : les Daft Punk en minifigurines",
+  "id": "2026-12-24-pub-noel-lego-daft-punk"
+ },
+ {
+  "acteurs": [
+   "Paco Rassat",
+   "Clément Noël"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Date exacte de l'épreuve à recouper.",
+  "croise": false,
+  "date": "2026-12-24",
+  "echeances": [],
   "questions": [
    {
-    "enonce": "Quel groupe apparaît en minifigurines dans le film de Noël 2026 de LEGO ?",
-    "choix": [
-     "Justice",
-     "Air",
-     "Daft Punk",
-     "Phoenix"
-    ],
     "bonne": 2,
-    "explication": "Le film met en scène Thomas Bangalter et Guy-Manuel de Homem-Christo des Daft Punk dans un atelier de Noël. Il est réalisé par Michael Gracey sur « One More Time ».",
-    "difficulte": 1
+    "choix": [
+     "Clément Noël",
+     "Steven Amiot",
+     "Paco Rassat",
+     "Victor Muffat-Jeandet"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel skieur français a remporté le slalom de Madonna di Campiglio en décembre 2026 ?",
+    "explication": "Paco Rassat a remporté le slalom de Madonna di Campiglio, en décembre 2026. C'est la première victoire française de l'hiver en Coupe du monde, Clément Noël finissant au pied du podium."
    }
-  ]
+  ],
+  "resume": "Le Français Paco Rassat a remporté le slalom de Madonna di Campiglio, première victoire française de l'hiver. Clément Noël a fini au pied du podium.",
+  "retenir": [
+   "Paco Rassat vainqueur du slalom de Madonna di Campiglio (décembre 2026)",
+   "Première victoire française de l'hiver",
+   "Clément Noël au pied du podium"
+  ],
+  "rubrique": "sport",
+  "sources": [
+   {
+    "nom": "Sud Radio : Paco Rassat remporte le slalom de Madonna, première victoire française de l’hiver",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/sk-i-paco-rassat-remporte-sans-trembler-le-slalom-de-madonna-di-campiglio"
+   },
+   {
+    "nom": "Sud Radio : Paco Rassat remporte le slalom de Madonna et offre une première victoire à la France",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/ski-le-francais-paco-rassat-remporte-le-slalom-de-madonna-di-campiglio"
+   }
+  ],
+  "titre": "Ski : Paco Rassat remporte le slalom de Madonna di Campiglio",
+  "id": "2026-12-24-ski-paco-rassat-slalom-madonna"
+ },
+ {
+  "acteurs": [
+   "Jean-Noël Barrot",
+   "Kerem Shalom",
+   "Gaza"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Les sources divergent sur la réalité de son entrée dans Gaza.",
+  "croise": true,
+  "date": "2026-12-23",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "23",
+     "33",
+     "43",
+     "53"
+    ],
+    "difficulte": 3,
+    "enonce": "Combien de Palestiniens liés à la France Jean-Noël Barrot a-t-il fait évacuer lors de sa visite à Kerem Shalom, annoncée le 23 décembre 2026 ?",
+    "explication": "Barrot a annoncé l'évacuation de 43 Palestiniens ayant des liens avec la France. Sa visite du 21 décembre à Kerem Shalom est contestée sur son entrée réelle à Gaza."
+   }
+  ],
+  "resume": "Le ministre des Affaires étrangères dit être entré à Gaza le 21 décembre 2026 ; la presse israélienne le conteste. Il a facilité l'évacuation de 43 Palestiniens liés à la France.",
+  "retenir": [
+   "Visite lundi 21 décembre 2026 au point de passage de Kerem Shalom",
+   "43 Palestiniens ayant des liens avec la France évacués",
+   "franceinfo : il a foulé le sol gazaoui mais n'est pas sorti du poste-frontière israélien",
+   "Barrot dénonce un « torrent de haine »"
+  ],
+  "rubrique": "international",
+  "sources": [
+   {
+    "nom": "Libération : Vraie-fausse entrée dans la bande de Gaza : Jean-Noël Barrot maintient sa version et se dit victime d’un «t",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/moyen-orient/vraie-fausse-entree-dans-la-bande-de-gaza-jean-noel-barrot-maintient-sa-version-et-se-dit-victime-dun-torrent-de-haine-20261223_FTSXTPH23VC7VLI6LOD6L4BZUA/"
+   },
+   {
+    "nom": "franceinfo : Le ministre des Affaires étrangères français, Jean-Noël Barrot, est-il vraiment entré dans Gaza ?",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-ministre-des-affaires-etrangeres-francais-jean-noel-barrot-est-il-vraiment-entre-dans-gaza_8341232.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "RFI : Gaza: 43 Palestiniens évacués lors de la visite de Jean-Noël Barrot à Kerem Shalom",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261223-gaza-43-palestiniens-%C3%A9vacu%C3%A9s-lors-de-la-visite-de-jean-no%C3%ABl-barrot-%C3%A0-kerem-shalom"
+   }
+  ],
+  "titre": "Jean-Noël Barrot et la polémique sur son entrée à Gaza",
+  "id": "2026-12-23-barrot-gaza-kerem-shalom-polemique"
  },
  {
   "acteurs": [
@@ -415,6 +1227,404 @@
    }
   ],
   "titre": "Mort de Clint Eastwood à 96 ans"
+ },
+ {
+  "acteurs": [
+   "CCIJP",
+   "Parquet de Paris",
+   "Journalistes"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "L'enquête est menée par la section de lutte contre la cybercriminalité du parquet de Paris.",
+  "croise": true,
+  "date": "2026-12-23",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "57 000",
+     "97 000",
+     "157 000",
+     "257 000"
+    ],
+    "difficulte": 3,
+    "enonce": "Combien de personnes sont concernées par la cyberattaque contre la Commission de la carte de presse, annoncée le 23 décembre 2026 ?",
+    "explication": "Les données de 157 000 journalistes, en activité ou retraités, ont été dérobées. Un suspect de 19 ans a été interpellé à Tours le 22 décembre."
+   }
+  ],
+  "resume": "La CCIJP, qui délivre la carte de presse, a été piratée : les données de 157 000 personnes sont concernées. Un hacker présumé de 19 ans a été interpellé à Tours le 22 décembre 2026.",
+  "retenir": [
+   "Données de 157 000 journalistes, actifs ou retraités, concernées",
+   "Suspect de 19 ans interpellé le 22 décembre 2026 à Tours",
+   "Annoncé par le parquet de Paris le 23 décembre 2026",
+   "Adresses personnelles mises en ligne par le pirate",
+   "La CCIJP porte plainte"
+  ],
+  "rubrique": "medias",
+  "sources": [
+   {
+    "nom": "Libération : Un suspect interpellé pour la cyberattaque visant la Commission de la carte de presse",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/"
+   },
+   {
+    "nom": "franceinfo : \"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiè",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : INFO EUROPE 1 – Hauts-de-Seine : le footballeur du PSG Lucas Digne cambriolé, un suspect interpellé",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/info-europe-1-hauts-de-seine-le-footballeur-du-psg-lucas-digne-cambriole-un-suspect-interpelle-1263239"
+   }
+  ],
+  "titre": "Cyberattaque contre la Commission de la carte de presse : 157 000 personnes concernées",
+  "id": "2026-12-23-cyberattaque-ccijp-carte-de-presse-157000"
+ },
+ {
+  "acteurs": [
+   "Parti populaire",
+   "Vox"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Négociations discrètes ; accord non finalisé.",
+  "croise": false,
+  "date": "2026-12-23",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Podemos",
+     "Vox",
+     "Sumar",
+     "Ciudadanos"
+    ],
+    "difficulte": 1,
+    "enonce": "Avec quel parti d'extrême droite le Parti populaire espagnol négocie-t-il une coalition en décembre 2026 ?",
+    "explication": "Le PP négocie avec Vox après les législatives de novembre. Une investiture est espérée à la mi-janvier malgré les divergences sur l'immigration."
+   }
+  ],
+  "resume": "Le nouveau Parlement espagnol s'est réuni le 23 décembre 2026. Le PP et le parti d'extrême droite Vox négocient une coalition, avec une investiture espérée à la mi-janvier.",
+  "retenir": [
+   "Parlement réuni le 23 décembre 2026",
+   "La droite a une majorité relative",
+   "Le PP négocie avec Vox",
+   "Investiture espérée à la mi-janvier",
+   "Divergences sur la politique migratoire"
+  ],
+  "rubrique": "international",
+  "sources": [
+   {
+    "nom": "Le Monde : En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html"
+   },
+   {
+    "nom": "France 24 : Espagne : sur quoi le PP et Vox se sont mis d'accord ?",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-sur-quoi-le-pp-et-vox-se-sont-mis-d-accord"
+   },
+   {
+    "nom": "LCP : Espagne: une nouvelle législature du Parlement sur fond d'union des droites en péril?",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/espagne-une-nouvelle-legislature-du-parlement-sur-fond-d-union-des-droites-en-peril"
+   }
+  ],
+  "titre": "Espagne : le PP et Vox négocient une coalition",
+  "id": "2026-12-23-espagne-pp-vox-negociations-coalition"
+ },
+ {
+  "acteurs": [
+   "Scott Bessent",
+   "Donald Trump",
+   "Chine",
+   "États-Unis"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Les deux premières puissances économiques veulent éviter des interruptions pour l'économie.",
+  "croise": true,
+  "date": "2026-12-23",
+  "echeances": [
+   {
+    "date": "2027-07-10",
+    "label": "Fin de la trêve douanière prolongée"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "10 avril 2027",
+     "10 juillet 2027",
+     "10 octobre 2027",
+     "31 décembre 2027"
+    ],
+    "difficulte": 2,
+    "enonce": "Jusqu'à quelle date la trêve douanière entre les États-Unis et la Chine a-t-elle été prolongée le 23 décembre 2026 ?",
+    "explication": "La trêve court désormais jusqu'au 10 juillet 2027, soit six mois de plus. Washington et Pékin veulent éviter une escalade malgré les tensions sur les semi-conducteurs."
+   },
+   {
+    "bonne": 3,
+    "choix": [
+     "Howard Lutnick",
+     "Jamieson Greer",
+     "Marco Rubio",
+     "Scott Bessent"
+    ],
+    "difficulte": 2,
+    "enonce": "Quel responsable américain a annoncé le 23 décembre 2026 la prolongation de la trêve douanière avec la Chine ?",
+    "explication": "Le secrétaire au Trésor Scott Bessent l'a annoncé sur le réseau X. Pékin a confirmé peu après la prolongation de six mois."
+   }
+  ],
+  "resume": "Le 23 décembre 2026, le secrétaire américain au Trésor Scott Bessent a annoncé la prolongation de six mois de la trêve douanière avec la Chine, jusqu'au 10 juillet 2027.",
+  "retenir": [
+   "Trêve prolongée de six mois, jusqu'au 10 juillet 2027",
+   "Annoncée le 23 décembre 2026 par Scott Bessent sur X, confirmée ensuite par Pékin",
+   "Tensions persistantes sur les semi-conducteurs et les véhicules"
+  ],
+  "rubrique": "economie",
+  "sources": [
+   {
+    "nom": "Ouest-France : La Chine et les États-Unis prolongent leur trêve commerciale jusqu’à juillet 2027 malgré des tensions per",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/economie/commerce/la-chine-et-les-etats-unis-prolongent-leur-treve-commerciale-jusqua-juillet-2027-malgre-des-tensions-persistantes-06b19fc4-ff1e-11f1-941a-fad2d65d6924"
+   },
+   {
+    "nom": "BFMTV : Les États-Unis et la Chine prolongent leur trêve sur les droits de douane de six mois, mais la guerre commercial",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/international/les-etats-unis-et-la-chine-prolongent-leur-treve-sur-les-droits-de-douane-de-six-mois-mais-la-guerre-commerciale-est-loin-d-etre-terminee_AD-202612240032.html"
+   },
+   {
+    "nom": "RFI : Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027"
+   }
+  ],
+  "titre": "États-Unis et Chine : la trêve sur les droits de douane prolongée jusqu'au 10 juillet 2027",
+  "id": "2026-12-23-etats-unis-chine-treve-douaniere-juillet-2027"
+ },
+ {
+  "acteurs": [
+   "Espagne",
+   "Israël",
+   "Eurovision"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Annonce relayée le 23 décembre 2026.",
+  "croise": false,
+  "date": "2026-12-23",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Russie",
+     "Israël",
+     "Azerbaïdjan",
+     "Turquie"
+    ],
+    "difficulte": 1,
+    "enonce": "Pour protester contre la participation de quel pays l'Espagne boycotte-t-elle l'Eurovision 2027 ?",
+    "explication": "L'Espagne dénonce la participation d'Israël, dans le contexte de la guerre à Gaza. C'est son deuxième boycott consécutif."
+   }
+  ],
+  "resume": "L'Espagne ne participera pas à l'Eurovision 2027, pour protester contre la participation d'Israël. Elle rejoint l'Irlande et les Pays-Bas.",
+  "retenir": [
+   "Espagne : boycott de l'Eurovision 2027, deuxième année de suite",
+   "Motif : participation d'Israël, contexte de guerre à Gaza",
+   "Irlande et Pays-Bas boycottent aussi"
+  ],
+  "rubrique": "culture",
+  "sources": [
+   {
+    "nom": "TF1 Info : Eurovision 2027 : l'Espagne annonce boycotter le concours pour la deuxième année de suite",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/eurovision-2027-l-espagne-annonce-boycotter-le-concours-pour-la-deuxieme-annee-de-suite-2484454.html"
+   },
+   {
+    "nom": "franceinfo : L'Espagne va boycotter l'Eurovision pour la seconde année consécutive pour dénoncer la participation d'Isra",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/culture/musique/eurovision/l-espagne-va-boycotter-l-eurovision-pour-la-seconde-annee-consecutive-pour-denoncer-la-participation-d-israel_8341541.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "titre": "Eurovision 2027 : l'Espagne boycotte pour la deuxième année",
+  "id": "2026-12-23-eurovision-2027-espagne-boycott"
+ },
+ {
+  "acteurs": [
+   "Armée de l'air finlandaise",
+   "Russie",
+   "Finlande"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "La nature exacte de l'engin n'est pas confirmée par les sources lues.",
+  "croise": true,
+  "date": "2026-12-23",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "Estonie",
+     "Lettonie",
+     "Finlande",
+     "Pologne"
+    ],
+    "difficulte": 1,
+    "enonce": "Quel pays a abattu le 23 décembre 2026 un objet volant venu de Russie dans son espace aérien ?",
+    "explication": "La Finlande a abattu un engin sans pilote dans le centre du pays le 23 décembre 2026. L'incident n'a fait aucune victime et une enquête préliminaire a été ouverte."
+   }
+  ],
+  "resume": "Le 23 décembre 2026, l'armée de l'air finlandaise a abattu dans le centre du pays un objet volant sans pilote venu de Russie. Il n'y a pas eu de victime.",
+  "retenir": [
+   "Objet volant sans pilote abattu le 23 décembre 2026 dans le centre de la Finlande",
+   "Entré par la frontière orientale, en provenance de Russie",
+   "Drone ou missile : le chef de l'armée de l'air ne l'a pas précisé",
+   "Enquête préliminaire ouverte pour violation présumée du territoire"
+  ],
+  "rubrique": "international",
+  "sources": [
+   {
+    "nom": "Libération : La Finlande abat un «objet volant» envoyé par la Russie",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/la-finlande-abat-un-objet-volant-envoye-par-la-russie-20261223_IBFKS2D6BRE4LPRXHRM32AENMI/"
+   },
+   {
+    "nom": "TF1 Info : Finlande : un engin volant venu de Russie neutralisé dans le centre du pays",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/finlande-un-engin-volant-venu-de-russie-neutralise-dans-le-centre-du-pays-2484447.html"
+   },
+   {
+    "nom": "Europe 1 : La Finlande a abattu un drone présumé qui avait pénétré dans son espace aérien",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/la-finlande-a-abattu-un-drone-presume-qui-avait-penetre-dans-son-espace-aerien-1263179"
+   },
+   {
+    "nom": "RFI : Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261223-finlande-l-arm%C3%A9e-de-l-air-annonce-avoir-abattu-un-objet-volant-en-provenance-de-russie"
+   }
+  ],
+  "titre": "La Finlande abat un objet volant venu de Russie",
+  "id": "2026-12-23-finlande-abat-objet-volant-russie"
+ },
+ {
+  "acteurs": [
+   "Unsa",
+   "Gouvernement"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Le forfait avait déjà été relevé en mars.",
+  "croise": false,
+  "date": "2026-12-23",
+  "echeances": [
+   {
+    "date": "2027-02-01",
+    "label": "Hausse des forfaits hospitaliers"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "25 euros",
+     "26,50 euros",
+     "28,50 euros",
+     "30 euros"
+    ],
+    "difficulte": 2,
+    "enonce": "À combien le forfait journalier hospitalier doit-il passer au 1er février 2027 ?",
+    "explication": "Le forfait journalier hospitalier passe de 23 à 26,50 euros à compter du 1er février 2027, selon le budget de la Sécurité sociale. Celui des urgences passerait de 23 à 28,50 euros."
+   }
+  ],
+  "resume": "Le forfait journalier hospitalier doit passer de 23 à 26,50 euros au 1er février 2027. Celui des urgences passerait de 23 à 28,50 euros.",
+  "retenir": [
+   "Forfait journalier hospitalier : 23 € → 26,50 €",
+   "Forfait urgences : 23 € → 28,50 €",
+   "Application prévue le 1er février 2027",
+   "Prévue par le budget de la Sécurité sociale",
+   "Syndicats, dont l'Unsa, dénoncent la hausse"
+  ],
+  "rubrique": "societe",
+  "sources": [
+   {
+    "nom": "France Inter : Hausse du forfait hospitalier : le gouvernement \"est en train d'affaiblir notre modèle social\", dénonce l",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/hausse-du-forfait-hospitalier-le-gouvernement-est-en-train-d-affaiblir-notre-modele-social-denonce-l-unsa-9142693"
+   },
+   {
+    "nom": "RMC : \"La facture va être extrêmement salée\": ces catégories qui vont être impactées par la hausse des forfaits hospital",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/sante/la-facture-va-etre-extremement-salee-ces-categories-qui-vont-etre-impactees-par-la-hausse-des-forfaits-hospitaliers_AV-202612230310.html"
+   },
+   {
+    "nom": "TF1 Info : Urgences, hospitalisation... vers une augmentation des forfaits à la charge des patients au 1ᵉʳ février",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/urgences-hospitalisation-vers-une-augmentation-des-forfaits-a-la-charge-des-patients-au-1-fevrier-2027-2484398.html"
+   }
+  ],
+  "titre": "Forfait hospitalier : hausse prévue au 1er février",
+  "id": "2026-12-23-forfait-hospitalier-hausse-1er-fevrier"
+ },
+ {
+  "acteurs": [
+   "Gouvernement",
+   "Assureurs"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Le dispositif reprend le modèle du régime des catastrophes naturelles.",
+  "croise": false,
+  "date": "2026-12-23",
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Entrée en vigueur de la garantie émeutes"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "1er octobre 2026",
+     "1er janvier 2027",
+     "1er février 2027",
+     "1er avril 2027"
+    ],
+    "difficulte": 2,
+    "enonce": "À quelle date la garantie émeutes entre-t-elle en vigueur, selon le décret publié le 23 décembre 2026 ?",
+    "explication": "Elle s'applique le 1er janvier 2027. Elle indemnise collectivités et commerçants victimes de dégradations lors de manifestations."
+   }
+  ],
+  "resume": "Un décret publié le 23 décembre 2026 au Journal officiel fixe l'entrée en vigueur de la garantie émeutes au 1er janvier 2027. Elle encadre l'indemnisation des dégradations lors de manifestations.",
+  "retenir": [
+   "Décret publié le 23 décembre 2026",
+   "Entrée en vigueur : 1er janvier 2027",
+   "Indemnisation des collectivités et commerçants touchés par des dégradations",
+   "Modèle du dispositif catastrophes naturelles",
+   "Lien avec les pillages du 17 octobre"
+  ],
+  "rubrique": "economie",
+  "sources": [
+   {
+    "nom": "LCP : Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
+   },
+   {
+    "nom": "TF1 Info : \"Garantie émeutes\" : la couverture pour les commerçants victimes de dégradations entrera en vigueur le 1er ja",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/societe/assurances-garantie-emeutes-la-couverture-pour-les-commercants-victimes-de-degradations-entrera-en-vigueur-le-1er-janvier-2027-2484439.html"
+   },
+   {
+    "nom": "Europe 1 : Assurance : la garantie émeutes entrera en vigueur le 1er janvier 2027",
+    "type": "radio",
+    "url": "https://www.europe1.fr/economie/assurance-la-garantie-emeutes-entrera-en-vigueur-le-1er-janvier-2027-1263203"
+   }
+  ],
+  "titre": "La garantie émeutes entrera en vigueur le 1er janvier 2027",
+  "id": "2026-12-23-garantie-emeutes-1er-janvier-2027"
  },
  {
   "acteurs": [
@@ -565,6 +1775,127 @@
  },
  {
   "acteurs": [
+   "Lucas Digne",
+   "PSG"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Information révélée par Europe 1 ; montant du préjudice donné par Ouest-France seul.",
+  "croise": false,
+  "date": "2026-12-23",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 2,
+    "choix": [
+     "10 000 euros",
+     "15 000 euros",
+     "25 000 euros",
+     "50 000 euros"
+    ],
+    "difficulte": 3,
+    "enonce": "Quel préjudice a été évoqué après le cambriolage du domicile de Lucas Digne dans la nuit du 22 au 23 décembre 2026 ?",
+    "explication": "Le préjudice est estimé à 25 000 euros selon Ouest-France. Un suspect a été interpellé en possession d'une partie des objets volés."
+   }
+  ],
+  "resume": "Le domicile de Lucas Digne, dans les Hauts-de-Seine, a été cambriolé dans la nuit du 22 au 23 décembre 2026. Un suspect a été interpellé.",
+  "retenir": [
+   "Cambriolage dans la nuit du 22 au 23 décembre 2026, Hauts-de-Seine",
+   "Trois individus, deux en fuite, un interpellé avec des objets volés",
+   "Préjudice : 25 000 euros (Ouest-France)"
+  ],
+  "rubrique": "sport",
+  "sources": [
+   {
+    "nom": "Ouest-France : PSG. Lucas Digne victime d’un cambriolage, un suspect interpellé, 25 000 € de préjudice",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/sport/football/lucas-digne/psg-lucas-digne-victime-dun-cambriolage-un-suspect-interpelle-25-000-euros-de-prejudice-1f02f472-ff1b-11f1-83ca-55352d6cd7ec"
+   },
+   {
+    "nom": "Europe 1 : INFO EUROPE 1 – Hauts-de-Seine : le footballeur du PSG Lucas Digne cambriolé, un suspect interpellé",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/info-europe-1-hauts-de-seine-le-footballeur-du-psg-lucas-digne-cambriole-un-suspect-interpelle-1263239"
+   }
+  ],
+  "titre": "Le footballeur du PSG Lucas Digne cambriolé",
+  "id": "2026-12-23-lucas-digne-cambriole"
+ },
+ {
+  "acteurs": [
+   "Catherine Pollard",
+   "António Guterres",
+   "Conseil de sécurité",
+   "Assemblée générale de l'ONU"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Les grandes puissances disposant d'un droit de veto ne s'accordent pas sur le successeur de Guterres.",
+  "croise": true,
+  "date": "2026-12-23",
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Début de l'intérim de Catherine Pollard"
+   },
+   {
+    "date": "2027-02-28",
+    "label": "Fin de l'intérim"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Amina Mohammed (Nigeria)",
+     "Catherine Pollard (Guyana)",
+     "Rebeca Grynspan (Costa Rica)",
+     "Michelle Bachelet (Chili)"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle diplomate a été nommée le 23 décembre 2026 secrétaire générale de l'ONU par intérim ?",
+    "explication": "Catherine Pollard, diplomate du Guyana, dirigera l'ONU par intérim du 1er janvier au 28 février 2027. Le Conseil de sécurité n'a pas su désigner de successeur à António Guterres après onze scrutins."
+   },
+   {
+    "bonne": 1,
+    "choix": [
+     "31 janvier 2027",
+     "28 février 2027",
+     "31 mars 2027",
+     "30 juin 2027"
+    ],
+    "difficulte": 2,
+    "enonce": "Jusqu'à quelle date l'intérim de Catherine Pollard à la tête de l'ONU est-il prévu ?",
+    "explication": "L'intérim court du 1er janvier au 28 février 2027. Il suit la nomination par l'Assemblée générale le 23 décembre 2026, faute d'accord du Conseil de sécurité."
+   }
+  ],
+  "resume": "Le 23 décembre 2026, l'Assemblée générale a nommé Catherine Pollard, diplomate du Guyana, secrétaire générale de l'ONU par intérim. Elle succède à António Guterres du 1er janvier au 28 février 2027.",
+  "retenir": [
+   "Catherine Pollard (Guyana) nommée le 23 décembre 2026, a prêté serment",
+   "Intérim du 1er janvier au 28 février 2027",
+   "Onze scrutins infructueux au Conseil de sécurité pour désigner le successeur d'António Guterres",
+   "L'Assemblée générale a confirmé le choix du Conseil de sécurité"
+  ],
+  "rubrique": "international",
+  "sources": [
+   {
+    "nom": "Libération : Catherine Pollard, Guyanienne quasi-inconnue, assurera la direction par intérim de l’ONU",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/qui-est-catherine-pollard-pressentie-pour-etre-la-premiere-femme-a-la-tete-de-lonu-pour-un-cdd-de-courte-duree-20261221_NSZW2766FVF6LHCP26XFQWV4PU/"
+   },
+   {
+    "nom": "France 24 : Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres"
+   },
+   {
+    "nom": "RFI : La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim"
+   }
+  ],
+  "titre": "La Guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+  "id": "2026-12-23-onu-pollard-secretaire-generale-interim"
+ },
+ {
+  "acteurs": [
    "Arnold Schwarzenegger",
    "Macaulay Culkin",
    "Buzzman",
@@ -606,6 +1937,159 @@
    }
   ],
   "titre": "Pubs de Noël 2026 : McDonald's, Amazon, IKEA, Dior"
+ },
+ {
+  "acteurs": [
+   "Jeff de Bruges",
+   "Matter",
+   "Paul Duchemin"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Source : CB News (06/12/2026) ; pas de célébrité ambassadrice citée.",
+  "croise": false,
+  "date": "2026-12-23",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Havas",
+     "Matter",
+     "BETC",
+     "Buzzman"
+    ],
+    "difficulte": 3,
+    "enonce": "Quelle agence a conçu le film de Noël 2026 de Jeff de Bruges ?",
+    "explication": "L'agence Matter a assuré la création et la production du film. Il est diffusé du 7 au 23 décembre 2026 sur TF1, M6+, Netflix et YouTube."
+   }
+  ],
+  "resume": "Jeff de Bruges a diffusé du 7 au 23 décembre 2026 un film de Noël conçu par l'agence Matter, avec le Père Noël tenté par la gourmandise.",
+  "retenir": [
+   "Marque : Jeff de Bruges, campagne de fin d'année 2026",
+   "Agence : Matter",
+   "Diffusion du 7 au 23 décembre sur TF1, M6+, Netflix et YouTube",
+   "Activation de rue « Des souvenirs à croquer » (photomaton)",
+   "Créateur de contenu Paul Duchemin associé"
+  ],
+  "rubrique": "medias",
+  "sources": [
+   {
+    "nom": "CB News : Avec Jeff de Bruges, la gourmandise est de rigueur",
+    "type": "web",
+    "url": "https://www.cbnews.fr/marques/avec-jeff-bruges-gourmandise-est-rigueur"
+   }
+  ],
+  "titre": "Pub de Noël : Jeff de Bruges et son Père Noël gourmand",
+  "id": "2026-12-23-pub-noel-jeff-de-bruges-matter"
+ },
+ {
+  "acteurs": [
+   "Dejan Soskic",
+   "Mouvement étudiant"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Le processus de désignation est qualifié d'inédit.",
+  "croise": false,
+  "date": "2026-12-23",
+  "echeances": [
+   {
+    "date": "2027-02-15",
+    "label": "Limite pour former le gouvernement"
+   }
+  ],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "Ivica Dačić",
+     "Dejan Soskic",
+     "Miloš Vučević",
+     "Đuro Macut"
+    ],
+    "difficulte": 3,
+    "enonce": "Qui le mouvement étudiant serbe a-t-il désigné le 23 décembre 2026 pour devenir Premier ministre ?",
+    "explication": "Dejan Soskic, ancien gouverneur de la Banque nationale serbe, a été désigné. Il a jusqu'au 15 février 2027 pour former son gouvernement."
+   }
+  ],
+  "resume": "Le mouvement étudiant, vainqueur des législatives d'octobre, a désigné l'économiste Dejan Soskic, 59 ans, pour devenir Premier ministre de la Serbie.",
+  "retenir": [
+   "Dejan Soskic, 59 ans, ex-gouverneur de la Banque nationale serbe",
+   "Désigné dans la nuit du 22 au 23 décembre 2026",
+   "Il a jusqu'au 15 février 2027 pour former un gouvernement",
+   "Mouvement étudiant vainqueur des législatives d'octobre"
+  ],
+  "rubrique": "international",
+  "sources": [
+   {
+    "nom": "Libération : Qui est Dejan Soskic, professeur d’économie désigné par les étudiants pour devenir le nouveau Premier minis",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/qui-est-dejan-soskic-professeur-deconomie-designe-par-les-etudiants-pour-devenir-le-nouveau-premier-ministre-de-la-serbie-20261223_TYJKGO266JFZPDUUIKTICLLHBU/"
+   },
+   {
+    "nom": "RFI : Serbie: le mouvement étudiant désigne l'économiste Dejan Soskic comme Premier ministre",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261223-serbie-le-mouvement-%C3%A9tudiant-d%C3%A9signe-l-%C3%A9conomiste-dejan-soskic-comme-premier-ministre"
+   },
+   {
+    "nom": "France Inter : Serbie : Les étudiants ont choisi un premier ministre",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mercredi-23-decembre-2026-6144530"
+   }
+  ],
+  "titre": "Serbie : les étudiants désignent Dejan Soskic comme Premier ministre",
+  "id": "2026-12-23-serbie-soskic-premier-ministre"
+ },
+ {
+  "acteurs": [
+   "SpaceX",
+   "Elon Musk",
+   "Starship"
+  ],
+  "ajoute": "2026-12-24",
+  "contexte": "Chronologie précise à recouper.",
+  "croise": true,
+  "date": "2026-12-23",
+  "echeances": [],
+  "questions": [
+   {
+    "bonne": 1,
+    "choix": [
+     "12",
+     "24",
+     "48",
+     "60"
+    ],
+    "difficulte": 3,
+    "enonce": "Combien de satellites Starlink le vol de Starship récupéré en totalité par SpaceX a-t-il placés en orbite ?",
+    "explication": "Starship a placé 24 satellites Starlink en orbite avant le retour de son deuxième étage sur le pas de tir. SpaceX avait rattrapé le propulseur 22 heures plus tôt, une première pour une fusée géante."
+   }
+  ],
+  "resume": "SpaceX a rattrapé le deuxième étage de Starship, après le propulseur la veille. C'est une première vers des fusées entièrement réutilisables.",
+  "retenir": [
+   "Propulseur récupéré lundi, deuxième étage mardi (22 h plus tard)",
+   "24 satellites Starlink placés en orbite",
+   "Première récupération totale de Starship"
+  ],
+  "rubrique": "sciences",
+  "sources": [
+   {
+    "nom": "Le Figaro : L’exploit inédit de SpaceX, qui réussit la récupération totale de sa fusée géante Starship",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/sciences/l-exploit-inedit-de-spacex-qui-reussit-la-recuperation-totale-de-sa-fusee-geante-starship-20261223"
+   },
+   {
+    "nom": "France 24 : SpaceX se rapproche des fusées entièrement réutilisables",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-spacex-se-rapproche-des-fus%C3%A9es-enti%C3%A8rement-r%C3%A9utilisables"
+   },
+   {
+    "nom": "RMC : SpaceX récupère le 2ème étage de sa mégafusée Starship",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/international/video-space-x-recupere-le-2eme-etage-de-sa-megafusee-starship_VN-202612230162.html"
+   }
+  ],
+  "titre": "SpaceX récupère les deux étages de Starship",
+  "id": "2026-12-23-spacex-starship-recuperation-deux-etages"
  },
  {
   "acteurs": [
@@ -725,554 +2209,37 @@
   "titre": "Ukraine : frappes russes avant la trêve de Noël"
  },
  {
-  "id": "2026-12-23-onu-pollard-secretaire-generale-interim",
-  "titre": "La Guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
-  "rubrique": "international",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": true,
-  "resume": "Le 23 décembre 2026, l'Assemblée générale a nommé Catherine Pollard, diplomate du Guyana, secrétaire générale de l'ONU par intérim. Elle succède à António Guterres du 1er janvier au 28 février 2027.",
-  "retenir": [
-   "Catherine Pollard (Guyana) nommée le 23 décembre 2026, a prêté serment",
-   "Intérim du 1er janvier au 28 février 2027",
-   "Onze scrutins infructueux au Conseil de sécurité pour désigner le successeur d'António Guterres",
-   "L'Assemblée générale a confirmé le choix du Conseil de sécurité"
-  ],
-  "contexte": "Les grandes puissances disposant d'un droit de veto ne s'accordent pas sur le successeur de Guterres.",
   "acteurs": [
-   "Catherine Pollard",
-   "António Guterres",
-   "Conseil de sécurité",
-   "Assemblée générale de l'ONU"
+   "William Servat",
+   "Fabien Galthié",
+   "FFR"
   ],
-  "echeances": [
-   {
-    "date": "2027-01-01",
-    "label": "Début de l'intérim de Catherine Pollard"
-   },
-   {
-    "date": "2027-02-28",
-    "label": "Fin de l'intérim"
-   }
-  ],
-  "sources": [
-   {
-    "nom": "Libération : Catherine Pollard, Guyanienne quasi-inconnue, assurera la direction par intérim de l’ONU",
-    "type": "presse",
-    "url": "https://www.liberation.fr/international/qui-est-catherine-pollard-pressentie-pour-etre-la-premiere-femme-a-la-tete-de-lonu-pour-un-cdd-de-courte-duree-20261221_NSZW2766FVF6LHCP26XFQWV4PU/"
-   },
-   {
-    "nom": "France 24 : Catherine Pollard, officiellement nommée secrétaire générale par intérim de l'ONU, a prêté serment",
-    "type": "tv",
-    "url": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres"
-   },
-   {
-    "nom": "RFI : La diplomate guyanienne Catherine Pollard officiellement nommée secrétaire générale de l'ONU par intérim",
-    "type": "radio",
-    "url": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Quelle diplomate a été nommée le 23 décembre 2026 secrétaire générale de l'ONU par intérim ?",
-    "choix": [
-     "Amina Mohammed (Nigeria)",
-     "Catherine Pollard (Guyana)",
-     "Rebeca Grynspan (Costa Rica)",
-     "Michelle Bachelet (Chili)"
-    ],
-    "bonne": 1,
-    "explication": "Catherine Pollard, diplomate du Guyana, dirigera l'ONU par intérim du 1er janvier au 28 février 2027. Le Conseil de sécurité n'a pas su désigner de successeur à António Guterres après onze scrutins.",
-    "difficulte": 3
-   },
-   {
-    "enonce": "Jusqu'à quelle date l'intérim de Catherine Pollard à la tête de l'ONU est-il prévu ?",
-    "choix": [
-     "31 janvier 2027",
-     "28 février 2027",
-     "31 mars 2027",
-     "30 juin 2027"
-    ],
-    "bonne": 1,
-    "explication": "L'intérim court du 1er janvier au 28 février 2027. Il suit la nomination par l'Assemblée générale le 23 décembre 2026, faute d'accord du Conseil de sécurité.",
-    "difficulte": 2
-   }
-  ]
- },
- {
-  "id": "2026-12-23-finlande-abat-objet-volant-russie",
-  "titre": "La Finlande abat un objet volant venu de Russie",
-  "rubrique": "international",
-  "date": "2026-12-23",
   "ajoute": "2026-12-24",
-  "croise": true,
-  "resume": "Le 23 décembre 2026, l'armée de l'air finlandaise a abattu dans le centre du pays un objet volant sans pilote venu de Russie. Il n'y a pas eu de victime.",
-  "retenir": [
-   "Objet volant sans pilote abattu le 23 décembre 2026 dans le centre de la Finlande",
-   "Entré par la frontière orientale, en provenance de Russie",
-   "Drone ou missile : le chef de l'armée de l'air ne l'a pas précisé",
-   "Enquête préliminaire ouverte pour violation présumée du territoire"
-  ],
-  "contexte": "La nature exacte de l'engin n'est pas confirmée par les sources lues.",
-  "acteurs": [
-   "Armée de l'air finlandaise",
-   "Russie",
-   "Finlande"
-  ],
+  "contexte": "Fabien Galthié ne s'était pas encore exprimé le 23 décembre.",
+  "croise": false,
+  "date": "2026-12-23",
   "echeances": [],
-  "sources": [
-   {
-    "nom": "Libération : La Finlande abat un «objet volant» envoyé par la Russie",
-    "type": "presse",
-    "url": "https://www.liberation.fr/international/europe/la-finlande-abat-un-objet-volant-envoye-par-la-russie-20261223_IBFKS2D6BRE4LPRXHRM32AENMI/"
-   },
-   {
-    "nom": "TF1 Info : Finlande : un engin volant venu de Russie neutralisé dans le centre du pays",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/international/finlande-un-engin-volant-venu-de-russie-neutralise-dans-le-centre-du-pays-2484447.html"
-   },
-   {
-    "nom": "Europe 1 : La Finlande a abattu un drone présumé qui avait pénétré dans son espace aérien",
-    "type": "radio",
-    "url": "https://www.europe1.fr/international/la-finlande-a-abattu-un-drone-presume-qui-avait-penetre-dans-son-espace-aerien-1263179"
-   },
-   {
-    "nom": "RFI : Finlande: l'armée de l'air annonce avoir abattu un «objet volant» en provenance de Russie",
-    "type": "radio",
-    "url": "https://www.rfi.fr/fr/europe/20261223-finlande-l-arm%C3%A9e-de-l-air-annonce-avoir-abattu-un-objet-volant-en-provenance-de-russie"
-   }
-  ],
   "questions": [
    {
-    "enonce": "Quel pays a abattu le 23 décembre 2026 un objet volant venu de Russie dans son espace aérien ?",
-    "choix": [
-     "Estonie",
-     "Lettonie",
-     "Finlande",
-     "Pologne"
-    ],
     "bonne": 2,
-    "explication": "La Finlande a abattu un engin sans pilote dans le centre du pays le 23 décembre 2026. L'incident n'a fait aucune victime et une enquête préliminaire a été ouverte.",
-    "difficulte": 1
-   }
-  ]
- },
- {
-  "id": "2026-12-23-etats-unis-chine-treve-douaniere-juillet-2027",
-  "titre": "États-Unis et Chine : la trêve sur les droits de douane prolongée jusqu'au 10 juillet 2027",
-  "rubrique": "economie",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": true,
-  "resume": "Le 23 décembre 2026, le secrétaire américain au Trésor Scott Bessent a annoncé la prolongation de six mois de la trêve douanière avec la Chine, jusqu'au 10 juillet 2027.",
-  "retenir": [
-   "Trêve prolongée de six mois, jusqu'au 10 juillet 2027",
-   "Annoncée le 23 décembre 2026 par Scott Bessent sur X, confirmée ensuite par Pékin",
-   "Tensions persistantes sur les semi-conducteurs et les véhicules"
-  ],
-  "contexte": "Les deux premières puissances économiques veulent éviter des interruptions pour l'économie.",
-  "acteurs": [
-   "Scott Bessent",
-   "Donald Trump",
-   "Chine",
-   "États-Unis"
-  ],
-  "echeances": [
-   {
-    "date": "2027-07-10",
-    "label": "Fin de la trêve douanière prolongée"
-   }
-  ],
-  "sources": [
-   {
-    "nom": "Ouest-France : La Chine et les États-Unis prolongent leur trêve commerciale jusqu’à juillet 2027 malgré des tensions per",
-    "type": "presse",
-    "url": "https://www.ouest-france.fr/economie/commerce/la-chine-et-les-etats-unis-prolongent-leur-treve-commerciale-jusqua-juillet-2027-malgre-des-tensions-persistantes-06b19fc4-ff1e-11f1-941a-fad2d65d6924"
-   },
-   {
-    "nom": "BFMTV : Les États-Unis et la Chine prolongent leur trêve sur les droits de douane de six mois, mais la guerre commercial",
-    "type": "tv",
-    "url": "https://www.bfmtv.com/economie/international/les-etats-unis-et-la-chine-prolongent-leur-treve-sur-les-droits-de-douane-de-six-mois-mais-la-guerre-commerciale-est-loin-d-etre-terminee_AD-202612240032.html"
-   },
-   {
-    "nom": "RFI : Droits de douane: les États-Unis et la Chine prolongent leur trêve commerciale jusqu'en juillet 2027",
-    "type": "radio",
-    "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261223-droits-de-douane-les-%C3%A9tats-unis-et-la-chine-prolongent-leur-tr%C3%AAve-commerciale-jusqu-en-juillet-2027"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Jusqu'à quelle date la trêve douanière entre les États-Unis et la Chine a-t-elle été prolongée le 23 décembre 2026 ?",
     "choix": [
-     "10 avril 2027",
-     "10 juillet 2027",
-     "10 octobre 2027",
-     "31 décembre 2027"
+     "Laurent Labit",
+     "Karim Ghezal",
+     "William Servat",
+     "Shaun Edwards"
     ],
-    "bonne": 1,
-    "explication": "La trêve court désormais jusqu'au 10 juillet 2027, soit six mois de plus. Washington et Pékin veulent éviter une escalade malgré les tensions sur les semi-conducteurs.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quel responsable américain a annoncé le 23 décembre 2026 la prolongation de la trêve douanière avec la Chine ?",
-    "choix": [
-     "Howard Lutnick",
-     "Jamieson Greer",
-     "Marco Rubio",
-     "Scott Bessent"
-    ],
-    "bonne": 3,
-    "explication": "Le secrétaire au Trésor Scott Bessent l'a annoncé sur le réseau X. Pékin a confirmé peu après la prolongation de six mois.",
-    "difficulte": 2
-   }
-  ]
- },
- {
-  "id": "2026-12-23-cyberattaque-ccijp-carte-de-presse-157000",
-  "titre": "Cyberattaque contre la Commission de la carte de presse : 157 000 personnes concernées",
-  "rubrique": "medias",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": true,
-  "resume": "La CCIJP, qui délivre la carte de presse, a été piratée : les données de 157 000 personnes sont concernées. Un hacker présumé de 19 ans a été interpellé à Tours le 22 décembre 2026.",
-  "retenir": [
-   "Données de 157 000 journalistes, actifs ou retraités, concernées",
-   "Suspect de 19 ans interpellé le 22 décembre 2026 à Tours",
-   "Annoncé par le parquet de Paris le 23 décembre 2026",
-   "Adresses personnelles mises en ligne par le pirate",
-   "La CCIJP porte plainte"
-  ],
-  "contexte": "L'enquête est menée par la section de lutte contre la cybercriminalité du parquet de Paris.",
-  "acteurs": [
-   "CCIJP",
-   "Parquet de Paris",
-   "Journalistes"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "Libération : Un suspect interpellé pour la cyberattaque visant la Commission de la carte de presse",
-    "type": "presse",
-    "url": "https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/"
-   },
-   {
-    "nom": "franceinfo : \"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiè",
-    "type": "tv",
-    "url": "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "nom": "Europe 1 : INFO EUROPE 1 – Hauts-de-Seine : le footballeur du PSG Lucas Digne cambriolé, un suspect interpellé",
-    "type": "radio",
-    "url": "https://www.europe1.fr/police-justice/info-europe-1-hauts-de-seine-le-footballeur-du-psg-lucas-digne-cambriole-un-suspect-interpelle-1263239"
+    "difficulte": 2,
+    "enonce": "Quel entraîneur des avants quitte le XV de France d'après l'accord annoncé le 23 décembre 2026 ?",
+    "explication": "William Servat a trouvé un accord amiable avec la FFR et ne sera pas remplacé. La décision a été prise par le sélectionneur Fabien Galthié."
    }
   ],
-  "questions": [
-   {
-    "enonce": "Combien de personnes sont concernées par la cyberattaque contre la Commission de la carte de presse, annoncée le 23 décembre 2026 ?",
-    "choix": [
-     "57 000",
-     "97 000",
-     "157 000",
-     "257 000"
-    ],
-    "bonne": 2,
-    "explication": "Les données de 157 000 journalistes, en activité ou retraités, ont été dérobées. Un suspect de 19 ans a été interpellé à Tours le 22 décembre.",
-    "difficulte": 3
-   }
-  ]
- },
- {
-  "id": "2026-12-23-lucas-digne-cambriole",
-  "titre": "Le footballeur du PSG Lucas Digne cambriolé",
-  "rubrique": "sport",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Le domicile de Lucas Digne, dans les Hauts-de-Seine, a été cambriolé dans la nuit du 22 au 23 décembre 2026. Un suspect a été interpellé.",
-  "retenir": [
-   "Cambriolage dans la nuit du 22 au 23 décembre 2026, Hauts-de-Seine",
-   "Trois individus, deux en fuite, un interpellé avec des objets volés",
-   "Préjudice : 25 000 euros (Ouest-France)"
-  ],
-  "contexte": "Information révélée par Europe 1 ; montant du préjudice donné par Ouest-France seul.",
-  "acteurs": [
-   "Lucas Digne",
-   "PSG"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "Ouest-France : PSG. Lucas Digne victime d’un cambriolage, un suspect interpellé, 25 000 € de préjudice",
-    "type": "presse",
-    "url": "https://www.ouest-france.fr/sport/football/lucas-digne/psg-lucas-digne-victime-dun-cambriolage-un-suspect-interpelle-25-000-euros-de-prejudice-1f02f472-ff1b-11f1-83ca-55352d6cd7ec"
-   },
-   {
-    "nom": "Europe 1 : INFO EUROPE 1 – Hauts-de-Seine : le footballeur du PSG Lucas Digne cambriolé, un suspect interpellé",
-    "type": "radio",
-    "url": "https://www.europe1.fr/police-justice/info-europe-1-hauts-de-seine-le-footballeur-du-psg-lucas-digne-cambriole-un-suspect-interpelle-1263239"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Quel préjudice a été évoqué après le cambriolage du domicile de Lucas Digne dans la nuit du 22 au 23 décembre 2026 ?",
-    "choix": [
-     "10 000 euros",
-     "15 000 euros",
-     "25 000 euros",
-     "50 000 euros"
-    ],
-    "bonne": 2,
-    "explication": "Le préjudice est estimé à 25 000 euros selon Ouest-France. Un suspect a été interpellé en possession d'une partie des objets volés.",
-    "difficulte": 3
-   }
-  ]
- },
- {
-  "id": "2026-12-23-barrot-gaza-kerem-shalom-polemique",
-  "titre": "Jean-Noël Barrot et la polémique sur son entrée à Gaza",
-  "rubrique": "international",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": true,
-  "resume": "Le ministre des Affaires étrangères dit être entré à Gaza le 21 décembre 2026 ; la presse israélienne le conteste. Il a facilité l'évacuation de 43 Palestiniens liés à la France.",
-  "retenir": [
-   "Visite lundi 21 décembre 2026 au point de passage de Kerem Shalom",
-   "43 Palestiniens ayant des liens avec la France évacués",
-   "franceinfo : il a foulé le sol gazaoui mais n'est pas sorti du poste-frontière israélien",
-   "Barrot dénonce un « torrent de haine »"
-  ],
-  "contexte": "Les sources divergent sur la réalité de son entrée dans Gaza.",
-  "acteurs": [
-   "Jean-Noël Barrot",
-   "Kerem Shalom",
-   "Gaza"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "Libération : Vraie-fausse entrée dans la bande de Gaza : Jean-Noël Barrot maintient sa version et se dit victime d’un «t",
-    "type": "presse",
-    "url": "https://www.liberation.fr/international/moyen-orient/vraie-fausse-entree-dans-la-bande-de-gaza-jean-noel-barrot-maintient-sa-version-et-se-dit-victime-dun-torrent-de-haine-20261223_FTSXTPH23VC7VLI6LOD6L4BZUA/"
-   },
-   {
-    "nom": "franceinfo : Le ministre des Affaires étrangères français, Jean-Noël Barrot, est-il vraiment entré dans Gaza ?",
-    "type": "tv",
-    "url": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-ministre-des-affaires-etrangeres-francais-jean-noel-barrot-est-il-vraiment-entre-dans-gaza_8341232.html#xtor=RSS-3-[lestitres]"
-   },
-   {
-    "nom": "RFI : Gaza: 43 Palestiniens évacués lors de la visite de Jean-Noël Barrot à Kerem Shalom",
-    "type": "radio",
-    "url": "https://www.rfi.fr/fr/moyen-orient/20261223-gaza-43-palestiniens-%C3%A9vacu%C3%A9s-lors-de-la-visite-de-jean-no%C3%ABl-barrot-%C3%A0-kerem-shalom"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Combien de Palestiniens liés à la France Jean-Noël Barrot a-t-il fait évacuer lors de sa visite à Kerem Shalom, annoncée le 23 décembre 2026 ?",
-    "choix": [
-     "23",
-     "33",
-     "43",
-     "53"
-    ],
-    "bonne": 2,
-    "explication": "Barrot a annoncé l'évacuation de 43 Palestiniens ayant des liens avec la France. Sa visite du 21 décembre à Kerem Shalom est contestée sur son entrée réelle à Gaza.",
-    "difficulte": 3
-   }
-  ]
- },
- {
-  "id": "2026-12-23-forfait-hospitalier-hausse-1er-fevrier",
-  "titre": "Forfait hospitalier : hausse prévue au 1er février",
-  "rubrique": "societe",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Le forfait journalier hospitalier doit passer de 23 à 26,50 euros au 1er février 2027. Celui des urgences passerait de 23 à 28,50 euros.",
-  "retenir": [
-   "Forfait journalier hospitalier : 23 € → 26,50 €",
-   "Forfait urgences : 23 € → 28,50 €",
-   "Application prévue le 1er février 2027",
-   "Prévue par le budget de la Sécurité sociale",
-   "Syndicats, dont l'Unsa, dénoncent la hausse"
-  ],
-  "contexte": "Le forfait avait déjà été relevé en mars.",
-  "acteurs": [
-   "Unsa",
-   "Gouvernement"
-  ],
-  "echeances": [
-   {
-    "date": "2027-02-01",
-    "label": "Hausse des forfaits hospitaliers"
-   }
-  ],
-  "sources": [
-   {
-    "nom": "France Inter : Hausse du forfait hospitalier : le gouvernement \"est en train d'affaiblir notre modèle social\", dénonce l",
-    "type": "radio",
-    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/hausse-du-forfait-hospitalier-le-gouvernement-est-en-train-d-affaiblir-notre-modele-social-denonce-l-unsa-9142693"
-   },
-   {
-    "nom": "RMC : \"La facture va être extrêmement salée\": ces catégories qui vont être impactées par la hausse des forfaits hospital",
-    "type": "radio",
-    "url": "https://rmc.bfmtv.com/actualites/societe/sante/la-facture-va-etre-extremement-salee-ces-categories-qui-vont-etre-impactees-par-la-hausse-des-forfaits-hospitaliers_AV-202612230310.html"
-   },
-   {
-    "nom": "TF1 Info : Urgences, hospitalisation... vers une augmentation des forfaits à la charge des patients au 1ᵉʳ février",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/sante/urgences-hospitalisation-vers-une-augmentation-des-forfaits-a-la-charge-des-patients-au-1-fevrier-2027-2484398.html"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "À combien le forfait journalier hospitalier doit-il passer au 1er février 2027 ?",
-    "choix": [
-     "25 euros",
-     "26,50 euros",
-     "28,50 euros",
-     "30 euros"
-    ],
-    "bonne": 1,
-    "explication": "Le forfait journalier hospitalier passe de 23 à 26,50 euros à compter du 1er février 2027, selon le budget de la Sécurité sociale. Celui des urgences passerait de 23 à 28,50 euros.",
-    "difficulte": 2
-   }
-  ]
- },
- {
-  "id": "2026-12-23-serbie-soskic-premier-ministre",
-  "titre": "Serbie : les étudiants désignent Dejan Soskic comme Premier ministre",
-  "rubrique": "international",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Le mouvement étudiant, vainqueur des législatives d'octobre, a désigné l'économiste Dejan Soskic, 59 ans, pour devenir Premier ministre de la Serbie.",
-  "retenir": [
-   "Dejan Soskic, 59 ans, ex-gouverneur de la Banque nationale serbe",
-   "Désigné dans la nuit du 22 au 23 décembre 2026",
-   "Il a jusqu'au 15 février 2027 pour former un gouvernement",
-   "Mouvement étudiant vainqueur des législatives d'octobre"
-  ],
-  "contexte": "Le processus de désignation est qualifié d'inédit.",
-  "acteurs": [
-   "Dejan Soskic",
-   "Mouvement étudiant"
-  ],
-  "echeances": [
-   {
-    "date": "2027-02-15",
-    "label": "Limite pour former le gouvernement"
-   }
-  ],
-  "sources": [
-   {
-    "nom": "Libération : Qui est Dejan Soskic, professeur d’économie désigné par les étudiants pour devenir le nouveau Premier minis",
-    "type": "presse",
-    "url": "https://www.liberation.fr/international/europe/qui-est-dejan-soskic-professeur-deconomie-designe-par-les-etudiants-pour-devenir-le-nouveau-premier-ministre-de-la-serbie-20261223_TYJKGO266JFZPDUUIKTICLLHBU/"
-   },
-   {
-    "nom": "RFI : Serbie: le mouvement étudiant désigne l'économiste Dejan Soskic comme Premier ministre",
-    "type": "radio",
-    "url": "https://www.rfi.fr/fr/europe/20261223-serbie-le-mouvement-%C3%A9tudiant-d%C3%A9signe-l-%C3%A9conomiste-dejan-soskic-comme-premier-ministre"
-   },
-   {
-    "nom": "France Inter : Serbie : Les étudiants ont choisi un premier ministre",
-    "type": "radio",
-    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20-un-jour-dans-le-monde/le-18-20-un-jour-dans-le-monde-du-mercredi-23-decembre-2026-6144530"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Qui le mouvement étudiant serbe a-t-il désigné le 23 décembre 2026 pour devenir Premier ministre ?",
-    "choix": [
-     "Ivica Dačić",
-     "Dejan Soskic",
-     "Miloš Vučević",
-     "Đuro Macut"
-    ],
-    "bonne": 1,
-    "explication": "Dejan Soskic, ancien gouverneur de la Banque nationale serbe, a été désigné. Il a jusqu'au 15 février 2027 pour former son gouvernement.",
-    "difficulte": 3
-   }
-  ]
- },
- {
-  "id": "2026-12-23-garantie-emeutes-1er-janvier-2027",
-  "titre": "La garantie émeutes entrera en vigueur le 1er janvier 2027",
-  "rubrique": "economie",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Un décret publié le 23 décembre 2026 au Journal officiel fixe l'entrée en vigueur de la garantie émeutes au 1er janvier 2027. Elle encadre l'indemnisation des dégradations lors de manifestations.",
-  "retenir": [
-   "Décret publié le 23 décembre 2026",
-   "Entrée en vigueur : 1er janvier 2027",
-   "Indemnisation des collectivités et commerçants touchés par des dégradations",
-   "Modèle du dispositif catastrophes naturelles",
-   "Lien avec les pillages du 17 octobre"
-  ],
-  "contexte": "Le dispositif reprend le modèle du régime des catastrophes naturelles.",
-  "acteurs": [
-   "Gouvernement",
-   "Assureurs"
-  ],
-  "echeances": [
-   {
-    "date": "2027-01-01",
-    "label": "Entrée en vigueur de la garantie émeutes"
-   }
-  ],
-  "sources": [
-   {
-    "nom": "LCP : Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
-    "type": "tv",
-    "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
-   },
-   {
-    "nom": "TF1 Info : \"Garantie émeutes\" : la couverture pour les commerçants victimes de dégradations entrera en vigueur le 1er ja",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/societe/assurances-garantie-emeutes-la-couverture-pour-les-commercants-victimes-de-degradations-entrera-en-vigueur-le-1er-janvier-2027-2484439.html"
-   },
-   {
-    "nom": "Europe 1 : Assurance : la garantie émeutes entrera en vigueur le 1er janvier 2027",
-    "type": "radio",
-    "url": "https://www.europe1.fr/economie/assurance-la-garantie-emeutes-entrera-en-vigueur-le-1er-janvier-2027-1263203"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "À quelle date la garantie émeutes entre-t-elle en vigueur, selon le décret publié le 23 décembre 2026 ?",
-    "choix": [
-     "1er octobre 2026",
-     "1er janvier 2027",
-     "1er février 2027",
-     "1er avril 2027"
-    ],
-    "bonne": 1,
-    "explication": "Elle s'applique le 1er janvier 2027. Elle indemnise collectivités et commerçants victimes de dégradations lors de manifestations.",
-    "difficulte": 2
-   }
-  ]
- },
- {
-  "id": "2026-12-23-xv-de-france-servat-depart",
-  "titre": "XV de France : William Servat quitte le staff",
-  "rubrique": "sport",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": false,
   "resume": "William Servat, entraîneur des avants du XV de France, quitte le staff après un accord amiable avec la FFR le 23 décembre 2026. Il ne sera pas remplacé.",
   "retenir": [
    "Accord à l'amiable entre la FFR et William Servat le 23 décembre 2026",
    "Décision prise par Fabien Galthié",
    "Servat ne sera pas remplacé"
   ],
-  "contexte": "Fabien Galthié ne s'était pas encore exprimé le 23 décembre.",
-  "acteurs": [
-   "William Servat",
-   "Fabien Galthié",
-   "FFR"
-  ],
-  "echeances": [],
+  "rubrique": "sport",
   "sources": [
    {
     "nom": "20 Minutes : XV de France : « Beaucoup de reconnaissance »... La FFR livre sa version de l’éviction controversée de Will",
@@ -1285,216 +2252,8 @@
     "url": "https://www.europe1.fr/sport/rugby-divorce-scelle-entre-la-ffr-et-servat-qui-ne-sera-pas-remplace-1263182"
    }
   ],
-  "questions": [
-   {
-    "enonce": "Quel entraîneur des avants quitte le XV de France d'après l'accord annoncé le 23 décembre 2026 ?",
-    "choix": [
-     "Laurent Labit",
-     "Karim Ghezal",
-     "William Servat",
-     "Shaun Edwards"
-    ],
-    "bonne": 2,
-    "explication": "William Servat a trouvé un accord amiable avec la FFR et ne sera pas remplacé. La décision a été prise par le sélectionneur Fabien Galthié.",
-    "difficulte": 2
-   }
-  ]
- },
- {
-  "id": "2026-12-23-eurovision-2027-espagne-boycott",
-  "titre": "Eurovision 2027 : l'Espagne boycotte pour la deuxième année",
-  "rubrique": "culture",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "L'Espagne ne participera pas à l'Eurovision 2027, pour protester contre la participation d'Israël. Elle rejoint l'Irlande et les Pays-Bas.",
-  "retenir": [
-   "Espagne : boycott de l'Eurovision 2027, deuxième année de suite",
-   "Motif : participation d'Israël, contexte de guerre à Gaza",
-   "Irlande et Pays-Bas boycottent aussi"
-  ],
-  "contexte": "Annonce relayée le 23 décembre 2026.",
-  "acteurs": [
-   "Espagne",
-   "Israël",
-   "Eurovision"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "TF1 Info : Eurovision 2027 : l'Espagne annonce boycotter le concours pour la deuxième année de suite",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/culture/eurovision-2027-l-espagne-annonce-boycotter-le-concours-pour-la-deuxieme-annee-de-suite-2484454.html"
-   },
-   {
-    "nom": "franceinfo : L'Espagne va boycotter l'Eurovision pour la seconde année consécutive pour dénoncer la participation d'Isra",
-    "type": "tv",
-    "url": "https://www.franceinfo.fr/culture/musique/eurovision/l-espagne-va-boycotter-l-eurovision-pour-la-seconde-annee-consecutive-pour-denoncer-la-participation-d-israel_8341541.html#xtor=RSS-3-[lestitres]"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Pour protester contre la participation de quel pays l'Espagne boycotte-t-elle l'Eurovision 2027 ?",
-    "choix": [
-     "Russie",
-     "Israël",
-     "Azerbaïdjan",
-     "Turquie"
-    ],
-    "bonne": 1,
-    "explication": "L'Espagne dénonce la participation d'Israël, dans le contexte de la guerre à Gaza. C'est son deuxième boycott consécutif.",
-    "difficulte": 1
-   }
-  ]
- },
- {
-  "id": "2026-12-23-spacex-starship-recuperation-deux-etages",
-  "titre": "SpaceX récupère les deux étages de Starship",
-  "rubrique": "sciences",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": true,
-  "resume": "SpaceX a rattrapé le deuxième étage de Starship, après le propulseur la veille. C'est une première vers des fusées entièrement réutilisables.",
-  "retenir": [
-   "Propulseur récupéré lundi, deuxième étage mardi (22 h plus tard)",
-   "24 satellites Starlink placés en orbite",
-   "Première récupération totale de Starship"
-  ],
-  "contexte": "Chronologie précise à recouper.",
-  "acteurs": [
-   "SpaceX",
-   "Elon Musk",
-   "Starship"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "Le Figaro : L’exploit inédit de SpaceX, qui réussit la récupération totale de sa fusée géante Starship",
-    "type": "presse",
-    "url": "https://www.lefigaro.fr/sciences/l-exploit-inedit-de-spacex-qui-reussit-la-recuperation-totale-de-sa-fusee-geante-starship-20261223"
-   },
-   {
-    "nom": "France 24 : SpaceX se rapproche des fusées entièrement réutilisables",
-    "type": "tv",
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-spacex-se-rapproche-des-fus%C3%A9es-enti%C3%A8rement-r%C3%A9utilisables"
-   },
-   {
-    "nom": "RMC : SpaceX récupère le 2ème étage de sa mégafusée Starship",
-    "type": "radio",
-    "url": "https://rmc.bfmtv.com/actualites/international/video-space-x-recupere-le-2eme-etage-de-sa-megafusee-starship_VN-202612230162.html"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Combien de satellites Starlink le vol de Starship récupéré en totalité par SpaceX a-t-il placés en orbite ?",
-    "choix": [
-     "12",
-     "24",
-     "48",
-     "60"
-    ],
-    "bonne": 1,
-    "explication": "Starship a placé 24 satellites Starlink en orbite avant le retour de son deuxième étage sur le pas de tir. SpaceX avait rattrapé le propulseur 22 heures plus tôt, une première pour une fusée géante.",
-    "difficulte": 3
-   }
-  ]
- },
- {
-  "id": "2026-12-23-espagne-pp-vox-negociations-coalition",
-  "titre": "Espagne : le PP et Vox négocient une coalition",
-  "rubrique": "international",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Le nouveau Parlement espagnol s'est réuni le 23 décembre 2026. Le PP et le parti d'extrême droite Vox négocient une coalition, avec une investiture espérée à la mi-janvier.",
-  "retenir": [
-   "Parlement réuni le 23 décembre 2026",
-   "La droite a une majorité relative",
-   "Le PP négocie avec Vox",
-   "Investiture espérée à la mi-janvier",
-   "Divergences sur la politique migratoire"
-  ],
-  "contexte": "Négociations discrètes ; accord non finalisé.",
-  "acteurs": [
-   "Parti populaire",
-   "Vox"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "Le Monde : En Espagne, le nouveau Parlement dominé par la droite et l’extrême droite fait sa rentrée",
-    "type": "presse",
-    "url": "https://www.lemonde.fr/international/article/2026/12/23/en-espagne-le-nouveau-parlement-domine-par-la-droite-et-l-extreme-droite-fait-sa-rentree_6824914_3210.html"
-   },
-   {
-    "nom": "France 24 : Espagne : sur quoi le PP et Vox se sont mis d'accord ?",
-    "type": "tv",
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-sur-quoi-le-pp-et-vox-se-sont-mis-d-accord"
-   },
-   {
-    "nom": "LCP : Espagne: une nouvelle législature du Parlement sur fond d'union des droites en péril?",
-    "type": "tv",
-    "url": "https://lcp.fr/actualites/espagne-une-nouvelle-legislature-du-parlement-sur-fond-d-union-des-droites-en-peril"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Avec quel parti d'extrême droite le Parti populaire espagnol négocie-t-il une coalition en décembre 2026 ?",
-    "choix": [
-     "Podemos",
-     "Vox",
-     "Sumar",
-     "Ciudadanos"
-    ],
-    "bonne": 1,
-    "explication": "Le PP négocie avec Vox après les législatives de novembre. Une investiture est espérée à la mi-janvier malgré les divergences sur l'immigration.",
-    "difficulte": 1
-   }
-  ]
- },
- {
-  "id": "2026-12-23-pub-noel-jeff-de-bruges-matter",
-  "titre": "Pub de Noël : Jeff de Bruges et son Père Noël gourmand",
-  "rubrique": "medias",
-  "date": "2026-12-23",
-  "ajoute": "2026-12-24",
-  "croise": false,
-  "resume": "Jeff de Bruges a diffusé du 7 au 23 décembre 2026 un film de Noël conçu par l'agence Matter, avec le Père Noël tenté par la gourmandise.",
-  "retenir": [
-   "Marque : Jeff de Bruges, campagne de fin d'année 2026",
-   "Agence : Matter",
-   "Diffusion du 7 au 23 décembre sur TF1, M6+, Netflix et YouTube",
-   "Activation de rue « Des souvenirs à croquer » (photomaton)",
-   "Créateur de contenu Paul Duchemin associé"
-  ],
-  "contexte": "Source : CB News (06/12/2026) ; pas de célébrité ambassadrice citée.",
-  "acteurs": [
-   "Jeff de Bruges",
-   "Matter",
-   "Paul Duchemin"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "CB News : Avec Jeff de Bruges, la gourmandise est de rigueur",
-    "type": "web",
-    "url": "https://www.cbnews.fr/marques/avec-jeff-bruges-gourmandise-est-rigueur"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Quelle agence a conçu le film de Noël 2026 de Jeff de Bruges ?",
-    "choix": [
-     "Havas",
-     "Matter",
-     "BETC",
-     "Buzzman"
-    ],
-    "bonne": 1,
-    "explication": "L'agence Matter a assuré la création et la production du film. Il est diffusé du 7 au 23 décembre 2026 sur TF1, M6+, Netflix et YouTube.",
-    "difficulte": 3
-   }
-  ]
+  "titre": "XV de France : William Servat quitte le staff",
+  "id": "2026-12-23-xv-de-france-servat-depart"
  },
  {
   "acteurs": [
