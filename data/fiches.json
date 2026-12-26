@@ -1,5 +1,339 @@
 [
  {
+  "id": "2026-12-26-finlande-missile-russe-avion-baltique",
+  "titre": "Finlande : un missile russe abattu, un avion militaire russe soupçonné d'intrusion",
+  "rubrique": "international",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-26",
+  "croise": true,
+  "resume": "La Finlande dit qu'un engin abattu mercredi était « très probablement » un missile de croisière russe chargé d'explosifs. Le soir de Noël, un avion militaire russe est soupçonné d'avoir violé son espace aérien.",
+  "retenir": [
+   "Engin volant abattu mercredi 23 décembre 2026 au centre de la Finlande",
+   "Le président Alexander Stubb annonce le 25 décembre : « très probablement un missile de croisière russe » avec explosifs",
+   "Vendredi 25 décembre au soir : avion militaire russe soupçonné d'intrusion au large de Porvoo, en mer Baltique (ministère finlandais de la Défense)",
+   "La Finlande convoque l'ambassadeur russe après une « grave violation » de son espace aérien (France 24)"
+  ],
+  "contexte": "Les faits viennent des déclarations des autorités finlandaises ; l'intrusion aérienne reste un soupçon.",
+  "acteurs": [
+   "Alexander Stubb",
+   "Russie",
+   "Finlande",
+   "Ukraine"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : L’engin volant abattu en Finlande serait « probablement » un missile russe chargé d’explosifs selon Helsinki",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4272099-20261225-engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs-selon-helsinki?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Le Figaro : Missile russe intercepté en Finlande : l’Otan et l’Europe dénoncent, mais réagissent avec prudence",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225"
+   },
+   {
+    "nom": "France 24 : Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs"
+   },
+   {
+    "nom": "RFI : La Finlande suspecte une nouvelle violation de son espace aérien par un avion militaire russe",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261226-la-finlande-suspecte-une-nouvelle-violation-de-son-espace-a%C3%A9rien-par-un-avion-militaire-russe"
+   },
+   {
+    "nom": "Europe 1 : Finlande : l'engin volant abattu «probablement» un missile russe chargé d'explosifs selon Helsinki",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/finlande-lengin-volant-abattu-probablement-un-missile-russe-charge-dexplosifs-selon-helsinki-1263802?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel dirigeant a déclaré le 25 décembre 2026 que l'engin abattu en Finlande était très probablement un missile de croisière russe chargé d'explosifs ?",
+    "choix": [
+     "Petteri Orpo",
+     "Alexander Stubb",
+     "Antti Häkkänen",
+     "Pekka Haavisto"
+    ],
+    "bonne": 1,
+    "explication": "Le président finlandais Alexander Stubb a fait cette annonce le 25 décembre 2026. L'engin avait été abattu le mercredi 23 décembre au centre du pays.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Au large de quelle ville de la mer Baltique un avion militaire russe est-il soupçonné d'avoir violé l'espace aérien finlandais le soir de Noël 2026 ?",
+    "choix": [
+     "Hanko",
+     "Kotka",
+     "Porvoo",
+     "Turku"
+    ],
+    "bonne": 2,
+    "explication": "Le ministère finlandais de la Défense situe l'intrusion présumée au large de Porvoo, le vendredi 25 décembre au soir. Il s'agit d'un soupçon, non d'une violation confirmée.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-kinshasa-equateur-paraguay-pluies-el-nino",
+  "titre": "Pluies mortelles : 115 morts à Kinshasa, 17 en Équateur, record du fleuve Paraguay",
+  "rubrique": "environnement",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-26",
+  "croise": true,
+  "resume": "Des pluies diluviennes ont fait au moins 115 morts à Kinshasa (RDC) et 17 morts en Équateur ; le fleuve Paraguay bat un record à Asunción.",
+  "retenir": [
+   "Kinshasa : au moins 115 morts et 12 disparus (bilan provisoire) avant Noël",
+   "Équateur : 17 morts dans des glissements de terrain la nuit de Noël, province d'Esmeraldas (liés à El Niño)",
+   "Paraguay : le fleuve dépasse le record de mai 1983 (9,01 m) à Asunción le 24 décembre, 28 morts depuis le 8 décembre",
+   "Pérou : 73 morts dans la coulée de boue de San Gabán"
+  ],
+  "contexte": "Les bilans sont provisoires et varient selon les médias (Le Monde parle d'abord de 8, puis 17 morts en Équateur).",
+  "acteurs": [
+   "Kinshasa",
+   "Esmeraldas",
+   "Asunción",
+   "El Niño"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : République démocratique du Congo : Au moins 115 morts après des pluies diluviennes à Kinshasa",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4272088-20261225-republique-democratique-congo-moins-115-morts-apres-pluies-diluviennes-kinshasa?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "France 24 : Au moins 115 morts suite à des pluies et inondations en RD Congo",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261225-au-moins-115-morts-suite-%C3%A0-des-pluies-et-inondations-en-rd-congo"
+   },
+   {
+    "nom": "RFI : En Équateur, des glissements de terrain causés par des pluies diluviennes font plusieurs morts",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-en-%C3%A9quateur-des-glissements-de-terrain-caus%C3%A9s-par-des-pluies-diluviennes-font-plusieurs-morts"
+   },
+   {
+    "nom": "Le Monde : En Equateur, au moins dix-sept morts après des inondations et des glissements de terrain liés à El Niño",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/climat/article/2026/12/26/en-equateur-au-moins-huit-morts-apres-des-inondations-et-des-glissements-de-terrain-lies-a-el-nino_6825328_1652612.html"
+   },
+   {
+    "nom": "Libération : Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño, le bilan humain s’alourdit",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle province côtière de l'Équateur des glissements de terrain ont-ils fait 17 morts la nuit de Noël 2026 ?",
+    "choix": [
+     "Guayas",
+     "Manabí",
+     "Esmeraldas",
+     "El Oro"
+    ],
+    "bonne": 2,
+    "explication": "Le gouvernement équatorien a annoncé le 25 décembre 2026 la mort de 17 personnes dans la province d'Esmeraldas. Les pluies, liées à El Niño, avaient débuté le jeudi.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quel fleuve a dépassé le 24 décembre 2026 son niveau record de mai 1983 à Asunción ?",
+    "choix": [
+     "Le Paraná",
+     "Le fleuve Paraguay",
+     "Le Pilcomayo",
+     "L'Uruguay"
+    ],
+    "bonne": 1,
+    "explication": "Le fleuve Paraguay a dépassé de 1 cm les 9,01 mètres relevés en mai 1983. Les inondations ont fait 28 morts au Paraguay depuis le 8 décembre.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-tchad-boko-haram-attaque-militaires",
+  "titre": "Tchad : attaque de Boko Haram contre des militaires, Macron dénonce le terrorisme",
+  "rubrique": "international",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-26",
+  "croise": false,
+  "resume": "Boko Haram a attaqué une patrouille de l'armée tchadienne le 24 décembre 2026 dans la région du lac Tchad ; Emmanuel Macron dénonce un acte de terrorisme.",
+  "retenir": [
+   "Attaque le jeudi 24 décembre 2026, région du lac Tchad",
+   "Au moins 24 soldats tués et plus de 100 blessés selon l'AFP (sources concordantes)",
+   "Emmanuel Macron dénonce un nouvel acte de « terrorisme »"
+  ],
+  "contexte": "Bilan divergent : Ouest-France parle de « plusieurs dizaines » de morts ; chiffre à recouper.",
+  "acteurs": [
+   "Boko Haram",
+   "Emmanuel Macron"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Tchad : plusieurs militaires tués lors d’une attaque de Boko Haram, Emmanuel Macron dénonce un nouvel acte de « terroris",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/26/tchad-plusieurs-militaires-tues-lors-d-une-attaque-de-boko-haram-emmanuel-macron-denonce-un-nouvel-acte-de-terrorisme_6825361_3212.html"
+   },
+   {
+    "nom": "Ouest-France : Tchad : plusieurs dizaines de militaires tués lors d’une attaque de Boko Haram contre une patrouille",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/monde/tchad/tchad-lourd-bilan-apres-une-attaque-de-boko-haram-contre-une-patrouille-b231a73c-00bc-11f2-a58a-82dd8596aa49"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel groupe djihadiste est visé par la condamnation d'Emmanuel Macron après l'attaque du 24 décembre 2026 au Tchad ?",
+    "choix": [
+     "Al-Shabab",
+     "Boko Haram",
+     "AQMI",
+     "Les talibans"
+    ],
+    "bonne": 1,
+    "explication": "Boko Haram a attaqué une patrouille dans la région du lac Tchad le 24 décembre 2026. Le Monde cite au moins 24 soldats tués selon l'AFP.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-lord-of-war-2-sortie-13-janvier-2027",
+  "titre": "Lord of War 2 : sortie en salles le 13 janvier 2027",
+  "rubrique": "culture",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-26",
+  "croise": false,
+  "resume": "Nicolas Cage retrouve le rôle du trafiquant d'armes Yuri Orlov dans Lord of War 2, réalisé par Andrew Niccol.",
+  "retenir": [
+   "Sortie annoncée le 13 janvier 2027",
+   "Réalisateur : Andrew Niccol",
+   "Nicolas Cage reprend le rôle de Yuri Orlov, Bill Skarsgård joue son fils et rival"
+  ],
+  "contexte": "Date annoncée par Sortiraparis (guide mis à jour le 21 octobre 2026) ; à recouper.",
+  "acteurs": [
+   "Nicolas Cage",
+   "Bill Skarsgård",
+   "Andrew Niccol"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-13",
+    "label": "Sortie de Lord of War 2"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Sortiraparis : Quels films voir au cinéma en janvier 2027 ?",
+    "type": "web",
+    "url": "https://www.sortiraparis.com/loisirs/cinema/guides/197468-quels-films-voir-au-cinema-en-janvier-2027"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel acteur retrouve le rôle de Yuri Orlov dans Lord of War 2, attendu au cinéma le 13 janvier 2027 ?",
+    "choix": [
+     "Jeremy Renner",
+     "Nicolas Cage",
+     "Christian Bale",
+     "Ethan Hawke"
+    ],
+    "bonne": 1,
+    "explication": "Nicolas Cage reprend le rôle du trafiquant d'armes Yuri Orlov. Bill Skarsgård joue son fils et rival ; le film est signé Andrew Niccol.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-werwulf-robert-eggers-sortie-6-janvier-2027",
+  "titre": "Werwulf : le film de loup-garou de Robert Eggers sort le 6 janvier 2027",
+  "rubrique": "culture",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-26",
+  "croise": false,
+  "resume": "Werwulf : La Bête maudite, film d'horreur de Robert Eggers, est attendu au cinéma le 6 janvier 2027.",
+  "retenir": [
+   "Sortie annoncée le 6 janvier 2027",
+   "Réalisateur : Robert Eggers",
+   "Distribution : Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe"
+  ],
+  "contexte": "Date annoncée par Sortiraparis (guide mis à jour le 21 octobre 2026) ; à recouper.",
+  "acteurs": [
+   "Robert Eggers",
+   "Aaron Taylor-Johnson",
+   "Lily-Rose Depp",
+   "Willem Dafoe"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-06",
+    "label": "Sortie de Werwulf"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Sortiraparis : Quels films voir au cinéma en janvier 2027 ?",
+    "type": "web",
+    "url": "https://www.sortiraparis.com/loisirs/cinema/guides/197468-quels-films-voir-au-cinema-en-janvier-2027"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel réalisateur signe Werwulf : La Bête maudite, film d'horreur attendu le 6 janvier 2027 ?",
+    "choix": [
+     "Ari Aster",
+     "Jordan Peele",
+     "Robert Eggers",
+     "Mike Flanagan"
+    ],
+    "bonne": 2,
+    "explication": "Robert Eggers réalise Werwulf, avec Aaron Taylor-Johnson, Lily-Rose Depp et Willem Dafoe. La sortie en France est annoncée pour le 6 janvier 2027.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-grandes-marees-tempete-diane-anglet",
+  "titre": "Tempête Diane : vague de 3 m à Anglet, vigilance maximale pour les grandes marées",
+  "rubrique": "environnement",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-26",
+  "croise": false,
+  "resume": "Les autorités appellent à la vigilance maximale pendant les grandes marées, après qu'une vague de trois mètres a surpris 17 promeneurs à Anglet.",
+  "retenir": [
+   "Jeudi 24 décembre 2026 : vague de 3 mètres consécutive à la tempête Diane",
+   "17 personnes surprises sur l'esplanade des Gascons, plage de la Chambre d'amour, à Anglet (Pyrénées-Atlantiques)",
+   "La tempête Diane frappe la côte Atlantique depuis plusieurs jours"
+  ],
+  "contexte": "Un seul média (BFMTV) dans les flux lus ; bilan humain de l'épisode à recouper.",
+  "acteurs": [
+   "Tempête Diane",
+   "Anglet"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Grandes marées: les autorités appellent à la vigilance maximale",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/meteo/video-grandes-marees-les-autorites-appellent-a-la-vigilance-maximale_VN-202612260021.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle tempête a provoqué la vague de trois mètres qui a surpris 17 promeneurs à Anglet le 24 décembre 2026 ?",
+    "choix": [
+     "La tempête Bella",
+     "La tempête Diane",
+     "La tempête Fabien",
+     "La tempête Ciarán"
+    ],
+    "bonne": 1,
+    "explication": "La tempête Diane, qui frappe la côte Atlantique depuis plusieurs jours, a provoqué cette vague sur l'esplanade des Gascons. Les autorités appellent à la vigilance maximale pendant les grandes marées.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
   "id": "2026-12-25-ukraine-treve-noel-346-violations-f16-belges",
   "titre": "Ukraine : la trêve de Noël globalement respectée malgré des violations",
   "rubrique": "international",
@@ -755,6 +1089,389 @@
     "bonne": 2,
     "explication": "La loi autorise 53 dénominations alimentaires, dont des appellations protégées européennes comme camembert, parmesan ou feta. Elle a été promulguée le 23 décembre 2026.",
     "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-rasonque-cancer-pancreas-acces-accelere",
+  "titre": "Cancer du pancréas : accès accéléré au Rasonque annoncé par Macron",
+  "rubrique": "sciences",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-26",
+  "croise": true,
+  "resume": "Emmanuel Macron annonce que le laboratoire Revolution Medicines va demander un accès précoce au Rasonque en France, contre le cancer du pancréas métastatique.",
+  "retenir": [
+   "Annonce d'Emmanuel Macron le jeudi 24 décembre 2026, sur X",
+   "Laboratoire américain : Revolution Medicines",
+   "Traitement : le Rasonque, contre le cancer du pancréas métastatique",
+   "Disponible en France « dès janvier », sous réserve du feu vert de la Haute Autorité de Santé (franceinfo)",
+   "Mobilisation de Valérie Paecht, Varoise de 65 ans, qui avait porté plainte"
+  ],
+  "contexte": "Selon franceinfo, la ministre de la Santé Stéphanie Rist dit que le traitement serait disponible début janvier si la Haute Autorité de Santé donne son feu vert.",
+  "acteurs": [
+   "Emmanuel Macron",
+   "Revolution Medicines",
+   "Valérie Paecht",
+   "Stéphanie Rist"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01",
+    "label": "Disponibilité annoncée du Rasonque"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "Libération : Cancer du pancréas : «Je suis la plus heureuse du monde», le combat victorieux de Valérie Paecht pour l’accès au Rasonqu",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/"
+   },
+   {
+    "nom": "franceinfo : Le nouveau traitement contre le cancer du pancréas sera disponible \"début janvier\" si la Haute Autorité de Santé donne \"",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sante/cancer/le-nouveau-traitement-contre-le-cancer-du-pancreas-sera-disponible-debut-janvier-si-la-haute-autorite-de-sante-donne-son-feu-vert-explique-la-ministre-de-la-sante-stephanie-rist_8344568.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "RFI : France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier"
+   },
+   {
+    "nom": "RMC : \"C'est le plus beau cadeau qu’on puisse faire aux patients\": un médicament contre le cancer du pancréas bientôt disponib",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/sante/c-est-le-plus-beau-cadeau-qu-on-puisse-faire-aux-patients-un-medicament-contre-le-cancer-du-pancres-bientot-disponible-en-france_AV-202612250138.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel laboratoire américain s'est engagé le 24 décembre 2026 à demander l'accès précoce au Rasonque en France ?",
+    "choix": [
+     "Boehringer Ingelheim",
+     "Daiichi Sankyo",
+     "Revolution Medicines",
+     "Bristol Myers Squibb"
+    ],
+    "bonne": 2,
+    "explication": "Emmanuel Macron a annoncé l'engagement de Revolution Medicines sur X le 24 décembre 2026. Le traitement vise le cancer du pancréas métastatique.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "À partir de quand le Rasonque pourrait-il être disponible en France, selon l'annonce du 24 décembre 2026 (sous réserve de la HAS) ?",
+    "choix": [
+     "Dès janvier",
+     "Dès mars",
+     "Dès juin",
+     "Dès septembre"
+    ],
+    "bonne": 0,
+    "explication": "Le traitement serait disponible dès janvier si la Haute Autorité de Santé donne son feu vert, selon la ministre Stéphanie Rist. L'annonce suit la mobilisation de la patiente Valérie Paecht.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-nba-wembanyama-spurs-knicks-93-91",
+  "titre": "NBA : Wembanyama (41 points) mène les Spurs contre les Knicks le jour de Noël",
+  "rubrique": "sport",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-26",
+  "croise": true,
+  "resume": "Les San Antonio Spurs battent les New York Knicks 93-91 le 25 décembre 2026, avec 41 points de Victor Wembanyama.",
+  "retenir": [
+   "Match de Noël NBA, vendredi 25 décembre 2026, au Madison Square Garden",
+   "Spurs 93, Knicks 91",
+   "Victor Wembanyama : 41 points dont dix dans la dernière minute",
+   "Revanche des Finales NBA perdues six mois plus tôt"
+  ],
+  "contexte": "Aucun match de Ligue 1 ou de coupe d'Europe vu dans les flux ce matin.",
+  "acteurs": [
+   "Victor Wembanyama",
+   "San Antonio Spurs",
+   "New York Knicks"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : NBA : les Spurs gâchent le Noël des Knicks, 41 points pour Victor Wembanyama",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/nba-les-spurs-gachent-le-noel-des-knicks-41-points-pour-victor-wembanyama-1263877?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "France 24 : NBA : Wembanyama et les Spurs prennent leur revanche face aux Knicks",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks"
+   },
+   {
+    "nom": "Le Monde : Victor Wembanyama et les Spurs s’imposent pour leurs retrouvailles avec les Knicks en NBA",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/sport/article/2026/12/25/victor-wembanyama-et-les-spurs-s-imposent-pour-leurs-retrouvailles-avec-les-knicks-en-nba_6825306_3242.html"
+   },
+   {
+    "nom": "Sud Radio : Victor Wembanyama vise le titre NBA, le MVP et l’or mondial en 2027",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/sport-rugby/sport/en-2027-wembanyama-a-la-conquete-des-plus-belles-couronnes-du-basket"
+   },
+   {
+    "nom": "franceinfo : Les Spurs de Victor Wembanyama s'imposent face aux New York Knicks dans le remake des finales NBA",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sports/basket/nba/les-spurs-de-victor-wembanyama-s-imposent-face-aux-new-york-knicks-dans-le-remake-des-finales-nba_8344646.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de points Victor Wembanyama a-t-il inscrits face aux Knicks le 25 décembre 2026 ?",
+    "choix": [
+     "34",
+     "37",
+     "41",
+     "45"
+    ],
+    "bonne": 2,
+    "explication": "Wembanyama a marqué 41 points, dont dix dans la dernière minute, au Madison Square Garden. Les Spurs prennent leur revanche des Finales perdues six mois plus tôt.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel est le score du match NBA de Noël 2026 entre les Spurs et les Knicks ?",
+    "choix": [
+     "98-96",
+     "93-91",
+     "91-89",
+     "95-92"
+    ],
+    "bonne": 1,
+    "explication": "Les Spurs l'emportent 93-91, malgré une égalisation new-yorkaise à trois minutes de la fin. Le match comptait pour la saison régulière.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-villejuif-fusillade-un-mort",
+  "titre": "Villejuif : un mort et un blessé par balle en pleine rue le jour de Noël",
+  "rubrique": "societe",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-26",
+  "croise": true,
+  "resume": "Une fusillade rue Youri-Gagarine, à Villejuif (Val-de-Marne), fait un mort et un blessé le 25 décembre 2026 ; trois personnes ont fui.",
+  "retenir": [
+   "Faits le vendredi 25 décembre 2026, à la mi-journée, rue Youri-Gagarine",
+   "Un mort, un blessé dont le pronostic vital était engagé",
+   "Trois personnes ont pris la fuite",
+   "Piste privilégiée : règlement de comptes lié au narcotrafic ; police judiciaire saisie"
+  ],
+  "contexte": "La piste du narcotrafic est privilégiée mais pas confirmée.",
+  "acteurs": [
+   "Villejuif",
+   "Police judiciaire"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Val-de-Marne : Un mort et un blessé par balle en pleine rue à Villejuif",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4272100-20261225-val-marne-mort-blesse-balle-pleine-rue-villejuif?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "Europe 1 : Val-de-Marne : une fusillade en pleine rue fait un mort et un blessé grave à Villejuif",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/val-de-marne-une-fusillade-en-pleine-rue-fait-un-mort-et-un-blesse-grave-a-villejuif-1263799?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "TF1 Info : 🔴 Val-de-Marne : un homme t*é et un autre blessé dans une fus*llade en pleine rue à Villejuif",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-val-de-marne-un-homme-t-e-et-un-autre-blesse-dans-une-fus-llade-en-pleine-rue-a-villejuif-40579-2484877.html"
+   },
+   {
+    "nom": "Libération : Val-de-Marne : une fusillade à Villejuif fait un mort et un blessé en pleine rue",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/"
+   },
+   {
+    "nom": "franceinfo : Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle commune du Val-de-Marne une fusillade en pleine rue a-t-elle fait un mort le 25 décembre 2026 ?",
+    "choix": [
+     "Vitry-sur-Seine",
+     "Villejuif",
+     "Champigny-sur-Marne",
+     "Créteil"
+    ],
+    "bonne": 1,
+    "explication": "La fusillade a eu lieu à Villejuif, rue Youri-Gagarine. Trois personnes ont pris la fuite et la police judiciaire a été saisie.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle piste les enquêteurs privilégient-ils après la fusillade de Villejuif du 25 décembre 2026 ?",
+    "choix": [
+     "Un différend familial",
+     "Un braquage raté",
+     "Un règlement de comptes",
+     "Une rixe de voisinage"
+    ],
+    "bonne": 2,
+    "explication": "La piste du règlement de comptes, sur fond de narcotrafic, est privilégiée, selon une source proche du dossier. La police judiciaire est chargée de l'enquête.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-pays-bas-lunettes-meta-interdites",
+  "titre": "Pays-Bas : la vente des lunettes connectées de Meta interdite",
+  "rubrique": "medias",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-26",
+  "croise": false,
+  "resume": "Un tribunal d'Amsterdam interdit la vente des lunettes connectées de Meta aux Pays-Bas, car elles permettent de filmer à l'insu des gens.",
+  "retenir": [
+   "Décision d'un tribunal d'Amsterdam, fin décembre 2026",
+   "Motif : atteinte à la vie privée, filmer des personnes à leur insu",
+   "Astreinte de 100 000 euros par jour à partir du 18 janvier 2027"
+  ],
+  "contexte": "Aucun média de presse écrite dans les flux lus : sujet à recouper.",
+  "acteurs": [
+   "Meta",
+   "Tribunal d'Amsterdam"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-18",
+    "label": "Début de l'astreinte de 100 000 €/jour"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "RFI : Les Pays-Bas interdisent la vente des lunettes connectées de Meta",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta"
+   },
+   {
+    "nom": "TF1 Info : Aux Pays-Bas, la justice interdit la vente des lunettes connectées de Meta, accusées d'atteinte à la vie privée",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/aux-pays-bas-la-justice-interdit-la-vente-des-lunettes-connectees-de-meta-accusees-d-atteinte-a-la-vie-privee-2484782.html"
+   },
+   {
+    "nom": "franceinfo : Les lunettes connectées Meta dans le viseur des justices européennes",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/objets-connectes/les-lunettes-connectees-meta-dans-le-viseur-des-justices-europeennes_8344358.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle astreinte quotidienne Meta risque-t-il à partir du 18 janvier 2027 aux Pays-Bas pour ses lunettes connectées ?",
+    "choix": [
+     "10 000 euros",
+     "50 000 euros",
+     "100 000 euros",
+     "1 million d'euros"
+    ],
+    "bonne": 2,
+    "explication": "Le tribunal d'Amsterdam prévoit 100 000 euros par jour à partir du 18 janvier. Il juge qu'elles permettent trop facilement de filmer des personnes à leur insu.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-charles-iii-message-noel-intelligence-artificielle",
+  "titre": "Message de Noël : Charles III met en garde contre l'IA",
+  "rubrique": "international",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-26",
+  "croise": false,
+  "resume": "Le roi Charles III appelle à ne pas laisser la technologie « éclipser » notre humanité dans son message de Noël 2026.",
+  "retenir": [
+   "Message diffusé le vendredi 25 décembre 2026 à 16 h",
+   "Thème : les bouleversements de l'intelligence artificielle",
+   "Formule : ne pas laisser la technologie « éclipser » l'humanité"
+  ],
+  "contexte": "Aucun média de presse écrite dans les flux lus.",
+  "acteurs": [
+   "Charles III"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Discours de Noël: le roi Charles III met en garde contre les effets des nouvelles technologies",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/video-discours-de-noel-le-roi-charles-iii-met-en-garde-contre-les-effets-des-nouvelles-technologies_VN-202612250287.html"
+   },
+   {
+    "nom": "Europe 1 : Le roi Charles III appelle à ne pas laisser l'intelligence artificielle «éclipser» notre humanité",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/le-roi-charles-iii-appelle-a-ne-pas-laisser-lintelligence-artificielle-eclipser-notre-humanite-1263817?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "TF1 Info : Dans son message de Noël, le roi Charles III appelle à ne pas laisser l'IA \"éclipser\" notre humanité",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/dans-son-message-de-noel-le-roi-charles-iii-appelle-a-ne-pas-laisser-l-ia-eclipser-notre-humanite-2484844.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Face à quel sujet le roi Charles III a-t-il mis en garde dans son message de Noël du 25 décembre 2026 ?",
+    "choix": [
+     "Le changement climatique",
+     "Le vieillissement de la population",
+     "L'intelligence artificielle",
+     "Le Brexit"
+    ],
+    "bonne": 2,
+    "explication": "Il a appelé à ne pas laisser la technologie « éclipser » l'humanité, en évoquant l'IA. Le message a été diffusé à 16 h le 25 décembre 2026.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-sainte-soline-megabassine-remplissage",
+  "titre": "Sainte-Soline : feu vert au remplissage de la méga-bassine",
+  "rubrique": "environnement",
+  "date": "2026-12-25",
+  "ajoute": "2026-12-26",
+  "croise": false,
+  "resume": "Trois préfectures autorisent par dérogation le remplissage de la méga-bassine de Sainte-Soline ; les opposants dénoncent un « passage en force ».",
+  "retenir": [
+   "Préfectures concernées : Deux-Sèvres, Charente-Maritime, Vienne",
+   "Dérogation liée à la protection de certaines espèces d'oiseaux",
+   "Les opposants dénoncent un « passage en force »"
+  ],
+  "contexte": "Sujet traité par deux radios seulement dans les flux lus.",
+  "acteurs": [
+   "Préfectures",
+   "Opposants à la méga-bassine"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Sainte-Soline : les préfectures ouvrent la voie au remplissage de la mégabassine, les opposants dénoncent un «passage en",
+    "type": "radio",
+    "url": "https://www.europe1.fr/environnement/sainte-soline-les-prefectures-ouvrent-la-voie-au-remplissage-de-la-megabassine-les-opposants-denoncent-un-passage-en-force-1263542?at_medium=RSS%20feeds&at_campaign=Flux%20Generique"
+   },
+   {
+    "nom": "RMC : Sainte-Soline: le remplissage de la \"méga-bassine\" autorisé",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-sainte-soline-le-remplissage-de-la-mega-bassine-autorise_VN-202612250080.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel département se trouve la méga-bassine de Sainte-Soline, dont le remplissage a été autorisé fin décembre 2026 ?",
+    "choix": [
+     "Les Deux-Sèvres",
+     "La Charente",
+     "La Vendée",
+     "L'Indre-et-Loire"
+    ],
+    "bonne": 0,
+    "explication": "La retenue de Sainte-Soline est située dans les Deux-Sèvres. Les préfectures des Deux-Sèvres, de la Charente-Maritime et de la Vienne ont accordé une dérogation.",
+    "difficulte": 2
    }
   ]
  },
