@@ -1,5 +1,462 @@
 [
  {
+  "id": "2026-12-25-iss-sortie-spatiale-noel-refroidissement",
+  "titre": "ISS : deuxième sortie spatiale dimanche 27 décembre pour réparer le refroidissement",
+  "rubrique": "sciences",
+  "date": "2026-12-27",
+  "ajoute": "2026-12-25",
+  "croise": true,
+  "resume": "Joshua Kutryk et Anil Menon sortiront de nouveau dans l'espace le 27 décembre 2026 pour remplacer un circuit de refroidissement de l'ISS. Une première sortie, le 24, était restée inachevée.",
+  "retenir": [
+   "Panne du circuit de refroidissement externe survenue lundi 21 décembre 2026 ; la Nasa dit que l'équipage n'est pas en danger",
+   "Première sortie jeudi 24 décembre : intervention inachevée",
+   "Deuxième sortie dimanche 27 décembre 2026",
+   "Astronautes : le Canadien Joshua Kutryk et l'Américain Anil Menon (Nasa)"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Anil Menon",
+   "Joshua Kutryk",
+   "Nasa"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-27",
+    "label": "Deuxième sortie spatiale"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Station spatiale internationale : deux astronautes mobilisés pour une délicate opération de réparation",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/station-spatiale-internationale-deux-astronautes-mobilises-pour-une-delicate-operation-de-reparation-1264009"
+   },
+   {
+    "nom": "TF1 Info : Panne affectant un système de refroidissement de l'ISS : deux astronautes vont sortir dans l'espace dimanche",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sciences-et-innovation/panne-affectant-un-systeme-de-refroidissement-de-l-iss-deux-astronautes-vont-sortir-dans-l-espace-ce-dimanche-2484923.html"
+   },
+   {
+    "nom": "franceinfo : Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spati",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sciences/astronomie/nouvelle-sortie-spatiale-de-deux-astronautes-de-l-iss-dimanche-pour-effectuer-une-reparation_8345072.html"
+   },
+   {
+    "nom": "20 Minutes : ISS : Deux astronautes jouent les plombiers de l’espace à Noël",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/high-tech/sciences/4272048-20261224-iss-deux-astronautes-jouent-plombiers-espace-noel?at_medium=display&at_campaign=149"
+   },
+   {
+    "nom": "RFI : Station spatiale internationale: une intervention de Noël hors les murs pour les occupants des lieux",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/science/20261225-station-spatiale-internationale-une-intervention-de-no%C3%ABl-hors-les-murs-pour-les-occupants-des-lieux"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel système de l'ISS les astronautes ont-ils réparé en urgence lors de la sortie du 24 décembre 2026 ?",
+    "choix": [
+     "Le système d'alimentation en oxygène",
+     "Le système de communications",
+     "Le circuit de refroidissement",
+     "Les panneaux solaires"
+    ],
+    "bonne": 2,
+    "explication": "La sortie du 24 décembre 2026 visait le circuit de refroidissement, en panne partielle depuis le 21, avec remplacement d'un module de pompe. Menon et Kutryk y ont passé plus de six heures.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quel astronaute canadien effectue avec Anil Menon la sortie spatiale du 27 décembre 2026 pour réparer l'ISS ?",
+    "choix": [
+     "David Saint-Jacques",
+     "Jeremy Hansen",
+     "Chris Hadfield",
+     "Joshua Kutryk"
+    ],
+    "bonne": 3,
+    "explication": "Joshua Kutryk accompagne l'Américain Anil Menon dans cette deuxième sortie. Elle doit remplacer le circuit de refroidissement tombé en panne le 21 décembre.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-25-cuba-trump-intervention-prochaines-semaines",
+  "titre": "Cuba : Trump décidera dans « les prochaines semaines », avions ravitailleurs déployés en Floride",
+  "rubrique": "international",
+  "date": "2026-12-27",
+  "ajoute": "2026-12-25",
+  "croise": true,
+  "resume": "Le 24 décembre 2026, Trump dit qu'il décidera « au cours des prochaines semaines » d'une intervention à Cuba. Les États-Unis ont repositionné plus de vingt avions ravitailleurs en Floride.",
+  "retenir": [
+   "Annonce de Donald Trump le jeudi 24 décembre 2026 : décision « dans les prochaines semaines »",
+   "Il évoque « l'étranglement lent d'un boa constrictor » parmi les options",
+   "« Quand nous irons à Cuba, Marco Rubio s'en occupera très bien »",
+   "Au moins 22 avions ravitailleurs repositionnés en Floride, près de bases militaires (BFMTV, Le Monde)",
+   "Un navire de guerre américain repéré au large de Cuba ; la Chine dit continuer à soutenir Cuba"
+  ],
+  "contexte": "Libération juge une attaque peu probable ; propos sans précision.",
+  "acteurs": [
+   "Donald Trump",
+   "Marco Rubio"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
+   },
+   {
+    "nom": "TF1 Info : Cuba : Trump dit qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/cuba-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-2484680.html"
+   },
+   {
+    "nom": "Le Monde : Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html"
+   },
+   {
+    "nom": "BFMTV : Les États-Unis déploient au moins 22 avions ravitailleurs proches de bases militaires en Floride, près de Cuba",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/amerique-nord/etats-unis/video-les-etats-unis-deploient-au-moins-22-avions-ravitailleurs-proches-de-bases-militaires-en-floride-pres-de-cuba_VN-202612270020.html"
+   },
+   {
+    "nom": "RFI : Cuba: l'armée américaine repositionne des avions ravitailleurs en Floride",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261226-cuba-l-arm%C3%A9e-am%C3%A9ricaine-repositionne-des-avions-ravitailleurs-en-floride"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui Donald Trump dit-il chargé de « s'occuper très bien » de Cuba, le 24 décembre 2026 ?",
+    "choix": [
+     "Pete Hegseth",
+     "JD Vance",
+     "Marco Rubio",
+     "Scott Bessent"
+    ],
+    "bonne": 2,
+    "explication": "Trump a assuré le 24 décembre 2026 que Marco Rubio s'en occuperait très bien. Il décidera dans les prochaines semaines d'une éventuelle intervention.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quel État américain le Pentagone a-t-il repositionné plus de vingt avions ravitailleurs fin décembre 2026, dans un contexte de tension avec Cuba ?",
+    "choix": [
+     "Texas",
+     "Floride",
+     "Géorgie",
+     "Louisiane"
+    ],
+    "bonne": 1,
+    "explication": "Au moins 22 avions ravitailleurs ont été repositionnés en Floride, l'État le plus proche de Cuba. Un navire de guerre américain a aussi été repéré au large de l'île.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-liban-chef-militaire-hezbollah-tue-aeroport-beyrouth",
+  "titre": "Liban : le chef militaire du Hezbollah tué par une frappe israélienne, l'aéroport de Beyrouth bloqué",
+  "rubrique": "international",
+  "date": "2026-12-27",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Israël a tué le 26 décembre 2026 Bilal Abou Issa, chef militaire du Hezbollah, selon le mouvement. Des partisans du Hezbollah bloquent ensuite les routes de l'aéroport de Beyrouth.",
+  "retenir": [
+   "Frappe israélienne samedi 26 décembre 2026 dans la région de Dohat al-Hoss (Liban)",
+   "Victime : Bilal Abou Issa, 55 ans, chef militaire du Hezbollah depuis 2025, mort confirmée par le mouvement (Le Monde)",
+   "Aéroport de Beyrouth : vols suspendus dimanche 27 décembre de 6h à 12h, routes d'accès bloquées par des partisans du Hezbollah (TF1 Info)",
+   "Le Hezbollah conteste plusieurs arrestations liées à une saisie",
+   "À Gaza, des frappes israéliennes ont tué un dirigeant du Hamas malgré le cessez-le-feu"
+  ],
+  "contexte": "Les médias situent la frappe au sud de Beyrouth ou au centre du Liban : seul le nom de la région, Dohat al-Hoss, est retenu.",
+  "acteurs": [
+   "Bilal Abou Issa",
+   "Hezbollah",
+   "Israël",
+   "Hamas"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-27",
+    "label": "Vols suspendus à l'aéroport de Beyrouth de 6h à 12h"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Liban : L’armée israélienne affirme avoir frappé un haut responsable militaire du Hezbollah",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4272168-20261226-liban-armee-israelienne-affirme-avoir-frappe-haut-responsable-militaire-hezbollah"
+   },
+   {
+    "nom": "Le Monde : Liban : le Hezbollah annonce la mort de son chef militaire dans une frappe d’Israël au sud de Beyrouth",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html"
+   },
+   {
+    "nom": "RFI : Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261226-liban-frappe-de-l-arm%C3%A9e-isra%C3%A9lienne-%C3%A0-dohat-al-hoss-un-haut-responsable-du-hezbollah-vis%C3%A9"
+   },
+   {
+    "nom": "TF1 Info : Liban : bloqué par le Hezbollah, l'aéroport de Beyrouth annonce la suspension des vols dimanche matin",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/liban-bloque-par-le-hezbollah-l-aeroport-de-beyrouth-annonce-la-suspension-des-vols-dimanche-matin-2484999.html"
+   },
+   {
+    "nom": "Ouest-France : Guerre au Moyen-Orient : 11 morts dont un enfant à Gaza, mort du chef militaire du Hezbollah, aéroport bl",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-11-morts-dont-un-enfant-a-gaza-mort-du-chef-militaire-du-hezbollah-aeroport-bloque-les-dernieres-infos-aac3717c-01a4-11f2-8655-5e6c9321deed"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel haut responsable du Hezbollah a été tué par une frappe israélienne le 26 décembre 2026 ?",
+    "choix": [
+     "Naïm Qassem",
+     "Hachem Safieddine",
+     "Bilal Abou Issa",
+     "Ali Karaki"
+    ],
+    "bonne": 2,
+    "explication": "Bilal Abou Issa, 55 ans, chef militaire du Hezbollah, a été tué le 26 décembre 2026. Il avait rejoint le mouvement au milieu des années 1980 et en dirigeait la branche militaire depuis 2025.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Entre quelles heures les vols ont-ils été suspendus à l'aéroport de Beyrouth le dimanche 27 décembre 2026 ?",
+    "choix": [
+     "De 4h à 10h",
+     "De 6h à 12h",
+     "De 8h à 14h",
+     "De 6h à 18h"
+    ],
+    "bonne": 1,
+    "explication": "Les vols ont été suspendus de 6h à 12h le 27 décembre 2026. Des partisans du Hezbollah bloquaient les routes d'accès pour protester contre des arrestations.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-serbie-presidentielle-saicic-liste-etudiante",
+  "titre": "Serbie : présidentielle du 27 décembre, premier test pour la Liste étudiante",
+  "rubrique": "international",
+  "date": "2026-12-27",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Les Serbes élisent leur président le 27 décembre 2026. Le professeur Radomir Saicic, candidat de la Liste étudiante, est grand favori.",
+  "retenir": [
+   "Scrutin présidentiel dimanche 27 décembre 2026",
+   "Candidat de la Liste étudiante : le professeur Radomir Saicic, grand favori (Le Monde)",
+   "Aleksandar Vucic a démissionné juste avant les législatives du 25 octobre, largement perdues par son parti (RFI)",
+   "La Liste étudiante est majoritaire au Parlement depuis octobre",
+   "Explosions inexpliquées le 12 décembre dans une usine d'armement : au moins vingt morts (France 24)"
+  ],
+  "contexte": "La fonction présidentielle est essentiellement représentative selon Le Monde.",
+  "acteurs": [
+   "Radomir Saicic",
+   "Aleksandar Vucic",
+   "Liste étudiante"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-27",
+    "label": "Premier tour de la présidentielle serbe"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "France 24 : Serbie : une présidentielle sous le choc des explosions meurtrières",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res"
+   },
+   {
+    "nom": "Le Monde : En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html"
+   },
+   {
+    "nom": "Libération : «Ce sera un nouveau tournant pour le pays» : en Serbie, une présidentielle cruciale pour le mouvement étudi",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/ce-sera-un-nouveau-tournant-pour-le-pays-en-serbie-une-presidentielle-cruciale-pour-le-mouvement-etudiant-20261225_BKL33FELJZCYRHOLJJYTXRLRVM/"
+   },
+   {
+    "nom": "RFI : Serbie: la transition démocratique du pays au cœur de l'élection présidentielle",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261227-serbie-la-transition-d%C3%A9mocratique-du-pays-au-c%C5%93ur-de-l-%C3%A9lection-pr%C3%A9sidentielle"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel candidat porte la Liste étudiante à la présidentielle serbe du 27 décembre 2026 ?",
+    "choix": [
+     "Dragan Đilas",
+     "Miloš Vučević",
+     "Radomir Saicic",
+     "Ivica Dačić"
+    ],
+    "bonne": 2,
+    "explication": "Le professeur Radomir Saicic est le candidat du mouvement étudiant, grand favori du scrutin. La Liste étudiante est majoritaire au Parlement depuis les législatives d'octobre.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quel dirigeant a démissionné juste avant les législatives serbes du 25 octobre 2026, perdues par son parti ?",
+    "choix": [
+     "Ana Brnabić",
+     "Aleksandar Vucic",
+     "Miloš Vučević",
+     "Ivica Dačić"
+    ],
+    "bonne": 1,
+    "explication": "Aleksandar Vucic a quitté la présidence juste avant les législatives du 25 octobre 2026. Son parti les a largement perdues face à la Liste étudiante.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-riner-premier-meeting-guadeloupe-gosier",
+  "titre": "Présidentielle 2027 : Teddy Riner tient son premier meeting en Guadeloupe",
+  "rubrique": "politique",
+  "date": "2026-12-27",
+  "ajoute": "2026-12-27",
+  "croise": false,
+  "resume": "Teddy Riner a tenu son premier meeting de candidat le 26 décembre 2026 au Gosier, en Guadeloupe. Il promet « une France qui n'oublie aucun de ses territoires ».",
+  "retenir": [
+   "Premier meeting samedi 26 décembre 2026 au Gosier (Guadeloupe)",
+   "Visite de deux jours en Guadeloupe pour le champion olympique de judo",
+   "Promesse : « une France qui n'oublie aucun de ses territoires » (BFMTV)",
+   "Thèmes de la visite : vie chère, eau, insécurité (franceinfo)",
+   "Il défend sa candidature après des débuts de campagne jugés difficiles"
+  ],
+  "contexte": "Seules deux sources de l'échantillon traitent ce sujet : à recouper.",
+  "acteurs": [
+   "Teddy Riner"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Présidentielle 2027: Teddy Riner défend sa candidature lors de son premier meeting en Guadeloupe",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-2027-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-en-guadeloupe_VN-202612270019.html"
+   },
+   {
+    "nom": "franceinfo : Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end",
+    "type": "tv",
+    "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel territoire Teddy Riner a-t-il tenu son premier meeting de campagne présidentielle le 26 décembre 2026 ?",
+    "choix": [
+     "La Réunion",
+     "La Martinique",
+     "La Guyane",
+     "La Guadeloupe"
+    ],
+    "bonne": 3,
+    "explication": "Teddy Riner a tenu son premier meeting au Gosier, en Guadeloupe, le 26 décembre 2026. Il y a défendu sa candidature à la présidentielle 2027.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quelle commune de Guadeloupe Teddy Riner a-t-il tenu son meeting le 26 décembre 2026 ?",
+    "choix": [
+     "Pointe-à-Pitre",
+     "Le Gosier",
+     "Basse-Terre",
+     "Sainte-Anne"
+    ],
+    "bonne": 1,
+    "explication": "Le meeting a eu lieu au Gosier, pendant une visite de deux jours en Guadeloupe. Vie chère, eau et insécurité figuraient au programme de ce déplacement de campagne.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-27-joy-valentin-disparition-bauzemont",
+  "titre": "Meurthe-et-Moselle : Joy Valentin, 15 ans, toujours introuvable",
+  "rubrique": "societe",
+  "date": "2026-12-27",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Joy Valentin, 15 ans, a disparu à Bauzemont (Meurthe-et-Moselle) autour du 24 décembre 2026. Les recherches se poursuivent dimanche, la piste accidentelle est privilégiée.",
+  "retenir": [
+   "Disparition à Bauzemont, près de Nancy (Meurthe-et-Moselle)",
+   "Elle a quitté le domicile vers 3h ; ses parents ont signalé son absence jeudi 24 décembre au matin",
+   "Trottinette électrique, téléphone et cigarette électronique retrouvés près du canal de la Marne au Rhin",
+   "Battue samedi 26 décembre : 250 bénévoles et une soixantaine de gendarmes, sans résultat",
+   "Le canal doit être vidé pour poursuivre les recherches ; la piste accidentelle est privilégiée"
+  ],
+  "contexte": "Les médias divergent sur la nuit exacte de la disparition (23-24 ou 24-25 décembre).",
+  "acteurs": [
+   "Joy Valentin",
+   "Gendarmerie"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Meurthe-et-Moselle : L’adolescente de 15 ans portée disparue toujours introuvable, la piste accidentelle pr",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4272140-20261226-meurthe-moselle-battue-organisee-retrouver-joy-adolescente-15-ans-portee-disparue-depuis-48h"
+   },
+   {
+    "nom": "Le Monde : Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recher",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html"
+   },
+   {
+    "nom": "Libération : Meurthe-et-Moselle : mobilisation pour retrouver Joy, une adolescente disparue la nuit de Noël",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA/"
+   },
+   {
+    "nom": "BFMTV : Disparition de Joy Valentin: le canal de la Marne au Rhin, qui traverse la commune de Bauzemont, va être vidé po",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/police-justice/video-disparition-de-joy-valentin-le-canal-de-la-marne-au-rhin-qui-traverse-la-commune-de-bauzemont-va-etre-vide-pour-tenter-de-retrouver-la-jeune-fille_VN-202612270018.html"
+   },
+   {
+    "nom": "TF1 Info : Disparition de Joy en Meurthe-et-Moselle : l'adolescente toujours introuvable, la piste accidentelle privilég",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/disparition-de-joy-en-meurthe-et-moselle-l-adolescente-toujours-introuvable-la-piste-accidentelle-privilegiee-2484985.html"
+   },
+   {
+    "nom": "Europe 1 : Meurthe-et-Moselle : Joy, l'adolescente disparue, reste introuvable, la piste accidentelle privilégiée",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/meurthe-et-moselle-joy-ladolescente-disparue-reste-introuvable-la-piste-accidentelle-privilegiee-1264138"
+   },
+   {
+    "nom": "Sud Radio : Disparition de Joy en Moselle : l'adolescente disparue toujours introuvable, la piste accidentelle privilégi",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/meurthe-et-moselle-ladolescente-disparue-toujours-introuvable-poursuite-des-recherches-dimanche"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quel département Joy Valentin, 15 ans, a-t-elle disparu fin décembre 2026 ?",
+    "choix": [
+     "Haute-Marne",
+     "Territoire de Belfort",
+     "Meurthe-et-Moselle",
+     "Haute-Saône"
+    ],
+    "bonne": 2,
+    "explication": "Joy Valentin a disparu à Bauzemont, près de Nancy, en Meurthe-et-Moselle. Une battue a réuni 250 bénévoles et une soixantaine de gendarmes le 26 décembre 2026.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel canal, qui doit être vidé pour retrouver Joy Valentin, longe la commune de Bauzemont ?",
+    "choix": [
+     "Le canal de l'Est",
+     "Le canal des Vosges",
+     "Le canal de la Marne au Rhin",
+     "Le canal de la Sarre"
+    ],
+    "bonne": 2,
+    "explication": "Le canal de la Marne au Rhin traverse Bauzemont. Sa trottinette et son téléphone y ont été retrouvés, d'où l'opération de vidange.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
   "id": "2026-12-26-finlande-missile-russe-avion-baltique",
   "titre": "Finlande : un missile russe abattu, un avion militaire russe soupçonné d'intrusion",
   "rubrique": "international",
@@ -334,6 +791,930 @@
   ]
  },
  {
+  "id": "2026-12-25-pantin-jumelles-defenestrees-une-morte",
+  "titre": "Pantin : le suspect de la défenestration de deux bébés mis en examen et écroué",
+  "rubrique": "societe",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-25",
+  "croise": true,
+  "resume": "Deux jumelles de trois mois ont été défenestrées le 23 décembre 2026 à Pantin ; l'une est morte. Le suspect, 48 ans, a été mis en examen et écroué le 26 décembre.",
+  "retenir": [
+   "Faits le mercredi 23 décembre 2026 à Pantin (Seine-Saint-Denis) : l'une des jumelles de trois mois est morte, l'autre en réanimation",
+   "Suspect : l'ex-compagnon de la mère, 48 ans (Aboubacar G. selon Le Monde), qui n'est pas le père",
+   "Samedi 26 décembre : mis en examen pour meurtre et tentatives de meurtre, placé en détention provisoire",
+   "Il nie les faits malgré des témoignages convergents ; il risque la réclusion criminelle à perpétuité"
+  ],
+  "contexte": "Enquête en cours ; le mobile reste à établir.",
+  "acteurs": [
+   "Parquet de Bobigny",
+   "Pantin",
+   "Aboubacar G."
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre, et placé en déte",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-et-place-en-detention-provisoire_6825503_3225.html"
+   },
+   {
+    "nom": "TF1 Info : Bébés défenestrés à Pantin : le suspect mis en examen et écroué pour meurtre et tentatives de meurtre",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-2484952.html"
+   },
+   {
+    "nom": "Europe 1 : Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-1264072"
+   },
+   {
+    "nom": "franceinfo : L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives ",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html"
+   },
+   {
+    "nom": "20 Minutes : Bébés défenestrés à Pantin : Le suspect mis en examen pour meurtre et tentatives de meurtre",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4272151-20261226-bebes-defenestres-pantin-suspect-mis-examen-meurtre-tentatives-meurtre"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle commune de Seine-Saint-Denis deux jumelles de trois mois ont-elles été défenestrées le 23 décembre 2026 ?",
+    "choix": [
+     "Montreuil",
+     "Bondy",
+     "Saint-Denis",
+     "Pantin"
+    ],
+    "bonne": 3,
+    "explication": "Les deux bébés ont été jetés du 3e étage d'un immeuble de Pantin le 23 décembre 2026. L'une des jumelles est morte, l'autre est restée en soins intensifs.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Pour quels faits le suspect des défenestrations de Pantin a-t-il été mis en examen le 26 décembre 2026 ?",
+    "choix": [
+     "Violences volontaires aggravées",
+     "Meurtre et tentatives de meurtre",
+     "Homicide involontaire",
+     "Séquestration et violences"
+    ],
+    "bonne": 1,
+    "explication": "Il a été mis en examen pour meurtre et tentatives de meurtre, puis écroué. Il risque la réclusion criminelle à perpétuité et nie les faits.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-israel-manifestation-tel-aviv-netanyahou-eisenkot",
+  "titre": "Israël : heurts à Tel-Aviv lors d'une manifestation de Netanyahou contre le gouvernement Eisenkot",
+  "rubrique": "international",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Des milliers d'Israéliens ont manifesté à Tel-Aviv le 26 décembre 2026 à l'appel de Benyamin Netanyahou, contre le gouvernement de Gadi Eisenkot. Des heurts ont blessé des dizaines de policiers.",
+  "retenir": [
+   "Samedi 26 décembre 2026 : manifestation à Tel-Aviv à l'appel de l'ancien Premier ministre Benyamin Netanyahou",
+   "Cible : le gouvernement du nouveau Premier ministre Gadi Eisenkot",
+   "Bilan de la police : 31 policiers blessés et 29 émeutiers interpellés (Le Monde, RFI)",
+   "Le nouveau ministre de la Défense, Avigdor Liberman, accuse Netanyahou d'avoir voulu relancer la guerre contre l'Iran",
+   "Netanyahou, évincé du pouvoir début décembre, avait déjà appelé à manifester la semaine précédente"
+  ],
+  "contexte": "BFMTV a d'abord annoncé 13 policiers blessés, les autres médias 31 : le chiffre de 31 est retenu.",
+  "acteurs": [
+   "Benyamin Netanyahou",
+   "Gadi Eisenkot",
+   "Avigdor Liberman",
+   "Police israélienne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Manifestation à Tel-Aviv à l'appel de Benjamin Netanyahu: 13 policiers blessés, sept évacués pour soins médicaux",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/moyen-orient/israel/manifestation-a-tel-aviv-a-l-appel-de-benjamin-netanyahu-13-policiers-blesses-sept-evacues-pour-soins-medicaux_AD-202612260255.html"
+   },
+   {
+    "nom": "Europe 1 : Israël : dispositif policier d'envergure à Tel Aviv pour éviter des débordements lors d'une nouvelle manifest",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/israel-dispositif-policier-denvergure-a-tel-aviv-pour-eviter-des-debordements-lors-dune-nouvelle-manifestation-contre-le-gouvernement-de-gadi-eizenkot-1264120"
+   },
+   {
+    "nom": "France 24 : Israël : la justice saisie par Liberman contre Benyamin Netanyahu",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261226-liberman-accuse-netanyahu-d-avoir-envisag%C3%A9-de-frapper-%C3%A0-nouveau-l-iran"
+   },
+   {
+    "nom": "Le Monde : Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvern",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html"
+   },
+   {
+    "nom": "RFI : Israël: la manifestation antigouvernementale à Tel-Aviv dégénère en violents heurts, sous fond de slogans racistes",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20261226-isra%C3%ABl-des-milliers-de-manifestants-%C3%A0-tel-aviv-lors-d-une-nouvelle-mobilisation-antigouvernementale"
+   },
+   {
+    "nom": "TF1 Info : Israël : plusieurs milliers de personnes manifestent contre le gouvernement, 31 policiers blessés",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/israel-plusieurs-milliers-de-personnes-manifestent-contre-le-gouvernement-les-forces-de-securite-sur-le-qui-vive-2484979.html"
+   },
+   {
+    "nom": "Libération : Israël : malgré les violences racistes, Nétanyahou continue d’appeler aux manifestations contre Eisenkot",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/moyen-orient/israel-malgre-les-violences-racistes-netanyahou-continue-dappeler-aux-manifestations-contre-eisenkot-20261226_6WE7E6MAOBGQBOOUJ2M3UDOEJY/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui a appelé à manifester à Tel-Aviv le 26 décembre 2026 contre le gouvernement de Gadi Eisenkot ?",
+    "choix": [
+     "Yaïr Lapid",
+     "Benyamin Netanyahou",
+     "Naftali Bennett",
+     "Avigdor Liberman"
+    ],
+    "bonne": 1,
+    "explication": "L'ancien Premier ministre Benyamin Netanyahou a appelé ses partisans à manifester à Tel-Aviv le 26 décembre 2026. Les heurts ont blessé 31 policiers et 29 émeutiers ont été interpellés.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quel poste Avigdor Liberman occupe-t-il dans le nouveau gouvernement israélien formé en décembre 2026 ?",
+    "choix": [
+     "Ministre des Affaires étrangères",
+     "Ministre des Finances",
+     "Ministre de la Défense",
+     "Ministre de l'Intérieur"
+    ],
+    "bonne": 2,
+    "explication": "Avigdor Liberman est le nouveau ministre de la Défense. Il accuse Netanyahou d'avoir tenté de réengager Israël dans la guerre contre l'Iran juste avant son départ.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-kiev-frappes-fin-treve-noel-3000-immeubles-sans-chauffage",
+  "titre": "Ukraine : Kiev frappée dès la fin de la trêve de Noël, Zelensky appelle à la désescalade",
+  "rubrique": "international",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Des missiles russes ont frappé Kiev dans la nuit du 25 au 26 décembre 2026, une heure après la fin de la trêve de Noël. Plus de 3 000 immeubles y sont sans chauffage.",
+  "retenir": [
+   "Frappes russes dans la nuit du 25 au 26 décembre 2026, une heure après l'expiration de la trêve de Noël (Libération)",
+   "Au moins deux morts à Kiev et Zaporijjia ; à Kiev, 14 blessés dont quatre graves selon le maire (franceinfo)",
+   "Au moins 3 000 immeubles de la capitale privés de chauffage",
+   "Volodymyr Zelensky appelle à la « désescalade » et demande une aide d'urgence supplémentaire à l'Union européenne",
+   "Un drone « probablement russe » a violé l'espace aérien polonais le 26 décembre, annonce Donald Tusk (BFMTV)"
+  ],
+  "contexte": "Les bilans humains varient selon les médias et peuvent évoluer ; ils ne sont pas retenus pour le test.",
+  "acteurs": [
+   "Volodymyr Zelensky",
+   "Donald Tusk",
+   "Russie",
+   "Union européenne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël, un mort et 3 000 i",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/"
+   },
+   {
+    "nom": "franceinfo : En Ukraine, des frappes russes intervenues dans la nuit, dès la fin de la trêve de Noël, font au moins deux",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel_8344967.html"
+   },
+   {
+    "nom": "Europe 1 : Ukraine : Zelensky appelle à la «désescalade», des milliers d'immeubles sans chauffage à Kiev",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/ukraine-zelensky-appelle-a-la-desescalade-des-milliers-dimmeubles-sans-chauffage-a-kiev-1264102"
+   },
+   {
+    "nom": "BFMTV : \"Un drone probablement russe a violé l'espace aérien polonais\", annonce sur X le Premier ministre de la Pologne ",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/asie/russie/video-un-drone-probablement-russe-a-viole-l-espace-aerien-polonais-annonce-sur-x-le-premier-ministre-de-la-pologne-donald-tusk_VN-202612260259.html"
+   },
+   {
+    "nom": "20 Minutes : Guerre en Ukraine : Dès la fin de la trêve de Noël, Kiev frappée et sans chauffage, Zelensky appelle à la d",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/ukraine/4272157-20261226-guerre-ukraine-fin-treve-noel-kiev-frappee-chauffage-zelensky-appelle-desescalade"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Auprès de quelle institution Volodymyr Zelensky a-t-il demandé une « aide d'urgence supplémentaire » après les frappes du 26 décembre 2026 ?",
+    "choix": [
+     "L'Organisation des Nations unies",
+     "L'Alliance atlantique (OTAN)",
+     "Le Fonds monétaire international",
+     "L'Union européenne"
+    ],
+    "bonne": 3,
+    "explication": "Zelensky a demandé une aide d'urgence supplémentaire à l'Union européenne après les frappes qui ont suivi la trêve de Noël. Il a aussi appelé à la désescalade.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quel Premier ministre a annoncé le 26 décembre 2026 qu'un drone probablement russe avait violé l'espace aérien de son pays ?",
+    "choix": [
+     "Robert Fico",
+     "Donald Tusk",
+     "Petr Fiala",
+     "Viktor Orbán"
+    ],
+    "bonne": 1,
+    "explication": "Donald Tusk, Premier ministre polonais, l'a annoncé sur X : des alertes ont été déclenchées dans plusieurs localités de l'est de la Pologne. L'appareil est « probablement russe ».",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-ebola-rdc-plus-de-7000-morts",
+  "titre": "Ebola : plus de 7 000 morts en RDC, la pire épidémie du pays",
+  "rubrique": "sciences",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": false,
+  "resume": "La RDC a publié le 26 décembre 2026 un bilan de plus de 7 000 morts d'Ebola pour près de 14 000 cas. C'est la pire épidémie jamais enregistrée dans le pays.",
+  "retenir": [
+   "Bilan publié samedi 26 décembre 2026 par le gouvernement de la RDC : plus de 7 000 morts",
+   "Près de 14 000 cas confirmés",
+   "Taux de létalité d'environ 50 %",
+   "La flambée a démarré à la mi-mai 2026",
+   "Pire épidémie d'Ebola jamais enregistrée en RDC (France 24)"
+  ],
+  "contexte": "Bilan provisoire, qui évolue chaque jour.",
+  "acteurs": [
+   "RDC",
+   "Ebola"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : République démocratique du Congo : Ebola a fait plus de 7.000 morts",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sante/4272163-20261226-republique-democratique-congo-ebola-fait-plus-7-000-morts"
+   },
+   {
+    "nom": "France 24 : Épidémie d'Ebola : plus de 7 000 morts et 14 000 cas confirmés en République démocratique du Congo",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/afrique/20261226-%C3%A9pid%C3%A9mie-ebola-plus-7-000-morts-14-000-cas-confirm%C3%A9s-r%C3%A9publique-d%C3%A9mocratique-du-congo"
+   },
+   {
+    "nom": "franceinfo : L'épidémie d'Ebola a fait plus de 7 000 morts en Republique démocratique du Congo",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-epidemie-d-ebola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo_8345450.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel pays a publié le 26 décembre 2026 un bilan de plus de 7 000 morts d'Ebola, sa pire épidémie ?",
+    "choix": [
+     "L'Ouganda",
+     "La Guinée",
+     "Le Soudan du Sud",
+     "La RD Congo"
+    ],
+    "bonne": 3,
+    "explication": "La RDC a annoncé plus de 7 000 morts pour près de 14 000 cas confirmés. Le taux de létalité est d'environ 50 % et la flambée a démarré à la mi-mai 2026.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "À quel moment de 2026 la flambée d'Ebola a-t-elle démarré en RDC ?",
+    "choix": [
+     "À la mi-mai",
+     "À la mi-mars",
+     "À la mi-juillet",
+     "À la mi-septembre"
+    ],
+    "bonne": 0,
+    "explication": "La flambée a démarré à la mi-mai 2026, selon franceinfo. Elle est devenue la pire épidémie d'Ebola de l'histoire du pays.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-rappeur-maes-interpelle-maroc",
+  "titre": "Le rappeur Maes interpellé au Maroc, soupçonné d'avoir commandité des assassinats",
+  "rubrique": "societe",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Le rappeur franco-marocain Maes, 31 ans, a été interpellé le 24 décembre 2026 à Marrakech sur mandat de la justice française. Il est soupçonné d'avoir commandité trois attaques ayant fait deux morts en Seine-Saint-Denis.",
+  "retenir": [
+   "Maes (Walid Georgey), 31 ans, interpellé jeudi 24 décembre 2026 à Marrakech (Maroc)",
+   "Mandat d'arrêt de la justice française",
+   "Soupçonné d'avoir commandité trois attaques entre 2023 et 2024, deux morts en Seine-Saint-Denis",
+   "Il venait de sortir de prison au Maroc, où il purgeait une peine pour tentative d'enlèvement"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Maes",
+   "Justice française"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Soupçonné d’avoir commandité des assassinats en Seine-Saint-Denis, le rappeur Maes interpellé au Maroc",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/justice/4272147-20261226-soupconne-avoir-commandite-assassinats-seine-saint-denis-rappeur-maes-interpelle-maroc"
+   },
+   {
+    "nom": "Libération : Le rappeur Maes interpellé au Maroc, suspecté d’avoir commandité des assassinats",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/le-rappeur-maes-interpelle-au-maroc-suspecte-davoir-commandite-des-assassinats-20261226_WJ4SMNY7NRBODMJHCQXTFJINE4/"
+   },
+   {
+    "nom": "franceinfo : Le rappeur Maes interpellé au Maroc, la justice française le soupçonne d'avoir commandité des assassinats",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/justice/le-rappeur-maes-interpelle-au-maroc-la-justice-francaise-le-soupconne-d-avoir-commandite-des-assassinats_8345303.html"
+   },
+   {
+    "nom": "Europe 1 : Le rappeur Maes interpellé au Maroc en vertu d'un mandat d'arrêt de la justice française",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/le-rappeur-maes-interpelle-au-maroc-en-vertu-dun-mandat-darret-de-la-justice-francaise-1264063"
+   },
+   {
+    "nom": "RFI : Maroc: le rappeur franco-marocain Maes interpellé, suspecté d'avoir commandité des assassinats en France",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/afrique/20261226-maroc-le-rappeur-franco-marocain-maes-interpell%C3%A9-suspect%C3%A9-d-avoir-commandit%C3%A9-des-assassinats-en-france"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville du Maroc le rappeur Maes a-t-il été interpellé le 24 décembre 2026 ?",
+    "choix": [
+     "Casablanca",
+     "Tanger",
+     "Rabat",
+     "Marrakech"
+    ],
+    "bonne": 3,
+    "explication": "Maes a été arrêté à Marrakech sur la base d'un mandat d'arrêt français. Il est soupçonné d'avoir commandité trois attaques entre 2023 et 2024.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Dans quel département français les attaques attribuées à la commandite de Maes ont-elles fait deux morts ?",
+    "choix": [
+     "Seine-Saint-Denis",
+     "Val-de-Marne",
+     "Essonne",
+     "Hauts-de-Seine"
+    ],
+    "bonne": 0,
+    "explication": "Les trois attaques reprochées à Maes ont fait deux morts en Seine-Saint-Denis entre 2023 et 2024. Le rappeur franco-marocain de 31 ans a été arrêté à Marrakech le 24 décembre.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-rer-b-incendie-massy-palaiseau-reprise-incertaine",
+  "titre": "RER B : la reprise du trafic au sud de Paris reste incertaine après l'incendie de Massy-Palaiseau",
+  "rubrique": "societe",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Le trafic du RER B reste interrompu entre Antony et Le Guichet après l'incendie du 19 décembre 2026 en gare de Massy-Palaiseau. La RATP ne donne pas de date de reprise.",
+  "retenir": [
+   "Incendie le 19 décembre 2026 en gare de Massy-Palaiseau, lourds dégâts",
+   "Trafic interrompu entre Antony et Le Guichet",
+   "Samedi 26 décembre : la RATP annonce que la reprise ne se fera pas « en début de semaine prochaine »",
+   "Date de reprise encore incertaine, nouveau point de situation annoncé"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "RATP",
+   "RER B"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : La date de reprise du trafic du RER B au sud de Paris encore incertaine",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4272159-20261226-date-reprise-trafic-rer-b-sud-paris-encore-incertaine"
+   },
+   {
+    "nom": "Europe 1 : RER B : date incertaine pour la reprise du trafic au sud de Paris",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/rer-b-date-incertaine-pour-la-reprise-du-trafic-au-sud-de-paris-1264135"
+   },
+   {
+    "nom": "Libération : Pas de retour à la normale sur le RER B au sud de Paris en début de semaine prochaine",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M/"
+   },
+   {
+    "nom": "TF1 Info : RER B : le trafic au sud de Paris encore suspendu \"en début de semaine\", la date de reprise incertaine",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/transports/rer-b-le-trafic-au-sud-de-paris-encore-suspendu-en-debut-de-semaine-la-date-de-reprise-incertaine-2484982.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle gare un incendie, le 19 décembre 2026, a-t-il interrompu le RER B au sud de Paris ?",
+    "choix": [
+     "Massy-Palaiseau",
+     "Orsay-Ville",
+     "Bourg-la-Reine",
+     "Saint-Rémy-lès-Chevreuse"
+    ],
+    "bonne": 0,
+    "explication": "L'incendie du 19 décembre 2026 a causé de lourds dégâts en gare de Massy-Palaiseau. Le RER B reste coupé entre Antony et Le Guichet, sans date de reprise.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-revente-cadeaux-noel-ifop-leboncoin-ebay",
+  "titre": "Revente des cadeaux de Noël : un phénomène en hausse",
+  "rubrique": "economie",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Selon un sondage Ifop pour Leboncoin, plus d'un Français sur dix a déjà revendu un cadeau de Noël. eBay France annonce plus de 300 000 nouvelles annonces.",
+  "retenir": [
+   "Sondage Ifop pour Leboncoin : plus d'un Français sur 10 a déjà revendu un cadeau de Noël",
+   "Un Français sur trois chez les 25-34 ans",
+   "eBay France : plus de 300 000 nouvelles annonces, « année record », selon Sarah Tayeb, directrice générale",
+   "Libération : motivation croissante liée au pouvoir d'achat en berne"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Leboncoin",
+   "eBay France",
+   "Sarah Tayeb",
+   "Ifop"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Selon un sondage Ifop pour Leboncoin, plus d'un français sur 10 a déjà revendu un cadeau de Noël",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/societe/video-selon-un-sondage-ifop-pour-leboncoin-plus-d-un-francais-sur-10-a-deja-revendu-un-cadeau-de-noel_VN-202612260215.html"
+   },
+   {
+    "nom": "Europe 1 : Revente de cadeaux de Noël : «plus de 300.000 nouvelles annonces» sur eBay, une «année record», selon Sarah T",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/revente-de-cadeaux-de-noel-plus-de-300000-nouvelles-annonces-sur-ebay-une-annee-record-selon-sarah-tayeb-1263994"
+   },
+   {
+    "nom": "Libération : Cadeaux de Noël : la revente démarre, sur fond de pouvoir d’achat en berne",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/cadeaux-de-noel-la-revente-demarre-sur-fond-de-pouvoir-dachat-en-berne-20261225_EB22QX6BJNDEHBO5TQZEB6BIGM/"
+   },
+   {
+    "nom": "RMC : RMC s'invite dans l'ouverture de vos cadeaux de Noël",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/video-rmc-s-invite-dans-l-ouverture-de-vos-cadeaux-de-noel_VN-202612250099.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel institut a réalisé pour Leboncoin le sondage sur la revente de cadeaux de Noël publié le 26 décembre 2026 ?",
+    "choix": [
+     "Ipsos",
+     "Odoxa",
+     "Ifop",
+     "Elabe"
+    ],
+    "bonne": 2,
+    "explication": "Le sondage Ifop pour Leboncoin montre que plus d'un Français sur dix a déjà revendu un cadeau de Noël. Chez les 25-34 ans, c'est un sur trois.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle plateforme a annoncé plus de 300 000 nouvelles annonces et une « année record » de revente après Noël 2026 ?",
+    "choix": [
+     "Vinted",
+     "eBay",
+     "Rakuten",
+     "Back Market"
+    ],
+    "bonne": 1,
+    "explication": "Sarah Tayeb, directrice générale d'eBay France, a annoncé plus de 300 000 nouvelles annonces sur Europe 1. La revente répond de plus en plus à un besoin de revenus.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-bernay-eure-mere-fils-percutes-deux-trains",
+  "titre": "Eure : une mère et son fils de 6 ans percutés par deux trains à Bernay",
+  "rubrique": "societe",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": true,
+  "resume": "Le 25 décembre 2026 à Bernay (Eure), un garçon de six ans puis sa mère ont été percutés par deux trains. Le pronostic vital de l'enfant reste engagé.",
+  "retenir": [
+   "Vendredi 25 décembre 2026 dans l'après-midi, près de la gare de Bernay (Eure)",
+   "Le garçon de six ans est d'abord percuté, puis sa mère qui cherchait à le protéger",
+   "Deux trains circulant en sens opposé",
+   "Transportés en urgence absolue au CHU de Rouen ; pronostic vital de l'enfant engagé"
+  ],
+  "contexte": "Les circonstances restent à établir.",
+  "acteurs": [
+   "SNCF",
+   "CHU de Rouen"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Eure : un enfant de six ans et sa mère grièvement blessés après avoir été percutés par deux trains",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/eure-un-enfant-de-six-ans-et-sa-mere-grievement-blesses-apres-avoir-ete-percutes-par-deux-trains-1264051"
+   },
+   {
+    "nom": "Libération : Dans l’Eure, une femme et son fils de 6 ans percutés par deux trains successifs",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/dans-leure-une-femme-et-son-fils-de-six-percutes-par-deux-trains-successifs-20261226_5SLHNMPZSJFKZKFCS3X647LWGA/"
+   },
+   {
+    "nom": "TF1 Info : Le choc dans l'Eure après le dramatique accident de train qui a grièvement blessé une mère et son fils",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/video-elle-a-ete-projetee-le-choc-dans-l-eure-apres-le-dramatique-accident-de-trains-qui-a-grievement-blesse-une-mere-et-son-fils-2484983.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Près de quelle gare de l'Eure une mère et son fils de six ans ont-ils été percutés par deux trains le 25 décembre 2026 ?",
+    "choix": [
+     "Évreux",
+     "Vernon",
+     "Louviers",
+     "Bernay"
+    ],
+    "bonne": 3,
+    "explication": "L'accident s'est produit près de la gare de Bernay le 25 décembre 2026. Le garçon, puis sa mère, ont été touchés par deux trains successifs.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quel CHU la mère et son fils percutés par deux trains dans l'Eure ont-ils été transportés ?",
+    "choix": [
+     "Caen",
+     "Amiens",
+     "Rouen",
+     "Lille"
+    ],
+    "bonne": 2,
+    "explication": "Ils ont été transportés en urgence absolue au CHU de Rouen après l'accident de Bernay. Le pronostic vital de l'enfant de six ans reste engagé selon TF1 Info.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-cyberattaque-cabinet-darrois-villey-maillot-brochier",
+  "titre": "Cyberattaque contre le cabinet d'avocats Darrois Villey Maillot Brochier",
+  "rubrique": "societe",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": false,
+  "resume": "Le cabinet parisien Darrois Villey Maillot Brochier, qui compte Nicolas Sarkozy et Pavel Durov parmi ses clients, a confirmé le 26 décembre 2026 une cyberattaque. Les pirates menacent de publier des documents.",
+  "retenir": [
+   "Cabinet Darrois Villey Maillot Brochier, spécialisé en fusions-acquisitions",
+   "Confirmation à l'AFP samedi 26 décembre 2026 ; plainte déposée, clients informés",
+   "Clients cités : Nicolas Sarkozy, Pavel Durov, François Bayrou",
+   "Les pirates affirment avoir volé des documents jeudi et menacent de les publier mardi 29 décembre"
+  ],
+  "contexte": "Les revendications des pirates ne sont pas vérifiées.",
+  "acteurs": [
+   "Darrois Villey Maillot Brochier",
+   "Nicolas Sarkozy",
+   "Pavel Durov"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-29",
+    "label": "Date limite des pirates avant publication"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Paris : Un grand cabinet d’avocats, qui compte Sarkozy parmi ses clients, victime d’une cyberattaque",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4272158-20261226-paris-grand-cabinet-avocats-compte-sarkozy-parmi-clients-victime-cyberattaque"
+   },
+   {
+    "nom": "Libération : Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/"
+   },
+   {
+    "nom": "Ouest-France : Un grand cabinet d’avocats parisien spécialisé dans le droit des affaires victime d’une cyberattaque",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/societe/cyberattaque/un-grand-cabinet-davocats-parisien-specialise-dans-le-droit-des-affaires-victime-dune-cyberattaque-909c3a3a-017d-11f2-8655-5e6c9321deed"
+   },
+   {
+    "nom": "TF1 Info : Il compte Nicolas Sarkozy ou Pavel Durov parmi ses clients : un grand cabinet d'avocats victime d'une cyberat",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/il-compte-nicolas-sarkozy-ou-pavel-durov-parmi-ses-clients-un-grand-cabinet-d-avocats-victime-d-une-cyberattaque-2484973.html"
+   },
+   {
+    "nom": "franceinfo : Le cabinet d'avocat de Nicolas Sarkozy, François Bayrou ou Pavel Durov, victime d'une cyberattaque",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cabinet-d-avocat-de-nicolas-sarkozy-francois-bayrou-ou-pavel-durov-victime-d-une-cyberattaque_8345423.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel cabinet d'avocats parisien, dont Nicolas Sarkozy est client, a confirmé une cyberattaque le 26 décembre 2026 ?",
+    "choix": [
+     "Gide Loyrette Nouel",
+     "Orrick Rambaud Martel",
+     "Darrois Villey Maillot Brochier",
+     "Cleary Gottlieb Steen & Hamilton"
+    ],
+    "bonne": 2,
+    "explication": "Le cabinet Darrois Villey Maillot Brochier a confirmé l'attaque à l'AFP et déposé plainte. Pavel Durov et François Bayrou comptent aussi parmi ses clients.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "À quelle date les pirates menacent-ils de publier les documents volés au cabinet d'avocats parisien ?",
+    "choix": [
+     "Dimanche 27 décembre",
+     "Lundi 28 décembre",
+     "Mardi 29 décembre",
+     "Jeudi 31 décembre"
+    ],
+    "bonne": 2,
+    "explication": "Les pirates menacent de publier les données mardi 29 décembre 2026. Ils affirment les avoir volées jeudi au cabinet Darrois Villey Maillot Brochier, qui a porté plainte.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-yaounde-bousculade-concert-tiakola",
+  "titre": "Cameroun : une bousculade avant un concert de Tiakola fait plusieurs morts à Yaoundé",
+  "rubrique": "international",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": false,
+  "resume": "Une bousculade avant le concert du rappeur français Tiakola a fait au moins huit à neuf morts le 26 décembre 2026 à Yaoundé. Le concert a été annulé.",
+  "retenir": [
+   "Samedi 26 décembre 2026 à Yaoundé, stade militaire",
+   "Le rappeur français Tiakola, en tournée africaine, annule sa prestation",
+   "Bilan : au moins neuf morts selon Ouest-France, huit selon RFI",
+   "Ce n'est pas la première fois qu'un de ses concerts tourne au drame (Ouest-France)"
+  ],
+  "contexte": "Le bilan diverge entre les médias (huit ou neuf morts) et peut évoluer.",
+  "acteurs": [
+   "Tiakola"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Ouest-France : Au Cameroun, un concert de Tiakola tourne une nouvelle fois au drame : une bousculade fait au moins neuf ",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/monde/cameroun/au-cameroun-un-concert-de-tiakola-tourne-une-nouvelle-fois-au-drame-une-bousculade-fait-au-moins-neuf-morts-9dd32b26-0193-11f2-8655-5e6c9321deed"
+   },
+   {
+    "nom": "RFI : Cameroun: plusieurs morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville du Cameroun une bousculade avant un concert de Tiakola a-t-elle fait plusieurs morts le 26 décembre 2026 ?",
+    "choix": [
+     "Douala",
+     "Garoua",
+     "Yaoundé",
+     "Bafoussam"
+    ],
+    "bonne": 2,
+    "explication": "La bousculade a eu lieu à Yaoundé, au stade militaire, avant le concert du rappeur. Tiakola a annulé sa prestation de sa tournée africaine.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-premier-league-boxing-day-city-newcastle-liverpool-hull",
+  "titre": "Premier League : Boxing Day, Manchester City gagne à Newcastle, Liverpool freiné par Hull City",
+  "rubrique": "sport",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": false,
+  "resume": "Lors du Boxing Day de Premier League, le 26 décembre 2026, Manchester City s'est imposé à Newcastle. Liverpool a été freiné par Hull City.",
+  "retenir": [
+   "Samedi 26 décembre 2026 : journée traditionnelle du Boxing Day",
+   "Manchester City bat Newcastle",
+   "Liverpool tenu en échec par Hull City (match nul décevant selon RFI)",
+   "Brighton enchaîne et reste au contact pour la place de dauphin ; Fulham dégringole"
+  ],
+  "contexte": "Scores exacts non relevés dans les extraits lus : aucune question sur les scores.",
+  "acteurs": [
+   "Manchester City",
+   "Liverpool",
+   "Hull City",
+   "Brighton"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Ouest-France : Manchester City s’impose à Newcastle, Liverpool freiné par Hull City… Ce qu’il faut retenir du Boxing Day",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/sport/football/angleterre/manchester-city-simpose-a-newcastle-liverpool-freine-par-hull-city-ce-quil-faut-retenir-du-boxing-day-de-premier-league-ce-samedi-0924b372-0176-11f2-8655-5e6c9321deed"
+   },
+   {
+    "nom": "RFI : Premier League: Liverpool cale, Brighton enchaîne, Fulham coule... le point sur le Boxing Day",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/sports/20261226-premier-league-liverpool-cale-brighton-encha%C3%AEne-fulham-coule-le-point-sur-le-boxing-day"
+   },
+   {
+    "nom": "Europe 1 : Premier League : d'où vient la tradition du «Boxing Day», cette journée de championnat qui se joue au lendema",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sport/premier-league-dou-vient-la-tradition-du-boxing-day-cette-journee-de-championnat-qui-se-joue-au-lendemain-de-noel-1264075"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel club s'est imposé à Newcastle lors du Boxing Day de Premier League le 26 décembre 2026 ?",
+    "choix": [
+     "Manchester United",
+     "Tottenham Hotspur",
+     "Manchester City",
+     "Crystal Palace"
+    ],
+    "bonne": 2,
+    "explication": "Manchester City a gagné à Newcastle le 26 décembre 2026, lors du traditionnel Boxing Day. Le club s'accroche au rythme de Brighton pour la place de dauphin.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel club a freiné Liverpool lors du Boxing Day 2026 ?",
+    "choix": [
+     "Fulham",
+     "Hull City",
+     "Brighton",
+     "Newcastle"
+    ],
+    "bonne": 1,
+    "explication": "Hull City a tenu Liverpool en échec le 26 décembre 2026, lors du Boxing Day. RFI parle d'un match nul décevant pour les Reds, alors que Fulham a dégringolé.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-renault-alpine-a390-immobilisation-1152",
+  "titre": "Renault demande d'immobiliser 1 152 Alpine A390 : risque d'incendie",
+  "rubrique": "economie",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": false,
+  "resume": "Renault demande d'immobiliser 1 152 Alpine A390 électriques à cause d'un défaut de l'onduleur du moteur arrière, qui peut provoquer un incendie.",
+  "retenir": [
+   "1 152 Alpine A390 concernées, soit un peu plus de 1 100 véhicules",
+   "Défaut sur l'onduleur du moteur arrière",
+   "Risque d'incendie du moteur",
+   "Propriétaires prévenus jeudi 24 et vendredi 25 décembre 2026"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Renault",
+   "Alpine"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Alpine A390 : un défaut sur le moteur arrière contraint Renault à immobiliser plus de 1.100 véhicules",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/alpine-a390-un-defaut-sur-le-moteur-arriere-contraint-renault-a-immobiliser-plus-de-1100-vehicules-1264036"
+   },
+   {
+    "nom": "Le Monde : Renault immobilise plus de 1 100 voitures Alpine A390, un défaut faisant courir un risque d’incendie du moteu",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien d'Alpine A390 Renault a-t-il demandé d'immobiliser fin décembre 2026 ?",
+    "choix": [
+     "1 052",
+     "1 125",
+     "1 152",
+     "1 512"
+    ],
+    "bonne": 2,
+    "explication": "Renault demande à 1 152 propriétaires d'Alpine A390 d'immobiliser leur voiture. Le risque d'incendie vient d'un défaut de l'onduleur du moteur arrière.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quelle pièce de l'Alpine A390 présente un défaut risquant de provoquer un incendie, selon Renault ?",
+    "choix": [
+     "La batterie haute tension",
+     "Le chargeur embarqué",
+     "Le démarreur",
+     "L'onduleur du moteur arrière"
+    ],
+    "bonne": 3,
+    "explication": "Le défaut concerne l'onduleur du moteur arrière de ces voitures électriques à quatre roues motrices. Les propriétaires ont été prévenus les 24 et 25 décembre.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-mort-cedric-gouagout-lanceur-alerte-imerys",
+  "titre": "Mort de Cédric Gouagout, lanceur d'alerte de la carrière d'Imerys",
+  "rubrique": "societe",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": false,
+  "resume": "Cédric Gouagout, ancien intérimaire d'Imerys qui dénonçait des poussières cancérogènes sur une carrière bretonne, est mort le 25 décembre 2026 à 44 ans.",
+  "retenir": [
+   "Mort vendredi 25 décembre 2026 à 44 ans, d'une maladie respiratoire",
+   "Ancien intérimaire de la carrière bretonne du groupe Imerys",
+   "Il devait assister à une audience fin janvier 2027 pour obtenir la condamnation d'Imerys pour « faute inexcusable »"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Cédric Gouagout",
+   "Imerys"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-31",
+    "label": "Audience pour « faute inexcusable » (fin janvier)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Le lanceur d’alerte Cédric Gouagout, qui dénonçait les poussières cancérogènes dans une carrière d’Imerys, ",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sante/4272162-20261226-lanceur-alerte-cedric-gouagout-denoncait-poussieres-cancerogenes-carriere-imerys-mort"
+   },
+   {
+    "nom": "Libération : Mort du lanceur d’alerte de la mine d’Imerys des suites d’une maladie respiratoire",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/mort-du-lanceur-dalerte-de-la-mine-dimerys-des-suites-dune-maladie-respiratoire-20261226_5ZJKFAM3XRDSLJNOG6C22KFQGM/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel lanceur d'alerte, ancien intérimaire d'Imerys, est mort le 25 décembre 2026 à 44 ans ?",
+    "choix": [
+     "Antoine Deltour",
+     "Hervé Falciani",
+     "Cédric Gouagout",
+     "Stéphanie Gibaud"
+    ],
+    "bonne": 2,
+    "explication": "Cédric Gouagout dénonçait des poussières cancérogènes dans une carrière bretonne d'Imerys. Il devait assister à une audience fin janvier pour « faute inexcusable ».",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-26-robert-laffont-roman-ia-un-amour-fantome",
+  "titre": "Robert Laffont publiera en février 2027 un roman conçu avec l'IA",
+  "rubrique": "culture",
+  "date": "2026-12-26",
+  "ajoute": "2026-12-27",
+  "croise": false,
+  "resume": "Les éditions Robert Laffont publieront en février 2027 « Un amour fantôme », roman de Sébastien Bailly conçu à l'aide de l'intelligence artificielle.",
+  "retenir": [
+   "Maison d'édition : Robert Laffont",
+   "Titre : « Un amour fantôme », de Sébastien Bailly",
+   "Parution en février 2027",
+   "Le Figaro et France Inter interrogent l'impact de l'IA sur la littérature"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Robert Laffont",
+   "Sébastien Bailly"
+  ],
+  "echeances": [
+   {
+    "date": "2027-02-01",
+    "label": "Parution d'« Un amour fantôme » (février 2027)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Figaro : Robert Laffont publiera un roman conçu avec de l’IA : entre littérature et intelligence artificielle, les di",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/livres/robert-laffont-publiera-un-roman-concu-avec-de-l-ia-entre-litterature-et-intelligence-artificielle-les-digues-sont-elles-en-train-de-ceder-20261226"
+   },
+   {
+    "nom": "France Inter : L’IA va-t-elle tuer la littérature ?",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-telephone-sonne/le-18-20-le-telephone-sonne-du-samedi-26-decembre-2026-9828090"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle maison d'édition publiera en février 2027 le roman « Un amour fantôme », conçu à l'aide de l'IA ?",
+    "choix": [
+     "Gallimard",
+     "Robert Laffont",
+     "Grasset",
+     "Albin Michel"
+    ],
+    "bonne": 1,
+    "explication": "Robert Laffont publiera « Un amour fantôme » de Sébastien Bailly en février 2027. Le roman est conçu à l'aide d'une IA, ce qui relance le débat dans l'édition.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
   "id": "2026-12-25-ukraine-treve-noel-346-violations-f16-belges",
   "titre": "Ukraine : la trêve de Noël globalement respectée malgré des violations",
   "rubrique": "international",
@@ -500,81 +1881,6 @@
   ]
  },
  {
-  "id": "2026-12-25-pantin-jumelles-defenestrees-une-morte",
-  "titre": "Pantin : une des jumelles de trois mois défenestrées est morte",
-  "rubrique": "societe",
-  "date": "2026-12-25",
-  "ajoute": "2026-12-25",
-  "croise": true,
-  "resume": "Deux bébés de trois mois ont été jetés du 3e étage le 23 décembre 2026 à Pantin. L'une est morte, l'ex-compagnon de la mère est suspecté.",
-  "retenir": [
-   "Faits le mercredi 23 décembre 2026 après-midi, à Pantin (Seine-Saint-Denis)",
-   "L'une des jumelles est morte, l'autre est en soins intensifs (parquet de Bobigny, 24 décembre)",
-   "Suspect : l'ex-compagnon de la mère, interpellé sur place",
-   "Faits requalifiés en homicide volontaire sur mineur de moins de 15 ans et tentative d'homicide aggravé",
-   "Une centaine de personnes rassemblées jeudi 24 décembre devant l'immeuble"
-  ],
-  "contexte": "Enquête en cours ; le mobile reste à établir.",
-  "acteurs": [
-   "Parquet de Bobigny",
-   "Pantin"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "BFMTV : Une centaine de personnes rassemblées à Pantin en hommage aux jumelles de trois mois défenestrées, dont l'une ",
-    "type": "tv",
-    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-une-centaine-de-personnes-rassemblees-a-pantin-en-hommage-aux-jumelles-de-trois-mois-defenestrees-dont-l-une-est-morte_VN-202612250028.html"
-   },
-   {
-    "nom": "Europe 1 : «Il y a des violences que l'on ne peut pardonner» : une centaine de personnes réunies après le drame de Pantin",
-    "type": "radio",
-    "url": "https://www.europe1.fr/societe/il-y-a-des-violences-que-lon-ne-peut-pardonner-une-centaine-de-personnes-reunies-apres-le-drame-de-pantin-1263569?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique"
-   },
-   {
-    "nom": "Le Monde : Bébés défenestrés à Pantin : l’une des jumelles est morte ; le suspect, ex-conjoint de la mère des deux enfant",
-    "type": "presse",
-    "url": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html"
-   },
-   {
-    "nom": "Libération : Trêve en Ukraine, calendrier de la présidentielle et violences vicariantes à Pantin... L’actu de ce jeudi 24 d",
-    "type": "presse",
-    "url": "https://www.liberation.fr/international/europe/treve-en-ukraine-calendrier-de-la-presidentielle-et-drame-a-pantin-lactu-de-ce-vendredi-24-decembre-au-matin-au-matin-20261224_EVPNXAJO55HSJBH3QZKXVPHAP4/"
-   },
-   {
-    "nom": "RMC : Deux bébés de 3 mois ont été défenestrés du 3e étage par l'ex-compagnon de leur mère",
-    "type": "radio",
-    "url": "https://rmc.bfmtv.com/actualites/societe/video-deux-bebes-de-3-mois-ont-ete-defenestres-du-3e-etage-par-l-ex-compagnon-de-leur-mere_VN-202612240332.html"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Dans quelle commune de Seine-Saint-Denis deux jumelles de trois mois ont-elles été défenestrées le 23 décembre 2026 ?",
-    "choix": [
-     "Montreuil",
-     "Bondy",
-     "Saint-Denis",
-     "Pantin"
-    ],
-    "bonne": 3,
-    "explication": "Les deux bébés ont été jetés du 3e étage d'un immeuble de Pantin le 23 décembre 2026. L'une des jumelles est morte, l'autre est restée en soins intensifs.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "Quel parquet a annoncé le 24 décembre 2026 la mort d'une des jumelles défenestrées à Pantin ?",
-    "choix": [
-     "Parquet de Paris",
-     "Parquet de Bobigny",
-     "Parquet de Créteil",
-     "Parquet de Nanterre"
-    ],
-    "bonne": 1,
-    "explication": "Le parquet de Bobigny a annoncé la mort d'une jumelle le 24 décembre 2026. Les faits ont été requalifiés en homicide volontaire sur mineur de moins de 15 ans.",
-    "difficulte": 2
-   }
-  ]
- },
- {
   "id": "2026-12-25-bhv-fermeture-definitive-27-decembre",
   "titre": "BHV : fermeture définitive le 27 décembre au soir",
   "rubrique": "economie",
@@ -649,86 +1955,6 @@
     ],
     "bonne": 3,
     "explication": "Le BHV ferme après 170 ans d'existence, a rappelé BFMTV le 24 décembre 2026. Il s'apprêtait à être placé en liquidation judiciaire faute d'offre de reprise valable.",
-    "difficulte": 2
-   }
-  ]
- },
- {
-  "id": "2026-12-25-iss-sortie-spatiale-noel-refroidissement",
-  "titre": "ISS : sortie spatiale d'urgence la veille de Noël",
-  "rubrique": "sciences",
-  "date": "2026-12-25",
-  "ajoute": "2026-12-25",
-  "croise": true,
-  "resume": "Anil Menon et Joshua Kutryk sont sortis le 24 décembre 2026 pour réparer le refroidissement de l'ISS. Une 2e sortie est prévue le 26.",
-  "retenir": [
-   "Sortie du jeudi 24 décembre 2026 : l'Américain Anil Menon et le Canadien Joshua Kutryk",
-   "Plus de six heures dehors (RFI)",
-   "Circuit de refroidissement en partie hors service depuis lundi 21 décembre ; remplacement d'un module de pompe",
-   "Deuxième sortie prévue samedi 26 décembre ; équipage en sécurité selon la Nasa"
-  ],
-  "contexte": "",
-  "acteurs": [
-   "Anil Menon",
-   "Joshua Kutryk",
-   "Nasa"
-  ],
-  "echeances": [
-   {
-    "date": "2026-12-26",
-    "label": "Deuxième sortie spatiale"
-   }
-  ],
-  "sources": [
-   {
-    "nom": "20 Minutes : ISS : Deux astronautes jouent les plombiers de l’espace à Noël",
-    "type": "presse",
-    "url": "https://www.20minutes.fr/high-tech/sciences/4272048-20261224-iss-deux-astronautes-jouent-plombiers-espace-noel?at_medium=display&at_campaign=149"
-   },
-   {
-    "nom": "BFMTV : \"Tout ce qu'on veut pour Noël, c'est un nouveau module de pompe\": sortie spatiale urgente la veille de Noël po",
-    "type": "tv",
-    "url": "https://www.bfmtv.com/sciences/tout-ce-qu-on-veut-pour-noel-c-est-un-nouveau-module-de-pompe-sortie-spatiale-urgente-la-veille-de-noel-pour-effectuer-des-reparations-sur-l-iss_AD-202612240530.html"
-   },
-   {
-    "nom": "France 24 : Une sortie spatiale menée en urgence la veille de Noël pour effectuer des réparations sur l'ISS",
-    "type": "tv",
-    "url": "https://www.france24.com/fr/%C3%A9co-tech/20261224-la-veille-de-no%C3%ABl-une-sortie-spatiale-men%C3%A9e-en-urgence-pour-effectuer-des-r%C3%A9parations-sur-l-iss"
-   },
-   {
-    "nom": "Le Monde : Le ministère de l’intérieur visé par deux piratages, dont un effectué « dans le but de servir les intérêts d’u",
-    "type": "presse",
-    "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html"
-   },
-   {
-    "nom": "RFI : Station spatiale internationale: une intervention de Noël hors les murs pour les occupants des lieux",
-    "type": "radio",
-    "url": "https://www.rfi.fr/fr/science/20261225-station-spatiale-internationale-une-intervention-de-no%C3%ABl-hors-les-murs-pour-les-occupants-des-lieux"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Quel système de l'ISS les astronautes ont-ils réparé en urgence lors de la sortie du 24 décembre 2026 ?",
-    "choix": [
-     "Le système d'alimentation en oxygène",
-     "Le système de communications",
-     "Le circuit de refroidissement",
-     "Les panneaux solaires"
-    ],
-    "bonne": 2,
-    "explication": "La sortie du 24 décembre 2026 visait le circuit de refroidissement, en panne partielle depuis le 21, avec remplacement d'un module de pompe. Menon et Kutryk y ont passé plus de six heures.",
-    "difficulte": 1
-   },
-   {
-    "enonce": "À quelle date une deuxième sortie spatiale est-elle prévue pour réparer l'ISS, après celle du 24 décembre 2026 ?",
-    "choix": [
-     "Le 26 décembre",
-     "Le 27 décembre",
-     "Le 28 décembre",
-     "Le 29 décembre"
-    ],
-    "bonne": 0,
-    "explication": "Une deuxième sortie est prévue le samedi 26 décembre 2026, a indiqué BFMTV. Elle fait suite à la panne de refroidissement apparue le lundi 21 décembre.",
     "difficulte": 2
    }
   ]
@@ -962,80 +2188,6 @@
     ],
     "bonne": 2,
     "explication": "RFI décrit le 25 décembre 2026 la campagne façon GTA VI de la brigade Azov. Les brigades rivalisent de communication pour recruter malgré la durée de la guerre.",
-    "difficulte": 3
-   }
-  ]
- },
- {
-  "id": "2026-12-25-cuba-trump-intervention-prochaines-semaines",
-  "titre": "Cuba : Trump décidera dans « les prochaines semaines » d'une intervention",
-  "rubrique": "international",
-  "date": "2026-12-25",
-  "ajoute": "2026-12-25",
-  "croise": true,
-  "resume": "Le 24 décembre 2026, Trump dit qu'il décidera « au cours des prochaines semaines » d'une éventuelle intervention militaire à Cuba.",
-  "retenir": [
-   "Annonce de Donald Trump le jeudi 24 décembre 2026",
-   "Il évoque « l'étranglement lent d'un boa constrictor » parmi les options",
-   "« Quand nous irons à Cuba, Marco Rubio s'en occupera très bien »",
-   "Pression accrue sur La Havane depuis la capture de Maduro, début 2026"
-  ],
-  "contexte": "Libération juge une attaque peu probable ; propos sans précision.",
-  "acteurs": [
-   "Donald Trump",
-   "Marco Rubio"
-  ],
-  "echeances": [],
-  "sources": [
-   {
-    "nom": "France 24 : Trump décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire contre Cuba",
-    "type": "tv",
-    "url": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba"
-   },
-   {
-    "nom": "Le Figaro : Parmi les options contre Cuba, Donald Trump évoque «l’étranglement lent d’un boa constrictor» contre l’île com",
-    "type": "presse",
-    "url": "https://www.lefigaro.fr/international/parmi-les-options-contre-cuba-donald-trump-evoque-l-etranglement-lent-d-un-boa-constrictor-contre-l-ile-communiste-20261224"
-   },
-   {
-    "nom": "Le Monde : Donald Trump dit qu’il décidera dans les « prochaines semaines » d’une éventuelle intervention militaire des E",
-    "type": "presse",
-    "url": "https://www.lemonde.fr/international/article/2026/12/24/donald-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-des-etats-unis-contre-cuba_6825126_3210.html"
-   },
-   {
-    "nom": "Libération : Faute de négociation avec Cuba, les Etats-Unis réactivent la menace militaire",
-    "type": "presse",
-    "url": "https://www.liberation.fr/international/amerique/faute-de-negociation-avec-cuba-les-etats-unis-reactivent-la-menace-militaire-20261224_MDTNVWVP3NG6FEFLWH4HHOAO5Q/"
-   },
-   {
-    "nom": "TF1 Info : Cuba : Trump dit qu'il décidera dans les \"prochaines semaines\" d'une éventuelle intervention militaire",
-    "type": "tv",
-    "url": "https://www.tf1info.fr/international/cuba-trump-dit-qu-il-decidera-dans-les-prochaines-semaines-d-une-eventuelle-intervention-militaire-2484680.html"
-   }
-  ],
-  "questions": [
-   {
-    "enonce": "Qui Donald Trump dit-il chargé de « s'occuper très bien » de Cuba, le 24 décembre 2026 ?",
-    "choix": [
-     "Pete Hegseth",
-     "JD Vance",
-     "Marco Rubio",
-     "Scott Bessent"
-    ],
-    "bonne": 2,
-    "explication": "Trump a assuré le 24 décembre 2026 que Marco Rubio s'en occuperait très bien. Il décidera dans les prochaines semaines d'une éventuelle intervention.",
-    "difficulte": 2
-   },
-   {
-    "enonce": "Quelle image animale Trump a-t-il employée le 24 décembre 2026 pour décrire une option contre Cuba ?",
-    "choix": [
-     "Un boa constrictor",
-     "Un anaconda",
-     "Un cobra",
-     "Un python royal"
-    ],
-    "bonne": 0,
-    "explication": "Il a évoqué « l'étranglement lent d'un boa constrictor » contre l'île, selon Le Figaro du 24 décembre 2026. Il n'a donné aucune précision sur le calendrier.",
     "difficulte": 3
    }
   ]
