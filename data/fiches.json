@@ -273,6 +273,1057 @@
   ]
  },
  {
+  "id": "2026-12-29-ukraine-echange-1400-prisonniers-treve-nouvel-an",
+  "titre": "Ukraine : échange de 1 400 prisonniers annoncé avant la trêve du Nouvel An",
+  "rubrique": "international",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre au Bélarus. Kiev est frappée après minuit, avant une trêve du 31 décembre au 2 janvier.",
+  "retenir": [
+   "Échange de 1 400 prisonniers prévu mercredi 30 et jeudi 31 décembre 2026 au Bélarus, annoncé par Trump le 29.",
+   "Au moins quatre fortes explosions à Kiev peu après minuit dans la nuit du 29 au 30 décembre.",
+   "Nouveau cessez-le-feu du 31 décembre au 2 janvier ; Zelensky disait la Russie prête avec environ 70 missiles.",
+   "L'UE s'indigne de l'intensification des bombardements russes entre les trêves."
+  ],
+  "contexte": "Deuxième trêve annoncée après celle de Noël. Bilan des frappes de Kiev non recoupé.",
+  "acteurs": [
+   "Donald Trump",
+   "Volodymyr Zelensky",
+   "Russie",
+   "Ukraine",
+   "Bélarus"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-31",
+    "label": "Début de la trêve du Nouvel An (jusqu'au 2 janvier)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Monde : EN DIRECT, guerre en Ukraine : l’UE s’indigne de l’intensification des bombardements russes entre « les cessez-le-feu de fin d’année »",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html"
+   },
+   {
+    "nom": "France 24 : La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions"
+   },
+   {
+    "nom": "Europe 1 : Donald Trump confirme un échange de 1.400 prisonniers russes et ukrainiens les 30 et 31 décembre",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/donald-trump-confirme-un-echange-de-1400-prisonniers-russes-et-ukrainiens-les-30-et-31-decembre-1265380"
+   },
+   {
+    "nom": "RFI : DIRECT - Guerre en Ukraine: des explosions retentissent à Kiev après une alerte aux missiles russes",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes"
+   },
+   {
+    "nom": "BFMTV : Guerre en Ukraine: plusieurs explosions à Kiev après une alerte annonçant une attaque de missiles russes",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/europe/ukraine/guerre-en-ukraine-plusieurs-explosions-a-kiev-apres-une-alerte-annoncant-une-attaque-de-missiles-russes_AN-202612290532.html"
+   },
+   {
+    "nom": "franceinfo : Guerre en Ukraine : Volodymyr Zelensky alerte sur une \"attaque massive\" russe avant la trêve du Nouvel An",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-volodymyr-zelensky-alerte-sur-une-attaque-massive-russe-avant-la-treve-du-nouvel-an_8349107.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de prisonniers Donald Trump a-t-il annoncé échanger entre la Russie et l'Ukraine les 30 et 31 décembre 2026 ?",
+    "choix": [
+     "1 000",
+     "700",
+     "1 400",
+     "2 000"
+    ],
+    "bonne": 2,
+    "explication": "Trump a confirmé le 29 décembre un échange de 1 400 prisonniers, prévu au Bélarus mercredi et jeudi. Il précède une trêve du Nouvel An du 31 décembre au 2 janvier.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-joseph-menconi-assassine-cannes",
+  "titre": "Cannes : Joseph Menconi, figure du banditisme corse, abattu",
+  "rubrique": "societe",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Joseph Menconi, 61 ans, a été abattu au volant de sa voiture à Cannes le 29 décembre. Le tireur présumé a été interpellé.",
+  "retenir": [
+   "Joseph Menconi, 61 ans, abattu mardi 29 décembre 2026 à Cannes, en pleine rue, au volant de sa voiture.",
+   "Passager blessé grièvement : Yohan (ou Johann) Carta, connu de la justice.",
+   "Ancien membre de la bande de la Brise de mer, condamné en 2003 pour meurtre.",
+   "Procureur de Grasse : Eric Camous ; le tireur présumé a été arrêté."
+  ],
+  "contexte": "Les médias écrivent Yohan ou Johann Carta pour le blessé : à recouper.",
+  "acteurs": [
+   "Joseph Menconi",
+   "Eric Camous",
+   "Brise de mer",
+   "Carta"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/joseph-menconi-figure-du-grand-banditisme-en-corse-a-ete-abattu-a-cannes_6826289_3224.html"
+   },
+   {
+    "nom": "Le Figaro : Évasions, meurtre d’un légionnaire, braquages : Joseph Menconi, la fin d’une insondable figure du grand banditisme corse",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/actualite-france/evasions-meurtre-d-un-legionnaire-braquages-joseph-menconi-la-fin-d-une-insondable-figure-du-grand-banditisme-corse-20261229"
+   },
+   {
+    "nom": "TF1 Info : Joseph Menconi, figure emblématique du grand banditisme corse, tué par balle à Cannes",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/joseph-menconi-figure-emblematique-du-grand-banditisme-corse-tue-par-balle-a-cannes-2485455.html"
+   },
+   {
+    "nom": "franceinfo : Joseph Menconi, figure du grand banditisme corse, a été abattu en pleine rue à Cannes",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/meurtres/joseph-menconi-figure-du-grand-banditisme-corse-a-ete-abattu-en-pleine-rue-a-cannes_8348930.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : Joseph Menconi, figure du grand banditisme corse, abattu au volant de sa voiture",
+    "type": "radio",
+    "url": "https://www.europe1.fr/faits-divers/joseph-menconi-figure-du-grand-banditisme-corse-abattu-au-volant-de-sa-voiture-1265521"
+   },
+   {
+    "nom": "Sud Radio : À Cannes, Joseph Menconi, figure du banditisme corse, est abattu",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/joseph-menconi-figure-du-grand-banditisme-corse-assassine-a-cannes"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle ville Joseph Menconi, figure du grand banditisme corse, a-t-il été abattu le 29 décembre 2026 ?",
+    "choix": [
+     "Ajaccio",
+     "Marseille",
+     "Cannes",
+     "Bastia"
+    ],
+    "bonne": 2,
+    "explication": "Menconi a été abattu à Cannes, au volant de sa voiture, dans un règlement de comptes. Le procureur de Grasse Eric Camous a annoncé l'arrestation du tireur présumé.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "À quel gang corse Joseph Menconi, abattu à Cannes le 29 décembre 2026, était-il associé ?",
+    "choix": [
+     "Le Petit Bar",
+     "La Brise de mer",
+     "Le gang de Venzolasca",
+     "Le clan du Valinco"
+    ],
+    "bonne": 1,
+    "explication": "Menconi a été un membre éminent de la Brise de mer, devenue plusieurs gangs après les années 1990. Il avait été condamné en 2003 pour meurtre.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-joy-valentin-autopsie-origine-accidentelle",
+  "titre": "Joy Valentin : l'autopsie confirme une mort accidentelle",
+  "rubrique": "societe",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Le parquet de Nancy annonce que la mort de Joy Valentin, 15 ans, est d'origine accidentelle.",
+  "retenir": [
+   "Joy Valentin, 15 ans, avait quitté sa maison de Bauzemont (Meurthe-et-Moselle) à 2 h 50 dans la nuit du 23 au 24 décembre.",
+   "Corps retrouvé lundi 28 décembre dans un canal près de Nancy.",
+   "Autopsie du mardi 29 décembre : origine accidentelle, selon le parquet de Nancy.",
+   "Des analyses complémentaires doivent confirmer l'identité."
+  ],
+  "contexte": "Les raisons de son départ restent inconnues.",
+  "acteurs": [
+   "Joy Valentin",
+   "Parquet de Nancy",
+   "Bauzemont"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Disparition de Joy Valentin : l’autopsie confirme l’origine accidentelle de la mort de l’adolescente, annonce le parquet de Nancy",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-de-l-adolescente-annonce-le-parquet-de-nancy_6826263_3224.html"
+   },
+   {
+    "nom": "TF1 Info : Disparition de Joy : la thèse de l'accident confirmée par l'autopsie",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/disparition-de-joy-la-these-de-la-mort-par-accident-confirmee-par-l-autopsie-2485432.html"
+   },
+   {
+    "nom": "franceinfo : Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de la mort, des analyses biologiques toujours en cours",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : Disparition de Joy Valentin : l'autopsie confirme l'origine accidentelle de sa mort",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/disparition-de-joy-valentin-lautopsie-confirme-lorigine-accidentelle-de-sa-mort-1265350"
+   },
+   {
+    "nom": "France Inter : La mort de Joy Valentin est d'\"origine accidentelle\" confirme l'autopsie, après la découverte de son corps dans un canal",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-corps-de-joy-a-ete-retrouve-sa-mort-serait-due-a-un-accident-8150202"
+   },
+   {
+    "nom": "RMC : Disparition de Joy: l'émotion des habitants de Bauzemont",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/police-justice/video-disparition-de-joy-l-emotion-des-habitants-de-bauzemont_VN-202612290160.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle origine le parquet de Nancy a-t-il retenue pour la mort de Joy Valentin après l'autopsie du 29 décembre 2026 ?",
+    "choix": [
+     "Criminelle",
+     "Accidentelle",
+     "Suicidaire",
+     "Indéterminée"
+    ],
+    "bonne": 1,
+    "explication": "L'autopsie du 29 décembre confirme une origine accidentelle pour la mort de la jeune fille de 15 ans. Son corps avait été retrouvé le 28 dans un canal près de Nancy.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel jour le corps de Joy Valentin a-t-il été retrouvé dans un canal de Meurthe-et-Moselle en décembre 2026 ?",
+    "choix": [
+     "Le 26 décembre",
+     "Le 27 décembre",
+     "Le 28 décembre",
+     "Le 29 décembre"
+    ],
+    "bonne": 2,
+    "explication": "Le corps a été repêché lundi 28 décembre dans le canal, quatre jours après sa disparition. L'autopsie a eu lieu le lendemain.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-iss-reparation-refroidissement-troisieme-sortie",
+  "titre": "ISS : le système de refroidissement réparé après trois sorties",
+  "rubrique": "sciences",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Anil Menon (NASA) et Joshua Kutryk (ASC) ont achevé le 29 décembre la réparation du refroidissement de l'ISS.",
+  "retenir": [
+   "Panne du système de refroidissement depuis le 21 décembre 2026.",
+   "Troisième sortie le 29 décembre : Anil Menon (NASA) et Joshua Kutryk (Agence spatiale canadienne).",
+   "Durée donnée : 6 h 27 (TF1 Info), cinq heures (franceinfo) : à recouper.",
+   "Les deux circuits de refroidissement sont de nouveau opérationnels."
+  ],
+  "contexte": "Durée de la sortie divergente selon les médias.",
+  "acteurs": [
+   "Anil Menon",
+   "Joshua Kutryk",
+   "NASA",
+   "Agence spatiale canadienne"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Ouest-France : Deux astronautes sont parvenus à effectuer une réparation à l’extérieur de l’ISS",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/sciences/espace/station-spatiale/deux-astronautes-sont-parvenus-a-effectuer-une-reparation-a-lexterieur-de-liss-c4143826-03d1-11f2-9efb-48a3d252f214"
+   },
+   {
+    "nom": "TF1 Info : Panne sur l'ISS : après 6 heures d'intervention, deux astronautes achèvent la réparation du système de refroidissement",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sciences-et-innovation/panne-sur-l-iss-apres-6-heures-d-intervention-deux-astronautes-achevent-la-reparation-du-systeme-de-refroidissement-2485454.html"
+   },
+   {
+    "nom": "franceinfo : Deux astronautes ont réussi une réparation à l'extérieur de l'ISS après cinq heures d'intervention",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sciences/espace/deux-astronautes-ont-reussi-une-reparation-a-l-exterieur-de-l-iss-apres-cinq-heures-d-intervention_8348963.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "BFMTV : Panne sur l'ISS: deux astronautes sont sortis dans l'espace pour achever la réparation d'un système de refroidissement défectueux",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/sciences/panne-sur-l-iss-deux-astronautes-sont-sortis-dans-l-espace-pour-achever-la-reparation-un-systeme-de-refroidissement-defectueux_AD-202612290499.html"
+   },
+   {
+    "nom": "Europe 1 : Panne sur l'ISS : une troisième sortie spatiale nécessaire pour achever les réparations",
+    "type": "radio",
+    "url": "https://www.europe1.fr/technologies/panne-sur-liss-une-troisieme-sortie-spatiale-necessaire-pour-achever-les-reparations-1265446"
+   },
+   {
+    "nom": "20 Minutes : ISS : Après cinq heures dans l’espace, deux astronautes ont réparé le système de refroidissement",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/high-tech/sciences/4272649-20261229-iss-apres-cinq-heures-espace-deux-astronautes-repare-systeme-refroidissement"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quels astronautes ont terminé la réparation du système de refroidissement de l'ISS lors de la sortie du 29 décembre 2026 ?",
+    "choix": [
+     "Anil Menon et Joshua Kutryk",
+     "Jessica Meir et Chris Williams",
+     "Sophie Adenot et Mike Fincke",
+     "Jonny Kim et Zena Cardman"
+    ],
+    "bonne": 0,
+    "explication": "Anil Menon (NASA) et Joshua Kutryk (Agence spatiale canadienne) ont réactivé la pompe défaillante. C'était leur troisième sortie, la panne datait du 21 décembre.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-kattoursi-narcotrafiquant-libere-par-erreur-en-fuite",
+  "titre": "Narcotrafiquant libéré par erreur : Mouez Kattoursi en cavale",
+  "rubrique": "societe",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Mouez Kattoursi, libéré le 10 décembre après une erreur de magistrats, a disparu : son bracelet n'émet plus depuis le 24 décembre.",
+  "retenir": [
+   "Libéré le 10 décembre 2026 à cause d'une erreur de calendrier des délais de détention.",
+   "Assigné à résidence sous bracelet électronique ; plus de signal depuis le 24 décembre.",
+   "Quadragénaire de Seine-Saint-Denis, soupçonné d'être un des plus gros trafiquants de France.",
+   "Visé par une mesure de recherche pour violation de son contrôle judiciaire."
+  ],
+  "contexte": "Un haut magistrat (Libération) parle d'un système de délais « artisanal ».",
+  "acteurs": [
+   "Mouez Kattoursi"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html"
+   },
+   {
+    "nom": "Le Figaro : Narcotrafiquant libéré par erreur : la mécanique d’un fiasco judiciaire",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/actualite-france/narcotrafiquant-libere-par-erreur-la-mecanique-d-un-fiasco-judiciaire-20261229"
+   },
+   {
+    "nom": "TF1 Info : Narcotrafiquant en cavale : la double erreur de la justice",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/videos/video-narcotrafiquant-en-cavale-la-double-erreur-de-la-justice-1140-2485460.html"
+   },
+   {
+    "nom": "Europe 1 : Le narcotrafiquant Mouez Kattoursi, libéré suite à une erreur des magistrats, a pris la fuite",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/le-narcotrafiquant-mouez-kattoursi-libere-suite-a-une-erreur-des-magistrats-a-pris-la-fuite-1265158"
+   },
+   {
+    "nom": "Sud Radio : La cavale du narcotrafiquant Mouez Kattoursi se poursuit",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/libere-apres-une-erreur-de-juges-un-important-narcotrafiquant-en-fuite"
+   },
+   {
+    "nom": "Libération : Narcotrafiquant libéré à cause d’une faute de calendrier : «C’est du bricolage, on manque d’un outil intégré qui délivre un système d’ale",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/narcotrafiquant-libere-a-cause-dune-faute-de-calendrier-cest-du-bricolage-on-manque-dun-outil-integre-qui-delivre-un-systeme-dalerte-permanent-20261229_BYXWLV2XCNHHNJJAVC6QBQFMEY/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel narcotrafiquant, libéré le 10 décembre 2026 à la suite d'une erreur de magistrats, est en fuite ?",
+    "choix": [
+     "Mohamed Amra",
+     "Félix Bingui",
+     "Mouez Kattoursi",
+     "Karim Zerouali"
+    ],
+    "bonne": 2,
+    "explication": "Mouez Kattoursi a été libéré sous bracelet puis a disparu, son bracelet n'émettant plus depuis le 24 décembre. L'erreur venait d'un calendrier de détention mal tenu.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-tgv-paris-toulon-bloque-nuit-panne-sud-est",
+  "titre": "SNCF : un TGV Paris-Toulon bloqué toute la nuit",
+  "rubrique": "societe",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Une panne électrique a bloqué un TGV Paris-Toulon la nuit du 28 au 29 décembre et perturbé la ligne Sud-Est.",
+  "retenir": [
+   "TGV Paris-Toulon bloqué à Genouilly (Saône-et-Loire) du lundi soir au mardi 29 décembre.",
+   "Environ 450 passagers ont mis 12 heures au lieu de 4.",
+   "Retards d'une à deux heures sur la ligne à grande vitesse Sud-Est."
+  ],
+  "contexte": "Europe 1 parle de 500 passagers et d'une panne entre Le Creusot et Mâcon : chiffres à recouper.",
+  "acteurs": [
+   "SNCF"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : SNCF : une panne électrique entraîne des retards en série dans le Sud-Est",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/transports/sncf-une-panne-electrique-entraine-des-retards-en-serie-dans-le-sud-est-20261229_V3OW3SJASBDKXASF6SFCBDIQBY/"
+   },
+   {
+    "nom": "TF1 Info : Un TGV bloqué depuis 24 heures, la grande galère des passagers",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/transports/videos/video-un-tgv-bloque-depuis-24-heures-la-grande-galere-des-passagers-85936-2485492.html"
+   },
+   {
+    "nom": "franceinfo : \"On commençait à avoir très chaud\" : le témoignage des passagers du TGV Paris-Toulon retardé de 8 heures",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : SNCF : des retards de TGV entre Paris et le Sud-Est ce mardi 29 décembre",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/sncf-des-retards-de-tgv-entre-paris-et-le-sud-est-ce-mardi-29-decembre-1265200"
+   },
+   {
+    "nom": "RMC : \"Des heures et des heures sans clim' ni toilettes\": nuit entière de galère dans un TGV Paris-Toulon parti à 18h lundi",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/transports/des-heures-et-des-heures-sans-clim-ni-toilettes-parti-a-18h-lundi-nuit-entiere-de-galere-dans-un-tgv-paris-toulon_AV-202612290136.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle liaison assurait le TGV bloqué toute la nuit du 28 au 29 décembre 2026 ?",
+    "choix": [
+     "Paris-Marseille",
+     "Paris-Toulon",
+     "Paris-Nice",
+     "Paris-Lyon"
+    ],
+    "bonne": 1,
+    "explication": "Le TGV Paris-Toulon est resté bloqué à Genouilly, en Saône-et-Loire, après une panne électrique. Environ 450 passagers ont voyagé 12 heures au lieu de 4.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-covid-long-plateforme-decret",
+  "titre": "Covid long : une plateforme de prise en charge créée par décret",
+  "rubrique": "sciences",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Un décret publié le 29 décembre crée une plateforme gratuite de référencement et de prise en charge du Covid long.",
+  "retenir": [
+   "Décret paru au Journal officiel le mardi 29 décembre 2026.",
+   "Plateforme gratuite de « référencement et de prise en charge » des malades.",
+   "Cinq ans après le vote de la loi prévoyant sa création.",
+   "Deux millions de personnes avaient encore des symptômes en 2023."
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Covid long"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Covid long : une plateforme de «référencement et de prise en charge» pour les personnes concernées bientôt disponible",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/sante/covid-long-une-plateforme-de-referencement-et-de-prise-en-charge-pour-les-personnes-concernees-bientot-disponible-20261229_DQCVCG3KGVCRBPMXTTNING466U/"
+   },
+   {
+    "nom": "franceinfo : La plateforme permettant l'information et le suivi des malades d'un Covid long voit enfin le jour",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sante/maladie/coronavirus/la-plateforme-permettant-l-information-et-le-suivi-des-malades-d-un-covid-long-voit-enfin-le-jour_8348915.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : Covid long : à quoi va servir la nouvelle plateforme de suivi des malades en France ?",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sante/covid-long-a-quoi-va-servir-la-nouvelle-plateforme-de-suivi-des-malades-en-france-1265338"
+   },
+   {
+    "nom": "France Inter : \"C'est un espoir pour trouver de l'aide\" : la plateforme permettant le suivi des malades du Covid long voit le jour",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/une-plateforme-pour-les-personnes-souffrant-de-covid-long-5792000"
+   },
+   {
+    "nom": "Sud Radio : Un décret crée une plateforme gratuite pour référencer et suivre les malades du Covid long",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/covid-long-la-plateforme-permettant-linformation-et-le-suivi-des-malades-voit-enfin-le-jour"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Que crée le décret publié au Journal officiel le 29 décembre 2026 pour les malades du Covid long ?",
+    "choix": [
+     "Une plateforme gratuite de prise en charge",
+     "Un fonds national d'indemnisation",
+     "Un registre national des malades",
+     "Une carte de priorité de soins"
+    ],
+    "bonne": 0,
+    "explication": "Le décret met en place une plateforme gratuite de référencement et de prise en charge. Elle découle d'une loi votée cinq ans plus tôt.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-bhv-president-juge-travail-dissimule",
+  "titre": "BHV : son président jugé pour travail dissimulé le 20 septembre 2027",
+  "rubrique": "economie",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Karl-Stéphane Cottendin, président du BHV, sera jugé le 20 septembre 2027 pour travail dissimulé.",
+  "retenir": [
+   "Procès devant le tribunal correctionnel de Paris le 20 septembre 2027.",
+   "Délit : travail dissimulé, 26 personnes concernées.",
+   "Salariés recrutés au printemps via une plateforme, sans déclaration préalable à l'embauche.",
+   "Le BHV a fermé définitivement dimanche 27 décembre."
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Karl-Stéphane Cottendin",
+   "BHV",
+   "Parquet de Paris"
+  ],
+  "echeances": [
+   {
+    "date": "2027-09-20",
+    "label": "Procès du président du BHV"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Libération : «Ça vient enfoncer le clou d’une gestion catastrophique» : le patron du BHV poursuivi pour travail dissimulé",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/social/ca-vient-enfoncer-le-clou-dune-gestion-catastrophique-le-patron-du-bhv-poursuivi-pour-travail-dissimule-20261229_5IYKOFNNIVCZBODU5DPTO7YG7M/"
+   },
+   {
+    "nom": "France 24 : Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice"
+   },
+   {
+    "nom": "franceinfo : Après la fermeture définitive du BHV, son président sera jugé en 2027 pour travail dissimulé",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "Europe 1 : Le président du BHV, qui vient de fermer, sera jugé en 2027 pour «travail dissimulé»",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule-1265452"
+   },
+   {
+    "nom": "Sud Radio : Le président du BHV jugé en septembre pour travail dissimulé",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/le-president-du-bhv-qui-vient-de-fermer-sera-juge-en-2027-pour-travail-dissimule"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Pour quel délit le président du BHV doit-il être jugé le 20 septembre 2027 ?",
+    "choix": [
+     "Abus de biens sociaux",
+     "Banqueroute",
+     "Travail dissimulé",
+     "Harcèlement moral"
+    ],
+    "bonne": 2,
+    "explication": "Karl-Stéphane Cottendin est poursuivi pour travail dissimulé, pour avoir employé des salariés sans déclaration préalable. Le BHV venait de fermer définitivement.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Combien de personnes ayant travaillé pour le BHV sont concernées par les poursuites pour travail dissimulé annoncées le 29 décembre 2026 ?",
+    "choix": [
+     "16",
+     "26",
+     "36",
+     "46"
+    ],
+    "bonne": 1,
+    "explication": "Vingt-six personnes ayant travaillé pour le BHV sont concernées par le dossier de travail dissimulé. Le procès de son président est fixé au 20 septembre 2027 à Paris.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-la-grande-motte-manege-trois-mises-en-examen",
+  "titre": "La Grande-Motte : trois mises en examen après la mort d'une fillette sur un manège",
+  "rubrique": "societe",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "La gérante du manège, son conjoint et une employée mineure sont mis en examen pour homicide involontaire.",
+  "retenir": [
+   "Fillette de 6 ans éjectée de la nacelle d'un manège à La Grande-Motte (Hérault).",
+   "Trois mises en examen le 29 décembre 2026 pour « homicide involontaire ».",
+   "Gérante et conjoint placés sous contrôle judiciaire, pas l'employée mineure.",
+   "Parquet de Montpellier."
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Parquet de Montpellier",
+   "La Grande-Motte"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Mort d’une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour « homicide involontaire »",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_6826294_3224.html"
+   },
+   {
+    "nom": "TF1 Info : Mort d'une fillette de 6 ans sur un manège à La Grande-Motte : trois personnes mises en examen, dont une mineure",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/mort-d-une-fillette-de-6-ans-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-dont-une-mineure-2485461.html"
+   },
+   {
+    "nom": "franceinfo : Mort d'une fillette sur un manège à La Grande-Motte : trois personnes mises en examen pour homicide involontaire",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_8348990.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "20 Minutes : Mort d’une fillette sur un manège : Trois personnes mises en examen pour « homicide involontaire »",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4272650-20261229-mort-fillette-manege-trois-personnes-mises-examen-homicide-involontaire"
+   },
+   {
+    "nom": "Libération : Après la mort d’une fillette de 6 ans dans un accident de manège à la Grande-Motte, trois personnes mises en examen",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/apres-la-mort-dune-fillette-de-6-ans-dans-un-accident-de-manege-a-la-grande-motte-trois-personnes-mises-en-examen-20261229_6AQCZNKHEJG4XPOO2SJOYJ4JSA/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Pour quel chef trois personnes ont-elles été mises en examen après la mort d'une fillette sur un manège de La Grande-Motte, le 29 décembre 2026 ?",
+    "choix": [
+     "Mise en danger de la vie d'autrui",
+     "Violences volontaires ayant entraîné la mort",
+     "Homicide involontaire",
+     "Non-assistance à personne en danger"
+    ],
+    "bonne": 2,
+    "explication": "Les trois personnes sont mises en examen pour homicide involontaire. Seuls la gérante et son conjoint sont placés sous contrôle judiciaire.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-cyberattaques-monoprix-canal-plus-fuites-donnees",
+  "titre": "Cyberattaques en série : Monoprix et Canal+ préviennent leurs clients",
+  "rubrique": "societe",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Monoprix et Canal+ annoncent le 29 décembre de possibles fuites de données clients.",
+  "retenir": [
+   "Monoprix (groupe Plesio) : noms, adresses, e-mails, téléphones, dates de naissance et compte fidélité possiblement compromis.",
+   "Ni données bancaires ni mots de passe touchés ; incident notifié à la Cnil.",
+   "Canal+ : un prestataire, Isoskèle, aurait été visé.",
+   "E. Leclerc avait signalé une attaque le 20 décembre."
+  ],
+  "contexte": "Nombre de clients touchés non communiqué. Articles Libération non lus en entier.",
+  "acteurs": [
+   "Monoprix",
+   "Plesio",
+   "Canal+",
+   "Cnil"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Ouest-France : L’enseigne Monoprix à son tour ciblée par une cyberattaque",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/societe/cyberattaque/lenseigne-monoprix-a-son-tour-ciblee-par-une-cyberattaque-f51389d8-03ca-11f2-9efb-48a3d252f214"
+   },
+   {
+    "nom": "TF1 Info : Monoprix victime d'une cyberattaque : quelles sont les données personnelles concernées ?",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/monoprix-victime-d-une-cyberattaque-quelles-sont-les-donnees-personnelles-concernees-2485486.html"
+   },
+   {
+    "nom": "Libération : Cyberattaques en séries : Canal + informe à son tour ses clients d’une possible fuite de données",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/police-justice/cyberattaques-en-series-canal-informe-a-son-tour-ses-clients-dune-possible-fuite-de-donnees-20261229_ISUH233CPJGNLHIKSVMVZS2L3I/"
+   },
+   {
+    "nom": "franceinfo : Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle enseigne du groupe Plesio a annoncé à ses clients, le 29 décembre 2026, avoir subi une cyberattaque ?",
+    "choix": [
+     "Carrefour",
+     "Auchan",
+     "Monoprix",
+     "Lidl"
+    ],
+    "bonne": 2,
+    "explication": "Monoprix a prévenu ses clients par courriel de la possible compromission de leurs données personnelles. Les données bancaires et les mots de passe ne sont pas concernés.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-ia-patrons-auditionnes-congres-9-fevrier",
+  "titre": "IA : cinq grands patrons auditionnés par le Congrès américain le 9 février",
+  "rubrique": "economie",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Zuckerberg, Amodei, Altman, Musk et Pichai seront entendus le 9 février 2027 sur la régulation de l'IA.",
+  "retenir": [
+   "Audition le 9 février 2027 devant le Congrès américain.",
+   "Mark Zuckerberg (Meta), Dario Amodei (Anthropic), Sam Altman (OpenAI), Elon Musk (SpaceX), Sundar Pichai (Alphabet).",
+   "Thème : la régulation de l'intelligence artificielle."
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Mark Zuckerberg",
+   "Dario Amodei",
+   "Sam Altman",
+   "Elon Musk",
+   "Sundar Pichai"
+  ],
+  "echeances": [
+   {
+    "date": "2027-02-09",
+    "label": "Audition des patrons de l'IA au Congrès"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : IA : les patrons de Meta, Anthropic, OpenAI, SpaceX et Google convoqués par le Congrès américain le 9 février",
+    "type": "radio",
+    "url": "https://www.europe1.fr/technologies/ia-les-patrons-de-meta-anthropic-openai-spacex-et-google-convoques-par-le-congres-americain-le-9-fevrier-1265509"
+   },
+   {
+    "nom": "RFI : Les grands patrons de l'IA auditionnés par le Congrès américain le 9 février",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier"
+   },
+   {
+    "nom": "franceinfo : Mark Zuckerberg, Sam Altman, Elon Musk… Les grands patrons de l'IA auditionnés par le Congrès américain le 9 février",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/mark-zuckerberg-sam-altman-elon-musk-les-grands-patrons-de-l-ia-auditionnes-par-le-congres-americain-le-9-fevrier_8348843.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel jour les patrons de Meta, Anthropic, OpenAI, SpaceX et Google seront-ils auditionnés par le Congrès américain sur l'IA ?",
+    "choix": [
+     "Le 2 février 2027",
+     "Le 9 février 2027",
+     "Le 16 février 2027",
+     "Le 9 mars 2027"
+    ],
+    "bonne": 1,
+    "explication": "L'audition est fixée au 9 février 2027 sur la régulation de l'IA. Elle réunit Zuckerberg, Amodei, Altman, Musk et Pichai.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-lecornu-vigipirate-maintenu-logement-tribune",
+  "titre": "Lecornu : Vigipirate maintenu et logement au cœur de la présidentielle",
+  "rubrique": "politique",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Le Premier ministre maintient les niveaux Vigipirate jusqu'à la présidentielle et plaide pour une loi logement avant la fin de l'hiver.",
+  "retenir": [
+   "Sébastien Lecornu maintient les niveaux actuels de Vigipirate jusqu'à la présidentielle.",
+   "Tribune publiée le 29 décembre 2026 dans Ouest-France sur la crise du logement.",
+   "Il veut le projet de loi logement voté « avant la fin de l'hiver »."
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Sébastien Lecornu"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : Sébastien Lecornu estime que la \"lutte contre la crise du logement\" doit être au cœur de la campagne présidentielle",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-estime-que-la-lutte-contre-la-crise-du-logement-doit-etre-au-c-ur-de-la-campagne-presidentielle_AD-202612290514.html"
+   },
+   {
+    "nom": "Europe 1 : Plan Vigipirate : Sébastien Lecornu maintient les niveaux d'alerte jusqu'à la présidentielle",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182"
+   },
+   {
+    "nom": "franceinfo : Sébastien Lecornu souhaite que la question du logement soit au cœur de la campagne présidentielle",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/sebastien-lecornu-souhaite-que-la-question-du-logement-soit-au-c-ur-de-la-campagne-presidentielle_8349005.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle décision Sébastien Lecornu a-t-il prise le 29 décembre 2026 sur les niveaux du plan Vigipirate ?",
+    "choix": [
+     "Les renforcer d'urgence",
+     "Les maintenir jusqu'à l'élection",
+     "Les abaisser en janvier",
+     "Les suspendre en février"
+    ],
+    "bonne": 1,
+    "explication": "Le Premier ministre maintient les niveaux actuels jusqu'à la présidentielle, sans renfort immédiat. Il veut aussi que la loi logement soit votée avant la fin de l'hiver.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Dans quel journal Sébastien Lecornu a-t-il publié une tribune sur la crise du logement le 29 décembre 2026 ?",
+    "choix": [
+     "Le Monde",
+     "Le Figaro",
+     "Ouest-France",
+     "Le Parisien"
+    ],
+    "bonne": 2,
+    "explication": "La tribune parue dans Ouest-France place la crise du logement au cœur de la campagne présidentielle. Le projet de loi n'avait pas trouvé de compromis.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-kevin-escoffier-renonce-appel",
+  "titre": "Kevin Escoffier renonce à faire appel de sa condamnation",
+  "rubrique": "societe",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Le navigateur, condamné mi-décembre à deux ans avec sursis pour agressions sexuelles, ne fait pas appel.",
+  "retenir": [
+   "Condamné mi-décembre 2026 à deux ans de prison avec sursis pour agressions sexuelles sur deux femmes.",
+   "Annonce le 29 décembre qu'il renonce à l'appel pour préserver ses proches.",
+   "Il avait contesté les accusations à l'audience."
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Kevin Escoffier"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html"
+   },
+   {
+    "nom": "franceinfo : Le navigateur Kevin Escoffier, condamné pour agressions sexuelles, renonce à faire appel",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/harcelement-sexuel/le-navigateur-kevin-escoffier-condamne-pour-agressions-sexuelles-renonce-a-faire-appel_8349056.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "20 Minutes : Kevin Escoffier ne fait pas appel de sa condamnation pour agressions sexuelles",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/justice/4272654-20261229-kevin-escoffier-fait-appel-condamnation-agressions-sexuelles"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À quelle peine le navigateur Kevin Escoffier a-t-il été condamné en décembre 2026 ?",
+    "choix": [
+     "Un an de prison ferme",
+     "Dix-huit mois avec sursis",
+     "Deux ans de prison avec sursis",
+     "Trois ans dont un ferme"
+    ],
+    "bonne": 2,
+    "explication": "Le skipper breton a été condamné mi-décembre à deux ans de prison avec sursis pour deux agressions sexuelles. Le 29 décembre, il a annoncé renoncer à faire appel pour préserver ses proches.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-lycee-conseils-discipline-dasen-decret",
+  "titre": "Lycée : les conseils de discipline peuvent être engagés par l'académie",
+  "rubrique": "societe",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Un décret permet au Dasen d'engager de lui-même un conseil de discipline ; les syndicats dénoncent une « escalade répressive ».",
+  "retenir": [
+   "Le directeur académique (Dasen) peut engager un conseil de discipline de sa propre initiative.",
+   "Décret du 29 décembre 2026, après les mouvements lycéens.",
+   "SE-UNSA : le texte « donne tout pouvoir » au directeur académique."
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Dasen",
+   "SE-UNSA"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Au lycée, les conseils de discipline peuvent désormais être engagés par l'académie",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/au-lycee-les-conseils-de-discipline-peuvent-desormais-etre-engages-par-lacademie-1265164"
+   },
+   {
+    "nom": "France Inter : Une \"escalade répressive\" selon les syndicats : les conseils de discipline engagés par les services académiques",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/les-conseils-de-discipline-peuvent-maintenant-etre-engages-par-les-services-academiques-8354638"
+   },
+   {
+    "nom": "franceinfo : Le décret qui modifie le cadre des conseils de discipline au lycée \"donne tout pouvoir\" aux représentants du ministère, dénonce un syndic",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/education/le-decret-qui-modifie-le-cadre-des-conseils-de-discipline-au-lycee-donne-tout-pouvoir-aux-representants-du-ministere-denonce-un-syndicat-enseignant_8348876.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui peut désormais engager de lui-même un conseil de discipline au lycée selon le décret du 29 décembre 2026 ?",
+    "choix": [
+     "Le directeur académique",
+     "Le maire du lycée",
+     "Le préfet du département",
+     "Le conseil régional"
+    ],
+    "bonne": 0,
+    "explication": "Le Dasen, représentant de l'Éducation nationale dans le département, peut désormais lancer la procédure. Les syndicats y voient une escalade répressive.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-migrants-morts-route-espagne-5700",
+  "titre": "Plus de 5 700 migrants morts en 2026 sur la route vers l'Espagne",
+  "rubrique": "international",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Selon l'ONG Caminando Fronteras, plus de 5 700 migrants sont morts en 2026 en tentant de rejoindre l'Espagne.",
+  "retenir": [
+   "Plus de 5 700 morts en 2026 contre environ 3 000 en 2025.",
+   "Route la plus meurtrière : de la Gambie aux îles Canaries.",
+   "Chiffres de l'ONG espagnole Caminando Fronteras, publiés le 29 décembre."
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Caminando Fronteras"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Le nombre de migrants morts en tentant de rejoindre l’Espagne depuis l’Afrique a presque doublé en un an",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/le-nombre-de-migrants-morts-en-tentant-de-rejoindre-lespagne-depuis-lafrique-a-presque-double-en-un-an-20261229_6LUKVOTMJVF3HBMVXPQULGLLT4/"
+   },
+   {
+    "nom": "France Inter : Plus de 5700 migrants sont morts en mer cette année en tentant de rejoindre l'Espagne depuis l'Afrique",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/plus-de-5700-migrants-sont-morts-en-mer-cette-annee-en-tentant-de-rejoindre-l-espagne-depuis-l-afrique-3100051"
+   },
+   {
+    "nom": "20 Minutes : Plus de 5.700 migrants morts en tentant de rejoindre l’Espagne, deux fois plus qu’en 2025",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/espagne/4272609-20261229-plus-5-700-migrants-morts-tentant-rejoindre-espagne-deux-fois-plus-2025"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de migrants sont morts en 2026 en tentant de rejoindre l'Espagne, selon l'ONG Caminando Fronteras ?",
+    "choix": [
+     "Plus de 3 000",
+     "Plus de 4 200",
+     "Plus de 5 700",
+     "Plus de 7 100"
+    ],
+    "bonne": 2,
+    "explication": "L'ONG espagnole compte plus de 5 700 morts en 2026, contre environ 3 000 en 2025. La traversée entre la Gambie et les îles Canaries est la plus meurtrière.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-publicite-virtuelle-retransmissions-sport-1er-janvier",
+  "titre": "Publicité virtuelle dans les retransmissions sportives dès le 1er janvier",
+  "rubrique": "medias",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Une expérimentation permettra aux diffuseurs d'insérer numériquement de la publicité dans les images de compétitions sportives.",
+  "retenir": [
+   "Début de l'expérimentation : 1er janvier 2027.",
+   "Publicité insérée numériquement dans les images des caméras.",
+   "Concerne plusieurs compétitions sportives françaises."
+  ],
+  "contexte": "Seul le titre et le résumé de Libération ont été lus (page bloquée) : détails à recouper.",
+  "acteurs": [
+   "Diffuseurs"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Début de l'expérimentation"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Libération : De la «publicité virtuelle» dans les retransmissions du sport français à partir du 1er janvier",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/medias/de-la-publicite-virtuelle-dans-les-retransmissions-du-sport-francais-a-partir-du-1er-janvier-20261229_OLY346LV2RCOTHYHQ7VY6SEN5Q/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À partir de quelle date l'insertion numérique de publicité dans les retransmissions sportives françaises est-elle expérimentée ?",
+    "choix": [
+     "Le 1er janvier 2027",
+     "Le 1er février 2027",
+     "Le 1er mars 2027",
+     "Le 1er septembre 2027"
+    ],
+    "bonne": 0,
+    "explication": "L'expérimentation démarre le 1er janvier 2027 pour plusieurs compétitions sportives françaises. Elle permet aux diffuseurs d'ajouter de la publicité virtuelle dans les images captées par les caméras.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-29-tf1-plus-feed-vertical-publicite-2027",
+  "titre": "TF1+ : le feed vertical ouvert à la publicité en 2027",
+  "rubrique": "medias",
+  "date": "2026-12-29",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "TF1 Pub ouvre le feed vertical de TF1+ à la publicité en 2027 ; 75 % des campagnes sont opérées en CTV.",
+  "retenir": [
+   "Format ouvert aux annonceurs en 2027 : le feed vertical de TF1+.",
+   "75 % des campagnes sont opérées en télévision connectée (CTV).",
+   "TF1 Pub a dévoilé sa feuille de route 2027."
+  ],
+  "contexte": "Seul le titre CB News a été lu : à recouper.",
+  "acteurs": [
+   "TF1 Pub",
+   "TF1+"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "CB News : TF1+ : feed vertical ouvert à la publicité en 2027, 75% des campagnes opérées en CTV",
+    "type": "web",
+    "url": "https://www.cbnews.fr/medias/tf1-feed-vertical-ouvert-publicite-2027-75-campagnes-operees-ctv"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel format de TF1+ sera ouvert à la publicité en 2027 ?",
+    "choix": [
+     "Le feed vertical",
+     "Les podcasts",
+     "Le mode hors-ligne",
+     "Les directs sportifs"
+    ],
+    "bonne": 0,
+    "explication": "TF1 Pub ouvre le feed vertical de TF1+ aux annonceurs en 2027. Selon CB News, 75 % des campagnes sont opérées en télévision connectée (CTV), d'après le titre lu.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
   "id": "2026-12-28-presidentielle-le-pen-favorite-cassation-4-mars",
   "titre": "Présidentielle 2027 : Marine Le Pen favorite, son pourvoi examiné le 4 mars",
   "rubrique": "politique",
