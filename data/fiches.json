@@ -1,5 +1,523 @@
 [
  {
+  "id": "2026-12-30-secteur-3-ordonnances-non-remboursees",
+  "titre": "Santé : dès le 1er janvier, les prescriptions des médecins de secteur 3 ne seront plus remboursées",
+  "rubrique": "societe",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Un décret publié le 29 décembre 2026 au Journal officiel met fin au remboursement des prescriptions des médecins de « secteur 3 », non conventionnés avec l'Assurance maladie.",
+  "retenir": [
+   "Décret publié mardi 29 décembre 2026 au Journal officiel",
+   "Concerne les médecins de « secteur 3 », non conventionnés avec l'Assurance maladie",
+   "À partir du 1er janvier : médicaments, examens, radios, actes paramédicaux et soins infirmiers prescrits ne sont plus remboursés"
+  ],
+  "contexte": "Mesure du gouvernement entrant en vigueur au 1er janvier 2027. Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Assurance maladie",
+   "Médecins de secteur 3",
+   "Journal officiel"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Fin du remboursement des prescriptions du secteur 3"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Au 1er janvier, les ordonnances des médecins non-conventionnés ne seront plus remboursées",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sante/au-1er-janvier-les-ordonnances-des-medecins-non-conventionnes-ne-seront-plus-remboursees-1265494"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quels médecins voient leurs prescriptions cesser d'être remboursées à partir du 1er janvier 2027, selon un décret publié le 29 décembre 2026 ?",
+    "choix": [
+     "Les médecins de secteur 3, non conventionnés",
+     "Les médecins de secteur 2 à honoraires libres",
+     "Les médecins retraités en cumul emploi-retraite",
+     "Les médecins remplaçants"
+    ],
+    "bonne": 0,
+    "explication": "Le décret publié au Journal officiel vise les médecins de « secteur 3 », non conventionnés avec l'Assurance maladie. Médicaments, radios, soins infirmiers et actes paramédicaux qu'ils prescrivent ne seront plus remboursés.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-google-vol-code-gemini-4",
+  "titre": "Google : un pirate a copié le code de deux modèles d'IA Gemini 4",
+  "rubrique": "sciences",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Google révèle le 29 décembre 2026 une cyberattaque survenue à Noël : un pirate a copié du code de deux modèles Gemini 4. L'entreprise travaille avec le FBI.",
+  "retenir": [
+   "Cyberattaque à Noël, révélée par Google le mardi 29 décembre 2026",
+   "Deux modèles touchés : Gemini 4 Hydrogen et Gemini 4 Charbon (franceinfo)",
+   "Faille : « une vulnérabilité impliquant un identifiant d'employé », dans un espace en ligne isolé réservé aux tests (Le Monde)",
+   "Google travaille avec le FBI ; incident déclaré « important » en Bourse"
+  ],
+  "contexte": "Cyberattaque visant les secrets de fabrication de l'IA du groupe. Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Google",
+   "Alphabet",
+   "FBI",
+   "Gemini 4"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Google : Le géant de la tech victime d’une cyberattaque visant les secrets de fabrication de son IA",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/high-tech/4272657-20261230-google-geant-tech-victime-cyberattaque-visant-secrets-fabrication-ia"
+   },
+   {
+    "nom": "franceinfo : Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/google/google-annonce-qu-un-pirate-a-copie-des-secrets-de-fabrication-de-son-ia_8349113.html"
+   },
+   {
+    "nom": "Le Monde : Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Avec quelle agence américaine Google travaille-t-il pour identifier l'auteur du vol de code de ses modèles Gemini 4, révélé le 29 décembre 2026 ?",
+    "choix": [
+     "Le FBI",
+     "La CIA",
+     "La NSA",
+     "La CISA"
+    ],
+    "bonne": 0,
+    "explication": "Google a indiqué travailler avec le FBI après le vol de code de deux modèles Gemini 4. L'intrus a exploité une vulnérabilité liée à un identifiant d'employé pour entrer dans un espace de test isolé.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-congo-mokoko-okombi-salissa-liberes",
+  "titre": "Congo-Brazzaville : les opposants Mokoko et Okombi Salissa libérés après une grâce présidentielle",
+  "rubrique": "international",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": true,
+  "resume": "Deux figures de l'opposition, le général Jean-Marie Michel Mokoko et André Okombi Salissa, sont libérés le 29 décembre 2026, graciés par Denis Sassou Nguesso.",
+  "retenir": [
+   "Libération annoncée mardi 29 décembre 2026 : Jean-Marie Michel Mokoko (ex-chef d'état-major) et André Okombi Salissa (ex-ministre)",
+   "Grâce du président Denis Sassou Nguesso (Le Monde)",
+   "Condamnés à 20 ans de prison en 2018 et 2019",
+   "Détenus depuis juin 2016 (Mokoko) et janvier 2017 (Okombi Salissa) ; candidats à la présidentielle de 2016"
+  ],
+  "contexte": "Source principale : AFP, via France 24, Le Monde et RFI. Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Jean-Marie Michel Mokoko",
+   "André Okombi Salissa",
+   "Denis Sassou Nguesso",
+   "Congo-Brazzaville"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "France 24 : Congo-Brazzaville : deux figures de l'opposition, Mokoko et Okombi Salissa, libérées",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison"
+   },
+   {
+    "nom": "Le Monde : Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
+   },
+   {
+    "nom": "RFI : Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel président a gracié les opposants Jean-Marie Michel Mokoko et André Okombi Salissa, libérés le 29 décembre 2026 au Congo-Brazzaville ?",
+    "choix": [
+     "Faure Gnassingbé",
+     "Denis Sassou Nguesso",
+     "Félix Tshisekedi",
+     "Paul Biya"
+    ],
+    "bonne": 1,
+    "explication": "Les deux opposants ont été libérés après une grâce de Denis Sassou Nguesso, président du Congo-Brazzaville. Ils étaient détenus depuis 2016 et 2017.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "À combien d'années de prison Jean-Marie Michel Mokoko et André Okombi Salissa avaient-ils été condamnés en 2018 et 2019 avant leur libération du 29 décembre 2026 ?",
+    "choix": [
+     "Dix ans",
+     "Quinze ans",
+     "Vingt ans",
+     "Vingt-cinq ans"
+    ],
+    "bonne": 2,
+    "explication": "Les deux opposants avaient été condamnés à vingt ans de prison, en 2018 et 2019. Tous deux avaient été candidats à la présidentielle de 2016 avant d'être graciés.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-listeria-saumon-fume-capitaine-cook-intermarche",
+  "titre": "Listeria : Intermarché rappelle un lot de saumon fumé Capitaine Cook",
+  "rubrique": "societe",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Rappel Conso annonce le 29 décembre 2026 le rappel d'un lot de saumon fumé Capitaine Cook vendu chez Intermarché dans toute la France, pour présence possible de Listeria.",
+  "retenir": [
+   "Rappel annoncé mardi 29 décembre 2026 par Rappel Conso",
+   "Produit : saumon fumé de marque Capitaine Cook, vendu chez Intermarché dans toute la France",
+   "Lot 34753B27, vendu du 2 au 18 décembre",
+   "Consommateurs invités à rapporter le produit en magasin ; symptômes : fièvre, courbatures"
+  ],
+  "contexte": "Rappel de produit lié à la bactérie Listeria. Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Intermarché",
+   "Capitaine Cook",
+   "Rappel Conso"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Listeria : Intermarché rappelle un lot de saumon fumé vendu dans toute la France",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/consommation/4272674-20261230-listeria-intermarche-rappelle-lot-saumon-fume-vendu-toute-france"
+   },
+   {
+    "nom": "BFMTV : Ce saumon fumé vendu chez Intermarché contient de la listeria et peut vous provoquer fièvre et courbatures",
+    "type": "tv",
+    "url": "https://rmc.bfmtv.com/conso/alimentation/rappels-de-lots/ce-saumon-fume-vendu-chez-intermarche-contient-de-la-listeria-et-peut-vous-provoquer-fievre-et-courbatures_AN-202612300019.html"
+   },
+   {
+    "nom": "TF1 Info : Rappel produit : ne consommez pas ce saumon fumé vendu pendant les fêtes, il présente un risque de listériose",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/rappel-produit-ne-consommez-pas-ce-saumon-fume-vendu-pendant-les-fetes-il-presente-un-risque-de-listeriose-2485481.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle marque de saumon fumé vendue chez Intermarché fait l'objet d'un rappel pour risque de Listeria annoncé le 29 décembre 2026 ?",
+    "choix": [
+     "Saumon fumé Capitaine Cook",
+     "Saumon fumé Labeyrie",
+     "Saumon fumé Delpierre",
+     "Saumon fumé Mowi"
+    ],
+    "bonne": 0,
+    "explication": "Rappel Conso a annoncé le rappel du lot 34753B27 de saumon fumé Capitaine Cook, vendu du 2 au 18 décembre. Les clients sont invités à le rapporter en magasin.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-snep-bilan-musical-2026-plk-disiz-theodora",
+  "titre": "Musique : le Snep dévoile les plus gros succès de 2026, le rap français en tête",
+  "rubrique": "culture",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Le Snep publie le 30 décembre 2026 son bilan de l'année : PLK et le duo Disiz et Theodora au sommet, huit albums français dans le top 10.",
+  "retenir": [
+   "Bilan dévoilé mercredi 30 décembre 2026 par le Snep (Syndicat national de l'édition phonographique)",
+   "Huit albums français parmi les dix albums les plus écoutés de 2026",
+   "PLK et le duo Disiz et Theodora au sommet ; Nono La Grinta et Gims cités",
+   "Rap français omniprésent, peu de place pour les artistes internationaux"
+  ],
+  "contexte": "Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Snep",
+   "PLK",
+   "Disiz",
+   "Theodora",
+   "Nono La Grinta",
+   "Gims"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : PLK, Theodora, Gims... Quels sont les plus gros succès musicaux de l'année 2026 en France?",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/culture/musique/plk-theodora-gims-quels-sont-les-plus-gros-succes-musicaux-de-l-annee-2026-en-france_AN-202612300030.html"
+   },
+   {
+    "nom": "franceinfo : Disiz et Theodora, Nono La Grinta, PLK... Découvrez les titres les plus écoutés en France en 2026",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/culture/musique/la-production-musicale-francaise-confirme-son-ancrage-en-2026-avec-huit-albums-tricolores-parmi-les-dix-les-plus-ecoutes_8349071.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien d'albums français figurent dans le top 10 des albums les plus écoutés de 2026 selon le bilan du Snep publié le 30 décembre ?",
+    "choix": [
+     "Six",
+     "Sept",
+     "Huit",
+     "Neuf"
+    ],
+    "bonne": 2,
+    "explication": "Le Snep compte huit albums français parmi les dix les plus écoutés de 2026. PLK et le duo Disiz et Theodora dominent le bilan, avec un rap français très présent.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quelle organisation a dévoilé le 30 décembre 2026 le bilan des plus gros succès musicaux de l'année en France ?",
+    "choix": [
+     "La Sacem",
+     "Le Snep",
+     "Le CNM",
+     "La SCPP"
+    ],
+    "bonne": 1,
+    "explication": "Le Snep, syndicat national de l'édition phonographique, a publié son bilan de l'année. Il met en avant PLK et le duo Disiz et Theodora.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-reglement-europeen-anti-deforestation-en-vigueur",
+  "titre": "Le règlement européen contre la déforestation entre en vigueur le 30 décembre 2026",
+  "rubrique": "environnement",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "Le règlement européen anti-déforestation s'applique à partir du 30 décembre 2026 : plus de vente en Europe de produits issus de terres déforestées.",
+  "retenir": [
+   "Entrée en vigueur le 30 décembre 2026",
+   "Produits concernés : café, cacao, bœuf, huile de palme, soja, caoutchouc, bois",
+   "Ces matières représentent 93 % de la déforestation importée en Europe (TF1 Info)",
+   "Doit protéger plus de 200 000 hectares boisés par an (Libération)"
+  ],
+  "contexte": "Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Union européenne",
+   "Commission européenne"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-30",
+    "label": "Entrée en vigueur du règlement"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Libération : Après des années de labeur, le règlement européen anti-déforestation entre en vigueur : «Une formidable avancée pour les",
+    "type": "presse",
+    "url": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/"
+   },
+   {
+    "nom": "TF1 Info : Café, cacao, bœuf… S'ils sont issus de la déforestation, ces produits ne pourront plus être vendus en Europe",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/environnement-ecologie/cafe-cacao-boeuf-s-ils-sont-issus-de-terres-deforestees-ces-produits-ne-pourront-plus-etre-vendus-en-europe-2485413.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle part de la déforestation importée par l'Europe représentent les matières premières visées par le règlement entré en vigueur le 30 décembre 2026 ?",
+    "choix": [
+     "63 %",
+     "73 %",
+     "83 %",
+     "93 %"
+    ],
+    "bonne": 3,
+    "explication": "Café, cacao, bœuf, palme, soja, caoutchouc et bois représentent 93 % de la déforestation importée en Europe. Le texte interdit leur vente s'ils sont issus de terres déforestées.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Quel produit figure parmi ceux dont la vente est interdite en Europe s'ils sont issus de la déforestation, selon le règlement du 30 décembre 2026 ?",
+    "choix": [
+     "Le cacao",
+     "Le thé",
+     "Le sucre de canne",
+     "Le coton"
+    ],
+    "bonne": 0,
+    "explication": "Le règlement vise le cacao, le café, le bœuf, la palme, le soja, le caoutchouc et le bois. Le thé, le sucre et le coton n'y figurent pas dans les listes citées par les médias.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-coree-nord-vol-7-milliards-cryptomonnaies",
+  "titre": "Cryptomonnaies : Séoul accuse Pyongyang d'avoir volé 7 milliards de dollars en 2026",
+  "rubrique": "international",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "La Corée du Sud accuse la Corée du Nord d'avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record.",
+  "retenir": [
+   "Bilan annoncé le 29-30 décembre 2026 : 7 milliards de dollars volés, un record",
+   "Chiffre tiré du rapport annuel des renseignements sud-coréens (RFI)",
+   "Cas marquant : le piratage de Binance (Le Monde)",
+   "Le FBI accuse Pyongyang de cibler les employés du secteur crypto et Web3"
+  ],
+  "contexte": "Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Corée du Nord",
+   "Corée du Sud",
+   "FBI",
+   "Binance"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : La Corée du Sud accuse la Corée du Nord d’avoir volé 7 milliards de dollars en cryptomonnaies en 2026, un record",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html"
+   },
+   {
+    "nom": "RFI : L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-l-ann%C3%A9e-2026-marqu%C3%A9e-par-un-record-de-vols-de-cryptomonnaies-par-des-hackers-nord-cor%C3%A9ens"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel montant de cryptomonnaies la Corée du Sud accuse-t-elle la Corée du Nord d'avoir volé en 2026, un record ?",
+    "choix": [
+     "2 milliards de dollars",
+     "4 milliards de dollars",
+     "7 milliards de dollars",
+     "12 milliards de dollars"
+    ],
+    "bonne": 2,
+    "explication": "Les renseignements sud-coréens évaluent à 7 milliards de dollars les vols de cryptomonnaies attribués à Pyongyang en 2026. Le piratage de Binance figure parmi les cas les plus spectaculaires.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-you-can-see-everything-elizabeth-holmes-documentaire",
+  "titre": "Cinéma : « You Can See Everything », le vrai-faux documentaire sur Elizabeth Holmes, sort en France",
+  "rubrique": "culture",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "« You Can See Everything », de Nathan Fielder et Lance Oppenheim, plonge dans l'univers d'Elizabeth Holmes. Sortie française le 30 décembre 2026.",
+  "retenir": [
+   "Sortie française le 30 décembre 2026",
+   "Réalisateurs : Nathan Fielder et Lance Oppenheim",
+   "Sujet : Elizabeth Holmes, fondatrice de Theranos, condamnée à plus de onze ans de prison, incarcérée depuis 2023",
+   "Tournage 34 jours avant son incarcération (Le Monde)",
+   "Nathan Fielder, « entertainer de l'année 2026 » selon le Time, pressenti aux Oscars (Libération)"
+  ],
+  "contexte": "Phénomène aux États-Unis. Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Nathan Fielder",
+   "Lance Oppenheim",
+   "Elizabeth Holmes",
+   "Theranos"
+  ],
+  "echeances": [
+   {
+    "date": "2026-12-30",
+    "label": "Sortie française"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Une série, un documentaire et maintenant un film... A-t-on encore des choses à apprendre sur Elizabeth Holmes ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/cinema/oscars/4271119-20261229-serie-documentaire-maintenant-film-encore-choses-apprendre-elizabeth-holmes"
+   },
+   {
+    "nom": "BFMTV : Pourquoi tout le monde parle du documentaire \"You Can See Everything\" sur Elizabeth Holmes, cette ex-star de la tech' co",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-pourquoi-tout-le-monde-parle-du-documentaire-you-can-see-everything-sur-elizabeth-holmes-cette-ex-star-de-la-tech-condamnee-a-11-ans-de-prison_VN-202612300039.html"
+   },
+   {
+    "nom": "Le Monde : « You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html"
+   },
+   {
+    "nom": "Libération : «You Can See Everything», «9 Temples vers le ciel», «les Cœurs affamés»… Nos critiques des sorties cinéma de la semaine",
+    "type": "presse",
+    "url": "https://www.liberation.fr/culture/cinema/you-can-see-everything-9-temples-vers-le-ciel-les-coeurs-affames-nos-critiques-des-sorties-cinema-de-la-semaine-20261230_WMEBJE6WTNDVZCEZAHONPPC5LM/"
+   },
+   {
+    "nom": "franceinfo : (Re)voir la série \"The Dropout\" avant ou après \"You Can See Everything\" ? Deux Elizabeth Holmes qui n'ont rien à voir",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/culture/series/re-voir-la-serie-the-dropout-avant-ou-apres-you-can-see-everything-deux-elizabeth-holmes-qui-n-ont-rien-a-voir_8347460.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle start-up Elizabeth Holmes avait-elle fondée, sujet du film « You Can See Everything » sorti en France le 30 décembre 2026 ?",
+    "choix": [
+     "Theranos",
+     "Nikola",
+     "WeWork",
+     "FTX"
+    ],
+    "bonne": 0,
+    "explication": "Elizabeth Holmes a fondé Theranos et a été condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs. Elle est incarcérée depuis 2023.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Qui a réalisé « You Can See Everything », sorti en France le 30 décembre 2026 ?",
+    "choix": [
+     "Nathan Fielder et Lance Oppenheim",
+     "Adam McKay et Charles Ferguson",
+     "Alex Gibney et Errol Morris",
+     "Nathan Fielder et Adam Curtis"
+    ],
+    "bonne": 0,
+    "explication": "Le film est signé Nathan Fielder et Lance Oppenheim. Fielder, élu entertainer de l'année 2026 par le Time, est pressenti dans la course aux Oscars.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-virtual-regatta-cyberattaque-donnees-joueurs",
+  "titre": "Jeu vidéo : Virtual Regatta victime d'une cyberattaque, données de joueurs copiées",
+  "rubrique": "sciences",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-30",
+  "croise": false,
+  "resume": "L'éditeur du jeu de navigation Virtual Regatta annonce une cyberattaque survenue entre dimanche et lundi : adresses mail, pseudos et pays des joueurs ont été copiés.",
+  "retenir": [
+   "Cyberattaque entre dimanche 27 et lundi 28 décembre 2026",
+   "Données copiées : adresses mail, pseudos, pays d'origine des joueurs",
+   "Annonce de l'éditeur relayée par franceinfo le 29 décembre"
+  ],
+  "contexte": "Une seule source consultée (franceinfo) ; à recouper. Rédigé à partir des titres et résumés des médias ; pages non relues en entier.",
+  "acteurs": [
+   "Virtual Regatta"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "franceinfo : Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel jeu vidéo de navigation a subi une cyberattaque entre le 27 et le 28 décembre 2026, avec copie des adresses mail et pseudos des joueurs ?",
+    "choix": [
+     "Virtual Regatta",
+     "Sailing Champion",
+     "Sea of Thieves",
+     "Tacticat Sailing"
+    ],
+    "bonne": 0,
+    "explication": "L'éditeur de Virtual Regatta a signalé la copie des adresses mail, pseudos et pays d'origine des joueurs. L'attaque a eu lieu entre dimanche et lundi.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
   "id": "2026-12-29-cuba-frappes-americaines-conseil-securite-onu",
   "titre": "Cuba : frappe américaine sur La Havane, le Conseil de sécurité de l'ONU se réunit en urgence",
   "rubrique": "international",
