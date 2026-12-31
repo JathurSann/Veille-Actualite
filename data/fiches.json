@@ -1,5 +1,188 @@
 [
  {
+  "id": "2026-12-31-tempete-eric-1er-janvier-2027",
+  "titre": "Tempête Eric : vigilance orange et trains supprimés le 1er janvier",
+  "rubrique": "environnement",
+  "date": "2026-12-31",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "La tempête Eric traverse l'Ouest de la France le 1er janvier 2027, avec des rafales jusqu'à 130 km/h. Des TER sont supprimés.",
+  "retenir": [
+   "Tempête Eric attendue vendredi 1er janvier 2027",
+   "Rafales jusqu'à 130 km/h entre la Bretagne et le Cotentin (140 km/h sur certaines côtes selon BFMTV)",
+   "Six départements en vigilance orange vent et pluie-inondation (BFMTV)",
+   "Suppressions préventives de TER en Bretagne et Normandie ; bains du Nouvel An annulés"
+  ],
+  "contexte": "Neige possible à basse altitude dans le Nord et le Nord-Est. Les chiffres de rafales varient selon les médias (110 à 140 km/h).",
+  "acteurs": [
+   "Météo-France",
+   "SNCF",
+   "Predict Services"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Passage de la tempête Eric"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Météo : À quoi s’attendre avec la tempête Eric, prévue vendredi dans une grande partie de ",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4272772-20261230-meteo-quoi-attendre-tempete-eric-prevue-vendredi-grande-partie-france"
+   },
+   {
+    "nom": "Le Monde : La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une ",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html"
+   },
+   {
+    "nom": "BFMTV : Tempête Éric: des rafales de vent jusqu'à 130 km/h attendues en Bretagne",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-tempete-eric-des-rafales-de-vent-jusqu-a-130-km-h-attendues-en-bretagne_VN-202612310048.html"
+   },
+   {
+    "nom": "Europe 1 : Tempête Éric : des trains régionaux supprimés le 1er janvier",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/tempete-eric-des-trains-regionaux-supprimes-le-1er-janvier-1266109"
+   },
+   {
+    "nom": "Sud Radio : Tempête Eric : la SNCF supprime des trains, des bains du Nouvel An annulés",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/la-tempete-eric-attendue-vendredi-des-trains-deja-supprimes"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel prénom porte la tempête annoncée pour le 1er janvier 2027 sur l'Ouest de la France ?",
+    "choix": [
+     "Eric",
+     "Fabien",
+     "Goran",
+     "Hermann"
+    ],
+    "bonne": 0,
+    "explication": "La tempête Eric doit traverser l'Ouest de la France le 1er janvier 2027. Elle apporte des rafales jusqu'à 130 km/h et des suppressions de trains TER.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-crans-montana-un-an-apres-incendie",
+  "titre": "Crans-Montana : un an après l'incendie du Constellation",
+  "rubrique": "societe",
+  "date": "2026-12-31",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "Un an après l'incendie du bar Le Constellation à Crans-Montana (Suisse), les familles et les autorités se recueillent. Le drame a fait 41 morts.",
+  "retenir": [
+   "Incendie du bar Le Constellation, soir du réveillon 2025",
+   "41 morts et 115 blessés",
+   "L'enquête a pointé mousse insonorisante, bougies et issue de secours",
+   "Contrôles de sécurité incendie renforcés en Suisse"
+  ],
+  "contexte": "Des victimes et familles attendent encore des réponses de la justice. Une victime s'est vu refuser une aide d'urgence de 65 000 euros (franceinfo).",
+  "acteurs": [
+   "Le Constellation",
+   "Crans-Montana",
+   "Mélanie Van de Velde"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : \"Maintenant, j'aime beaucoup plus la vie qu'avant\": Bachar, 18 ans, rescapé de l'incendie ",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/police-justice/video-maintenant-j-aime-beaucoup-plus-la-vie-qu-avant-bachar-18-ans-rescape-de-l-incendie-de-crans-montana-temoigne-un-an-apres-les-faits_VN-202612310037.html"
+   },
+   {
+    "nom": "Libération : Mélanie Van de Velde, grande brûlée, raconte sa vie après l’incendie de Crans-Montana : «J",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/un-an-apres-lincendie-de-crans-montana-melanie-van-de-velde-grande-brulee-raconte-sa-nouvelle-vie-javais-peur-deffrayer-ma-fille-avec-mes-cicatrices-20261231_MY5X4CV5HVDENC6QAXQWN7YC2Y/"
+   },
+   {
+    "nom": "Ouest-France : Incendie du Nouvel an à Crans-Montana : mousse insonorisante, bougies, issue de secours… T",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/faits-divers/incendie/incendie-du-nouvel-an-a-crans-montana-mousse-insonorisante-bougies-issue-de-secours-tout-ce-que-lenquete-a-revele-au-fil-de-lannee-0212c16a-fd29-11f1-a606-fb5dc38b9a4b"
+   },
+   {
+    "nom": "RFI : En Suisse, un an après le drame de Crans-Montana, des contrôles sécurité incendie renforcé",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/podcasts/reportage-international/20261230-en-suisse-un-an-apr%C3%A8s-le-drame-de-crans-montana-des-contr%C3%B4les-s%C3%A9curit%C3%A9-incendie-renforc%C3%A9s"
+   },
+   {
+    "nom": "RMC : \"Un cauchemar qui revient toujours\": un an après le drame du Crans-Montana, l'émotion est ",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/international/un-cauchemar-qui-revient-toujours-un-an-apres-le-drame-du-crans-montana-l-emotion-est-toujours-palpable_AV-202612300373.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de personnes sont mortes dans l'incendie du bar Le Constellation à Crans-Montana lors du réveillon 2025 ?",
+    "choix": [
+     "41",
+     "38",
+     "47",
+     "52"
+    ],
+    "bonne": 0,
+    "explication": "L'incendie du Constellation a fait 41 morts et 115 blessés. L'enquête a pointé notamment la mousse insonorisante, des bougies et l'issue de secours.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-roubache-demission-gouvernement",
+  "titre": "Sabrina Roubache démissionne du gouvernement",
+  "rubrique": "politique",
+  "date": "2026-12-31",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "La ministre déléguée à l'Apprentissage, Sabrina Roubache, a démissionné le 30 décembre. Son départ est effectif jeudi 31.",
+  "retenir": [
+   "Démission acceptée par Emmanuel Macron",
+   "Ministre déléguée à l'Enseignement professionnel et à l'Apprentissage",
+   "Dix mois après son retour au gouvernement",
+   "Elle retourne à son métier de cheffe d'entreprise"
+  ],
+  "contexte": "Proche d'Emmanuel Macron et de son épouse. Le successeur n'était pas connu dans les sources lues.",
+  "acteurs": [
+   "Sabrina Roubache",
+   "Emmanuel Macron"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Frappes sur Cuba : « Un prétexte grotesque »… Trump a sans doute menti pour faire la guerr",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4272613-20261230-frappes-cuba-pretexte-grotesque-trump-doute-menti-faire-guerre-premier"
+   },
+   {
+    "nom": "Europe 1 : Sabrina Roubache a présenté sa démission",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/gouvernement-la-ministre-deleguee-chargee-de-lapprentissage-sabrina-roubache-a-presente-sa-demission-1266286"
+   },
+   {
+    "nom": "TF1 Info : Sabrina Roubache démissionne du gouvernement",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/sabrina-roubache-ministre-deleguee-chargee-de-l-apprentissage-demissionne-du-gouvernement-2485673.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle ministre déléguée a démissionné du gouvernement le 30 décembre 2026 ?",
+    "choix": [
+     "Sabrina Roubache",
+     "Annie Genevard",
+     "Aurore Bergé",
+     "Rachida Dati"
+    ],
+    "bonne": 0,
+    "explication": "Sabrina Roubache, chargée de l'Enseignement professionnel et de l'Apprentissage, a démissionné dix mois après son retour au gouvernement. Elle retourne à son métier de cheffe d'entreprise.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
   "id": "2026-12-30-secteur-3-ordonnances-non-remboursees",
   "titre": "Santé : dès le 1er janvier, les prescriptions des médecins de secteur 3 ne seront plus remboursées",
   "rubrique": "societe",
@@ -513,6 +696,504 @@
     ],
     "bonne": 0,
     "explication": "L'éditeur de Virtual Regatta a signalé la copie des adresses mail, pseudos et pays d'origine des joueurs. L'attaque a eu lieu entre dimanche et lundi.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-conseil-constitutionnel-budget-2027-taxe-lapin",
+  "titre": "Budget 2027 : le Conseil constitutionnel valide l'essentiel, censure la « taxe lapin »",
+  "rubrique": "politique",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "Le 30 décembre, le Conseil constitutionnel a validé l'essentiel du budget de l'État et de la Sécu 2027. Il a censuré la « taxe lapin ».",
+  "retenir": [
+   "Décision rendue mercredi 30 décembre 2026 sur le PLF et le PLFSS 2027 (11 recours déposés)",
+   "« Taxe lapin » : pénalité pour les rendez-vous médicaux non honorés, censurée",
+   "Validé : durcissement de la fiscalité des indemnités de rupture du contrat de travail, avec rétroactivité",
+   "La France aura un budget au 31 décembre"
+  ],
+  "contexte": "Les recours venaient de partis politiques et du gouvernement. L'essentiel du texte a été jugé conforme, loin des attentes de la gauche.",
+  "acteurs": [
+   "Conseil constitutionnel",
+   "Sébastien Lecornu"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Entrée en vigueur des mesures du budget"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Le Conseil constitutionnel valide le budget de l’État et de la Sécu, la « taxe Lapin » cen",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4272818-20261230-conseil-constitutionnel-valide-budget-etat-secu-taxe-lapin-censuree"
+   },
+   {
+    "nom": "Le Monde : Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 ",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/article/2026/12/30/budget-2027-le-conseil-constitutionnel-valide-quasi-integralement-la-copie-du-gouvernement_6826639_823448.html"
+   },
+   {
+    "nom": "Libération : Budget de la Sécu : le Conseil constitutionnel valide l’essentiel du texte mais retoque la",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/sante/budget-de-la-secu-le-conseil-constitutionnel-valide-lessentiel-du-texte-mais-retoque-la-taxe-lapin-20261230_LT4LTC2RMBAL5NC6UQ43JQC3VQ/"
+   },
+   {
+    "nom": "BFMTV : Indemnisation des victimes des essais nucléaires français: l'essentiel de la loi validé pa",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/societe/indemnisation-des-victimes-des-essais-nucleaires-francais-l-essentiel-de-la-loi-valide-par-le-conseil-constitutionnel_AD-202612300545.html"
+   },
+   {
+    "nom": "RFI : France: le Conseil constitutionnel valide l'essentiel du budget de l'État pour 2027",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20261230-france-le-conseil-constitutionnel-valide-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle mesure le Conseil constitutionnel a-t-il censurée le 30 décembre 2026 dans le budget de la Sécurité sociale 2027 ?",
+    "choix": [
+     "La « taxe lapin » sur les rendez-vous médicaux non honorés",
+     "La hausse de la taxe sur les mutuelles",
+     "Le doublement des franchises médicales",
+     "Le gel des pensions de retraite"
+    ],
+    "bonne": 0,
+    "explication": "Le Conseil constitutionnel a censuré la « taxe lapin », pénalité pour les patients qui ne honorent pas leurs rendez-vous médicaux. Il a validé l'essentiel des budgets de l'État et de la Sécu 2027, dont le durcissement de la fiscalité des indemnités de rupture.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-cyberattaques-lecornu-vague-sans-precedent",
+  "titre": "Cyberattaques : Lecornu veut accélérer la sécurisation de l'État",
+  "rubrique": "societe",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "Le 30 décembre, Sébastien Lecornu a évoqué une vague de cyberattaques « sans précédent » et promis d'accélérer la sécurisation des sites de l'État.",
+  "retenir": [
+   "Sites de l'Assemblée nationale et des élections législatives piratés dans la nuit",
+   "Cadastre et ministère de l'Intérieur déjà touchés",
+   "Google : vol de secrets de son IA Gemini (modèles Hydrogen et Carbon) les 24-25 décembre",
+   "Service de paiement des amendes (Antai) de nouveau opérationnel"
+  ],
+  "contexte": "Le hacker a prévenu qu'il prévoit d'en publier d'autres. Le coût d'une attaque a drastiquement diminué (franceinfo).",
+  "acteurs": [
+   "Sébastien Lecornu",
+   "Assemblée nationale",
+   "Google"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cyberattaques : Peut-on se faire indemniser pour le vol de nos données personnelles ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4272447-20261230-cyberattaques-peut-faire-indemniser-vol-donnees-personnelles"
+   },
+   {
+    "nom": "Europe 1 : Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer»",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986"
+   },
+   {
+    "nom": "France 24 : Cyberattaques : la France à la merci des pirates ?",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261230-cyberattaques-la-france-%C3%A0-la-merci-des-pirates"
+   },
+   {
+    "nom": "TF1 Info : Cyberattaques : Sébastien Lecornu veut \"accélérer\" la sécurisation de l'État face à une va",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/societe/cyberattaques-sebastien-lecornu-veut-accelerer-la-securisation-de-l-etat-face-a-une-vague-sans-precedent-2485578.html"
+   },
+   {
+    "nom": "Libération : Cadeau de Noël empoisonné pour Google : un pirate dérobe des secrets de fabrication de son",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/economie-numerique/cadeau-de-noel-empoisonne-pour-google-un-pirate-derobe-des-secrets-de-fabrication-de-son-ia-gemini-20261230_TIFBIGDFMZBHRNHISPEN65QBRM/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel qualificatif le Premier ministre Sébastien Lecornu a-t-il employé le 30 décembre 2026 pour la vague de cyberattaques contre l'État ?",
+    "choix": [
+     "Une vague sans précédent",
+     "Une guerre numérique déclarée",
+     "Une menace bien maîtrisée",
+     "Une crise très passagère"
+    ],
+    "bonne": 0,
+    "explication": "Lecornu a parlé d'une vague de cyberattaques d'une ampleur et d'une intensité sans précédent et promis d'accélérer la sécurisation de l'État. Les sites de l'Assemblée nationale et des élections législatives venaient d'être piratés.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-rasonque-cancer-pancreas-has-remboursement",
+  "titre": "Cancer du pancréas : la HAS favorable au remboursement du Rasonque",
+  "rubrique": "sciences",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "Le 30 décembre, la Haute Autorité de santé a donné un avis favorable au remboursement du Rasonque contre le cancer du pancréas.",
+  "retenir": [
+   "Rasonque : molécule daraxonrasib",
+   "Avis favorable de la HAS mercredi 30 décembre 2026",
+   "Accès accéléré annoncé dès janvier 2027",
+   "Avis définitif après une procédure de quinze jours ; le traitement prolonge la vie sans guérir"
+  ],
+  "contexte": "Le médicament est déjà accessible dans trois pays européens par des voies accélérées. La prise en charge à 100 % reste à confirmer (TF1 Info).",
+  "acteurs": [
+   "Haute Autorité de santé",
+   "Pascal Hammel"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Accès au Rasonque début janvier"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cancer du pancréas : La Haute Autorité de santé favorable au remboursement du médicament R",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/sante/4272769-20261230-cancer-pancreas-haute-autorite-sante-favorable-remboursement-medicament-rasonque"
+   },
+   {
+    "nom": "Libération : Cancer du pancréas : la Haute Autorité de santé donne son feu vert au remboursement du Ras",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-la-haute-autorite-de-sante-donne-son-feu-vert-au-remboursement-du-rasonque-un-medicament-prometteur-20261230_INI3TCB3CBG7TAN3QCCOCEBBNU/"
+   },
+   {
+    "nom": "Europe 1 : Médicament contre le cancer du pancréas : la Haute autorité de santé favorable au rembours",
+    "type": "radio",
+    "url": "https://www.europe1.fr/sante/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-lassurance-maladie-1266037"
+   },
+   {
+    "nom": "France Inter : Le Rasonque, médicament contre le cancer du pancréas qui prolonge la durée de vie des mala",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-rasonque-nouveau-traitement-contre-le-cancer-du-pancreas-disponible-en-janvier-2027-4990656"
+   },
+   {
+    "nom": "TF1 Info : Cancer du pancréas : la HAS favorable au remboursement du Rasonque dès janvier",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/medicament-contre-le-cancer-du-pancreas-la-haute-autorite-de-sante-favorable-au-remboursement-par-la-secu-ou-cancer-du-pancreas-la-has-favorable-au-remboursement-du-rasonque-des-janvier-2485623.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel médicament contre le cancer du pancréas la Haute Autorité de santé a-t-elle jugé remboursable le 30 décembre 2026 ?",
+    "choix": [
+     "Le Rasonque",
+     "L'Onivyde",
+     "Le Lynparza",
+     "Le Zolgensma"
+    ],
+    "bonne": 0,
+    "explication": "La HAS a donné un avis favorable au remboursement du Rasonque (daraxonrasib). Il prolonge la durée de vie des malades sans les guérir.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-loi-anti-fraude-allocation-chomage",
+  "titre": "Chômage : la loi anti-fraude entre en vigueur",
+  "rubrique": "economie",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-31",
+  "croise": false,
+  "resume": "La loi anti-fraude permet de suspendre jusqu'à trois mois l'allocation chômage en cas de suspicion de fraude. Elle est entrée en vigueur le 30 décembre.",
+  "retenir": [
+   "Loi adoptée fin juin 2026",
+   "Entrée en vigueur le mercredi 30 décembre 2026, après décret au Journal officiel",
+   "Suspension possible pendant 3 mois en cas d'indices sérieux",
+   "Cumul interdit avec des revenus d'activités illicites"
+  ],
+  "contexte": "Critiques sur un risque de mise sous pression des chômeurs. France Travail assure que la majorité ne sera pas concernée.",
+  "acteurs": [
+   "France Travail"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "BFMTV : L'allocation chômage peut être suspendue pendant trois mois en cas de suspicion: ce que co",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/economie-social/l-allocation-chomage-peut-etre-suspendue-pendant-trois-mois-en-cas-de-suspicion-ce-que-contient-la-loi-anti-fraude-entree-en-vigueur_AD-202612310047.html"
+   },
+   {
+    "nom": "Libération : Suspension des allocations chômage aux fraudeurs : un risque de «mise sous pression des pe",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/social/suspension-des-allocations-chomage-aux-fraudeurs-un-risque-de-mise-sous-pression-des-personnes-en-recherche-demploi-20261230_3DULTRARWBA2NABXDQV3LP4VXQ/"
+   },
+   {
+    "nom": "franceinfo : La loi anti-fraude concernant les allocations chômage entre en vigueur",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Pendant combien de temps l'allocation chômage peut-elle être suspendue en cas de suspicion de fraude, selon la loi entrée en vigueur le 30 décembre 2026 ?",
+    "choix": [
+     "Trois mois",
+     "Un mois",
+     "Six mois",
+     "Un an"
+    ],
+    "bonne": 0,
+    "explication": "La loi anti-fraude permet de suspendre l'allocation chômage pendant trois mois en cas d'indices sérieux. Elle interdit aussi le cumul avec des revenus d'activités illicites.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-secheresse-fonds-allegement-charges-agriculteurs",
+  "titre": "Sécheresse 2026 : un fonds de 110 millions d'euros pour les agriculteurs",
+  "rubrique": "economie",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "Un fonds de 110 millions d'euros prend en charge les intérêts des prêts de trésorerie « sécheresse » des agriculteurs. Les demandes sont ouvertes.",
+  "retenir": [
+   "Fonds d'allègement des charges bancaires agricoles : 110 millions d'euros d'argent public",
+   "L'État prend en charge tout ou partie des intérêts",
+   "Dépôt des demandes jusqu'au 30 avril",
+   "Objectif : prêts proches du taux zéro"
+  ],
+  "contexte": "Aide destinée aux exploitations fragilisées par la sécheresse historique de l'été 2026.",
+  "acteurs": [
+   "Agriculteurs",
+   "État"
+  ],
+  "echeances": [
+   {
+    "date": "2027-04-30",
+    "label": "Date limite des demandes"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Sécheresse 2026 : ouverture d'un fonds d'allégement des charges pour les agriculteurs",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/secheresse-2026-ouverture-dun-fonds-dallegement-des-charges-pour-les-agriculteurs-1266064"
+   },
+   {
+    "nom": "Libération : Après la sécheresse de l’été, un fond d’allègement des charges bancaires pour les agricult",
+    "type": "presse",
+    "url": "https://www.liberation.fr/environnement/agriculture/apres-la-secheresse-a-lete-le-fond-dallegement-des-charges-bancaires-pour-les-agriculteurs-est-desormais-ouvert-20261230_ZBZQMUKRGNBBRG4YXQF2ZF2SJE/"
+   },
+   {
+    "nom": "franceinfo : Après la sécheresse historique de 2026, un fonds d'allègement des charges bancaires ouvre ",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/secheresse/apres-la-secheresse-historique-de-2026-un-fonds-d-allegement-des-charges-ouvre-pour-les-agriculteurs_8349974.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel est le montant du fonds d'allègement des charges ouvert fin décembre 2026 pour les agriculteurs touchés par la sécheresse ?",
+    "choix": [
+     "110 millions d'euros",
+     "50 millions d'euros",
+     "300 millions d'euros",
+     "1 milliard d'euros"
+    ],
+    "bonne": 0,
+    "explication": "Le fonds est doté de 110 millions d'euros d'argent public. Il prend en charge les intérêts des prêts de trésorerie, avec des demandes possibles jusqu'au 30 avril.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-classement-personnalites-preferees-francais-hanouna-goldman",
+  "titre": "Personnalités préférées des Français : Goldman (Ifop), Hanouna (TV Magazine)",
+  "rubrique": "medias",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "Jean-Jacques Goldman reste la personnalité préférée des Français selon l'Ifop. Cyril Hanouna est en tête du classement TV Magazine.",
+  "retenir": [
+   "Ifop pour TF1-LCI et Paris Match : 1. Jean-Jacques Goldman, 2. Léon Marchand, 3. Florent Pagny",
+   "Teddy Riner, candidat à la présidentielle, chute de 57 places",
+   "TV Magazine : Cyril Hanouna détrône Cyril Féraud, première fois en tête",
+   "Hanouna réagit sur Europe 1 et évoque la disparition de C8"
+  ],
+  "contexte": "Deux classements distincts : Ifop (toutes personnalités) et TV Magazine (télé).",
+  "acteurs": [
+   "Jean-Jacques Goldman",
+   "Cyril Hanouna",
+   "Teddy Riner",
+   "Frédéric Dabi"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cyril Hanouna, Karine Le Marchand, Faustine Bollaert… Qui sont les personnalités TV préfér",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/television/4272717-20261230-cyril-hanouna-karine-marchand-faustine-bollaert-personnalites-tv-preferees-francais"
+   },
+   {
+    "nom": "Europe 1 : En tête du classement de TV Magazine, Cyril Hanouna réagit sur Europe 1 : «J’étais très ém",
+    "type": "radio",
+    "url": "https://www.europe1.fr/medias-tele/en-tete-du-classement-de-tv-magazine-cyril-hanouna-reagit-sur-europe-1-jetais-tres-emu-quand-on-me-la-appris-1266127"
+   },
+   {
+    "nom": "France Inter : Teddy Riner, le champion qui manque à l'appel dans la liste des personnalités préférées de",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/teddy-riner-degringole-dans-les-sondages-3130029"
+   },
+   {
+    "nom": "TF1 Info : Classement 2026 des personnalités préférées des Français : ils \"apprécient une forme de di",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/video-classement-2026-des-personnalites-preferees-des-francais-ils-apprecient-une-forme-de-discretion-le-decryptage-de-frederic-dabi-2485574.html"
+   },
+   {
+    "nom": "RMC : \"Mais qui interroge-t-on?\": Bardella, Dembélé, Pagny, Zidane... Le classement des personna",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/people-culture/mais-qui-interroge-t-on-bardella-dembele-pagny-zidane-le-classement-des-personnalites-preferees-des-francais-fait-reagir_AV-202612300295.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui arrive en tête du classement Ifop 2026 des personnalités préférées des Français ?",
+    "choix": [
+     "Jean-Jacques Goldman",
+     "Léon Marchand",
+     "Florent Pagny",
+     "Teddy Riner"
+    ],
+    "bonne": 0,
+    "explication": "Jean-Jacques Goldman reste n°1 devant Léon Marchand et Florent Pagny. Teddy Riner, candidat à la présidentielle, perd 57 places.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Quelle personnalité Cyril Hanouna a-t-il détrônée en tête du classement TV Magazine publié le 30 décembre 2026 ?",
+    "choix": [
+     "Cyril Féraud",
+     "Karine Le Marchand",
+     "Faustine Bollaert",
+     "Stéphane Bern"
+    ],
+    "bonne": 0,
+    "explication": "Cyril Hanouna devient pour la première fois la personnalité télé préférée, devant Cyril Féraud. Karine Le Marchand et Faustine Bollaert figurent aussi dans le classement.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-mort-alain-jerome-dossiers-de-lecran",
+  "titre": "Mort d'Alain Jérôme, figure des « Dossiers de l'écran »",
+  "rubrique": "culture",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-31",
+  "croise": false,
+  "resume": "Le journaliste Alain Jérôme est mort à 90 ans, le 29 décembre. Il présentait « Les Dossiers de l'écran ».",
+  "retenir": [
+   "Décès le mardi 29 décembre 2026, annoncé le 30 par sa famille",
+   "Âge : 90 ans",
+   "« Les Dossiers de l'écran » : ORTF puis Antenne 2, de 1967 à 1991"
+  ],
+  "contexte": "Il a abordé à la télévision des sujets alors tabous dans les années 1970.",
+  "acteurs": [
+   "Alain Jérôme",
+   "Antenne 2"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Alain Jérôme est mort à 90 ans",
+    "type": "radio",
+    "url": "https://www.europe1.fr/culture/alain-jerome-figure-emblematique-des-dossiers-de-lecran-est-mort-a-90-ans-1265968"
+   },
+   {
+    "nom": "France Inter : Alain Jérôme, la voix des Dossiers de l'écran",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-journaliste-et-presentateur-de-television-francais-alain-jerome-est-mort-le-mardi-29-decembre-7281605"
+   },
+   {
+    "nom": "TF1 Info : Alain Jérôme est mort à 90 ans",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/mort-alain-jerome-figure-emblematique-des-dossiers-de-l-ecran-est-decede-a-90-ans-famille-a-l-afp-2485587.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "De quelle émission culte de la télévision française Alain Jérôme, mort le 29 décembre 2026, était-il l'animateur ?",
+    "choix": [
+     "Les Dossiers de l'écran",
+     "Apostrophes",
+     "La Marche du siècle",
+     "Droit de réponse"
+    ],
+    "bonne": 0,
+    "explication": "Alain Jérôme, mort à 90 ans, a animé Les Dossiers de l'écran sur l'ORTF puis Antenne 2. L'émission a été diffusée de 1967 à 1991.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-30-frais-scolarite-reduction-impot-supprimee",
+  "titre": "Budget 2027 : fin de la réduction d'impôt pour frais de scolarité",
+  "rubrique": "economie",
+  "date": "2026-12-30",
+  "ajoute": "2026-12-31",
+  "croise": true,
+  "resume": "La réduction d'impôt pour frais de scolarité disparaît le 1er janvier 2027. Plus de quatre millions de foyers sont concernés.",
+  "retenir": [
+   "Réduction créée en 1993, supprimée par le budget 2027",
+   "Jusqu'à 183 euros par enfant",
+   "Plus de 4 millions de foyers touchés",
+   "173 000 étudiants devront choisir entre APL et avantage fiscal des parents (franceinfo)"
+  ],
+  "contexte": "Familles de France juge la mesure « tellement minable ». Environ 60 millions d'euros d'économie selon le gouvernement pour la mesure étudiante.",
+  "acteurs": [
+   "Familles de France"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Suppression de la réduction"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Budget : La réduction d’impôt pour frais de scolarité disparaît le 1er janvier 2027",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4272826-20261230-budget-reduction-impot-frais-scolarite-disparait-1er-janvier-2027"
+   },
+   {
+    "nom": "LCP : Budget 2027: environ 80.000 étudiants ne devraient plus toucher d'aides au logement",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433"
+   },
+   {
+    "nom": "Libération : Ce qui change au 1er janvier 2027 : prix du gaz et des cigarettes, réduction des taux de r",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/conso/ce-qui-change-au-1er-janvier-2027-prix-du-gaz-et-des-cigarettes-reduction-des-taux-de-remboursement-de-la-secu-calcul-du-dpe-erasmus-20261230_SZ7IFPELA5A37CEVLMTI7QWKGM/"
+   },
+   {
+    "nom": "RMC : Fin au 1er janvier 2027 d'un avantage fiscal pour les parents: \"C'est tellement minable\", ",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/societe/education/fin-au-1er-janvier-2027-d-un-avantage-fiscal-pour-les-parents-c-est-tellement-minable-fustige-familles-de-france_AN-202612300046.html"
+   },
+   {
+    "nom": "franceinfo : Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logeme",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel montant maximal par enfant pouvait atteindre la réduction d'impôt pour frais de scolarité supprimée au 1er janvier 2027 ?",
+    "choix": [
+     "183 euros",
+     "61 euros",
+     "120 euros",
+     "250 euros"
+    ],
+    "bonne": 0,
+    "explication": "La réduction d'impôt, créée en 1993, pouvait atteindre 183 euros par enfant. Plus de quatre millions de foyers la perdent.",
     "difficulte": 3
    }
   ]
