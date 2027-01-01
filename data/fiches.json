@@ -3,17 +3,18 @@
   "id": "2026-12-31-tempete-eric-1er-janvier-2027",
   "titre": "Tempête Eric : vigilance orange et trains supprimés le 1er janvier",
   "rubrique": "environnement",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "ajoute": "2026-12-31",
   "croise": true,
-  "resume": "La tempête Eric traverse l'Ouest de la France le 1er janvier 2027, avec des rafales jusqu'à 130 km/h. Des TER sont supprimés.",
+  "resume": "La tempête Éric, qualifiée de « bombe météorologique » par Météo-France, touche la moitié nord et l'Atlantique le 1er janvier 2027.",
   "retenir": [
-   "Tempête Eric attendue vendredi 1er janvier 2027",
-   "Rafales jusqu'à 130 km/h entre la Bretagne et le Cotentin (140 km/h sur certaines côtes selon BFMTV)",
-   "Six départements en vigilance orange vent et pluie-inondation (BFMTV)",
-   "Suppressions préventives de TER en Bretagne et Normandie ; bains du Nouvel An annulés"
+   "Tempête Éric le vendredi 1er janvier 2027",
+   "Rafales jusqu'à 130 km/h ; Météo-France parle d'une « bombe météorologique »",
+   "63 départements en vigilance orange selon 20 Minutes (chiffre évolutif)",
+   "Contrôle aérien : ne pas dérouter vers certains aéroports de Paris et de l'Ouest",
+   "TER supprimés en Bretagne et Normandie"
   ],
-  "contexte": "Neige possible à basse altitude dans le Nord et le Nord-Est. Les chiffres de rafales varient selon les médias (110 à 140 km/h).",
+  "contexte": "Le nombre de départements en vigilance orange a évolué au fil des mises à jour.",
   "acteurs": [
    "Météo-France",
    "SNCF",
@@ -64,6 +65,407 @@
     "bonne": 0,
     "explication": "La tempête Eric doit traverser l'Ouest de la France le 1er janvier 2027. Elle apporte des rafales jusqu'à 130 km/h et des suppressions de trains TER.",
     "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-cyberattaques-meme-acteur-0xruby-bourges",
+  "titre": "Cyberattaques : un même hacker soupçonné, Bourges piratée",
+  "rubrique": "societe",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-01",
+  "croise": true,
+  "resume": "Le parquet de Paris soupçonne un même acteur derrière quatre cyberattaques contre des sites publics. Le hacker « 0xRuby » a revendiqué celle de Bourges.",
+  "retenir": [
+   "Enquête unique sur 4 attaques : Parcoursup, Assemblée nationale, ANTS, cadastre",
+   "Enquête confiée à l'Office anti-cybercriminalité (OFAC) de la police nationale",
+   "Le hacker « 0xRuby » revendique Bourges le 31 décembre et interpelle Laurent Nuñez",
+   "Le site France Titres (passeports, cartes d'identité) suspendu après un vol de données"
+  ],
+  "contexte": "Le gouvernement a décidé d'interrompre certains services numériques. Les revendications du pirate restent à recouper.",
+  "acteurs": [
+   "0xRuby",
+   "Laurent Nuñez",
+   "Parquet de Paris",
+   "OFAC"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Cyberattaque : Le site de la ville de Bourges piraté, le hacker « 0xRuby » interpelle Laurent Nuñez",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/high-tech/4272983-20270101-cyberattaque-site-ville-bourges-pirate-hacker-0xruby-interpelle-laurent-nunez"
+   },
+   {
+    "nom": "Le Monde : Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lu",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html"
+   },
+   {
+    "nom": "Libération : Cyberattaques : après plusieurs fuites, les sites du ministère de l’Intérieur normalement ouverts au",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaque-le-site-de-traitement-des-permis-de-conduire-suspendu-preventivement-annonce-nunez-20261231_KFOHPSUN3FD2DJUTQVRUXDYWW4/"
+   },
+   {
+    "nom": "Europe 1 : Cyberattaques contre Parcoursup, l'Assemblée nationale et le cadastre : la piste d'un «même acteur m",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/cyberattaques-contre-parcoursup-lassemblee-nationale-et-le-cadastre-la-piste-dun-meme-acteur-malveillant-privilegiee-1266844"
+   },
+   {
+    "nom": "LCP : Cyberattaques: les enquêteurs sur la piste d’un auteur commun, deux sites publics temporairement fer",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel pseudonyme utilise le hacker qui a revendiqué le piratage du site de la ville de Bourges, le 31 décembre 2026 ?",
+    "choix": [
+     "0xOnyx",
+     "0xRuby",
+     "0xCobalt",
+     "0xJade"
+    ],
+    "bonne": 1,
+    "explication": "Le hacker « 0xRuby » a revendiqué jeudi soir l'attaque contre Bourges et s'est adressé à Laurent Nuñez. Il est aussi lié à deux autres attaques contre des sites publics.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "À quel service le parquet de Paris a-t-il confié l'enquête regroupant les attaques contre Parcoursup, l'Assemblée, l'ANTS et le cadastre ?",
+    "choix": [
+     "Direction générale de la sécurité intérieure",
+     "Commandement de la cyberdéfense (ComCyber)",
+     "Office anti-cybercriminalité (OFAC)",
+     "Agence nationale de la sécurité des systèmes d'information"
+    ],
+    "bonne": 2,
+    "explication": "Le parquet de Paris a regroupé les quatre attaques dans une seule enquête, confiée à l'Office anti-cybercriminalité. Il soupçonne un « même acteur malveillant ».",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-oise-montataire-explosion-feu-de-joie",
+  "titre": "Oise : explosion d'un feu de joie à Montataire, plus de 20 blessés",
+  "rubrique": "societe",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-01",
+  "croise": true,
+  "resume": "Une explosion lors de l'allumage d'un feu de joie à Montataire, près de Creil, blesse plus de 20 personnes juste avant minuit.",
+  "retenir": [
+   "Explosion peu avant minuit, nuit du 31 décembre 2026, à Montataire (Oise)",
+   "Plus de 20 blessés dont 6 graves",
+   "Immeubles endommagés, fenêtres brisées par l'effet de blast",
+   "Cellule de crise ouverte par la préfecture de l'Oise"
+  ],
+  "contexte": "Bilan provisoire, susceptible d'évoluer.",
+  "acteurs": [
+   "Préfecture de l'Oise"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Oise : Une explosion lors d’un feu de joie fait une vingtaine de blessés",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4272998-20270101-oise-explosion-lors-feu-joie-fait-vingtaine-blesses"
+   },
+   {
+    "nom": "Ouest-France : Au moins 20 blessés, dont six graves, et des immeubles endommagés, après l’explosion d’un feu de Nou",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214"
+   },
+   {
+    "nom": "BFMTV : Oise: une violente explosion lors d'un feu de joie à Montataire fait une vingtaine de blessés",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/replay-emissions/bfm-premiere/video-oise-une-violente-explosion-lors-d-un-feu-de-joie-a-montataire-fait-une-vingtaine-de-blesses_VN-202701010055.html"
+   },
+   {
+    "nom": "Europe 1 : Réveillon du Nouvel An : plus de 20 blessés dont 6 graves à Montataire, après une explosion lors de ",
+    "type": "radio",
+    "url": "https://www.europe1.fr/police-justice/reveillon-du-nouvel-an-plus-de-20-blesses-dont-6-graves-a-montataire-apres-une-explosion-lors-de-lallumage-dun-feu-de-joie-1266958"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle commune de l'Oise l'allumage d'un feu de joie a-t-il provoqué une explosion faisant plus de 20 blessés la nuit du 31 décembre 2026 ?",
+    "choix": [
+     "Nogent-sur-Oise",
+     "Villers-Saint-Paul",
+     "Chantilly",
+     "Montataire"
+    ],
+    "bonne": 3,
+    "explication": "L'explosion a eu lieu à Montataire, près de Creil, peu avant minuit. Six blessés sont dans un état grave, selon la préfecture. Les secours ont déployé un vaste dispositif et une cellule de crise a été ouverte.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Combien de blessés graves l'explosion du feu de joie de Montataire a-t-elle fait selon la préfecture de l'Oise ?",
+    "choix": [
+     "2",
+     "4",
+     "6",
+     "9"
+    ],
+    "bonne": 2,
+    "explication": "La préfecture de l'Oise a annoncé six blessés graves sur plus de vingt. Des immeubles alentour ont aussi été endommagés.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-ce-qui-change-1er-janvier-2027",
+  "titre": "Ce qui change au 1er janvier 2027 : garantie émeutes, gaz, timbres, tabac",
+  "rubrique": "societe",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-01",
+  "croise": true,
+  "resume": "Le 1er janvier 2027 apporte la garantie émeutes et plusieurs hausses : gaz, timbres, colis et cigarettes.",
+  "retenir": [
+   "Garantie émeutes en vigueur au 1er janvier 2027 (décret du 23 décembre)",
+   "Ex-préfet Didier Lallement nommé expert à la commission de qualification des émeutes",
+   "Hausses : prix repère du gaz, timbres et colis",
+   "Nouveaux tarifs des paquets de cigarettes (Marlboro, Camel, Winston) publiés par les douanes"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Didier Lallement",
+   "Douanes"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Chaudières, loyers, soins, timbres… Ce qui change au 1er janvier 2027",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4272602-20261231-chaudieres-loyers-soins-timbres-change-1er-janvier-2027"
+   },
+   {
+    "nom": "BFMTV : Hausse du prix du gaz, évolution du DPE, nouveau calcul des loyers impayés, modification des règles ",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/economie/economie-social/hausse-du-prix-du-gaz-evolution-du-dpe-nouveau-calcul-des-loyers-impayes-modification-des-regles-du-cumul-emploi-retraite-tout-ce-qui-change-au-1er-janvier_AV-202701010047.html"
+   },
+   {
+    "nom": "France Inter : Gaz, timbres, cigarettes, transports... Tout ce qui augmente en 2027",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/tout-ce-qui-augmente-en-2027-6377100"
+   },
+   {
+    "nom": "LCP : Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er"
+   },
+   {
+    "nom": "RMC : \"Manifestement, l'État a besoin de sous en ce moment\": le prix des cigarettes augmente (encore) pour",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/economie/manifestement-l-etat-a-besoin-de-sous-en-ce-moment-le-prix-des-cigarettes-augmente-encore-pour-2027-les-buralistes-agaces_AV-202612310137.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel dispositif d'indemnisation des collectivités et commerçants touchés par des dégradations lors de manifestations entre en vigueur le 1er janvier 2027 ?",
+    "choix": [
+     "Fonds Beauvau",
+     "Pacte de résilience urbaine",
+     "Bouclier sécurité",
+     "Garantie émeutes"
+    ],
+    "bonne": 3,
+    "explication": "La « garantie émeutes » s'applique dès le 1er janvier 2027 selon un décret du 23 décembre. Elle encadre l'indemnisation après des dégradations lors de manifestations.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quel ancien préfet a été nommé expert en sécurité publique à la commission de qualification des émeutes (arrêté du 30 décembre 2026) ?",
+    "choix": [
+     "Michel Cadot",
+     "Michel Delpuech",
+     "Didier Lallement",
+     "Bernard Boucault"
+    ],
+    "bonne": 2,
+    "explication": "Didier Lallement, ancien préfet de police de Paris, rejoint la commission de qualification des émeutes. L'arrêté est paru au Journal officiel le 30 décembre 2026.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-ukraine-treve-nouvel-an-voeux-zelensky",
+  "titre": "Ukraine : trêve du Nouvel An, vœux de Zelensky, 350 prisonniers échangés",
+  "rubrique": "international",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Malgré la trêve du Nouvel An, les deux camps s'accusent de violations. Un échange de 350 prisonniers de chaque côté a eu lieu le 31 décembre.",
+  "retenir": [
+   "Échange de 350 prisonniers de guerre de chaque camp le 31 décembre 2026",
+   "Dernière étape d'un échange de 3 404 personnes annoncé en novembre",
+   "Kiev accuse la Russie de plus de 3 000 attaques de drones",
+   "Un enfant tué à Kharkiv par une frappe de drones",
+   "Vœux de Zelensky : l'Ukraine « l'emportera »"
+  ],
+  "contexte": "Chiffres de violations divergents selon les camps.",
+  "acteurs": [
+   "Volodymyr Zelensky",
+   "Vladimir Poutine",
+   "Donald Trump"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Guerre en Ukraine : Pour ses vœux, Zelensky tacle Trump et promet la victoire face à la « poule russ",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/ukraine/4272995-20270101-guerre-ukraine-voeux-zelensky-tacle-trump-promet-victoire-face-poule-russe"
+   },
+   {
+    "nom": "France 24 : Nouvel échange de 350 prisonniers de guerre entre l'Ukraine et la Russie",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie"
+   },
+   {
+    "nom": "TF1 Info : Guerre en Ukraine : message de Zelensky, trêve du Nouvel An, morts à Kharkiv… Le résumé de ce 31 déc",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/en-direct-guerre-ukraine-russie-zelensky-craint-des-frappes-massives-avant-la-treve-du-nouvel-an-les-dernieres-informations-aujourd-hui-2485494.html"
+   },
+   {
+    "nom": "Ouest-France : Guerre en Ukraine. Accusations de violations du cessez-le-feu, un enfant tué à Kharkiv… Le point sur",
+    "type": "presse",
+    "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-accusations-de-violations-du-cessez-le-feu-un-enfant-tue-a-kharkiv-le-point-sur-la-nuit-02153cc6-04d9-11f2-9efb-48a3d252f214"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de prisonniers de guerre de chaque camp l'Ukraine et la Russie ont-elles échangés le 31 décembre 2026 ?",
+    "choix": [
+     "250",
+     "300",
+     "350",
+     "400"
+    ],
+    "bonne": 2,
+    "explication": "Un échange de 350 prisonniers de chaque côté a eu lieu jeudi. C'est la dernière étape d'un accord de 3 404 personnes annoncé en novembre.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Dans quelle ville un enfant a-t-il été tué par une frappe de drones russes malgré la trêve du Nouvel An 2026-2027 ?",
+    "choix": [
+     "Kherson",
+     "Kharkiv",
+     "Soumy",
+     "Zaporijjia"
+    ],
+    "bonne": 1,
+    "explication": "Un enfant est mort à Kharkiv dans une frappe de drones sur une voiture. Son père et son frère ont aussi été blessés dans la même frappe, alors que les deux camps s'accusent de centaines de violations de la trêve.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-trump-droits-douane-cuivre-canada-agoa",
+  "titre": "Trump : droits de douane sur le cuivre, les voitures canadiennes et l'AGOA",
+  "rubrique": "economie",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Trump annonce 15 % de droits sur le cuivre raffiné, relève les taxes sur les voitures canadiennes et écarte l'Afrique du Sud et le Rwanda de l'AGOA.",
+  "retenir": [
+   "Droits de 15 % sur le cuivre raffiné, annoncés le 30 décembre 2026, en deux vagues dès le 1er janvier",
+   "Hausse des droits sur les voitures du Canada ; taux réduit à 10 % pour les constructeurs qui investissent aux États-Unis avant fin 2027",
+   "Afrique du Sud et Rwanda perdent l'accès préférentiel AGOA au 1er janvier 2027"
+  ],
+  "contexte": "Ottawa dénonce des mesures « injustifiées ».",
+  "acteurs": [
+   "Donald Trump"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-01",
+    "label": "Entrée en vigueur"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "RFI : États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffiné et affole les marc",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s"
+   },
+   {
+    "nom": "RFI : Trump exclut l’Afrique du Sud et le Rwanda d’un accord commercial préférentiel avec les États-Unis",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/%C3%A9conomie/20270101-trump-exclut-l-afrique-du-sud-et-le-rwanda-d-un-accord-commercial-pr%C3%A9f%C3%A9rentiel-avec-les-%C3%A9tats-unis"
+   },
+   {
+    "nom": "Le Monde : Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des me",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel taux de droits de douane Donald Trump a-t-il annoncé le 30 décembre 2026 sur le cuivre raffiné importé aux États-Unis ?",
+    "choix": [
+     "10 %",
+     "15 %",
+     "25 %",
+     "50 %"
+    ],
+    "bonne": 1,
+    "explication": "Trump a annoncé 15 % de droits sur le cuivre raffiné, appliqués en deux vagues dès le 1er janvier. Les cours du cuivre ont flambé.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quels pays perdent au 1er janvier 2027 leur accès préférentiel au marché américain (AGOA) ?",
+    "choix": [
+     "Nigeria et Kenya",
+     "Afrique du Sud et Rwanda",
+     "Égypte et Maroc",
+     "Éthiopie et Ghana"
+    ],
+    "bonne": 1,
+    "explication": "Washington exclut l'Afrique du Sud et le Rwanda du dispositif AGOA dès le 1er janvier 2027. Le contexte est celui de fortes tensions diplomatiques.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-cinema-2026-190-millions-entrees",
+  "titre": "Cinéma : près de 190 millions d'entrées en France en 2026",
+  "rubrique": "culture",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Avec près de 190 millions d'entrées, 2026 est la meilleure année pour le cinéma en France depuis 2019.",
+  "retenir": [
+   "Près de 190 millions d'entrées en France en 2026",
+   "Record depuis 2019",
+   "Bilan de l'année sur France Inter et Europe 1"
+  ],
+  "contexte": "Source unique lue (Europe 1) pour le chiffre.",
+  "acteurs": [
+   "Cinémas français"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : 2026 au cinéma : retour sur les films qui ont marqué l'année",
+    "type": "radio",
+    "url": "https://www.europe1.fr/culture/2026-au-cinema-retour-sur-les-films-qui-ont-marque-lannee-1266139"
+   },
+   {
+    "nom": "France Inter : Linlin / Les films de l'année / Heidi Sevestre",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/le-6-9/le-6-9-du-vendredi-01-janvier-2027-1324929"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Avec près de combien d'entrées la fréquentation des cinémas français a-t-elle atteint en 2026 un record depuis 2019 ?",
+    "choix": [
+     "150 millions",
+     "170 millions",
+     "190 millions",
+     "210 millions"
+    ],
+    "bonne": 2,
+    "explication": "Près de 190 millions d'entrées ont été enregistrées en 2026. C'est un record depuis 2019, qui confirme le retour durable du public dans les salles françaises.",
+    "difficulte": 3
    }
   ]
  },
@@ -179,6 +581,473 @@
     "bonne": 0,
     "explication": "Sabrina Roubache, chargée de l'Enseignement professionnel et de l'Apprentissage, a démissionné dix mois après son retour au gouvernement. Elle retourne à son métier de cheffe d'entreprise.",
     "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-macron-derniers-voeux-2027",
+  "titre": "Macron : derniers vœux, « pas tout réussi » en dix ans",
+  "rubrique": "politique",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": true,
+  "resume": "Le 31 décembre 2026, Emmanuel Macron prononce ses derniers vœux après deux mandats. Il défend son bilan et appelle à l'unité avant la présidentielle.",
+  "retenir": [
+   "Derniers vœux de Macron, jeudi 31 décembre 2026, après dix ans à l'Élysée",
+   "Il reconnaît n'avoir « pas tout réussi » mais dit avoir rendu la France « plus forte »",
+   "Il qualifie le vote à la présidentielle 2027 d'« acte de résistance »",
+   "Il proclame sa « fidélité » à la France et appelle à l'unité, à la paix et au soutien à l'Ukraine"
+  ],
+  "contexte": "Le discours est commenté par des politologues qui jugent qu'il laisse une société fracturée.",
+  "acteurs": [
+   "Emmanuel Macron"
+  ],
+  "echeances": [
+   {
+    "date": "2027-04-11",
+    "label": "Premier tour de la présidentielle"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Monde : A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
+   },
+   {
+    "nom": "20 Minutes : Vœux d’Emmanuel Macron : Que faut-il retenir de la dernière allocution du président ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/politique/4272975-20261231-voeux-emmanuel-macron-faut-retenir-derniere-allocution-president"
+   },
+   {
+    "nom": "LCP : \"Le vote est un acte de résistance\": pour ses derniers vœux, Emmanuel Macron défend son bilan et app",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son"
+   },
+   {
+    "nom": "franceinfo : Bilan, appel à l'unité, soutien à l'Ukraine... Ce qu'il faut retenir des derniers vœux du Nouvel An ",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/politique/emmanuel-macron/bilan-appel-a-l-unite-soutien-a-l-ukraine-ce-qu-il-faut-retenir-des-derniers-v-ux-du-nouvel-an-d-emmanuel-macron_8351798.html"
+   },
+   {
+    "nom": "Sud Radio : Macron concède n'avoir pas \"tout réussi\" mais proclame sa \"fidélité\" à la France",
+    "type": "radio",
+    "url": "https://www.sudradio.fr/societe/entre-bilan-et-defis-a-venir-macron-prononce-des-derniers-voeux-du-nouvel-an"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Lors de ses derniers vœux du 31 décembre 2026, quel acte Emmanuel Macron a-t-il qualifié d'« acte de résistance » ?",
+    "choix": [
+     "Aller voter à la présidentielle de 2027",
+     "Soutenir l'Ukraine",
+     "S'engager dans la vie associative",
+     "Rester uni face au terrorisme"
+    ],
+    "bonne": 0,
+    "explication": "Macron a présenté le vote en 2027 comme un « acte de résistance ». Il a aussi reconnu n'avoir « pas tout réussi » en dix ans à l'Élysée.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-prisons-record-91606-detenus",
+  "titre": "Prisons : record de 91 606 détenus au 1er décembre",
+  "rubrique": "societe",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Au 1er décembre 2026, les prisons françaises comptent 91 606 détenus pour 63 481 places. C'est un nouveau record de surpopulation.",
+  "retenir": [
+   "91 606 détenus pour 63 481 places au 1er décembre 2026",
+   "Densité carcérale de 144,3 % en France entière",
+   "Près de 9 500 détenus dorment sur un matelas au sol",
+   "Il manque près de 30 000 places"
+  ],
+  "contexte": "Chiffres du ministère de la Justice relayés par les médias.",
+  "acteurs": [
+   "Ministère de la Justice"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Prisons : Avec 91.606 détenus, la France bat un énième record carcéral",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4272981-20261231-prisons-91-606-detenus-france-bat-enieme-record-carceral"
+   },
+   {
+    "nom": "BFMTV : Les prisons françaises battent un nouveau record de surpopulation carcérale avec 91.606 détenus au 1",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/societe/les-prisons-francaises-battent-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_AD-202612310506.html"
+   },
+   {
+    "nom": "TF1 Info : La population carcérale continue : 2026 se conclut sur un nouveau record de surpopulation dans les p",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/la-population-carcerale-explose-2026-se-conclut-sur-un-nouveau-record-de-surpopulation-dans-les-prisons-francaises-2485882.html"
+   },
+   {
+    "nom": "franceinfo : La France atteint un nouveau record de surpopulation carcérale avec 91 606 détenus au 1er décembre",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/societe/prisons/la-france-atteint-un-nouveau-record-de-surpopulation-carcerale-avec-91-606-detenus-au-1er-decembre_8351705.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de détenus la France comptait-elle au 1er décembre 2026, nouveau record de surpopulation carcérale ?",
+    "choix": [
+     "89 417",
+     "91 606",
+     "93 120",
+     "87 850"
+    ],
+    "bonne": 1,
+    "explication": "Les prisons comptaient 91 606 détenus pour 63 481 places. La densité carcérale atteint 144,3 % et près de 9 500 détenus dorment au sol.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-paris-interdiction-rassemblements-lycees-universites",
+  "titre": "Paris : rassemblements interdits près de 20 lycées et 15 sites universitaires",
+  "rubrique": "societe",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": true,
+  "resume": "La préfecture de police de Paris interdit les rassemblements non déclarés près de 20 lycées et 15 sites universitaires du 4 au 8 janvier 2027.",
+  "retenir": [
+   "Deux arrêtés publiés jeudi 31 décembre 2026",
+   "20 lycées et 15 sites universitaires concernés (35 sites)",
+   "Interdiction du lundi 4 janvier (rentrée) au vendredi 8 janvier",
+   "Deux précédentes interdictions avaient été suspendues par la justice"
+  ],
+  "contexte": "La préfecture invoque des risques de blocages à la rentrée.",
+  "acteurs": [
+   "Préfecture de police de Paris"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-04",
+    "label": "Début de l'interdiction (rentrée)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Paris : la préfecture de police interdit les rassemblements près de lycées et sites universitaires d",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/paris-la-prefecture-de-police-interdit-les-rassemblements-pres-de-lycees-et-sites-universitaires-des-lundi-1266865"
+   },
+   {
+    "nom": "Libération : Blocages et manifestations des étudiants : à Paris, les rassemblements interdits près des lycées et ",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/education/blocages-et-manifestations-des-etudiants-a-paris-les-rassemblements-interdits-pres-des-lycees-et-universites-lors-de-la-rentree-20261231_LAZW777MT5B7HFYRLRVLPE2GKY/"
+   },
+   {
+    "nom": "TF1 Info : Paris : les rassemblements non déclarés interdits près de lycées et d'universités la semaine de la r",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/societe/paris-les-rassemblements-non-declares-interdits-pres-de-lycees-et-d-universites-la-semaine-de-la-rentree-de-4-au-8-janvier-2027-2485866.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Près de combien de lycées parisiens la préfecture de police a-t-elle interdit les rassemblements non déclarés du 4 au 8 janvier 2027 ?",
+    "choix": [
+     "12",
+     "15",
+     "20",
+     "35"
+    ],
+    "bonne": 2,
+    "explication": "L'interdiction vise 20 lycées et 15 sites universitaires, soit 35 lieux. Elle court du lundi 4 janvier, jour de la rentrée, au vendredi 8.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-samu-urgences-de-france-greve-4-janvier",
+  "titre": "Samu-Urgences de France : grève nationale dès le 4 janvier",
+  "rubrique": "societe",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": true,
+  "resume": "Le syndicat Samu-Urgences de France appelle à une grève nationale sans limitation de durée à partir du 4 janvier 2027.",
+  "retenir": [
+   "Appel lancé jeudi 31 décembre 2026 par Samu-Urgences de France",
+   "Grève nationale à partir du 4 janvier 2027, sans limitation de durée",
+   "Le syndicat dénonce « l'absence de réponses » du gouvernement et une « crise de trop »"
+  ],
+  "contexte": "Le syndicat estime que la sécurité et la continuité des soins sont menacées.",
+  "acteurs": [
+   "Samu-Urgences de France"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-04",
+    "label": "Début de la grève"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Europe 1 : Le Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/le-samu-urgences-de-france-appelle-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens-1266520"
+   },
+   {
+    "nom": "Libération : Le Samu-Urgences de France appelle à une grève nationale dès le 4 janvier",
+    "type": "presse",
+    "url": "https://www.liberation.fr/societe/sante/le-samu-urgences-de-france-appelle-a-une-greve-nationale-des-le-4-janvier-20261231_OT2DH46GKVCMFF7MWZ66FTRYIM/"
+   },
+   {
+    "nom": "franceinfo : Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de mo",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À partir de quelle date Samu-Urgences de France appelle-t-il à une grève nationale sans limitation de durée, annoncée le 31 décembre 2026 ?",
+    "choix": [
+     "2 janvier 2027",
+     "11 janvier 2027",
+     "4 janvier 2027",
+     "18 janvier 2027"
+    ],
+    "bonne": 2,
+    "explication": "Le syndicat d'urgentistes appelle à la grève dès le 4 janvier 2027. Le syndicat dénonce « l'absence de réponses » du gouvernement et une « crise de trop » pour l'hôpital.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-budget-2027-promulgue",
+  "titre": "Budget 2027 promulgué au Journal officiel le 31 décembre",
+  "rubrique": "economie",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Le budget 2027 est promulgué jeudi 31 décembre 2026, au lendemain de l'avis du Conseil constitutionnel. La France a un budget au 1er janvier.",
+  "retenir": [
+   "Promulgation au Journal officiel le 31 décembre 2026",
+   "Conseil constitutionnel : avis rendu le 30 décembre, essentiel du texte validé",
+   "Première fois depuis la dissolution de 2024 qu'un budget est en place au 1er janvier",
+   "Baisse du plafond d'exonération des indemnités de licenciement"
+  ],
+  "contexte": "Mesure critiquée : des chômeurs davantage taxés sur leurs indemnités de licenciement.",
+  "acteurs": [
+   "Conseil constitutionnel"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Le budget 2027 promulgué au «Journal officiel» ce jeudi",
+    "type": "presse",
+    "url": "https://www.liberation.fr/economie/le-budget-2027-promulgue-au-journal-officiel-ce-jeudi-20261231_G424DH7TBNBWNNIZE6T2LVBAPI/"
+   },
+   {
+    "nom": "20 Minutes : Budget 2027 : Double peine pour les chômeurs, qui seront davantage taxés sur leurs indemnités de lic",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/economie/4272880-20261231-budget-2027-double-peine-chomeurs-davantage-taxes-indemnites-licenciement"
+   },
+   {
+    "nom": "LCP : Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel jour le budget 2027 a-t-il été promulgué au Journal officiel, au lendemain de l'avis du Conseil constitutionnel ?",
+    "choix": [
+     "29 décembre 2026",
+     "30 décembre 2026",
+     "31 décembre 2026",
+     "2 janvier 2027"
+    ],
+    "bonne": 2,
+    "explication": "Le budget a été promulgué jeudi 31 décembre 2026, après l'avis rendu la veille. C'est la première fois depuis la dissolution de 2024 que la France a un budget au 1er janvier.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-aide-a-mourir-decret-commission-controle",
+  "titre": "Aide à mourir : décret sur la commission de contrôle",
+  "rubrique": "societe",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Un décret publié le 31 décembre 2026 crée une commission de contrôle et d'évaluation de l'aide à mourir.",
+  "retenir": [
+   "Décret publié au Journal officiel le 31 décembre 2026",
+   "Commission de « contrôle et d'évaluation » des procédures d'aide à mourir",
+   "Loi sur l'aide à mourir promulguée le 18 août 2026"
+  ],
+  "contexte": "Source radio unique lue : à recouper pour les détails de composition.",
+  "acteurs": [
+   "Commission de contrôle et d'évaluation"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Europe 1 : Aide à mourir : le décret créant une commission de contrôle paru au Journal officiel",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/aide-a-mourir-le-decret-creant-une-commission-de-controle-paru-au-journal-officiel-1266739"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "En quel mois de 2026 la loi ouvrant un droit à l'aide à mourir a-t-elle été promulguée ?",
+    "choix": [
+     "Juin",
+     "Juillet",
+     "Août",
+     "Septembre"
+    ],
+    "bonne": 2,
+    "explication": "La loi a été promulguée le 18 août 2026. Un décret du 31 décembre crée la commission chargée de contrôler les procédures.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-depistage-neonatal-deux-maladies-2027",
+  "titre": "Dépistage néonatal : deux maladies rares ajoutées en 2027",
+  "rubrique": "sciences",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Pour les bébés nés à partir du 1er septembre 2027, le dépistage recherchera 18 maladies, dont deux nouvelles.",
+  "retenir": [
+   "Arrêté publié le 31 décembre 2026",
+   "Nouvelles maladies : déficit en biotinidase et galactosémie",
+   "18 maladies recherchées à la naissance",
+   "Entrée en vigueur pour les naissances à partir du 1er septembre 2027"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "Ministère de la Santé"
+  ],
+  "echeances": [
+   {
+    "date": "2027-09-01",
+    "label": "Entrée en vigueur"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "TF1 Info : Deux nouvelles maladies rares recherchées lors du dépistage néonatal à partir de septembre 2027",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/sante/deux-nouvelles-maladies-rares-recherchees-lors-du-depistage-neonatal-a-partir-de-septembre-2027-2485784.html"
+   },
+   {
+    "nom": "franceinfo : Deux nouvelles maladies rares seront recherchées lors du dépistage à la naissance à partir de septem",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/sante/deux-nouvelles-maladies-rares-seront-recherchees-lors-du-depistage-a-la-naissance-a-partir-de-septembre-2027_8351267.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle maladie rare sera recherchée avec la galactosémie au dépistage néonatal pour les bébés nés à partir du 1er septembre 2027 ?",
+    "choix": [
+     "Mucoviscidose",
+     "Drépanocytose",
+     "Phénylcétonurie",
+     "Déficit en biotinidase"
+    ],
+    "bonne": 3,
+    "explication": "Le déficit en biotinidase et la galactosémie rejoignent le dépistage, qui couvrira 18 maladies. Un arrêté publié le 31 décembre 2026 le prévoit.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2026-12-31-rdc-trève-frn-pause-humanitaire",
+  "titre": "RDC : trêve d'un mois entre Kinshasa et le FRN",
+  "rubrique": "international",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Kinshasa et le groupe armé FRN annoncent une « pause humanitaire » d'un mois à partir du 31 décembre 2026.",
+  "retenir": [
+   "Accord annoncé le 31 décembre 2026, en vigueur le soir même",
+   "Cessez-le-feu d'un mois « renouvelable par accord des parties »",
+   "FRN : Front pour la refondation de la nation",
+   "Interruption des hostilités « sur tous les fronts actifs » de l'est du pays"
+  ],
+  "contexte": "",
+  "acteurs": [
+   "FRN",
+   "Gouvernement de la RDC"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-31",
+    "label": "Fin de la pause humanitaire (renouvelable)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Monde : RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
+   },
+   {
+    "nom": "RFI : Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel groupe armé a conclu avec Kinshasa une « pause humanitaire » d'un mois annoncée le 31 décembre 2026 ?",
+    "choix": [
+     "M23",
+     "ADF",
+     "FRN",
+     "CODECO"
+    ],
+    "bonne": 2,
+    "explication": "Le Front pour la refondation de la nation (FRN) et le gouvernement congolais ont annoncé une pause d'un mois, renouvelable. Elle couvre tous les fronts actifs.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-zeldin-ambassadeur-onu-interim",
+  "titre": "Trump nomme Lee Zeldin ambassadeur à l'ONU par intérim",
+  "rubrique": "international",
+  "date": "2026-12-31",
+  "ajoute": "2027-01-01",
+  "croise": false,
+  "resume": "Donald Trump nomme Lee Zeldin ambassadeur américain à l'ONU par intérim, tout en gardant la tête de l'EPA.",
+  "retenir": [
+   "Nomination annoncée jeudi 31 décembre 2026",
+   "Lee Zeldin conserve la direction de l'EPA (protection de l'environnement)"
+  ],
+  "contexte": "Source unique lue (20 Minutes) : à recouper.",
+  "acteurs": [
+   "Lee Zeldin",
+   "Donald Trump"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Etats-Unis : Trump nomme Lee Zeldin comme ambassadeur à l’ONU par intérim",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4272982-20270101-etats-unis-trump-nomme-lee-zeldin-comme-ambassadeur-onu-interim"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Qui Donald Trump a-t-il nommé ambassadeur américain à l'ONU par intérim le 31 décembre 2026 ?",
+    "choix": [
+     "Lee Zeldin",
+     "Mike Waltz",
+     "Elise Stefanik",
+     "Tom Homan"
+    ],
+    "bonne": 0,
+    "explication": "Lee Zeldin devient ambassadeur à l'ONU par intérim. Il garde la direction de l'Agence de protection de l'environnement (EPA).",
+    "difficulte": 3
    }
   ]
  },
