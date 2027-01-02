@@ -1,5 +1,175 @@
 [
  {
+  "id": "2027-01-02-iran-frappes-etats-unis-israel-alliance-veritable",
+  "titre": "Iran : nouvelles frappes américano-israéliennes, l'opération « Alliance véritable »",
+  "rubrique": "international",
+  "date": "2027-01-02",
+  "ajoute": "2027-01-02",
+  "croise": true,
+  "resume": "Dans la nuit du 1er au 2 janvier 2027, les États-Unis et Israël ont bombardé massivement l'Iran ; Téhéran a riposté.",
+  "retenir": [
+   "Frappes dans la nuit du vendredi 1er au samedi 2 janvier 2027 : explosions à Téhéran, Machhad et Ispahan.",
+   "L'offensive aérienne, visant des dizaines d'objectifs, est baptisée « Alliance véritable ».",
+   "Donald Trump parle d'une attaque « rarement vue dans l'ère militaire moderne » et menace d'« anéantir » le secteur énergétique iranien en cas de riposte.",
+   "Téhéran a tiré sur Israël et des pays du Golfe ; le Royaume-Uni retire son personnel diplomatique d'Iran.",
+   "Le Figaro : frappes moins de 48 h avant le passage du Congrès américain sous majorité démocrate."
+  ],
+  "contexte": "Le conflit entre Washington et Téhéran connaît une brusque escalade après une période d'accalmie. Bilan humain non établi dans les sources lues, à recouper.",
+  "acteurs": [
+   "Donald Trump",
+   "Mojtaba Khamenei",
+   "Israël",
+   "Iran",
+   "Jean-Luc Mélenchon",
+   "Royaume-Uni"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : EN DIRECT Guerre au Moyen-Orient : « Tout ça est loin d’être terminé », Trump annonce une offensive de longue durée contre l’Iran...",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/etats-unis/4273045-20270102-direct-guerre-moyen-orient-etats-unis-israel-frappent-iran-teheran-replique"
+   },
+   {
+    "nom": "BFMTV : DIRECT. Guerre au Moyen-Orient: les États-Unis et Israël lancent de nouveaux bombardements massifs contre l'Iran, Téhéran demande une réunion d'urgenc",
+    "type": "tv",
+    "url": "https://www.bfmtv.com/international/moyen-orient/iran/direct-guerre-en-iran-les-etats-unis-et-israel-lancent-de-nouveaux-bombardements-massifs-contre-l-iran_LN-202701020045.html"
+   },
+   {
+    "nom": "RFI : DIRECT - Les États-Unis et Israël frappent l'Iran, Téhéran riposte en ciblant l'État hébreu et les pays du Golfe",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/moyen-orient/20270101-en-direct-iran-des-explosions-entendues-dans-le-centre-de-t%C3%A9h%C3%A9ran-%C3%A0-machhad-et-%C3%A0-ispahan"
+   },
+   {
+    "nom": "France 24 : Assassinats de responsables et attaques chimiques : la justification des frappes en Iran par Trump",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump"
+   },
+   {
+    "nom": "Le Figaro : Donald Trump relance la guerre contre l’Iran et défie le Congrès démocrate",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/international/donald-trump-relance-la-guerre-contre-l-iran-et-defie-le-congres-democrate-20270102"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel nom porte l'offensive aérienne américano-israélienne lancée contre l'Iran dans la nuit du 1er au 2 janvier 2027 ?",
+    "choix": [
+     "Lion rugissant",
+     "Alliance véritable",
+     "Marteau de minuit",
+     "Bouclier du désert"
+    ],
+    "bonne": 1,
+    "explication": "L'opération lancée par les États-Unis et Israël dans la nuit du 1er au 2 janvier 2027 s'appelle « Alliance véritable » (BFMTV). Elle visait des dizaines d'objectifs, dont le bunker de Mojtaba Khamenei selon BFMTV.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-grece-reseaux-sociaux-interdits-moins-15-ans",
+  "titre": "Grèce : réseaux sociaux interdits aux moins de 15 ans",
+  "rubrique": "medias",
+  "date": "2027-01-02",
+  "ajoute": "2027-01-02",
+  "croise": true,
+  "resume": "Depuis le 1er janvier 2027, la Grèce interdit les réseaux sociaux aux moins de 15 ans, avec vérification de l'âge.",
+  "retenir": [
+   "Loi approuvée par le Parlement grec en octobre 2026, en vigueur le 1er janvier 2027.",
+   "Seuil d'âge : 15 ans.",
+   "Vérification de l'âge obligatoire et sanctions pour les entreprises qui ne s'y conforment pas.",
+   "Première interdiction de ce type en Europe (franceinfo) ; concerne Instagram, TikTok, Facebook, Snapchat, pas les messageries."
+  ],
+  "contexte": "Le pays compte appliquer la loi via une application de vérification d'âge.",
+  "acteurs": [
+   "Grèce"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Grèce : C’est désormais officiel, les réseaux sociaux sont interdits aux moins de 15 ans",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/grece/4272962-20270102-grece-desormais-officiel-reseaux-sociaux-interdits-moins-15-ans"
+   },
+   {
+    "nom": "franceinfo : \"Nous allons voir si c'est efficace\" : la Grèce devient le premier pays européen à interdire les réseaux sociaux au moins de 15 ans",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/nous-allons-voir-si-c-est-efficace-la-grece-devient-le-premier-pays-europeen-a-interdire-les-reseaux-sociaux-au-moins-de-15-ans_8352503.html#xtor=RSS-3-[lestitres]"
+   },
+   {
+    "nom": "France Inter : En Grèce, l'interdiction des réseaux sociaux aux moins de 15 ans entre en vigueur",
+    "type": "radio",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/reseaux-sociaux-en-grece-3566416"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "À partir de quel âge les réseaux sociaux sont-ils autorisés en Grèce depuis le 1er janvier 2027 ?",
+    "choix": [
+     "13 ans",
+     "15 ans",
+     "16 ans",
+     "18 ans"
+    ],
+    "bonne": 1,
+    "explication": "La loi grecque, entrée en vigueur le 1er janvier 2027, interdit les réseaux sociaux aux moins de 15 ans. Elle impose une vérification de l'âge et des sanctions aux entreprises.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2027-01-02-gaza-frappes-1er-janvier-treve-octobre-2025",
+  "titre": "Gaza : frappes israéliennes le 1er janvier 2027, malgré la trêve",
+  "rubrique": "international",
+  "date": "2027-01-02",
+  "ajoute": "2027-01-02",
+  "croise": false,
+  "resume": "Le 1er janvier 2027, des frappes et tirs israéliens ont fait de 15 à 18 morts à Gaza malgré la trêve conclue en octobre 2025.",
+  "retenir": [
+   "Frappes et tirs israéliens vendredi 1er janvier 2027 : 15 à 18 morts selon les médias, dont des enfants (chiffres divergents).",
+   "Libération : les pires frappes depuis l'arrivée au pouvoir d'Eisenkot.",
+   "Plus de 1 800 Gazaouis tués depuis la trêve entre Israël et le Hamas conclue en octobre 2025."
+  ],
+  "contexte": "Les médias donnent 15, 18 morts selon les heures : bilan à recouper.",
+  "acteurs": [
+   "Israël",
+   "Hamas",
+   "Eisenkot"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Libération : Gaza : 18 morts dont deux enfants dans les pires frappes israéliennes depuis l’arrivée au pouvoir d’Eisenkot",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/moyen-orient/gaza-13-morts-dont-deux-enfants-dans-des-frappes-israeliennes-20270101_KRAQQJMUXVFRPPNBBT5SZXA6IM/"
+   },
+   {
+    "nom": "France 24 : Gaza : 15 morts dont deux enfants dans des frappes et tirs israéliens",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20270101-gaza-15-morts-dont-deux-enfants-dans-des-frappes-et-tirs-isra%C3%A9liens"
+   },
+   {
+    "nom": "franceinfo : A Gaza, des frappes israéliennes font au moins 15 morts, dont deux enfants",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/a-gaza-des-frappes-israeliennes-font-15-morts-dont-deux-enfants_8352491.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "En quel mois a été conclue la trêve entre Israël et le Hamas que les frappes du 1er janvier 2027 à Gaza ont mise à mal ?",
+    "choix": [
+     "Juin 2025",
+     "Août 2025",
+     "Octobre 2025",
+     "Décembre 2025"
+    ],
+    "bonne": 2,
+    "explication": "La trêve entre Israël et le Hamas a été conclue en octobre 2025. Plus de 1 800 Gazaouis ont été tués depuis cette date, selon Libération, et les frappes du 1er janvier 2027 sont les plus lourdes depuis l'arrivée d'Eisenkot.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
   "id": "2026-12-31-tempete-eric-1er-janvier-2027",
   "titre": "Tempête Eric : vigilance orange et trains supprimés le 1er janvier",
   "rubrique": "environnement",
@@ -466,6 +636,568 @@
     "bonne": 2,
     "explication": "Près de 190 millions d'entrées ont été enregistrées en 2026. C'est un record depuis 2019, qui confirme le retour durable du public dans les salles françaises.",
     "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-voeux-macron-95-millions-telespectateurs",
+  "titre": "Derniers vœux de Macron : 9,5 millions de téléspectateurs",
+  "rubrique": "politique",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": true,
+  "resume": "Les dixièmes et derniers vœux d'Emmanuel Macron, le 31 décembre 2026, ont réuni 9,5 millions de téléspectateurs (Médiamétrie).",
+  "retenir": [
+   "Allocution du jeudi 31 décembre 2026, durée : 11 minutes.",
+   "Audience : 9,5 millions de téléspectateurs selon Médiamétrie, un peu en deçà de ses précédents vœux.",
+   "Dixièmes vœux de Macron à l'Élysée ; il appelle à « l'esprit de résistance » et à l'unité avant la présidentielle 2027.",
+   "Marine Le Pen a présenté ses vœux « d'espérance » à 100 jours du premier tour."
+  ],
+  "contexte": "Le président a défendu le bilan de ses dix années à l'Élysée. Le premier tour de la présidentielle se tient en avril 2027.",
+  "acteurs": [
+   "Emmanuel Macron",
+   "Marine Le Pen",
+   "Médiamétrie",
+   "David Lisnard"
+  ],
+  "echeances": [
+   {
+    "date": "2027-04-11",
+    "label": "Premier tour de la présidentielle (date annoncée dans les médias)"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "20 Minutes : Les derniers vœux d’Emmanuel Macron suivis par 9,5 millions de téléspectateurs",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/television/4273012-20270101-derniers-voeux-emmanuel-macron-suivis-9-5-millions-telespectateurs"
+   },
+   {
+    "nom": "LCP : \"Le vote est un acte de résistance\": pour ses derniers vœux, Emmanuel Macron défend son bilan et appelle à l'unité face à 2027",
+    "type": "tv",
+    "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son"
+   },
+   {
+    "nom": "Europe 1 : Vœux d'Emmanuel Macron : l'allocution suivie par 9,5 millions de téléspectateurs",
+    "type": "radio",
+    "url": "https://www.europe1.fr/politique/voeux-demmanuel-macron-lallocution-suivie-par-95-millions-de-telespectateurs-1267075"
+   },
+   {
+    "nom": "Libération : Pour les derniers vœux de Macron, une audience moyenne et des héritiers mutiques",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/pour-les-derniers-voeux-de-macron-une-audience-moyenne-et-des-heritiers-mutiques-20270101_QJI5WM5SZBGHXKUPW64G57HCVQ/"
+   },
+   {
+    "nom": "RFI : France: les vœux d'Emmanuel Macron suscitent les critiques de la classe politique",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/france/20270101-france-les-v%C5%93ux-d-emmanuel-macron-suscitent-les-critiques-de-la-classe-politique"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de téléspectateurs ont suivi les vœux d'Emmanuel Macron du 31 décembre 2026, selon Médiamétrie ?",
+    "choix": [
+     "8,1 millions",
+     "9,5 millions",
+     "10,4 millions",
+     "7,6 millions"
+    ],
+    "bonne": 1,
+    "explication": "Selon Médiamétrie, 9,5 millions de téléspectateurs ont suivi les vœux du 31 décembre 2026. C'était une audience légèrement inférieure à ses précédents discours de fin d'année.",
+    "difficulte": 2
+   },
+   {
+    "enonce": "Quelle a été la durée des vœux d'Emmanuel Macron du 31 décembre 2026, les dixièmes de son mandat ?",
+    "choix": [
+     "8 minutes",
+     "14 minutes",
+     "11 minutes",
+     "17 minutes"
+    ],
+    "bonne": 2,
+    "explication": "L'allocution du 31 décembre 2026 a duré 11 minutes (Europe 1). Macron y a appelé à « l'esprit de résistance » à quelques mois de la présidentielle.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-crans-montana-un-an-hommage-41-victimes",
+  "titre": "Crans-Montana : un an après, hommage aux 41 victimes du Constellation",
+  "rubrique": "societe",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": true,
+  "resume": "Un an après l'incendie du bar Le Constellation, la Suisse a rendu hommage aux 41 morts et 115 blessés, le 1er janvier 2027.",
+  "retenir": [
+   "Incendie du bar Le Constellation à Crans-Montana dans la nuit du Nouvel An 2026 : 41 morts, 115 blessés.",
+   "Recueillement à 1h26 dans la nuit, puis cérémonie officielle à Grône, commune voisine, le 1er janvier 2027 (environ 500 personnes).",
+   "Le président de la Confédération, Ignazio Cassis, promet « vérité » et « justice » aux familles.",
+   "L'enquête judiciaire se poursuit."
+  ],
+  "contexte": "Le drame a eu lieu la nuit du Nouvel An, dans une station de ski suisse du Valais.",
+  "acteurs": [
+   "Ignazio Cassis",
+   "Le Constellation",
+   "Crans-Montana",
+   "Grône"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Incendie de Crans-Montana : « Vous avez droit à la justice », assure le président suisse aux proches des victimes",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4273015-20270101-incendie-crans-montana-droit-justice-assure-president-suisse-proches-victimes"
+   },
+   {
+    "nom": "TF1 Info : Crans-Montana : une journée d'hommage",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/videos/video-crans-montana-une-journee-d-hommage-18729-2486045.html"
+   },
+   {
+    "nom": "Europe 1 : Crans-Montana : un an après l'incendie meurtrier, le président suisse promet «vérité» et «justice» aux familles",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/crans-montana-un-an-apres-lincendie-meurtrier-le-president-suisse-promet-verite-et-justice-aux-familles-1267240"
+   },
+   {
+    "nom": "Libération : Hommage aux victimes de l’incendie de Crans-Montana un an après le drame : trouver «la force de continuer à avancer»",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/europe/hommage-aux-victimes-de-lincendie-de-crans-montana-un-an-apres-le-drame-trouver-la-force-de-continuer-a-avancer-20270101_AHGTIFRLYZGGXEIUBDUAPVNZXU/"
+   },
+   {
+    "nom": "RMC : Un an après le drame de Crans-Montana : l'hommage aux 41 victimes du \"Constellation\"",
+    "type": "radio",
+    "url": "https://rmc.bfmtv.com/actualites/police-justice/video-un-an-apres-le-drame-de-crans-montana-l-hommage-aux-41-victimes-du-constellation_VN-202701010098.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de personnes sont mortes dans l'incendie du bar Le Constellation à Crans-Montana, commémoré le 1er janvier 2027 ?",
+    "choix": [
+     "36",
+     "41",
+     "47",
+     "52"
+    ],
+    "bonne": 1,
+    "explication": "L'incendie du Constellation a fait 41 morts et 115 blessés. La cérémonie officielle s'est tenue à Grône le 1er janvier 2027, un an jour pour jour après le drame.",
+    "difficulte": 1
+   },
+   {
+    "enonce": "Qui est le président de la Confédération suisse qui a promis « vérité » et « justice » aux familles lors de l'hommage du 1er janvier 2027 ?",
+    "choix": [
+     "Ignazio Cassis",
+     "Guy Parmelin",
+     "Alain Berset",
+     "Viola Amherd"
+    ],
+    "bonne": 0,
+    "explication": "Le président de la Confédération Ignazio Cassis a assuré aux familles qu'elles avaient droit à la justice. Il s'exprimait à Grône devant environ 500 personnes.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-cuba-drones-defensifs-installations-bombardees",
+  "titre": "Cuba reconnaît fabriquer des drones « défensifs » sur les sites bombardés par les États-Unis",
+  "rubrique": "international",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": true,
+  "resume": "Cuba dit fabriquer des drones « défensifs » sur les installations frappées lundi par les États-Unis, première attaque américaine contre l'île depuis 1961.",
+  "retenir": [
+   "Frappe américaine lundi 28 décembre 2026 sur des installations à La Havane, la première depuis 1961.",
+   "Vendredi 1er janvier 2027, visite de presse d'un entrepôt touché, quartier Casablanca de La Havane.",
+   "Capitaine Lazaro Hernandez Gomez (entreprise militaire industrielle Granma) : 20 à 30 drones aériens et environ 50 drones navals en cours de fabrication.",
+   "Cuba assure ne pas travailler sur de l'armement offensif ; Trump n'exclut pas de nouvelles frappes."
+  ],
+  "contexte": "Donald Trump avait évoqué les risques d'une attaque cubaine pour justifier la frappe.",
+  "acteurs": [
+   "Donald Trump",
+   "Lazaro Hernandez Gomez",
+   "Cuba",
+   "Granma"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Attaque contre Cuba : L’île reconnaît la fabrication de drones « défensifs » sur les installations bombardées",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/monde/4273025-20270101-attaque-contre-cuba-ile-reconnait-fabrication-drones-defensifs-installations-bombardees"
+   },
+   {
+    "nom": "TF1 Info : Cuba reconnaît la fabrication de drones défensifs, mais nie vouloir agresser les États-Unis",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-mais-nie-vouloir-agresser-les-etats-unis-2486047.html"
+   },
+   {
+    "nom": "Europe 1 : Cuba reconnaît la fabrication de drones «défensifs» sur les installations bombardées par les États-Unis",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/cuba-reconnait-la-fabrication-de-drones-defensifs-sur-les-installations-bombardees-par-les-etats-unis-1267336"
+   },
+   {
+    "nom": "Le Monde : Cuba indique que plusieurs dizaines de drones « défensifs » étaient fabriqués dans les installations bombardées par les Etats-Unis à La Havane",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/international/article/2027/01/01/cuba-indique-que-plusieurs-dizaines-de-drones-defensifs-etaient-fabriques-dans-les-installations-bombardees-par-les-etats-unis-a-la-havane_6827328_3210.html"
+   },
+   {
+    "nom": "Libération : Bombardements des Etats-Unis sur La Havane : Cuba reconnaît la fabrication de drones «défensifs» dans les installations touchées",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/amerique/bombardements-des-etats-unis-sur-la-havane-cuba-reconnait-la-fabrication-de-drones-defensifs-dans-les-installations-touchees-20270101_5VHIQOAAFBCSHKIAYV2MO5LO3U/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Environ combien de drones navals fabriquait Cuba sur le site bombardé par les États-Unis, selon le capitaine Lazaro Hernandez Gomez le 1er janvier 2027 ?",
+    "choix": [
+     "Une dizaine",
+     "Environ 50",
+     "Environ 120",
+     "Environ 300"
+    ],
+    "bonne": 1,
+    "explication": "Le responsable cubain a parlé de 20 à 30 drones aériens et d'environ 50 drones navals. Il affirme qu'ils avaient une vocation uniquement défensive.",
+    "difficulte": 3
+   },
+   {
+    "enonce": "Depuis quelle année les États-Unis n'avaient-ils plus attaqué l'île de Cuba, avant la frappe de fin décembre 2026 ?",
+    "choix": [
+     "1959",
+     "1961",
+     "1973",
+     "1983"
+    ],
+    "bonne": 1,
+    "explication": "La frappe du lundi 28 décembre 2026 est la première attaque américaine contre Cuba depuis 1961. Trump n'exclut pas de nouvelles frappes.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-nouvel-an-bilan-821-vehicules-incendies",
+  "titre": "Nouvel An : 821 véhicules incendiés, 552 interpellations",
+  "rubrique": "societe",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": true,
+  "resume": "Nuit de la Saint-Sylvestre 2026 : 821 véhicules incendiés (1 173 un an plus tôt) et 552 interpellations, selon le ministère de l'Intérieur.",
+  "retenir": [
+   "821 véhicules incendiés contre 1 173 l'année précédente, soit environ -30 %.",
+   "552 personnes interpellées.",
+   "Dispositif : 93 000 policiers et gendarmes déployés jeudi soir.",
+   "Les tirs de mortiers d'artifice sont en forte hausse."
+  ],
+  "contexte": "Le ministère salue une nuit plus calme que l'an passé. Chiffres provisoires du ministère.",
+  "acteurs": [
+   "ministère de l'Intérieur",
+   "Laurent Nuñez"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : Nouvel An : Le ministère de l’Intérieur recense 821 véhicules incendiés et plus de 550 interpellations",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/faits_divers/4273038-20270101-nouvel-an-ministere-interieur-recense-821-vehicules-incendies-plus-550-interpellations"
+   },
+   {
+    "nom": "TF1 Info : La nuit de la Saint-Sylvestre \"moins agitée\" avec 821 véhicules brûlés, annonce le ministère de l'Intérieur",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/justice-faits-divers/nouvel-an-2026-2027-la-nuit-de-la-saint-sylvestre-moins-agitee-avec-821-vehicules-brules-annonce-le-ministere-de-l-interieur-2486023.html"
+   },
+   {
+    "nom": "Europe 1 : Véhicules incendiés, tirs de mortiers, interpellations : le bilan de la nuit du Nouvel An",
+    "type": "radio",
+    "url": "https://www.europe1.fr/societe/vehicules-incendies-tirs-de-mortiers-interpellations-le-bilan-de-la-nuit-du-nouvel-an-1267378"
+   },
+   {
+    "nom": "franceinfo : Le ministère de l'Intérieur a recensé 821 véhicules brûlés, 552 interpellations et 50 agents blessés lors de la nuit de la Saint-Sylvestre",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/faits-divers/le-ministere-de-l-interieur-a-recense-821-vehicules-brules-552-interpellations-et-50-agents-blesses-lors-de-la-nuit-de-la-saint-sylvestre_8352794.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Combien de véhicules ont été incendiés lors de la nuit de la Saint-Sylvestre 2026-2027, selon le ministère de l'Intérieur ?",
+    "choix": [
+     "613",
+     "821",
+     "1 173",
+     "1 450"
+    ],
+    "bonne": 1,
+    "explication": "Le ministère de l'Intérieur a recensé 821 véhicules incendiés, contre 1 173 l'année précédente. 552 personnes ont été interpellées et 93 000 policiers et gendarmes étaient mobilisés.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-cachemire-avalanches-gurez-72-morts",
+  "titre": "Cachemire indien : avalanches meurtrières dans la vallée de Gurez",
+  "rubrique": "environnement",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": true,
+  "resume": "Des avalanches dans la vallée de Gurez (Cachemire indien) ont fait au moins 72 morts et 10 disparus, selon la police.",
+  "retenir": [
+   "Avalanches dans deux villages isolés de la vallée de Gurez, Cachemire indien.",
+   "Au moins 72 morts et 10 disparus (bilan provisoire de la police, au 1er janvier 2027).",
+   "Région frappée depuis le 25 décembre par sa pire tempête hivernale depuis plus d'un demi-siècle.",
+   "Les plus meurtrières en vingt ans (Le Monde)."
+  ],
+  "contexte": "Les communications coupées ont retardé l'alerte de plusieurs jours. Bilan évolutif : les médias ont relayé des chiffres différents (31 puis 60 puis 72 morts).",
+  "acteurs": [
+   "Inde",
+   "Cachemire",
+   "Gurez"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "Le Monde : Le Cachemire indien sous le choc des avalanches les plus meurtrières survenues en vingt ans",
+    "type": "presse",
+    "url": "https://www.lemonde.fr/planete/article/2027/01/01/le-cachemire-indien-sous-le-choc-des-avalanches-les-plus-meurtrieres-survenues-en-vingt-ans_6827335_3244.html"
+   },
+   {
+    "nom": "France 24 : Avalanches dans le Cachemire indien : plus de 70 morts et une dizaine de disparus",
+    "type": "tv",
+    "url": "https://www.france24.com/fr/asie-pacifique/20270101-avalanches-dans-le-cachemire-indien-plus-de-70-morts-et-une-dizaine-de-disparus"
+   },
+   {
+    "nom": "Europe 1 : Avalanches dans le Cachemire indien : au moins 72 morts et 10 disparus",
+    "type": "radio",
+    "url": "https://www.europe1.fr/international/avalanches-dans-le-cachemire-indien-au-moins-72-morts-et-10-disparus-1267414"
+   },
+   {
+    "nom": "Libération : «Plusieurs villages ont été coupés du monde» : une avalanche dans le Cachemire indien fait au moins 72 morts et 10 disparus",
+    "type": "presse",
+    "url": "https://www.liberation.fr/international/asie-pacifique/avalanche-dans-le-cachemire-indien-le-bilan-passe-a-31-morts-et-26-disparus-20270101_EW6MMK7HIBBI5LCFL77ERY57AA/"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Dans quelle vallée du Cachemire indien des avalanches ont-elles fait au moins 72 morts fin décembre 2026 ?",
+    "choix": [
+     "Gurez",
+     "Kullu",
+     "Spiti",
+     "Nubra"
+    ],
+    "bonne": 0,
+    "explication": "Les avalanches ont frappé des villages isolés de la vallée de Gurez. La région subit depuis le 25 décembre 2026 sa pire tempête hivernale depuis plus de 50 ans.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-mort-louie-perez-los-lobos-la-bamba",
+  "titre": "Mort de Louie Pérez, cofondateur de Los Lobos",
+  "rubrique": "culture",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": false,
+  "resume": "Louie Pérez, cofondateur de Los Lobos (« La Bamba »), est mort le 31 décembre 2026 à 73 ans d'un AVC.",
+  "retenir": [
+   "Décès jeudi 31 décembre 2026, à 73 ans, des suites d'un AVC ; le groupe l'a annoncé sur X.",
+   "Los Lobos, cofondé en 1973 ; Pérez était guitariste et auteur-compositeur.",
+   "Le groupe a connu la consécration en 1987 avec sa reprise de « La Bamba », tube de Ritchie Valens, pour le film du même nom."
+  ],
+  "contexte": "Les médias français le présentent comme l'artisan du succès de « La Bamba ».",
+  "acteurs": [
+   "Louie Pérez",
+   "Los Lobos",
+   "Ritchie Valens"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "TF1 Info : Mort de Louie Pérez, fondateur de Los Lobos, le groupe qui signait la B.O. de \"La Bamba\"",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/mort-de-louie-perez-fondateur-de-los-lobos-le-groupe-qui-signait-la-b-o-de-la-bamba-2485997.html"
+   },
+   {
+    "nom": "Europe 1 : Louie Pérez, co-fondateur du groupe Los Lobos, auteur du tube «La Bamba», est mort",
+    "type": "radio",
+    "url": "https://www.europe1.fr/culture/louie-perez-co-fondateur-du-groupe-los-lobos-auteur-du-tube-la-bamba-est-mort-1267408"
+   },
+   {
+    "nom": "RFI : Mort de Louie Pérez, cofondateur de Los Lobos",
+    "type": "radio",
+    "url": "https://www.rfi.fr/fr/musique/20270101-mort-de-louie-p%C3%A9rez-cofondateur-de-los-lobos"
+   },
+   {
+    "nom": "franceinfo : Louie Pérez, cofondateur du groupe Los Lobos et artisan du succès de \"La Bamba\", est mort à 73 ans",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/culture/musique/louie-perez-cofondateur-du-groupe-los-lobos-et-artisan-du-succes-de-la-bamba-est-mort-a-73-ans_8352629.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quel tube a rendu Los Lobos mondialement célèbre en 1987 ?",
+    "choix": [
+     "Guantanamera",
+     "La Bamba",
+     "Oye como va",
+     "Besame mucho"
+    ],
+    "bonne": 1,
+    "explication": "Los Lobos a propulsé « La Bamba » en tête des classements américains et britanniques en 1987. C'est une reprise d'un titre de Ritchie Valens, enregistrée pour le film éponyme.",
+    "difficulte": 1
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-delpech-le-chasseur-video-elysee",
+  "titre": "Vidéo de l'Élysée : la veuve de Michel Delpech proteste contre l'usage du « Chasseur »",
+  "rubrique": "medias",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": false,
+  "resume": "L'Élysée a utilisé « Le Chasseur » de Michel Delpech dans la rétrospective 2026 de Macron ; la veuve du chanteur proteste.",
+  "retenir": [
+   "Vidéo de rétrospective de l'année 2026 publiée mercredi 30 décembre 2026 sur les réseaux sociaux de Macron.",
+   "Chanson utilisée : « Le Chasseur » de Michel Delpech, mort en 2016.",
+   "Geneviève Delpech, sa veuve : « Je m'insurge complètement », elle n'a pas été consultée.",
+   "L'Élysée justifie son choix en voulant célébrer « la France et les Français »."
+  ],
+  "contexte": "Polémique sur les droits musicaux d'une communication politique.",
+  "acteurs": [
+   "Geneviève Delpech",
+   "Michel Delpech",
+   "Emmanuel Macron",
+   "Élysée"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : La veuve de Michel Delpech proteste après que l’Elysée a utilisé un classique du chanteur",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/societe/4273034-20270101-veuve-michel-delpech-proteste-apres-elysee-utilise-classique-chanteur"
+   },
+   {
+    "nom": "TF1 Info : \"Je m'insurge complètement !\" : l’Élysée emprunte un tube de Michel Delpech, la veuve du chanteur se met en colère",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/je-m-insurge-completement-l-elysee-emprunte-un-tube-de-michel-delpech-la-veuve-du-chanteur-se-met-en-colere-2486020.html"
+   },
+   {
+    "nom": "Libération : «Je ne soutiens absolument pas l’année 2026 de ce président» : la veuve de Michel Delpech remontée contre Macron après l’utilisation d’une chanson",
+    "type": "presse",
+    "url": "https://www.liberation.fr/politique/je-ne-soutiens-absolument-pas-lannee-2026-de-ce-president-la-veuve-de-michel-delpech-remontee-contre-macron-apres-lutilisation-dune-chanson-20270101_5NCZPU66ABHGLFXZ23OPFWX5KI/"
+   },
+   {
+    "nom": "franceinfo : \"Je m'insurge complètement\" : la veuve de Michel Delpech proteste après l'utilisation par l'Elysée de la célèbre chanson \"Le Chasseur\" dans une vidéo",
+    "type": "tv",
+    "url": "https://www.franceinfo.fr/politique/emmanuel-macron/je-m-insurge-completement-la-veuve-de-michel-delpech-proteste-apres-l-utilisation-par-l-elysee-de-la-celebre-chanson-le-chasseur-dans-une-video_8352779.html#xtor=RSS-3-[lestitres]"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle chanson de Michel Delpech l'Élysée a-t-il utilisée dans la vidéo rétrospective de 2026 d'Emmanuel Macron ?",
+    "choix": [
+     "Wight Is Wight",
+     "Pour un flirt",
+     "Le Chasseur",
+     "Quand j'étais chanteur"
+    ],
+    "bonne": 2,
+    "explication": "L'Élysée a utilisé « Le Chasseur », ce qui a provoqué la colère de Geneviève Delpech, veuve du chanteur. Elle affirme ne pas avoir été consultée.",
+    "difficulte": 3
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-lecornu-remaniement-fin-fevrier",
+  "titre": "Lecornu : le remaniement renvoyé à fin février",
+  "rubrique": "politique",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": false,
+  "resume": "Sébastien Lecornu devrait remanier son gouvernement d'ici la fin février 2027, après la fin des travaux parlementaires.",
+  "retenir": [
+   "Lecornu a réveillonné en Guyane avec les forces armées.",
+   "Il retrouve ses ministres lundi 4 janvier 2027.",
+   "Remaniement renvoyé d'ici fin février, selon TF1 Info et Le Figaro.",
+   "Certains ministres soutiennent des candidats à la présidentielle."
+  ],
+  "contexte": "Le Premier ministre avait envisagé d'agir dès ce week-end.",
+  "acteurs": [
+   "Sébastien Lecornu"
+  ],
+  "echeances": [
+   {
+    "date": "2027-01-04",
+    "label": "Rentrée du gouvernement"
+   }
+  ],
+  "sources": [
+   {
+    "nom": "Le Figaro : Un remaniement du gouvernement Lecornu renvoyé à fin février",
+    "type": "presse",
+    "url": "https://www.lefigaro.fr/elections/presidentielles/un-remaniement-du-gouvernement-lecornu-renvoye-a-fin-fevrier-20270101"
+   },
+   {
+    "nom": "TF1 Info : De retour de Guyane, Sébastien Lecornu devra patienter avant de remanier son gouvernement",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/politique/elections/presidentielle/sebastien-lecornu-devrait-remanier-son-gouvernement-fin-fevrier-a-la-fin-des-travaux-parlementaires-2486015.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Où Sébastien Lecornu a-t-il passé le réveillon du Nouvel An 2027 avec les forces armées ?",
+    "choix": [
+     "En Guyane",
+     "À Mayotte",
+     "En Nouvelle-Calédonie",
+     "À La Réunion"
+    ],
+    "bonne": 0,
+    "explication": "Le Premier ministre a réveillonné en Guyane avec les forces armées. Il retrouve ses ministres lundi 4 janvier, le remaniement étant attendu d'ici fin février.",
+    "difficulte": 2
+   }
+  ]
+ },
+ {
+  "id": "2027-01-01-tf1-crazy-mini-golf-mcfly-carlito",
+  "titre": "TF1 lance « Crazy Mini Golf » avec McFly et Carlito",
+  "rubrique": "medias",
+  "date": "2027-01-01",
+  "ajoute": "2027-01-02",
+  "croise": false,
+  "resume": "TF1 lance le 1er janvier 2027 à 21h10 « Crazy Mini Golf », émission de minigolf géant commentée par McFly et Carlito.",
+  "retenir": [
+   "Émission : « Crazy Mini Golf », sur TF1, le 1er janvier 2027 à 21h10.",
+   "Commentateurs loufoques : les youtubeurs McFly et Carlito.",
+   "Compétition professionnelle mais déjantée de minigolf géant, format familial."
+  ],
+  "contexte": "Les deux youtubeurs disent avoir annulé le Hellfest pour ce projet.",
+  "acteurs": [
+   "McFly",
+   "Carlito",
+   "TF1"
+  ],
+  "echeances": [],
+  "sources": [
+   {
+    "nom": "20 Minutes : « On a annulé le Hellfest pour ça… » Pourquoi McFly et Carlito ont dit oui à TF1 pour commenter du minigolf géant ?",
+    "type": "presse",
+    "url": "https://www.20minutes.fr/arts-stars/television/4269977-20270101-annule-hellfest-ca-pourquoi-mcfly-carlito-dit-oui-tf1-commenter-minigolf-geant"
+   },
+   {
+    "nom": "TF1 Info : \"Ça ressemble à notre façon de travailler sur YouTube\" : McFly et Carlito prennent les commandes de \"Crazy Mini Golf\" sur TF1",
+    "type": "tv",
+    "url": "https://www.tf1info.fr/culture/programme-tv-tf1-ca-ressemble-a-notre-facon-de-travailler-sur-youtube-mcfly-et-carlito-prennent-les-commandes-de-crazy-mini-golf-2480862.html"
+   }
+  ],
+  "questions": [
+   {
+    "enonce": "Quelle émission TF1 lancée le 1er janvier 2027 est commentée par McFly et Carlito ?",
+    "choix": [
+     "Crazy Mini Golf",
+     "Big Putt Show",
+     "Golf Party",
+     "Mini Golf Masters"
+    ],
+    "bonne": 0,
+    "explication": "TF1 diffuse « Crazy Mini Golf » à 21h10, une compétition de minigolf géant. McFly et Carlito la commentent avec leur humour et leur mauvaise foi.",
+    "difficulte": 2
    }
   ]
  },
